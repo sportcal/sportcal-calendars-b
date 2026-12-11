@@ -1,0 +1,321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Palmeiras · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa do Brasil\, Inte
+ rcontinental Cup.
+X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental
+BEGIN:VEVENT
+UID:clubworldcup-20250616-palmeiras-porto@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250615T220000Z
+DTEND:20250615T234500Z
+SUMMARY:Palmeiras 0-0 Porto
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250616-palmeiras-porto-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250616
+DTEND;VALUE=DATE:20250617
+SUMMARY:PALMEIRAS | Παγκόσμιο Κύπελλο Συλλόγων | Ό
+ μιλος A | 🏟️ | Porto
+DESCRIPTION:Έναρξη: 00:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: MetLife Stadium\, East
+  Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250619-palmeiras-al-ahly-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:PALMEIRAS | Παγκόσμιο Κύπελλο Συλλόγων | Ό
+ μιλος A | 🏟️ | Al Ahly
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: MetLife Stadium\, East
+  Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250619-palmeiras-al-ahly@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250619T160000Z
+DTEND:20250619T174500Z
+SUMMARY:Palmeiras 2-0 Al Ahly
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250624-inter-miami-cf-palmeiras-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250624
+DTEND;VALUE=DATE:20250625
+SUMMARY:PALMEIRAS | Παγκόσμιο Κύπελλο Συλλόγων | Ό
+ μιλος A | ✈️ | Inter Miami CF
+DESCRIPTION:Έναρξη: 03:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Hard Rock Stadium\, Mi
+ ami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250624-inter-miami-cf-palmeiras@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250624T010000Z
+DTEND:20250624T024500Z
+SUMMARY:Inter Miami CF 2-2 Palmeiras
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Hard Rock Stadium\, Miami Gardens
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250628-palmeiras-botafogo-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250628
+DTEND;VALUE=DATE:20250629
+SUMMARY:PALMEIRAS | Παγκόσμιο Κύπελλο Συλλόγων | Φ
+ άση των 16 | 🏟️ | Botafogo
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Lincoln Financial Fiel
+ d\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250628-palmeiras-botafogo@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250628T160000Z
+DTEND:20250628T174500Z
+SUMMARY:Palmeiras 1-0 Botafogo
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-palmeiras-chelsea-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250706
+SUMMARY:PALMEIRAS | Παγκόσμιο Κύπελλο Συλλόγων | Π
+ ροημιτελικοί | 🏟️ | Chelsea
+DESCRIPTION:Έναρξη: 03:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Lincoln Financial Fiel
+ d\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-palmeiras-chelsea@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250705T010000Z
+DTEND:20250705T024500Z
+SUMMARY:Palmeiras 1-2 Chelsea
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-palmeiras-jacuipense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260423T223000Z
+DTEND:20260424T001500Z
+SUMMARY:Palmeiras 3-0 Jacuipense
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-palmeiras-jacuipense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Πέμπτος γύρ
+ ος | 🏟️ | Jacuipense 🇧🇷
+DESCRIPTION:Έναρξη: 00:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-jacuipense-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Πέμπτος γύρ
+ ος | ✈️ | Jacuipense 🇧🇷
+DESCRIPTION:Έναρξη: 02:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-jacuipense-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T003000Z
+DTEND:20260514T021500Z
+SUMMARY:Jacuipense 1-4 Palmeiras
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-palmeiras-fortaleza-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Φάση των 16 | 
+ 🏟️ | Fortaleza 🇧🇷
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-palmeiras-fortaleza@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260802T190000Z
+DTEND:20260802T204500Z
+SUMMARY:Palmeiras 3-0 Fortaleza
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260806-fortaleza-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Φάση των 16 | 
+ ✈️ | Fortaleza 🇧🇷
+DESCRIPTION:Έναρξη: 02:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260806-fortaleza-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260806T003000Z
+DTEND:20260806T021500Z
+SUMMARY:Fortaleza 3-2 Palmeiras
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260827-palmeiras-santos-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Προημιτελικ
+ οί | 🏟️ | Santos 🇧🇷
+DESCRIPTION:Έναρξη: 02:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260827-palmeiras-santos@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260827T003000Z
+DTEND:20260827T021500Z
+SUMMARY:Palmeiras 3-0 Santos
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260903-santos-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Προημιτελικ
+ οί | ✈️ | Santos 🇧🇷
+DESCRIPTION:Έναρξη: 02:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260903-santos-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260903T003000Z
+DTEND:20260903T021500Z
+SUMMARY:Santos 0-0 Palmeiras
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261101-palmeiras-vasco-da-gama-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Ημιτελικοί |
+  🏟️ | Vasco da Gama 🇧🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261101-palmeiras-vasco-da-gama@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261101T190000Z
+DTEND:20261101T204500Z
+SUMMARY:Palmeiras 1-0 Vasco da Gama
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261108-vasco-da-gama-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Ημιτελικοί |
+  ✈️ | Vasco da Gama 🇧🇷
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261108-vasco-da-gama-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261108T200000Z
+DTEND:20261108T214500Z
+SUMMARY:Vasco da Gama 2-1 Palmeiras
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PALMEIRAS | Κόπα ντο Μπραζίλ | Τελικός | ✈
+ ️ | Grêmio 🇧🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261206T190000Z
+DTEND:20261206T204500Z
+SUMMARY:Grêmio 1-2 Palmeiras
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20261209-palmeiras-toluca-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:PALMEIRAS | Διηπειρωτικό Κύπελλο | Δεύτερ
+ ος γύρος | 🏟️ | Toluca
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Διηπειρωτικό
+  Κύπελλο ΦΙΦΑ\nΣτάδιο: Jassim bin Hamad Stadium\, Al Rayy
+ an
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20261209-palmeiras-toluca@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20261209T170000Z
+DTEND:20261209T184500Z
+SUMMARY:Palmeiras 2-1 Toluca
+DESCRIPTION:Διηπειρωτικό Κύπελλο ΦΙΦΑ
+LOCATION:Jassim bin Hamad Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20261212-palmeiras-mamelodi-sundowns-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PALMEIRAS | Διηπειρωτικό Κύπελλο | Πλέι-οφ
+  | 🏟️ | Mamelodi Sundowns
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Διηπειρωτικό
+  Κύπελλο ΦΙΦΑ\nΣτάδιο: Jassim bin Hamad Stadium\, Al Rayy
+ an
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20261212-palmeiras-mamelodi-sundowns@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20261212T170000Z
+DTEND:20261212T184500Z
+SUMMARY:Palmeiras - Mamelodi Sundowns
+DESCRIPTION:Διηπειρωτικό Κύπελλο ΦΙΦΑ
+LOCATION:Jassim bin Hamad Stadium\, Al Rayyan
+END:VEVENT
+END:VCALENDAR

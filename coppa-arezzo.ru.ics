@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arezzo · Коппа Италия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260809-arezzo-union-brescia-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:AREZZO | Коппа Италия | Предварительный 
+ раунд | 🏟️ | Union Brescia 🇮🇹
+DESCRIPTION:Начало: 19:45 (Europe/Madrid) · Коппа Италия\
+ nСтадион: Stadio Città di Arezzo\, Arezzo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260809-arezzo-union-brescia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260809T174500Z
+DTEND:20260809T193000Z
+SUMMARY:Arezzo 2-0 Union Brescia
+DESCRIPTION:Коппа Италия
+LOCATION:Stadio Città di Arezzo\, Arezzo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-cagliari-arezzo-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:AREZZO | Коппа Италия | Первый раунд | ✈️
+  | Cagliari 🇮🇹
+DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Коппа Италия\
+ nСтадион: Unipol Domus\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-cagliari-arezzo@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260814T163000Z
+DTEND:20260814T181500Z
+SUMMARY:Cagliari 1-0 Arezzo
+DESCRIPTION:Коппа Италия
+LOCATION:Unipol Domus\, Cagliari
+END:VEVENT
+END:VCALENDAR

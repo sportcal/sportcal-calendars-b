@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viking · جام حذفی نروژ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260902-brodd-viking-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:VIKING | جام حذفی نروژ | دور اول | ✈️ | Brodd 
+ 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Midjord idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260902-brodd-viking@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260902T160000Z
+DTEND:20260902T174500Z
+SUMMARY:Brodd 1-3 Viking
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Midjord idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261001-madla-viking-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:VIKING | جام حذفی نروژ | دور دوم | ✈️ | Madla 
+ 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Madla Handelslag stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261001-madla-viking@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261001T160000Z
+DTEND:20261001T174500Z
+SUMMARY:Madla 0-3 Viking
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Madla Handelslag stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VIKING | جام حذفی نروژ | دور سوم | 🏟️ | KFUM 
+ Oslo 🇳🇴
+DESCRIPTION:زمان در انتظار تأیید · جام حذفی نرو
+ ژ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Viking - KFUM Oslo · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · جام حذفی نروژ
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunbar United · Puchar Szkocji
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-coldstream-dunbar-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:DUNBAR | Puchar Szkocji | Druga runda wstępna | ✈️ | Coldstrea
+ m 🇬🇧
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Szkocji\nStadion:
+  Home Park\, Coldstream
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-coldstream-dunbar-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Coldstream 1-4 Dunbar United
+DESCRIPTION:Puchar Szkocji
+LOCATION:Home Park\, Coldstream
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260912-dunbar-united-preston-athletic-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:DUNBAR | Puchar Szkocji | Trzecia runda wstępna | 🏟️ | Presto
+ n Athletic 🇬🇧
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Szkocji\nStadion:
+  New Countess Park\, Dunbar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260912-dunbar-united-preston-athletic@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Dunbar United 1-2 Preston Athletic
+DESCRIPTION:Puchar Szkocji
+LOCATION:New Countess Park\, Dunbar
+END:VEVENT
+END:VCALENDAR

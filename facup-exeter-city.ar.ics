@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exeter City · كأس الاتحاد الإنجليزي
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:EXETER | كأس الاتحاد الإنجليزي | الدور ال
+ أول | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Huddersfield Town 1-2 Exeter City
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:EXETER | كأس الاتحاد الإنجليزي | الدور ال
+ ثاني | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Exeter City 3-1 Stevenage
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EXETER | كأس الاتحاد الإنجليزي | الدور ال
+ ثالث | 🏟️ | Manchester City 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
+ اد الإنجليزي
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Exeter City - Manchester City · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس الاتحاد الإنجليزي
+END:VEVENT
+END:VCALENDAR

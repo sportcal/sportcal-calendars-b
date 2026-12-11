@@ -1,0 +1,648 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maribor · برفاليغا
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)\; results from Wikipedia (en.wikipedia.org)\, licensed under CC BY
+ -SA 4.0
+BEGIN:VEVENT
+UID:prvaligasi-20260719-aluminij-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:MARIBOR | برفاليغا | ج1 | ✈️ | Aluminij 🇸🇮
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260719-aluminij-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260719T160000Z
+DTEND:20260719T174500Z
+SUMMARY:Aluminij 0-0 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260725-maribor-brinje-grosuplje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:MARIBOR | برفاليغا | ج2 | 🏟️ | Brinje Grosuplje 🇸
+ 🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260725-maribor-brinje-grosuplje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260725T181500Z
+DTEND:20260725T200000Z
+SUMMARY:Maribor 3-0 Brinje Grosuplje
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260801-celje-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:MARIBOR | برفاليغا | ج3 | ✈️ | Celje 🇸🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260801-celje-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260801T181500Z
+DTEND:20260801T200000Z
+SUMMARY:Celje 1-1 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260809-maribor-koper-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:MARIBOR | برفاليغا | ج4 | 🏟️ | Koper 🇸🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260809-maribor-koper@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260809T181500Z
+DTEND:20260809T200000Z
+SUMMARY:Maribor 2-0 Koper
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260815-olimpija-ljubljana-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:MARIBOR | برفاليغا | ج5 | ✈️ | Olimpija Ljubljana 🇸
+ 🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260815-olimpija-ljubljana-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260815T181500Z
+DTEND:20260815T200000Z
+SUMMARY:Olimpija Ljubljana 1-1 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260823-maribor-bravo-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:MARIBOR | برفاليغا | ج6 | 🏟️ | Bravo 🇸🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260823-maribor-bravo@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260823T181500Z
+DTEND:20260823T200000Z
+SUMMARY:Maribor 3-1 Bravo
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260830-nafta-1903-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:MARIBOR | برفاليغا | ج7 | ✈️ | Nafta 1903 🇸🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260830-nafta-1903-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260830T181500Z
+DTEND:20260830T200000Z
+SUMMARY:Nafta 1903 2-3 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260906-maribor-mura-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:MARIBOR | برفاليغا | ج8 | 🏟️ | Mura 🇸🇮
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260906-maribor-mura@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260906T153000Z
+DTEND:20260906T171500Z
+SUMMARY:Maribor 1-1 Mura
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260913-radomlje-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:MARIBOR | برفاليغا | ج9 | ✈️ | Radomlje 🇸🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260913-radomlje-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260913T181500Z
+DTEND:20260913T200000Z
+SUMMARY:Radomlje 0-3 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260919-maribor-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:MARIBOR | برفاليغا | ج10 | 🏟️ | Aluminij 🇸🇮
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260919-maribor-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260919T181500Z
+DTEND:20260919T200000Z
+SUMMARY:Maribor 2-2 Aluminij
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261011-brinje-grosuplje-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:MARIBOR | برفاليغا | ج11 | ✈️ | Brinje Grosuplje 🇸
+ 🇮
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261011-brinje-grosuplje-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261011T153000Z
+DTEND:20261011T171500Z
+SUMMARY:Brinje Grosuplje 1-2 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261018-maribor-celje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:MARIBOR | برفاليغا | ج12 | 🏟️ | Celje 🇸🇮
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261018-maribor-celje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261018T160000Z
+DTEND:20261018T174500Z
+SUMMARY:Maribor 0-0 Celje
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261027-koper-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:MARIBOR | برفاليغا | ج13 | ✈️ | Koper 🇸🇮
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261027-koper-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261027T180000Z
+DTEND:20261027T194500Z
+SUMMARY:Koper 4-0 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261031-maribor-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:MARIBOR | برفاليغا | ج14 | 🏟️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261031-maribor-olimpija-ljubljana@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Maribor 0-1 Olimpija Ljubljana
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261107-bravo-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:MARIBOR | برفاليغا | ج15 | ✈️ | Bravo 🇸🇮
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261107-bravo-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261107T170000Z
+DTEND:20261107T184500Z
+SUMMARY:Bravo 2-1 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261122-maribor-nafta-1903-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:MARIBOR | برفاليغا | ج16 | 🏟️ | Nafta 1903 🇸🇮
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261122-maribor-nafta-1903@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261122T140000Z
+DTEND:20261122T154500Z
+SUMMARY:Maribor 5-1 Nafta 1903
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261128-mura-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:MARIBOR | برفاليغا | ج17 | ✈️ | Mura 🇸🇮
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261128-mura-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261128T163000Z
+DTEND:20261128T181500Z
+SUMMARY:Mura 0-4 Maribor
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261206-maribor-radomlje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:MARIBOR | برفاليغا | ج18 | 🏟️ | Radomlje 🇸🇮
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
+ السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261206-maribor-radomlje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261206T140000Z
+DTEND:20261206T154500Z
+SUMMARY:Maribor 0-0 Radomlje
+DESCRIPTION:الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270130-aluminij-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:MARIBOR | برفاليغا | ج19 | ✈️ | Aluminij 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270130-aluminij-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Aluminij - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270206-maribor-brinje-grosuplje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:MARIBOR | برفاليغا | ج20 | 🏟️ | Brinje Grosuplje 🇸
+ 🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270206-maribor-brinje-grosuplje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Maribor - Brinje Grosuplje · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270210-celje-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:MARIBOR | برفاليغا | ج21 | ✈️ | Celje 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270210-celje-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Celje - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270213-maribor-koper-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:MARIBOR | برفاليغا | ج22 | 🏟️ | Koper 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270213-maribor-koper@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Maribor - Koper · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270220-olimpija-ljubljana-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:MARIBOR | برفاليغا | ج23 | ✈️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270220-olimpija-ljubljana-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Olimpija Ljubljana - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270227-maribor-bravo-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:MARIBOR | برفاليغا | ج24 | 🏟️ | Bravo 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270227-maribor-bravo@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Maribor - Bravo · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270306-nafta-1903-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:MARIBOR | برفاليغا | ج25 | ✈️ | Nafta 1903 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270306-nafta-1903-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Nafta 1903 - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270313-maribor-mura-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:MARIBOR | برفاليغا | ج26 | 🏟️ | Mura 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270313-maribor-mura@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Maribor - Mura · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270320-radomlje-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:MARIBOR | برفاليغا | ج27 | ✈️ | Radomlje 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270320-radomlje-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Radomlje - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270403-maribor-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:MARIBOR | برفاليغا | ج28 | 🏟️ | Aluminij 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270403-maribor-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Maribor - Aluminij · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270410-brinje-grosuplje-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:MARIBOR | برفاليغا | ج29 | ✈️ | Brinje Grosuplje 🇸
+ 🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270410-brinje-grosuplje-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Brinje Grosuplje - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270414-maribor-celje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:MARIBOR | برفاليغا | ج30 | 🏟️ | Celje 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270414-maribor-celje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Maribor - Celje · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270417-koper-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:MARIBOR | برفاليغا | ج31 | ✈️ | Koper 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270417-koper-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Koper - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270424-maribor-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:MARIBOR | برفاليغا | ج32 | 🏟️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270424-maribor-olimpija-ljubljana@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Maribor - Olimpija Ljubljana · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270501-bravo-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:MARIBOR | برفاليغا | ج33 | ✈️ | Bravo 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270501-bravo-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Bravo - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270508-maribor-nafta-1903-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:MARIBOR | برفاليغا | ج34 | 🏟️ | Nafta 1903 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270508-maribor-nafta-1903@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Maribor - Nafta 1903 · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270515-mura-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:MARIBOR | برفاليغا | ج35 | ✈️ | Mura 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270515-mura-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Mura - Maribor · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270522-maribor-radomlje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:MARIBOR | برفاليغا | ج36 | 🏟️ | Radomlje 🇸🇮
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ سلوفيني
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270522-maribor-radomlje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Maribor - Radomlje · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري السلوفيني
+END:VEVENT
+END:VCALENDAR

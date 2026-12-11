@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cameroon · Afrikan-mestaruusturnaus
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20251224-cameroon-gabon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:CAMEROON | Afrikan-mestaruusturnaus | Lohko F | 🏟️ | Gabon
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Afrikan-mestaruusturnaus
+ \nStadion: Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251224-cameroon-gabon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251224T200000Z
+DTEND:20251224T214500Z
+SUMMARY:Cameroon 1-0 Gabon
+DESCRIPTION:Afrikan-mestaruusturnaus
+LOCATION:Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-ivory-coast-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251228
+DTEND;VALUE=DATE:20251229
+SUMMARY:CAMEROON | Afrikan-mestaruusturnaus | Lohko F | ✈️ | Ivory Coas
+ t
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Afrikan-mestaruusturnaus
+ \nStadion: Marrakesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-ivory-coast-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251228T200000Z
+DTEND:20251228T214500Z
+SUMMARY:Ivory Coast 1-1 Cameroon
+DESCRIPTION:Afrikan-mestaruusturnaus
+LOCATION:Marrakesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-mozambique-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:CAMEROON | Afrikan-mestaruusturnaus | Lohko F | ✈️ | Mozambique
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Afrikan-mestaruusturnaus
+ \nStadion: Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-mozambique-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251231T190000Z
+DTEND:20251231T204500Z
+SUMMARY:Mozambique 1-2 Cameroon
+DESCRIPTION:Afrikan-mestaruusturnaus
+LOCATION:Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260104-south-africa-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:CAMEROON | Afrikan-mestaruusturnaus | Neljännesvälierät | ✈️
+  | South Africa
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Afrikan-mestaruusturnaus
+ \nStadion: Al Medina Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260104-south-africa-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260104T190000Z
+DTEND:20260104T204500Z
+SUMMARY:South Africa 1-2 Cameroon
+DESCRIPTION:Afrikan-mestaruusturnaus
+LOCATION:Al Medina Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-cameroon-morocco-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:CAMEROON | Afrikan-mestaruusturnaus | Puolivälierät | 🏟️ | M
+ orocco
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Afrikan-mestaruusturnaus
+ \nStadion: Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-cameroon-morocco@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260109T190000Z
+DTEND:20260109T204500Z
+SUMMARY:Cameroon 0-2 Morocco
+DESCRIPTION:Afrikan-mestaruusturnaus
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+END:VCALENDAR

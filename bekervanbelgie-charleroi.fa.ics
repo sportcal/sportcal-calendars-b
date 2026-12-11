@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charleroi · جام حذفی بلژیک
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-mons-charleroi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:CHARLEROI | جام حذفی بلژیک | دور هفتم | ✈️ |
+  Mons 🇧🇪
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Stade Charles Tondreau\, Mons
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-mons-charleroi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T153000Z
+DTEND:20261017T171500Z
+SUMMARY:Mons 0-1 Charleroi
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Stade Charles Tondreau\, Mons
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CHARLEROI | جام حذفی بلژیک | دور هشتم | 🏟️ 
+ | Sint-Truiden 🇧🇪
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T163000Z
+DTEND:20261205T181500Z
+SUMMARY:Charleroi 2-1 Sint-Truiden
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:CHARLEROI | جام حذفی بلژیک | یک‌چهارم نهای
+ ی | 🏟️ | Genk 🇧🇪
+DESCRIPTION:زمان در انتظار تأیید · جام حذفی بلژ
+ یک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · جام حذفی بلژیک
+END:VEVENT
+END:VCALENDAR

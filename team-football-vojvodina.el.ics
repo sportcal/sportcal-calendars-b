@@ -1,0 +1,490 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vojvodina · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Serbian Cup\, SuperLiga.
+X-SPORTCAL-COMBINED:serbiancup,superligars
+BEGIN:VEVENT
+UID:superligars-20260719-vojvodina-ofk-beograd-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:VOJVODINA | Σουπερλίγκα | 1η | 🏟️ | OFK Beograd 
+ 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260719-vojvodina-ofk-beograd@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Vojvodina 4-0 OFK Beograd
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260726-red-star-belgrade-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:VOJVODINA | Σουπερλίγκα | 2η | ✈️ | Red Star Belgra
+ de 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260726-red-star-belgrade-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:Red Star Belgrade 3-1 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260803-vojvodina-macva-sabac-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:VOJVODINA | Σουπερλίγκα | 3η | 🏟️ | Mačva Šabac 
+ 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260803-vojvodina-macva-sabac@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Vojvodina 2-0 Mačva Šabac
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260809-vojvodina-radnik-surdulica-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:VOJVODINA | Σουπερλίγκα | 4η | 🏟️ | Radnik Surduli
+ ca 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260809-vojvodina-radnik-surdulica@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Vojvodina 2-1 Radnik Surdulica
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260817-novi-pazar-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:VOJVODINA | Σουπερλίγκα | 5η | ✈️ | Novi Pazar 🇷
+ 🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260817-novi-pazar-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Novi Pazar 2-0 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260823-vojvodina-zeleznicar-pancevo-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:VOJVODINA | Σουπερλίγκα | 6η | 🏟️ | Železničar P
+ ančevo 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260823-vojvodina-zeleznicar-pancevo@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:Vojvodina 1-0 Železničar Pančevo
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260829-cukaricki-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:VOJVODINA | Σουπερλίγκα | 7η | ✈️ | Čukarički 
+ 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260829-cukaricki-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Čukarički 0-5 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260906-vojvodina-zemun-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:VOJVODINA | Σουπερλίγκα | 8η | 🏟️ | Zemun 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260906-vojvodina-zemun@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Vojvodina 2-1 Zemun
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260913-partizan-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:VOJVODINA | Σουπερλίγκα | 9η | ✈️ | Partizan 🇷
+ 🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260913-partizan-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:Partizan 2-3 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260919-vojvodina-imt-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:VOJVODINA | Σουπερλίγκα | 10η | 🏟️ | IMT 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20260919-vojvodina-imt@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Vojvodina 1-1 IMT
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261011-radnicki-nis-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:VOJVODINA | Σουπερλίγκα | 11η | ✈️ | Radnički Niš
+  🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261011-radnicki-nis-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Radnički Niš 1-4 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261017-vojvodina-radnicki-1923-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:VOJVODINA | Σουπερλίγκα | 12η | 🏟️ | Radnički 192
+ 3 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261017-vojvodina-radnicki-1923@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Vojvodina 2-0 Radnički 1923
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261024-mladost-lucani-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:VOJVODINA | Σουπερλίγκα | 13η | ✈️ | Mladost Lučan
+ i 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261024-mladost-lucani-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Mladost Lučani 1-1 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261028-sloven-ruma-vojvodina-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:VOJVODINA | Κύπελλο Σερβίας | Φάση των 32 | 
+ ✈️ | Sloven Ruma 🇷🇸
+DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Stadion Borkovačka Dolina\, Ruma
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261028-sloven-ruma-vojvodina@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Sloven Ruma 1-0 Vojvodina
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Stadion Borkovačka Dolina\, Ruma
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261101-ofk-beograd-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:VOJVODINA | Σουπερλίγκα | 14η | ✈️ | OFK Beograd 
+ 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261101-ofk-beograd-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:OFK Beograd 0-2 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261108-vojvodina-red-star-belgrade-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:VOJVODINA | Σουπερλίγκα | 15η | 🏟️ | Red Star Belg
+ rade 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261108-vojvodina-red-star-belgrade@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Vojvodina 0-1 Red Star Belgrade
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261122-macva-sabac-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:VOJVODINA | Σουπερλίγκα | 16η | ✈️ | Mačva Šabac 
+ 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261122-macva-sabac-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Mačva Šabac 1-5 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261128-radnik-surdulica-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:VOJVODINA | Σουπερλίγκα | 17η | ✈️ | Radnik Surduli
+ ca 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261128-radnik-surdulica-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Radnik Surdulica 1-2 Vojvodina
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261206-vojvodina-novi-pazar-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:VOJVODINA | Σουπερλίγκα | 18η | 🏟️ | Novi Pazar 
+ 🇷🇸
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20261206-vojvodina-novi-pazar@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Vojvodina 2-3 Novi Pazar
+DESCRIPTION:Σουπερλίγκα Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270206-zeleznicar-pancevo-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:VOJVODINA | Σουπερλίγκα | 19η | ✈️ | Železničar P
+ ančevo 🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270206-zeleznicar-pancevo-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Železničar Pančevo - Vojvodina · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270213-vojvodina-cukaricki-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:VOJVODINA | Σουπερλίγκα | 20η | 🏟️ | Čukarički 
+ 🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270213-vojvodina-cukaricki@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Vojvodina - Čukarički · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270220-zemun-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:VOJVODINA | Σουπερλίγκα | 21η | ✈️ | Zemun 🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270220-zemun-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Zemun - Vojvodina · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270227-vojvodina-partizan-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:VOJVODINA | Σουπερλίγκα | 22η | 🏟️ | Partizan 🇷
+ 🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270227-vojvodina-partizan@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Vojvodina - Partizan · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270307-imt-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:VOJVODINA | Σουπερλίγκα | 23η | ✈️ | IMT 🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270307-imt-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:IMT - Vojvodina · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270313-vojvodina-radnicki-nis-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:VOJVODINA | Σουπερλίγκα | 24η | 🏟️ | Radnički Ni
+ š 🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270313-vojvodina-radnicki-nis@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Vojvodina - Radnički Niš · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270320-radnicki-1923-vojvodina-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:VOJVODINA | Σουπερλίγκα | 25η | ✈️ | Radnički 1923
+  🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270320-radnicki-1923-vojvodina@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Radnički 1923 - Vojvodina · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270403-vojvodina-mladost-lucani-dia@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:VOJVODINA | Σουπερλίγκα | 26η | 🏟️ | Mladost Luča
+ ni 🇷🇸
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+BEGIN:VEVENT
+UID:superligars-20270403-vojvodina-mladost-lucani@sportcal
+DTSTAMP:20261211T195150Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Vojvodina - Mladost Lučani · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σουπερλίγκα 
+ Σερβίας
+END:VEVENT
+END:VCALENDAR

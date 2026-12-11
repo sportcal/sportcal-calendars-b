@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bradford City · Кубок Англии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-bradford-city-marine-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:BRADFORD | Кубок Англии | Первый раунд | 🏟
+ ️ | Marine 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Англии\
+ nСтадион: Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-bradford-city-marine@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Bradford City 7-0 Marine
+DESCRIPTION:Кубок Англии
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wimborne-town-bradford-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:BRADFORD | Кубок Англии | Второй раунд | ✈
+ ️ | Wimborne Town 🇬🇧
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Кубок Англии\
+ nСтадион: The Wyatt Homes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wimborne-town-bradford-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261204T193000Z
+DTEND:20261204T211500Z
+SUMMARY:Wimborne Town 0-2 Bradford City
+DESCRIPTION:Кубок Англии
+LOCATION:The Wyatt Homes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRADFORD | Кубок Англии | Третий раунд | 🏟
+ ️ | Arsenal 🇬🇧
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Англии
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bradford City - Arsenal · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Англии
+END:VEVENT
+END:VCALENDAR

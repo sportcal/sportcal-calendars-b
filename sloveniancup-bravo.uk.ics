@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bravo · Кубок Словенії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20261024-velesovo-cerklje-bravo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:BRAVO | Кубок Словенії | 1/16 фіналу | ✈️ | 
+ Velesovo Cerklje 🇸🇮
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-velesovo-cerklje-bravo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Velesovo Cerklje 0-7 Bravo
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-bravo-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:BRAVO | Кубок Словенії | 1/8 фіналу | 🏟️ | 
+ Odranci 🇸🇮
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-bravo-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Bravo 6-1 Odranci
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brinje-grosuplje-bravo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:BRAVO | Кубок Словенії | Чвертьфінали | 
+ ✈️ | Brinje Grosuplje 🇸🇮
+DESCRIPTION:Час очікує підтвердження · Кубок С
+ ловенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brinje-grosuplje-bravo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Brinje Grosuplje - Bravo · TBD
+DESCRIPTION:Очікує підтвердження: час початку 
+ ще не підтверджено офіційно. · Кубок Сло
+ венії
+END:VEVENT
+END:VCALENDAR

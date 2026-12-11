@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bournemouth · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260908-bournemouth-lincoln-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:BOURNEMOUTH | Кубок ліги | Третій раунд | 🏟
+ ️ | Lincoln City 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок ліги\n
+ Стадіон: Dean Court\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-bournemouth-lincoln-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260908T184500Z
+DTEND:20260908T203000Z
+SUMMARY:Bournemouth 4-0 Lincoln City
+DESCRIPTION:Кубок ліги
+LOCATION:Dean Court\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-bournemouth-aston-villa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BOURNEMOUTH | Кубок ліги | Четвертий раунд |
+  🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок ліги\n
+ Стадіон: Dean Court\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-bournemouth-aston-villa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Bournemouth 3-0 Aston Villa
+DESCRIPTION:Кубок ліги
+LOCATION:Dean Court\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261216-liverpool-bournemouth-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:BOURNEMOUTH | Кубок ліги | Чвертьфінали | ✈
+ ️ | Liverpool 🇬🇧
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Кубок ліги\n
+ Стадіон: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261216-liverpool-bournemouth@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261216T200000Z
+DTEND:20261216T214500Z
+SUMMARY:Liverpool - Bournemouth
+DESCRIPTION:Кубок ліги
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-ipswich-town-bournemouth-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BOURNEMOUTH | Кубок Англії | Третій раунд | 
+ ✈️ | Ipswich Town 🇬🇧
+DESCRIPTION:Час очікує підтвердження · Кубок А
+ нглії
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-ipswich-town-bournemouth@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Ipswich Town - Bournemouth · TBD
+DESCRIPTION:Очікує підтвердження: час початку 
+ ще не підтверджено офіційно. · Кубок Анг
+ лії
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genk · كأس بلجيكا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:GENK | كأس بلجيكا | الدور السابع | ✈️ | Vir
+ ton 🇧🇪
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بلج
+ يكا\nالملعب: Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:Virton 0-2 Genk
+DESCRIPTION:كأس بلجيكا
+LOCATION:Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:GENK | كأس بلجيكا | الدور الثامن | ✈️ | Bee
+ rschot 🇧🇪
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بلج
+ يكا\nالملعب: Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:كأس بلجيكا
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:GENK | كأس بلجيكا | ربع النهائي | ✈️ | Charl
+ eroi 🇧🇪
+DESCRIPTION:الموعد بانتظار التأكيد · كأس بلجيك
+ ا
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس بلجيكا
+END:VEVENT
+END:VCALENDAR

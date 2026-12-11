@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Burkina Faso · جام ملت‌های آفریقا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20251224-burkina-faso-equatorial-guinea-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:BURKINA FASO | جام ملت‌های آفریقا | گروه E | 
+ 🏟️ | Equatorial Guinea
+DESCRIPTION:شروع: 13:30 (Europe/Madrid) · جام ملت‌های آف
+ ریقا\nورزشگاه: Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251224-burkina-faso-equatorial-guinea@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251224T123000Z
+DTEND:20251224T141500Z
+SUMMARY:Burkina Faso 2-1 Equatorial Guinea
+DESCRIPTION:جام ملت‌های آفریقا
+LOCATION:Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-algeria-burkina-faso-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251228
+DTEND;VALUE=DATE:20251229
+SUMMARY:BURKINA FASO | جام ملت‌های آفریقا | گروه E | 
+ ✈️ | Algeria
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام ملت‌های آف
+ ریقا\nورزشگاه: Moulay Hassan Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-algeria-burkina-faso@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251228T173000Z
+DTEND:20251228T191500Z
+SUMMARY:Algeria 1-0 Burkina Faso
+DESCRIPTION:جام ملت‌های آفریقا
+LOCATION:Moulay Hassan Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-sudan-burkina-faso-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:BURKINA FASO | جام ملت‌های آفریقا | گروه E | 
+ ✈️ | Sudan
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام ملت‌های آف
+ ریقا\nورزشگاه: Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-sudan-burkina-faso@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251231T160000Z
+DTEND:20251231T174500Z
+SUMMARY:Sudan 0-2 Burkina Faso
+DESCRIPTION:جام ملت‌های آفریقا
+LOCATION:Mohammed V Stadium\, Casablanca
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260106-ivory-coast-burkina-faso-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:BURKINA FASO | جام ملت‌های آفریقا | مرحله ی
+ ک‌هشتم نهایی | ✈️ | Ivory Coast
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ملت‌های آف
+ ریقا\nورزشگاه: Marrakesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260106-ivory-coast-burkina-faso@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260106T190000Z
+DTEND:20260106T204500Z
+SUMMARY:Ivory Coast 3-0 Burkina Faso
+DESCRIPTION:جام ملت‌های آفریقا
+LOCATION:Marrakesh Stadium\, Marrakesh
+END:VEVENT
+END:VCALENDAR

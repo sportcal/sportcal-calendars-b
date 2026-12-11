@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brežice 1919 · Κύπελλο Σλοβενίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20261023-brezice-1919-aluminij-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:BREŽICE 1919 | Κύπελλο Σλοβενίας | Φάση των
+  32 | 🏟️ | Aluminij 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-brezice-1919-aluminij@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Brežice 1919 4-2 Aluminij
+DESCRIPTION:Κύπελλο Σλοβενίας\nΜετά την παράτα
+ ση.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261127-brezice-1919-triglav-kranj-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:BREŽICE 1919 | Κύπελλο Σλοβενίας | Φάση των
+  16 | 🏟️ | Triglav Kranj 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261127-brezice-1919-triglav-kranj@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Brežice 1919 1-1 Triglav Kranj
+DESCRIPTION:Κύπελλο Σλοβενίας\nBrežice 1919 won 5–4 on p
+ enalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:BREŽICE 1919 | Κύπελλο Σλοβενίας | Προημιτ
+ ελικοί | 🏟️ | Tabor Sežana 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Σλοβ
+ ενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Brežice 1919 - Tabor Sežana · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Σλοβ
+ ενίας
+END:VEVENT
+END:VCALENDAR

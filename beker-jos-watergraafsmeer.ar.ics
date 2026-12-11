@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JOS Watergraafsmeer · كأس هولندا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260923-jos-watergraafsmeer-4-tec-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:JOS | كأس هولندا | الدور التمهيدي الثان
+ ي | 🏟️ | (4) TEC 🇳🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-jos-watergraafsmeer-4-tec@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260923T180000Z
+DTEND:20260923T194500Z
+SUMMARY:JOS Watergraafsmeer 4-4 (4) TEC
+DESCRIPTION:كأس هولندا
+LOCATION:Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:JOS | كأس هولندا | الدور الأول | 🏟️ | (2) N
+ AC Breda 🇳🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:JOS Watergraafsmeer 1-3 (2) NAC Breda
+DESCRIPTION:كأس هولندا
+LOCATION:Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · جام حذفی انگلیس
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:READING | جام حذفی انگلیس | دور اول | ✈️ | P
+ eterborough United 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام حذفی انگلیس
+ \nورزشگاه: London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T200000Z
+DTEND:20261107T214500Z
+SUMMARY:Peterborough United 0-5 Reading
+DESCRIPTION:جام حذفی انگلیس
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:READING | جام حذفی انگلیس | دور دوم | 🏟️ | 
+ Stockport County 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی انگلیس
+ \nورزشگاه: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:جام حذفی انگلیس
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:READING | جام حذفی انگلیس | دور سوم | ✈️ | G
+ rimsby Town 🇬🇧
+DESCRIPTION:زمان در انتظار تأیید · جام حذفی انگ
+ لیس
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · جام حذفی انگلیس
+END:VEVENT
+END:VCALENDAR

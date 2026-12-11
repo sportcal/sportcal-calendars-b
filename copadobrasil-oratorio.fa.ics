@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oratório · کوپا دو برزیل
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-tombense-oratorio-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:ORATÓRIO | کوپا دو برزیل | دور دوم | ✈️ | Tom
+ bense 🇧🇷
+DESCRIPTION:شروع: 23:00 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Almeidão\, Tombos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-tombense-oratorio@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T220000Z
+DTEND:20260225T234500Z
+SUMMARY:Tombense 1-1 Oratório
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Almeidão\, Tombos
+END:VEVENT
+END:VCALENDAR

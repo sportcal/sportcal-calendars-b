@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anápolis · کوپا دو برزیل
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-anapolis-cianorte-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:ANÁPOLIS | کوپا دو برزیل | دور دوم | 🏟️ | Ci
+ anorte 🇧🇷
+DESCRIPTION:شروع: 23:30 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Jonas Duarte\, Anápolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-anapolis-cianorte@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T223000Z
+DTEND:20260226T001500Z
+SUMMARY:Anápolis 3-1 Cianorte
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Jonas Duarte\, Anápolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260313-sport-anapolis-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:ANÁPOLIS | کوپا دو برزیل | دور سوم | ✈️ | Spo
+ rt 🇧🇷
+DESCRIPTION:شروع: 01:30 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260313-sport-anapolis@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260313T003000Z
+DTEND:20260313T021500Z
+SUMMARY:Sport 1-1 Anápolis
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Ilha do Retiro\, Recife
+END:VEVENT
+END:VCALENDAR

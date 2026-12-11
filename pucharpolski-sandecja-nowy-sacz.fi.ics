@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sandecja Nowy Sącz · Puolan cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260805-sandecja-nowy-sacz-rekord-bielsko-bia-a-dia@sport
+ cal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:SANDECJA NOWY SĄCZ | Puolan cup | Alustava kierros | 🏟️ | Rek
+ ord Bielsko-Biała 🇵🇱
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Puolan cup\nStadion: Sta
+ dion Sandecji\, Nowy Sącz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260805-sandecja-nowy-sacz-rekord-bielsko-bia-a@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260805T160000Z
+DTEND:20260805T174500Z
+SUMMARY:Sandecja Nowy Sącz 3-0 Rekord Bielsko-Biała
+DESCRIPTION:Puolan cup
+LOCATION:Stadion Sandecji\, Nowy Sącz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-polonia-sroda-wielkopolska-sandecja-nowy-sacz-dia
+ @sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:SANDECJA NOWY SĄCZ | Puolan cup | Ensimmäinen kierros | ✈️ | 
+ Polonia Środa Wielkopolska 🇵🇱
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Puolan cup\nStadion: Sta
+ dion Średzki\, Środa Wielkopolska
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-polonia-sroda-wielkopolska-sandecja-nowy-sacz@spo
+ rtcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T170000Z
+DTEND:20260901T184500Z
+SUMMARY:Polonia Środa Wielkopolska 3-2 Sandecja Nowy Sącz
+DESCRIPTION:Puolan cup
+LOCATION:Stadion Średzki\, Środa Wielkopolska
+END:VEVENT
+END:VCALENDAR

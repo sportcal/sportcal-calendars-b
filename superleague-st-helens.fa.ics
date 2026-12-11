@@ -1,0 +1,502 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:St Helens · سوپرلیگ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:superleague-20260213-warrington-wolves-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:ST HELENS | سوپرلیگ | ه1 | ✈️ | Warrington Wolves 🇬
+ 🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Halliwell Jones Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260213-warrington-wolves-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260213T200000Z
+DTEND:20260213T214500Z
+SUMMARY:Warrington Wolves - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Halliwell Jones Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260220-st-helens-leigh-leopards-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:ST HELENS | سوپرلیگ | ه2 | 🏟️ | Leigh Leopards 🇬
+ 🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260220-st-helens-leigh-leopards@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260220T200000Z
+DTEND:20260220T214500Z
+SUMMARY:St Helens - Leigh Leopards
+DESCRIPTION:سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260228-catalans-dragons-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:ST HELENS | سوپرلیگ | ه3 | ✈️ | Catalans Dragons 🇫
+ 🇷
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Stade Gilbert Brutus
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260228-catalans-dragons-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260228T180000Z
+DTEND:20260228T194500Z
+SUMMARY:Catalans Dragons - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Stade Gilbert Brutus
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260307-st-helens-bradford-bulls-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:ST HELENS | سوپرلیگ | ه4 | 🏟️ | Bradford Bulls 🇬
+ 🇧
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260307-st-helens-bradford-bulls@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260307T173000Z
+DTEND:20260307T191500Z
+SUMMARY:St Helens - Bradford Bulls
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260320-toulouse-olympique-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:ST HELENS | سوپرلیگ | ه5 | ✈️ | Toulouse Olympique 🇫
+ 🇷
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Stade Ernest Wallon
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260320-toulouse-olympique-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260320T180000Z
+DTEND:20260320T194500Z
+SUMMARY:Toulouse Olympique - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Stade Ernest Wallon
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260327-hull-kr-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:ST HELENS | سوپرلیگ | ه6 | ✈️ | Hull KR 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Sewell Group Craven Park
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260327-hull-kr-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260327T200000Z
+DTEND:20260327T214500Z
+SUMMARY:Hull KR - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Sewell Group Craven Park
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260403-st-helens-wigan-warriors-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:ST HELENS | سوپرلیگ | ه7 | 🏟️ | Wigan Warriors 🇬
+ 🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260403-st-helens-wigan-warriors@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260403T140000Z
+DTEND:20260403T154500Z
+SUMMARY:St Helens - Wigan Warriors
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260416-hull-f-c-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:ST HELENS | سوپرلیگ | ه8 | ✈️ | Hull F.C. 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: MKM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260416-hull-f-c-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260416T190000Z
+DTEND:20260416T204500Z
+SUMMARY:Hull F.C. - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:MKM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260425-st-helens-wakefield-trinity-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:ST HELENS | سوپرلیگ | ه9 | 🏟️ | Wakefield Trinity 🇬
+ 🇧
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260425-st-helens-wakefield-trinity@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260425T163000Z
+DTEND:20260425T181500Z
+SUMMARY:St Helens - Wakefield Trinity
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260501-st-helens-york-knights-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:ST HELENS | سوپرلیگ | ه10 | 🏟️ | York Knights 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260501-st-helens-york-knights@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260501T190000Z
+DTEND:20260501T204500Z
+SUMMARY:St Helens - York Knights
+DESCRIPTION:سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260514-huddersfield-giants-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:ST HELENS | سوپرلیگ | ه11 | ✈️ | Huddersfield Giants 
+ 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260514-huddersfield-giants-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260514T190000Z
+DTEND:20260514T204500Z
+SUMMARY:Huddersfield Giants - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260523-castleford-tigers-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:ST HELENS | سوپرلیگ | ه12 | ✈️ | Castleford Tigers 🇬
+ 🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: OneBore Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260523-castleford-tigers-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260523T140000Z
+DTEND:20260523T154500Z
+SUMMARY:Castleford Tigers - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:OneBore Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260604-leeds-rhinos-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:ST HELENS | سوپرلیگ | ه13 | ✈️ | Leeds Rhinos 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260604-leeds-rhinos-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260604T190000Z
+DTEND:20260604T204500Z
+SUMMARY:Leeds Rhinos - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260611-st-helens-warrington-wolves-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:ST HELENS | سوپرلیگ | ه14 | 🏟️ | Warrington Wolves 
+ 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260611-st-helens-warrington-wolves@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260611T190000Z
+DTEND:20260611T204500Z
+SUMMARY:St Helens - Warrington Wolves
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260621-st-helens-huddersfield-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:ST HELENS | سوپرلیگ | ه15 | 🏟️ | Huddersfield Giants 
+ 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260621-st-helens-huddersfield-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260621T140000Z
+DTEND:20260621T154500Z
+SUMMARY:St Helens - Huddersfield Giants
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260627-bradford-bulls-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:ST HELENS | سوپرلیگ | ه16 | ✈️ | Bradford Bulls 🇬
+ 🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Odsal Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260627-bradford-bulls-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260627T190000Z
+DTEND:20260627T204500Z
+SUMMARY:Bradford Bulls - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Odsal Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260705-wigan-warriors-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:ST HELENS | سوپرلیگ | ه17 | ✈️ | Wigan Warriors 🇬
+ 🇧
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Chris Kendall
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260705-wigan-warriors-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260705T163000Z
+DTEND:20260705T181500Z
+SUMMARY:Wigan Warriors - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Chris Kendall
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260712-st-helens-toulouse-olympique-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:ST HELENS | سوپرلیگ | ه18 | 🏟️ | Toulouse Olympique 
+ 🇫🇷
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260712-st-helens-toulouse-olympique@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260712T140000Z
+DTEND:20260712T154500Z
+SUMMARY:St Helens - Toulouse Olympique
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260717-st-helens-catalans-dragons-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:ST HELENS | سوپرلیگ | ه19 | 🏟️ | Catalans Dragons 🇫
+ 🇷
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260717-st-helens-catalans-dragons@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260717T190000Z
+DTEND:20260717T204500Z
+SUMMARY:St Helens - Catalans Dragons
+DESCRIPTION:سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260724-wigan-warriors-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:ST HELENS | سوپرلیگ | ه20 | ✈️ | Wigan Warriors 🇬
+ 🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260724-wigan-warriors-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260724T190000Z
+DTEND:20260724T204500Z
+SUMMARY:Wigan Warriors - St Helens
+DESCRIPTION:سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260801-york-knights-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:ST HELENS | سوپرلیگ | ه21 | ✈️ | York Knights 🇬🇧
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: York Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260801-york-knights-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260801T163000Z
+DTEND:20260801T181500Z
+SUMMARY:York Knights - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:York Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260806-st-helens-hull-f-c-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:ST HELENS | سوپرلیگ | ه22 | 🏟️ | Hull F.C. 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260806-st-helens-hull-f-c@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260806T190000Z
+DTEND:20260806T204500Z
+SUMMARY:St Helens - Hull F.C.
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260815-wakefield-trinity-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:ST HELENS | سوپرلیگ | ه23 | ✈️ | Wakefield Trinity 🇬
+ 🇧
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: DIY Kitchens Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260815-wakefield-trinity-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260815T163000Z
+DTEND:20260815T181500Z
+SUMMARY:Wakefield Trinity - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:DIY Kitchens Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260822-st-helens-castleford-tigers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:ST HELENS | سوپرلیگ | ه24 | 🏟️ | Castleford Tigers 
+ 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260822-st-helens-castleford-tigers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:St Helens - Castleford Tigers
+DESCRIPTION:سوپرلیگ
+LOCATION:BrewDog Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260828-st-helens-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:ST HELENS | سوپرلیگ | ه25 | 🏟️ | Leeds Rhinos 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260828-st-helens-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260828T190000Z
+DTEND:20260828T204500Z
+SUMMARY:St Helens - Leeds Rhinos
+DESCRIPTION:سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260904-leigh-leopards-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:ST HELENS | سوپرلیگ | ه26 | ✈️ | Leigh Leopards 🇬
+ 🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ\nورزشگا
+ ه: Chris Kendall
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260904-leigh-leopards-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260904T190000Z
+DTEND:20260904T204500Z
+SUMMARY:Leigh Leopards - St Helens
+DESCRIPTION:سوپرلیگ
+LOCATION:Chris Kendall
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260911-st-helens-hull-kr-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:ST HELENS | سوپرلیگ | ه27 | 🏟️ | Hull KR 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرلیگ
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260911-st-helens-hull-kr@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260911T190000Z
+DTEND:20260911T204500Z
+SUMMARY:St Helens - Hull KR
+DESCRIPTION:سوپرلیگ
+END:VEVENT
+END:VCALENDAR

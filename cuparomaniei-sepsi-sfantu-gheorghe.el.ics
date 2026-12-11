@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sepsi Sfântu Gheorghe · Κούπα Ρομάνιει
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-slatina-sepsi-sfantu-gheorghe-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:SEPSI | Κούπα Ρομάνιει | Γύρος πλέι-οφ | 
+ ✈️ | Slatina 🇷🇴
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Κούπα Ρομάνι
+ ει\nΣτάδιο: 1 Mai\, Slatina
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-slatina-sepsi-sfantu-gheorghe@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260819T143000Z
+DTEND:20260819T161500Z
+SUMMARY:Slatina 0-2 Sepsi Sfântu Gheorghe
+DESCRIPTION:Κούπα Ρομάνιει
+LOCATION:1 Mai\, Slatina
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260901-sepsi-sfantu-gheorghe-cfr-cluj-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:SEPSI | Κούπα Ρομάνιει | Φάση ομίλων - Όμ
+ ιλος B | 🏟️ | CFR Cluj 🇷🇴
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κούπα Ρομάνι
+ ει\nΣτάδιο: Sepsi Arena\, Sfântu Gheorghe
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260901-sepsi-sfantu-gheorghe-cfr-cluj@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Sepsi Sfântu Gheorghe 1-3 CFR Cluj
+DESCRIPTION:Κούπα Ρομάνιει
+LOCATION:Sepsi Arena\, Sfântu Gheorghe
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261029-concordia-chiajna-sepsi-sfantu-gheorghe-dia@sport
+ cal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:SEPSI | Κούπα Ρομάνιει | Φάση ομίλων - Όμ
+ ιλος B | ✈️ | Concordia Chiajna 🇷🇴
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κούπα Ρομάνι
+ ει\nΣτάδιο: Concordia\, Chiajna
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261029-concordia-chiajna-sepsi-sfantu-gheorghe@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261029T150000Z
+DTEND:20261029T164500Z
+SUMMARY:Concordia Chiajna 1-1 Sepsi Sfântu Gheorghe
+DESCRIPTION:Κούπα Ρομάνιει
+LOCATION:Concordia\, Chiajna
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261201-petrolul-ploiesti-sepsi-sfantu-gheorghe-dia@sport
+ cal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:SEPSI | Κούπα Ρομάνιει | Φάση ομίλων - Όμ
+ ιλος B | ✈️ | Petrolul Ploiești 🇷🇴
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κούπα Ρομάνι
+ ει\nΣτάδιο: Ilie Oană\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261201-petrolul-ploiesti-sepsi-sfantu-gheorghe@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261201T150000Z
+DTEND:20261201T164500Z
+SUMMARY:Petrolul Ploiești 2-1 Sepsi Sfântu Gheorghe
+DESCRIPTION:Κούπα Ρομάνιει
+LOCATION:Ilie Oană\, Ploiești
+END:VEVENT
+END:VCALENDAR

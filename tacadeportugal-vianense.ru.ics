@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vianense · Кубок Португалии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-vianense-argozelo-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:VIANENSE | Кубок Португалии | Первый раун
+ д | 🏟️ | Argozelo 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-vianense-argozelo@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Vianense 8-0 Argozelo
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260920-estrela-da-calheta-vianense-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:VIANENSE | Кубок Португалии | Второй раун
+ д | ✈️ | Estrela da Calheta 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260920-estrela-da-calheta-vianense@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Estrela da Calheta 1-3 Vianense
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-vianense-leixoes-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:VIANENSE | Кубок Португалии | Третий раун
+ д | 🏟️ | Leixões 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-vianense-leixoes@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Vianense 1-0 Leixões
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-vianense-rio-ave-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:VIANENSE | Кубок Португалии | Четвёртый р
+ аунд | 🏟️ | Rio Ave 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-vianense-rio-ave@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Vianense 1-0 Rio Ave
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-vianense-mafra-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:VIANENSE | Кубок Португалии | Пятый раунд 
+ | 🏟️ | Mafra 🇵🇹
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-vianense-mafra@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Vianense - Mafra · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Португалии
+END:VEVENT
+END:VCALENDAR

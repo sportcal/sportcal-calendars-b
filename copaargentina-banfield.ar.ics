@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banfield · كوبا أرجنتينا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260326-banfield-real-pilar-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:BANFIELD | كوبا أرجنتينا | دور الـ64 | 🏟️ | 
+ Real Pilar 🇦🇷
+DESCRIPTION:ضربة البداية: 01:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Alfredo Beranger\, Turdera\, Pcia. de Buenos A
+ ires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260326-banfield-real-pilar@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260326T001500Z
+DTEND:20260326T020000Z
+SUMMARY:Banfield 3-0 Real Pilar
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260509-banfield-san-martin-t-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:BANFIELD | كوبا أرجنتينا | دور الـ32 | 🏟️ | 
+ San Martín (T) 🇦🇷
+DESCRIPTION:ضربة البداية: 02:10 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Padre Ernesto Martearena\, Salta\, Pcia. de Sa
+ lta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260509-banfield-san-martin-t@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260509T001000Z
+DTEND:20260509T015500Z
+SUMMARY:Banfield 1-1 San Martín (T)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260819-banfield-midland-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:BANFIELD | كوبا أرجنتينا | دور الـ16 | 🏟️ | 
+ Midland 🇦🇷
+DESCRIPTION:ضربة البداية: 02:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Nuevo Francisco Urbano\, Morón\, Pcia. de Bue
+ nos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260819-banfield-midland@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260819T001500Z
+DTEND:20260819T020000Z
+SUMMARY:Banfield 2-2 Midland
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Nuevo Francisco Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260910-deportivo-riestra-banfield-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:BANFIELD | كوبا أرجنتينا | ربع النهائي | ✈
+ ️ | Deportivo Riestra 🇦🇷
+DESCRIPTION:ضربة البداية: 00:00 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Alfredo Beranger\, Turdera\, Pcia. de Buenos A
+ ires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260910-deportivo-riestra-banfield@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260909T220000Z
+DTEND:20260909T234500Z
+SUMMARY:Deportivo Riestra 1-1 Banfield
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261114-banfield-boca-juniors-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:BANFIELD | كوبا أرجنتينا | نصف النهائي | 🏟
+ ️ | Boca Juniors 🇦🇷
+DESCRIPTION:ضربة البداية: 23:00 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Malvinas Argentinas\, Mendoza\, Pcia. de Mendo
+ za
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261114-banfield-boca-juniors@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T220000Z
+DTEND:20261114T234500Z
+SUMMARY:Banfield 0-3 Boca Juniors
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+END:VCALENDAR

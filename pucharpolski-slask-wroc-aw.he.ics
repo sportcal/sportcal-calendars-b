@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Śląsk Wrocław · גביע פולין
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260903-slask-wroc-aw-pogon-szczecin-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:ŚLĄSK WROCŁAW | גביע פולין | סיבוב ראשון | 
+ 🏟️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Tarczyński Arena Wrocław\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260903-slask-wroc-aw-pogon-szczecin@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260903T183000Z
+DTEND:20260903T201500Z
+SUMMARY:Śląsk Wrocław 2-1 Pogoń Szczecin
+DESCRIPTION:גביע פולין
+LOCATION:Tarczyński Arena Wrocław\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261029-odra-opole-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ŚLĄSK WROCŁAW | גביע פולין | 1/16 גמר | ✈️ | Odr
+ a Opole 🇵🇱
+DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Itaka Arena\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261029-odra-opole-slask-wroc-aw@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T193000Z
+DTEND:20261029T211500Z
+SUMMARY:Odra Opole 2-1 Śląsk Wrocław
+DESCRIPTION:גביע פולין
+LOCATION:Itaka Arena\, Opole
+END:VEVENT
+END:VCALENDAR

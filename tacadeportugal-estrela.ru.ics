@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Estrela · Кубок Португалии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-fazendense-estrela-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ESTRELA | Кубок Португалии | Третий раунд
+  | ✈️ | Fazendense 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-fazendense-estrela@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Fazendense 1-2 Estrela
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-estrela-portimonense-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:ESTRELA | Кубок Португалии | Четвёртый ра
+ унд | 🏟️ | Portimonense 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-estrela-portimonense@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Estrela 1-0 Portimonense
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261231-felgueiras-estrela-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:ESTRELA | Кубок Португалии | Пятый раунд |
+  ✈️ | Felgueiras 🇵🇹
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261231-felgueiras-estrela@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Felgueiras - Estrela · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Португалии
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HamKam · Puchar Norwegii
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260823-trysil-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:HAMKAM | Puchar Norwegii | Pierwsza runda | ✈️ | Trysil 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Trysil idrettsplass\, Innbygda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260823-trysil-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260823T130000Z
+DTEND:20260823T144500Z
+SUMMARY:Trysil 0-5 HamKam
+DESCRIPTION:Puchar Norwegii
+LOCATION:Trysil idrettsplass\, Innbygda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-kjelsas-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:HAMKAM | Puchar Norwegii | Druga runda | ✈️ | Kjelsås 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-kjelsas-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Kjelsås 0-2 HamKam
+DESCRIPTION:Puchar Norwegii
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-rosenborg-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:HAMKAM | Puchar Norwegii | Trzecia runda | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-rosenborg-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Rosenborg 1-2 HamKam
+DESCRIPTION:Puchar Norwegii
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HAMKAM | Puchar Norwegii | Czwarta runda | 🏟️ | Aalesund 🇳
+ 🇴
+DESCRIPTION:Godzina do potwierdzenia · Puchar Norwegii
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Norwegii
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wimbledon · إيه تي بي T2
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:atp-t2-20260629-wimbledon@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260713
+SUMMARY:إيه تي بي T2 | Wimbledon
+DESCRIPTION:Wimbledon · إيه تي بي · Nivell 2 — 500 + 1000 + Gran
+ d Slams
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aluminij · ΠρβαΛίγκα
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)\; results from Wikipedia (en.wikipedia.org)\, licensed under CC BY
+ -SA 4.0
+BEGIN:VEVENT
+UID:prvaligasi-20260719-aluminij-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 1η | 🏟️ | Maribor 🇸🇮
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260719-aluminij-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260719T160000Z
+DTEND:20260719T174500Z
+SUMMARY:Aluminij 0-0 Maribor
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260802-olimpija-ljubljana-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 3η | ✈️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260802-olimpija-ljubljana-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260802T181500Z
+DTEND:20260802T200000Z
+SUMMARY:Olimpija Ljubljana 1-0 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260809-aluminij-nafta-1903-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 4η | 🏟️ | Nafta 1903 🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260809-aluminij-nafta-1903@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260809T153000Z
+DTEND:20260809T171500Z
+SUMMARY:Aluminij 1-1 Nafta 1903
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260816-radomlje-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 5η | ✈️ | Radomlje 🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260816-radomlje-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260816T153000Z
+DTEND:20260816T171500Z
+SUMMARY:Radomlje 1-3 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260821-aluminij-brinje-grosuplje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 6η | 🏟️ | Brinje Grosuplje 
+ 🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260821-aluminij-brinje-grosuplje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260821T153000Z
+DTEND:20260821T171500Z
+SUMMARY:Aluminij 4-2 Brinje Grosuplje
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260828-aluminij-koper-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 7η | 🏟️ | Koper 🇸🇮
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260828-aluminij-koper@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260828T181500Z
+DTEND:20260828T200000Z
+SUMMARY:Aluminij 0-1 Koper
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260902-aluminij-celje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 2η | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260902-aluminij-celje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:Aluminij 0-2 Celje
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260905-aluminij-bravo-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 8η | 🏟️ | Bravo 🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260905-aluminij-bravo@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260905T153000Z
+DTEND:20260905T171500Z
+SUMMARY:Aluminij 0-0 Bravo
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260913-mura-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 9η | ✈️ | Mura 🇸🇮
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260913-mura-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260913T130000Z
+DTEND:20260913T144500Z
+SUMMARY:Mura 1-6 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260919-maribor-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 10η | ✈️ | Maribor 🇸🇮
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20260919-maribor-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20260919T181500Z
+DTEND:20260919T200000Z
+SUMMARY:Maribor 2-2 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261010-celje-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 11η | ✈️ | Celje 🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261010-celje-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261010T153000Z
+DTEND:20261010T171500Z
+SUMMARY:Celje 1-0 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261016-aluminij-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 12η | 🏟️ | Olimpija Ljubljana
+  🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261016-aluminij-olimpija-ljubljana@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261016T153000Z
+DTEND:20261016T171500Z
+SUMMARY:Aluminij 0-1 Olimpija Ljubljana
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261028-nafta-1903-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 13η | ✈️ | Nafta 1903 🇸🇮
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261028-nafta-1903-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261028T160000Z
+DTEND:20261028T174500Z
+SUMMARY:Nafta 1903 0-0 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261031-aluminij-radomlje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 14η | 🏟️ | Radomlje 🇸🇮
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261031-aluminij-radomlje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261031T170000Z
+DTEND:20261031T184500Z
+SUMMARY:Aluminij 5-0 Radomlje
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261108-brinje-grosuplje-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 15η | ✈️ | Brinje Grosuplje 
+ 🇸🇮
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261108-brinje-grosuplje-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261108T140000Z
+DTEND:20261108T154500Z
+SUMMARY:Brinje Grosuplje 1-0 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261123-koper-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 16η | ✈️ | Koper 🇸🇮
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261123-koper-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261123T163000Z
+DTEND:20261123T181500Z
+SUMMARY:Koper 2-0 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261128-bravo-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 17η | ✈️ | Bravo 🇸🇮
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261128-bravo-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261128T140000Z
+DTEND:20261128T154500Z
+SUMMARY:Bravo 1-1 Aluminij
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261204-aluminij-mura-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 18η | 🏟️ | Mura 🇸🇮
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20261204-aluminij-mura@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART:20261204T140000Z
+DTEND:20261204T154500Z
+SUMMARY:Aluminij 0-1 Mura
+DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270130-aluminij-maribor-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 19η | 🏟️ | Maribor 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270130-aluminij-maribor@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Aluminij - Maribor · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270206-aluminij-celje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 20η | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270206-aluminij-celje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Aluminij - Celje · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270210-olimpija-ljubljana-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 21η | ✈️ | Olimpija Ljubljana 
+ 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270210-olimpija-ljubljana-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Olimpija Ljubljana - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270213-aluminij-nafta-1903-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 22η | 🏟️ | Nafta 1903 🇸
+ 🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270213-aluminij-nafta-1903@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Aluminij - Nafta 1903 · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270220-radomlje-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 23η | ✈️ | Radomlje 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270220-radomlje-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Radomlje - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270227-aluminij-brinje-grosuplje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 24η | 🏟️ | Brinje Grosuplje 
+ 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270227-aluminij-brinje-grosuplje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Aluminij - Brinje Grosuplje · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270306-koper-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 25η | ✈️ | Koper 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270306-koper-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Koper - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270313-aluminij-bravo-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 26η | 🏟️ | Bravo 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270313-aluminij-bravo@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Aluminij - Bravo · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270320-mura-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 27η | ✈️ | Mura 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270320-mura-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Mura - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270403-maribor-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 28η | ✈️ | Maribor 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270403-maribor-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Maribor - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270410-celje-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 29η | ✈️ | Celje 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270410-celje-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Celje - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270414-aluminij-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 30η | 🏟️ | Olimpija Ljubljana
+  🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270414-aluminij-olimpija-ljubljana@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Aluminij - Olimpija Ljubljana · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270417-nafta-1903-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 31η | ✈️ | Nafta 1903 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270417-nafta-1903-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Nafta 1903 - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270424-aluminij-radomlje-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 32η | 🏟️ | Radomlje 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270424-aluminij-radomlje@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Aluminij - Radomlje · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270501-brinje-grosuplje-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 33η | ✈️ | Brinje Grosuplje 
+ 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270501-brinje-grosuplje-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Brinje Grosuplje - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270508-aluminij-koper-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 34η | 🏟️ | Koper 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270508-aluminij-koper@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Aluminij - Koper · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270515-bravo-aluminij-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 35η | ✈️ | Bravo 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270515-bravo-aluminij@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Bravo - Aluminij · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270522-aluminij-mura-dia@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ALUMINIJ | ΠρβαΛίγκα | 36η | 🏟️ | Mura 🇸🇮
+DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:prvaligasi-20270522-aluminij-mura@sportcal
+DTSTAMP:20261211T193857Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Aluminij - Mura · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
+ οβενίας
+END:VEVENT
+END:VCALENDAR

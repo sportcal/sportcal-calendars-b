@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Francisco 49ers · ان‌اف‌ال
+BEGIN:VEVENT
+UID:nfl-20261213-san-francisco-49ers-los-angeles-rams-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:SAN FRANCISCO 49ERS | ان‌اف‌ال | ه14 | 🏟️ | Los Ang
+ eles Rams 🇺🇸
+DESCRIPTION:شروع: 22:25 (Europe/Madrid) · ان‌اف‌ال\nورزش
+ گاه: Levi's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-san-francisco-49ers-los-angeles-rams@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261213T212500Z
+DTEND:20261213T231000Z
+SUMMARY:San Francisco 49ers - Los Angeles Rams
+DESCRIPTION:ان‌اف‌ال
+LOCATION:Levi's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261218-los-angeles-chargers-san-francisco-49ers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:SAN FRANCISCO 49ERS | ان‌اف‌ال | ه15 | ✈️ | Los Ange
+ les Chargers 🇺🇸
+DESCRIPTION:شروع: 02:15 (Europe/Madrid) · ان‌اف‌ال\nورزش
+ گاه: SoFi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261218-los-angeles-chargers-san-francisco-49ers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261218T011500Z
+DTEND:20261218T030000Z
+SUMMARY:Los Angeles Chargers - San Francisco 49ers
+DESCRIPTION:ان‌اف‌ال
+LOCATION:SoFi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-kansas-city-chiefs-san-francisco-49ers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:SAN FRANCISCO 49ERS | ان‌اف‌ال | ه16 | ✈️ | Kansas C
+ ity Chiefs 🇺🇸
+DESCRIPTION:شروع: 22:25 (Europe/Madrid) · ان‌اف‌ال\nورزش
+ گاه: Arrowhead Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-kansas-city-chiefs-san-francisco-49ers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261227T212500Z
+DTEND:20261227T231000Z
+SUMMARY:Kansas City Chiefs - San Francisco 49ers
+DESCRIPTION:ان‌اف‌ال
+LOCATION:Arrowhead Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270104-san-francisco-49ers-philadelphia-eagles-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:SAN FRANCISCO 49ERS | ان‌اف‌ال | ه17 | 🏟️ | Philade
+ lphia Eagles 🇺🇸
+DESCRIPTION:شروع: 02:20 (Europe/Madrid) · ان‌اف‌ال\nورزش
+ گاه: Levi's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270104-san-francisco-49ers-philadelphia-eagles@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270104T012000Z
+DTEND:20270104T030500Z
+SUMMARY:San Francisco 49ers - Philadelphia Eagles
+DESCRIPTION:ان‌اف‌ال
+LOCATION:Levi's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-arizona-cardinals-san-francisco-49ers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:SAN FRANCISCO 49ERS | ان‌اف‌ال | ه18 | ✈️ | Arizona 
+ Cardinals 🇺🇸
+DESCRIPTION:زمان در انتظار تأیید · ان‌اف‌ال
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-arizona-cardinals-san-francisco-49ers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Arizona Cardinals - San Francisco 49ers · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · ان‌اف‌ال
+END:VEVENT
+END:VCALENDAR

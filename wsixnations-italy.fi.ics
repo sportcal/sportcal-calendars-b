@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Italy · Kuuden kansakunnan turnaus
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wsixnations-20270410-italy-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:ITALY | Kuuden kansakunnan turnaus | K1 | 🏟️ | France
+DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Naisten kuuden kansakunn
+ an turnaus
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270410-italy-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270410T113000Z
+DTEND:20270410T131500Z
+SUMMARY:Italy - France
+DESCRIPTION:Naisten kuuden kansakunnan turnaus
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-italy-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:ITALY | Kuuden kansakunnan turnaus | K2 | 🏟️ | Wales
+DESCRIPTION:Ottelun alku: 13:15 (Europe/Madrid) · Naisten kuuden kansakunn
+ an turnaus
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-italy-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270417T111500Z
+DTEND:20270417T130000Z
+SUMMARY:Italy - Wales
+DESCRIPTION:Naisten kuuden kansakunnan turnaus
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-england-italy-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:ITALY | Kuuden kansakunnan turnaus | K3 | ✈️ | England
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Naisten kuuden kansakunn
+ an turnaus\nStadion: Franklin's Gardens\, Northampton
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-england-italy@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270424T160000Z
+DTEND:20270424T174500Z
+SUMMARY:England - Italy
+DESCRIPTION:Naisten kuuden kansakunnan turnaus
+LOCATION:Franklin's Gardens\, Northampton
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-scotland-italy-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ITALY | Kuuden kansakunnan turnaus | K4 | ✈️ | Scotland
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Naisten kuuden kansakunn
+ an turnaus\nStadion: Edinburgh Rugby Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-scotland-italy@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270508T160000Z
+DTEND:20270508T174500Z
+SUMMARY:Scotland - Italy
+DESCRIPTION:Naisten kuuden kansakunnan turnaus
+LOCATION:Edinburgh Rugby Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-italy-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:ITALY | Kuuden kansakunnan turnaus | K5 | 🏟️ | Ireland
+DESCRIPTION:Ottelun alku: 13:15 (Europe/Madrid) · Naisten kuuden kansakunn
+ an turnaus
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-italy-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270515T111500Z
+DTEND:20270515T130000Z
+SUMMARY:Italy - Ireland
+DESCRIPTION:Naisten kuuden kansakunnan turnaus
+END:VEVENT
+END:VCALENDAR

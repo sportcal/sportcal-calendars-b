@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wydad AC · גביע העולם למועדונים
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250618-manchester-city-wydad-ac-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250618
+DTEND;VALUE=DATE:20250619
+SUMMARY:WYDAD AC | גביע העולם למועדונים | בית G | ✈
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע העו
+ לם למועדונים של פיפ"א\nאצטדיון: Lincoln Financial 
+ Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250618-manchester-city-wydad-ac@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250618T160000Z
+DTEND:20250618T174500Z
+SUMMARY:Manchester City 2-0 Wydad AC
+DESCRIPTION:גביע העולם למועדונים של פיפ"א
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250622-juventus-wydad-ac-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250622
+DTEND;VALUE=DATE:20250623
+SUMMARY:WYDAD AC | גביע העולם למועדונים | בית G | ✈
+ ️ | Juventus 🇮🇹
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע העו
+ לם למועדונים של פיפ"א\nאצטדיון: Lincoln Financial 
+ Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250622-juventus-wydad-ac@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250622T160000Z
+DTEND:20250622T174500Z
+SUMMARY:Juventus 4-1 Wydad AC
+DESCRIPTION:גביע העולם למועדונים של פיפ"א
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250626-wydad-ac-al-ain-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:WYDAD AC | גביע העולם למועדונים | בית G | 🏟
+ ️ | Al Ain
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע העו
+ לם למועדונים של פיפ"א\nאצטדיון: Audi Field\, Washi
+ ngton\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250626-wydad-ac-al-ain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250626T190000Z
+DTEND:20250626T204500Z
+SUMMARY:Wydad AC 1-2 Al Ain
+DESCRIPTION:גביע העולם למועדונים של פיפ"א
+LOCATION:Audi Field\, Washington\, D.C.
+END:VEVENT
+END:VCALENDAR

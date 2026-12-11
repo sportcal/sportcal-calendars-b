@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · جام لیگ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:READING | جام لیگ | دور اول - بخش جنوبی | ✈
+ ️ | Bromley 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Bromley 1-1 Reading
+DESCRIPTION:جام لیگ
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:READING | جام لیگ | دور دوم - بخش جنوبی | ✈
+ ️ | Stevenage 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:جام لیگ
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:READING | جام لیگ | دور سوم | 🏟️ | Brentford 🇬
+ 🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:جام لیگ
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+END:VCALENDAR

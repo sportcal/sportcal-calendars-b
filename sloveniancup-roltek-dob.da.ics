@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roltek Dob · Slovensk pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:DOB | Slovensk pokal | Første runde | ✈️ | Šentjernej 🇸
+ 🇮
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Slovensk pokal\nStadion: Ig
+ rišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Šentjernej 2-5 Roltek Dob
+DESCRIPTION:Slovensk pokal
+LOCATION:Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:DOB | Slovensk pokal | Anden runde | 🏟️ | Slovan 🇸🇮
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Slovensk pokal\nStadion: Š
+ portni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Roltek Dob 5-0 Slovan
+DESCRIPTION:Slovensk pokal
+LOCATION:Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DOB | Slovensk pokal | 16-delsfinale | ✈️ | Turnišče 🇸🇮
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Turnišče 1-4 Roltek Dob
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:DOB | Slovensk pokal | Ottendedelsfinale | 🏟️ | Bistrica 🇸
+ 🇮
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Roltek Dob 1-1 Bistrica
+DESCRIPTION:Slovensk pokal\nRoltek Dob won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:DOB | Slovensk pokal | Kvartfinaler | 🏟️ | Šenčur 🇸🇮
+DESCRIPTION:Tidspunkt afventer bekræftelse · Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Roltek Dob - Šenčur · TBD
+DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
+ . · Slovensk pokal
+END:VEVENT
+END:VCALENDAR

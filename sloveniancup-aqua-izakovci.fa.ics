@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aqua Ižakovci · جام حذفی اسلوونی
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:IŽAKOVCI | جام حذفی اسلوونی | دور اول | 🏟
+ ️ | Apače 🇸🇮
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی اسلوون
+ ی\nورزشگاه: Igrišče Ižakovci\, Beltinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Aqua Ižakovci 1-1 Apače
+DESCRIPTION:جام حذفی اسلوونی\nAqua Ižakovci won 4–2 on pen
+ alties.
+LOCATION:Igrišče Ižakovci\, Beltinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-aqua-izakovci-beltinci-klima-tratnjek-dia@sportca
+ l
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:IŽAKOVCI | جام حذفی اسلوونی | دور دوم | 🏟
+ ️ | Beltinci Klima Tratnjek 🇸🇮
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی اسلوون
+ ی\nورزشگاه: Igrišče Ižakovci\, Beltinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-aqua-izakovci-beltinci-klima-tratnjek@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Aqua Ižakovci 0-1 Beltinci Klima Tratnjek
+DESCRIPTION:جام حذفی اسلوونی
+LOCATION:Igrišče Ižakovci\, Beltinci
+END:VEVENT
+END:VCALENDAR

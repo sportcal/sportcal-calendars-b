@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Araguaína · کوپا دو برزیل
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260218-araguaina-primavera-sp-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:ARAGUAÍNA | کوپا دو برزیل | دور اول | 🏟️ | P
+ rimavera-SP 🇧🇷
+DESCRIPTION:شروع: 23:30 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Mirandão\, Araguaína
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-araguaina-primavera-sp@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T223000Z
+DTEND:20260219T001500Z
+SUMMARY:Araguaína 0-3 Primavera-SP
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Mirandão\, Araguaína
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genemuiden · גביע הולנד
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260901-genemuiden-4-lisse-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:GENEMUIDEN | גביע הולנד | סיבוב מקדים ראשון
+  | 🏟️ | (4) Lisse 🇳🇱
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · גביע הול
+ נד\nאצטדיון: Genemuiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260901-genemuiden-4-lisse@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:Genemuiden 2-1 (4) Lisse
+DESCRIPTION:גביע הולנד
+LOCATION:Genemuiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-genemuiden-2-dordrecht-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:GENEMUIDEN | גביע הולנד | סיבוב ראשון | 🏟️ 
+ | (2) Dordrecht 🇳🇱
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · גביע הול
+ נד\nאצטדיון: Sportpark de Wetering\, Genemuiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-genemuiden-2-dordrecht@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:Genemuiden 3-2 (2) Dordrecht
+DESCRIPTION:גביע הולנד
+LOCATION:Sportpark de Wetering\, Genemuiden
+END:VEVENT
+END:VCALENDAR

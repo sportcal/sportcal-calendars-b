@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baztán · Κόπα ντελ Ρέι
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260926-atletico-calatayud-baztan-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:BAZTÁN | Κόπα ντελ Ρέι | Προκριματικός γ
+ ύρος - Πρώτος αγώνας | ✈️ | Atlético Calatayud 🇪
+ 🇸
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: San Íñigo\, Calatayud
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260926-atletico-calatayud-baztan@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260926T160000Z
+DTEND:20260926T174500Z
+SUMMARY:Atlético Calatayud 2-0 Baztán
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:San Íñigo\, Calatayud
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261003-baztan-atletico-calatayud-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:BAZTÁN | Κόπα ντελ Ρέι | Προκριματικός γ
+ ύρος - Επαναληπτικός αγώνας | 🏟️ | Atlético C
+ alatayud 🇪🇸
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Giltxaurdi\, Elizondo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261003-baztan-atletico-calatayud@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261003T153000Z
+DTEND:20261003T171500Z
+SUMMARY:Baztán 1-2 Atlético Calatayud
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Giltxaurdi\, Elizondo
+END:VEVENT
+END:VCALENDAR

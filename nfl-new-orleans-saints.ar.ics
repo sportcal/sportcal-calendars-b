@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Orleans Saints · إن إف إل
+BEGIN:VEVENT
+UID:nfl-20261213-carolina-panthers-new-orleans-saints-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NEW ORLEANS SAINTS | إن إف إل | ج14 | ✈️ | Carolina Pant
+ hers 🇺🇸
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إن إف إ
+ ل\nالملعب: Bank of America Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-carolina-panthers-new-orleans-saints@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261213T180000Z
+DTEND:20261213T194500Z
+SUMMARY:Carolina Panthers - New Orleans Saints
+DESCRIPTION:إن إف إل
+LOCATION:Bank of America Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-tampa-bay-buccaneers-new-orleans-saints-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:NEW ORLEANS SAINTS | إن إف إل | ج15 | ✈️ | Tampa Bay Buc
+ caneers 🇺🇸
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إن إف إ
+ ل\nالملعب: Raymond James Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-tampa-bay-buccaneers-new-orleans-saints@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261220T180000Z
+DTEND:20261220T194500Z
+SUMMARY:Tampa Bay Buccaneers - New Orleans Saints
+DESCRIPTION:إن إف إل
+LOCATION:Raymond James Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-new-orleans-saints-arizona-cardinals-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:NEW ORLEANS SAINTS | إن إف إل | ج16 | 🏟️ | Arizona Card
+ inals 🇺🇸
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إن إف إ
+ ل\nالملعب: Caesars Superdome
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-new-orleans-saints-arizona-cardinals@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261227T180000Z
+DTEND:20261227T194500Z
+SUMMARY:New Orleans Saints - Arizona Cardinals
+DESCRIPTION:إن إف إل
+LOCATION:Caesars Superdome
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-atlanta-falcons-new-orleans-saints-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:NEW ORLEANS SAINTS | إن إف إل | ج17 | ✈️ | Atlanta Falco
+ ns 🇺🇸
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إن إف إ
+ ل\nالملعب: Mercedes-Benz Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-atlanta-falcons-new-orleans-saints@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270103T180000Z
+DTEND:20270103T194500Z
+SUMMARY:Atlanta Falcons - New Orleans Saints
+DESCRIPTION:إن إف إل
+LOCATION:Mercedes-Benz Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-new-orleans-saints-tampa-bay-buccaneers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:NEW ORLEANS SAINTS | إن إف إل | ج18 | 🏟️ | Tampa Bay Bu
+ ccaneers 🇺🇸
+DESCRIPTION:الموعد بانتظار التأكيد · إن إف إل
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-new-orleans-saints-tampa-bay-buccaneers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:New Orleans Saints - Tampa Bay Buccaneers · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إن إف إل
+END:VEVENT
+END:VCALENDAR

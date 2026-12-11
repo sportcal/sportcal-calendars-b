@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunărea Călărași · كوبا رومانيي
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260729-gloria-baneasa-dunarea-calarasi-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:DUNĂREA CĂLĂRAȘI | كوبا رومانيي | الدور الأ
+ ول | ✈️ | Gloria Băneasa 🇷🇴
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كوبا رو
+ مانيي\nالملعب: 1 Mai\, Băneasa
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260729-gloria-baneasa-dunarea-calarasi@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260729T143000Z
+DTEND:20260729T161500Z
+SUMMARY:Gloria Băneasa 1-3 Dunărea Călărași
+DESCRIPTION:كوبا رومانيي
+LOCATION:1 Mai\, Băneasa
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-dunarea-calarasi-inainte-modelu-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:DUNĂREA CĂLĂRAȘI | كوبا رومانيي | الدور الث
+ اني | 🏟️ | Înainte Modelu 🇷🇴
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كوبا رو
+ مانيي\nالملعب: Ion Comșa\, Călărași
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-dunarea-calarasi-inainte-modelu@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260805T143000Z
+DTEND:20260805T161500Z
+SUMMARY:Dunărea Călărași 2-0 Înainte Modelu
+DESCRIPTION:كوبا رومانيي
+LOCATION:Ion Comșa\, Călărași
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-dunarea-calarasi-afumati-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:DUNĂREA CĂLĂRAȘI | كوبا رومانيي | الدور الث
+ الث | 🏟️ | Afumați 🇷🇴
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كوبا رو
+ مانيي\nالملعب: Ion Comșa\, Călărași
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-dunarea-calarasi-afumati@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Dunărea Călărași 0-3 Afumați
+DESCRIPTION:كوبا رومانيي
+LOCATION:Ion Comșa\, Călărași
+END:VEVENT
+END:VCALENDAR

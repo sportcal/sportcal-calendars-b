@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gama · Κόπα ντο Μπραζίλ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260219-gama-monte-roraima-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:GAMA | Κόπα ντο Μπραζίλ | Πρώτος γύρος | 
+ 🏟️ | Monte Roraima 🇧🇷
+DESCRIPTION:Έναρξη: 00:00 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Bezerrão\, Gama
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260219-gama-monte-roraima@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T230000Z
+DTEND:20260219T004500Z
+SUMMARY:Gama 2-0 Monte Roraima
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Bezerrão\, Gama
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260226-gama-goias-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:GAMA | Κόπα ντο Μπραζίλ | Δεύτερος γύρος
+  | 🏟️ | Goiás 🇧🇷
+DESCRIPTION:Έναρξη: 00:00 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Bezerrão\, Gama
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260226-gama-goias@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T230000Z
+DTEND:20260226T004500Z
+SUMMARY:Gama 2-2 Goiás
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Bezerrão\, Gama
+END:VEVENT
+END:VCALENDAR

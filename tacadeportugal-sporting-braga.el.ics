@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting Braga · Κύπελλο Πορτογαλίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-vitoria-guimaraes-sporting-braga-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:BRAGA | Κύπελλο Πορτογαλίας | Τέταρτος γ
+ ύρος | ✈️ | Vitoria Guimaraes 🇵🇹
+DESCRIPTION:Κύπελλο Πορτογαλίας
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-vitoria-guimaraes-sporting-braga@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Vitoria Guimaraes 0-2 Sporting Braga
+DESCRIPTION:Κύπελλο Πορτογαλίας
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:BRAGA | Κύπελλο Πορτογαλίας | Πέμπτος γύ
+ ρος | ✈️ | Gil Vicente 🇵🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Πορτ
+ ογαλίας
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Gil Vicente - Sporting Braga · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Πορτ
+ ογαλίας
+END:VEVENT
+END:VCALENDAR

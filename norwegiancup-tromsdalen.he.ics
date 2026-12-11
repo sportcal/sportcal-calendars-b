@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tromsdalen · גביע נורווגיה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-harstad-tromsdalen-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TROMSDALEN | גביע נורווגיה | סיבוב ראשון | 
+ ✈️ | Harstad 🇳🇴
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע נור
+ ווגיה\nאצטדיון: Harstad Stadion\, Harstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-harstad-tromsdalen@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T160000Z
+DTEND:20260822T174500Z
+SUMMARY:Harstad 0-1 Tromsdalen
+DESCRIPTION:גביע נורווגיה
+LOCATION:Harstad Stadion\, Harstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-tromsdalen-str-mmen-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:TROMSDALEN | גביע נורווגיה | סיבוב שני | 🏟
+ ️ | Strømmen 🇳🇴
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע נור
+ ווגיה\nאצטדיון: TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-tromsdalen-str-mmen@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T160000Z
+DTEND:20260908T174500Z
+SUMMARY:Tromsdalen 9-1 Strømmen
+DESCRIPTION:גביע נורווגיה
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-tromsdalen-lyn-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TROMSDALEN | גביע נורווגיה | סיבוב שלישי | 
+ 🏟️ | Lyn 🇳🇴
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע נור
+ ווגיה\nאצטדיון: TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-tromsdalen-lyn@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T160000Z
+DTEND:20261028T174500Z
+SUMMARY:Tromsdalen 1-3 Lyn
+DESCRIPTION:גביע נורווגיה
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · Κύπελλο Αγγλίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:READING | Κύπελλο Αγγλίας | Πρώτος γύρος |
+  ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T200000Z
+DTEND:20261107T214500Z
+SUMMARY:Peterborough United 0-5 Reading
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:READING | Κύπελλο Αγγλίας | Δεύτερος γύρο
+ ς | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:READING | Κύπελλο Αγγλίας | Τρίτος γύρος |
+  ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+END:VCALENDAR

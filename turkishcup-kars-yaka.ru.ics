@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karşıyaka · Кубок Турции
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261006-kars-yaka-1923-afyonkarahisar-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:KARŞIYAKA | Кубок Турции | Второй раунд | 
+ 🏟️ | 1923 Afyonkarahisar 🇹🇷
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Кубок Турции\
+ nСтадион: Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261006-kars-yaka-1923-afyonkarahisar@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261006T160000Z
+DTEND:20261006T174500Z
+SUMMARY:Karşıyaka 3-1 1923 Afyonkarahisar
+DESCRIPTION:Кубок Турции
+LOCATION:Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-boluspor-kars-yaka-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:KARŞIYAKA | Кубок Турции | Третий раунд | 
+ ✈️ | Boluspor 🇹🇷
+DESCRIPTION:Начало: 13:30 (Europe/Madrid) · Кубок Турции\
+ nСтадион: Bolu Atatürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-boluspor-kars-yaka@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261027T123000Z
+DTEND:20261027T141500Z
+SUMMARY:Boluspor 1-3 Karşıyaka
+DESCRIPTION:Кубок Турции
+LOCATION:Bolu Atatürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-amedspor-kars-yaka-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:KARŞIYAKA | Кубок Турции | Четвёртый раун
+ д | ✈️ | Amedspor 🇹🇷
+DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Кубок Турции\
+ nСтадион: Diyarbakır\, Diyarbakir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-amedspor-kars-yaka@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T173000Z
+DTEND:20261202T191500Z
+SUMMARY:Amedspor 3-0 Karşıyaka
+DESCRIPTION:Кубок Турции
+LOCATION:Diyarbakır\, Diyarbakir
+END:VEVENT
+END:VCALENDAR

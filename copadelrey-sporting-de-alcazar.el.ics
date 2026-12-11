@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting de Alcázar · Κόπα ντελ Ρέι
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260927-talayuela-sporting-de-alcazar-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:ALCÁZAR | Κόπα ντελ Ρέι | Προκριματικός γ
+ ύρος - Πρώτος αγώνας | ✈️ | Talayuela 🇪🇸
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Ciudad Deportiva Rodrigo Sánchez\, Talayuela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260927-talayuela-sporting-de-alcazar@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260927T153000Z
+DTEND:20260927T171500Z
+SUMMARY:Talayuela 1-2 Sporting de Alcázar
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Ciudad Deportiva Rodrigo Sánchez\, Talayuela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-sporting-de-alcazar-talayuela-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:ALCÁZAR | Κόπα ντελ Ρέι | Προκριματικός γ
+ ύρος - Επαναληπτικός αγώνας | 🏟️ | Talayuela 
+ 🇪🇸
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Campo de Fútbol Manuel Delgado Meco\, Alcázar de San Jua
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-sporting-de-alcazar-talayuela@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261004T153000Z
+DTEND:20261004T171500Z
+SUMMARY:Sporting de Alcázar 1-0 Talayuela
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Campo de Fútbol Manuel Delgado Meco\, Alcázar de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261027-sporting-de-alcazar-malaga-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:ALCÁZAR | Κόπα ντελ Ρέι | Πρώτος γύρος - Gru
+ p 3 | 🏟️ | Málaga 🇪🇸
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Estadio Municipal\, Alcázar de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261027-sporting-de-alcazar-malaga@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261027T200000Z
+DTEND:20261027T214500Z
+SUMMARY:Sporting de Alcázar 0-3 Málaga
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Estadio Municipal\, Alcázar de San Juan
+END:VEVENT
+END:VCALENDAR

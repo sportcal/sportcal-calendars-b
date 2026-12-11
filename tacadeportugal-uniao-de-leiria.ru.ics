@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:União de Leiria · Кубок Португалии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20260919-o-elvas-uniao-de-leiria-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:U. LEIRIA | Кубок Португалии | Второй раун
+ д | ✈️ | O Elvas 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260919-o-elvas-uniao-de-leiria@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:O Elvas 0-2 União de Leiria
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-uniao-de-leiria-braganca-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:U. LEIRIA | Кубок Португалии | Третий раун
+ д | 🏟️ | Bragança 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-uniao-de-leiria-braganca@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:União de Leiria 2-1 Bragança
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-uniao-de-leiria-leca-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:U. LEIRIA | Кубок Португалии | Четвёртый р
+ аунд | 🏟️ | Leça 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-uniao-de-leiria-leca@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:União de Leiria 4-2 Leça
+DESCRIPTION:Кубок Португалии\nПосле дополните
+ льного времени.
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261217-uniao-de-leiria-fc-porto-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:U. LEIRIA | Кубок Португалии | Пятый раунд
+  | 🏟️ | FC Porto 🇵🇹
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261217-uniao-de-leiria-fc-porto@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:União de Leiria - FC Porto · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Португалии
+END:VEVENT
+END:VCALENDAR

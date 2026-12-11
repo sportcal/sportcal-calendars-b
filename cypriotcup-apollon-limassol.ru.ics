@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apollon Limassol · Кубок Кипра
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20270127-karmiotissa-pano-polemidia-apollon-limassol-dia@spo
+ rtcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:APOLLON LIMASSOL | Кубок Кипра | Второй раунд 
+ | ✈️ | Karmiotissa Pano Polemidia 🇨🇾
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Кипра
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-karmiotissa-pano-polemidia-apollon-limassol@sportca
+ l
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Karmiotissa Pano Polemidia - Apollon Limassol · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Кипра
+END:VEVENT
+END:VCALENDAR

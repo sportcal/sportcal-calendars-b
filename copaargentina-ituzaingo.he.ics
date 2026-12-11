@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ituzaingó · קופה ארחנטינה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260120-estudiantes-lp-ituzaingo-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:ITUZAINGÓ | קופה ארחנטינה | 1/32 גמר | ✈️ | Est
+ udiantes (LP) 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:15 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Florencio Sola\, Banfield\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260120-estudiantes-lp-ituzaingo@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260120T001500Z
+DTEND:20260120T020000Z
+SUMMARY:Estudiantes (LP) 4-0 Ituzaingó
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fluminense · سوپرلیگای زنان
+X-WR-CALDESC:Data from Wikipedia (pt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:superligabrf-20261214-fluminense-brasilia-volei-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:FLUMINENSE | سوپرلیگای زنان | ه10 | 🏟️ | Brasíl
+ ia Vôlei 🇧🇷
+DESCRIPTION:شروع: 22:30 (Europe/Madrid) · سوپرلیگای زنان
+END:VEVENT
+BEGIN:VEVENT
+UID:superligabrf-20261214-fluminense-brasilia-volei@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261214T213000Z
+DTEND:20261214T231500Z
+SUMMARY:Fluminense - Brasília Vôlei
+DESCRIPTION:سوپرلیگای زنان
+END:VEVENT
+BEGIN:VEVENT
+UID:superligabrf-20261219-batavo-mackenzie-fluminense-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:FLUMINENSE | سوپرلیگای زنان | ه11 | ✈️ | Batavo M
+ ackenzie 🇧🇷
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · سوپرلیگای زنان
+END:VEVENT
+BEGIN:VEVENT
+UID:superligabrf-20261219-batavo-mackenzie-fluminense@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261219T190000Z
+DTEND:20261219T204500Z
+SUMMARY:Batavo Mackenzie - Fluminense
+DESCRIPTION:سوپرلیگای زنان
+END:VEVENT
+END:VCALENDAR

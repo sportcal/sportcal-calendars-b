@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuchâtel Xamax · كأس سويسرا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261018-langenthal-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:XAMAX | كأس سويسرا | الدور الثاني | ✈️ | La
+ ngenthal 🇨🇭
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس سوي
+ سرا\nالملعب: Rankmatte\, Langenthal
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261018-langenthal-neuchatel-xamax@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261018T130000Z
+DTEND:20261018T144500Z
+SUMMARY:Langenthal 2-3 Neuchâtel Xamax
+DESCRIPTION:كأس سويسرا
+LOCATION:Rankmatte\, Langenthal
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261203-neuchatel-xamax-servette-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:XAMAX | كأس سويسرا | الدور الثالث | 🏟️ | S
+ ervette 🇨🇭
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس سوي
+ سرا\nالملعب: Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261203-neuchatel-xamax-servette@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261203T193000Z
+DTEND:20261203T211500Z
+SUMMARY:Neuchâtel Xamax 0-3 Servette
+DESCRIPTION:كأس سويسرا
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+END:VCALENDAR

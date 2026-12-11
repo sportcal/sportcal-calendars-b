@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kırklarelispor · Κύπελλο Τουρκίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261006-k-rklarelispor-bayburtspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:KIRKLARELI | Κύπελλο Τουρκίας | Δεύτερος γ
+ ύρος | 🏟️ | Bayburtspor 🇹🇷
+DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Κύπελλο Τουρ
+ κίας\nΣτάδιο: Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261006-k-rklarelispor-bayburtspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261006T110000Z
+DTEND:20261006T124500Z
+SUMMARY:Kırklarelispor 1-0 Bayburtspor
+DESCRIPTION:Κύπελλο Τουρκίας
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-ankaraspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:KIRKLARELI | Κύπελλο Τουρκίας | Τρίτος γύρ
+ ος | ✈️ | Ankaraspor 🇹🇷
+DESCRIPTION:Έναρξη: 11:30 (Europe/Madrid) · Κύπελλο Τουρ
+ κίας\nΣτάδιο: Sincan 15 Temmuz Milli Birlik\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-ankaraspor-k-rklarelispor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261028T103000Z
+DTEND:20261028T121500Z
+SUMMARY:Ankaraspor 3-2 Kırklarelispor
+DESCRIPTION:Κύπελλο Τουρκίας
+LOCATION:Sincan 15 Temmuz Milli Birlik\, Ankara
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bodø/Glimt · Puchar Norwegii
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260826-fauske-sprint-bod-glimt-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:BODØ/GLIMT | Puchar Norwegii | Pierwsza runda | ✈️ | Fauske/Sp
+ rint 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Fauske Kunstgress\, Fauske
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260826-fauske-sprint-bod-glimt@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T160000Z
+DTEND:20260826T174500Z
+SUMMARY:Fauske/Sprint 0-5 Bodø/Glimt
+DESCRIPTION:Puchar Norwegii
+LOCATION:Fauske Kunstgress\, Fauske
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261001-rana-bod-glimt-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:BODØ/GLIMT | Puchar Norwegii | Druga runda | ✈️ | Rana 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261001-rana-bod-glimt@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261001T160000Z
+DTEND:20261001T174500Z
+SUMMARY:Rana 2-6 Bodø/Glimt
+DESCRIPTION:Puchar Norwegii
+LOCATION:Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-sandnes-ulf-bod-glimt-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:BODØ/GLIMT | Puchar Norwegii | Trzecia runda | ✈️ | Sandnes Ul
+ f 🇳🇴
+DESCRIPTION:Godzina do potwierdzenia · Puchar Norwegii
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-sandnes-ulf-bod-glimt@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Sandnes Ulf - Bodø/Glimt · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Norwegii
+END:VEVENT
+END:VCALENDAR

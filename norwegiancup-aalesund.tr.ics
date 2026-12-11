@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aalesund · Norveç Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:AALESUND | Norveç Kupası | Birinci tur | ✈️ | Langevåg 🇳
+ 🇴
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Norveç Kupası\nStadyum: La
+ ngevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Langevåg 0-13 Aalesund
+DESCRIPTION:Norveç Kupası
+LOCATION:Langevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:AALESUND | Norveç Kupası | Ikinci tur | ✈️ | Førde 🇳🇴
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Norveç Kupası\nStadyum: F
+ ørde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Førde 3-4 Aalesund
+DESCRIPTION:Norveç Kupası
+LOCATION:Førde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:AALESUND | Norveç Kupası | Üçüncü tur | ✈️ | Kristiansund
+  🇳🇴
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Norveç Kupası\nStadyum: Kr
+ istiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Kristiansund 0-2 Aalesund
+DESCRIPTION:Norveç Kupası
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:AALESUND | Norveç Kupası | Dördüncü tur | ✈️ | HamKam 🇳
+ 🇴
+DESCRIPTION:Saat onay bekliyor · Norveç Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Norve
+ ç Kupası
+END:VEVENT
+END:VCALENDAR

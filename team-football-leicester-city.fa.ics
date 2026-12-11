@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leicester City · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-leicester-city-northampton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LEICESTER | جام لیگ | دور اول - بخش جنوبی | 
+ 🏟️ | Northampton Town 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-leicester-city-northampton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Leicester City 1-0 Northampton Town
+DESCRIPTION:جام لیگ
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-ipswich-town-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:LEICESTER | جام لیگ | دور دوم - بخش جنوبی | ✈
+ ️ | Ipswich Town 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Portman Road\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-ipswich-town-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Ipswich Town 3-1 Leicester City
+DESCRIPTION:جام لیگ
+LOCATION:Portman Road\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-leicester-city-fulham-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:LEICESTER | جام ای‌اف‌ال | مرحله گروهی - ب
+ خش جنوبی | 🏟️ | Fulham U21 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-leicester-city-fulham-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Leicester City 6-1 Fulham U21
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-stevenage-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:LEICESTER | جام ای‌اف‌ال | مرحله گروهی - ب
+ خش جنوبی | ✈️ | Stevenage 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-stevenage-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Stevenage 2-1 Leicester City
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261106-oxford-city-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:LEICESTER | جام حذفی انگلیس | دور اول | ✈️ |
+  Oxford City 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی انگلیس
+ \nورزشگاه: The MGroup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261106-oxford-city-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261106T194500Z
+DTEND:20261106T213000Z
+SUMMARY:Oxford City 2-4 Leicester City
+DESCRIPTION:جام حذفی انگلیس
+LOCATION:The MGroup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-leicester-city-walsall-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:LEICESTER | جام ای‌اف‌ال | مرحله گروهی - ب
+ خش جنوبی | 🏟️ | Walsall 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-leicester-city-walsall@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Leicester City 2-1 Walsall
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-dover-athletic-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LEICESTER | جام حذفی انگلیس | دور دوم | ✈️ |
+  Dover Athletic 🇬🇧
+DESCRIPTION:شروع: 18:15 (Europe/Madrid) · جام حذفی انگلیس
+ \nورزشگاه: Crabble Athletic Ground\, Dover
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-dover-athletic-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T171500Z
+DTEND:20261205T190000Z
+SUMMARY:Dover Athletic 0-5 Leicester City
+DESCRIPTION:جام حذفی انگلیس
+LOCATION:Crabble Athletic Ground\, Dover
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:LEICESTER | جام ای‌اف‌ال | مرحله یک‌شانز
+ دهم نهایی - بخش جنوبی | ✈️ | Barnet 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261222T190000Z
+DTEND:20261222T204500Z
+SUMMARY:Barnet - Leicester City
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEICESTER | جام حذفی انگلیس | دور سوم | 🏟️ 
+ | Wigan Athletic 🇬🇧
+DESCRIPTION:زمان در انتظار تأیید · جام حذفی انگ
+ لیس
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leicester City - Wigan Athletic · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · جام حذفی انگلیس
+END:VEVENT
+END:VCALENDAR

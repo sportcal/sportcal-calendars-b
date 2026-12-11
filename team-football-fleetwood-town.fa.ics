@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fleetwood Town · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-fleetwood-town-chesterfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:FLEETWOOD | جام لیگ | دور اول - بخش شمالی | 
+ 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-fleetwood-town-chesterfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Fleetwood Town 1-0 Chesterfield
+DESCRIPTION:جام لیگ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-fleetwood-town-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:FLEETWOOD | جام لیگ | دور دوم - بخش شمالی | 
+ 🏟️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-fleetwood-town-shrewsbury-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Fleetwood Town 4-0 Shrewsbury Town
+DESCRIPTION:جام لیگ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-fleetwood-town-sheffield-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:FLEETWOOD | جام لیگ | دور سوم | 🏟️ | Sheffield Uni
+ ted 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-fleetwood-town-sheffield-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260916T184500Z
+DTEND:20260916T203000Z
+SUMMARY:Fleetwood Town 1-0 Sheffield United
+DESCRIPTION:جام لیگ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-oldham-athletic-fleetwood-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:FLEETWOOD | جام ای‌اف‌ال | مرحله گروهی - ب
+ خش شمالی | ✈️ | Oldham Athletic 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-oldham-athletic-fleetwood-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Oldham Athletic 1-0 Fleetwood Town
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-fleetwood-town-barnsley-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:FLEETWOOD | جام ای‌اف‌ال | مرحله گروهی - ب
+ خش شمالی | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-fleetwood-town-barnsley@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Fleetwood Town 4-1 Barnsley
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261027-fleetwood-town-arsenal-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:FLEETWOOD | جام لیگ | دور چهارم | 🏟️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261027-fleetwood-town-arsenal@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261027T200000Z
+DTEND:20261027T214500Z
+SUMMARY:Fleetwood Town 1-1 Arsenal
+DESCRIPTION:جام لیگ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-fleetwood-town-rochdale-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:FLEETWOOD | جام حذفی انگلیس | دور اول | 🏟️ 
+ | Rochdale 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی انگلیس
+ \nورزشگاه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-fleetwood-town-rochdale@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Fleetwood Town 1-2 Rochdale
+DESCRIPTION:جام حذفی انگلیس
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261125-fleetwood-town-leeds-united-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:FLEETWOOD | جام ای‌اف‌ال | مرحله گروهی - ب
+ خش شمالی | 🏟️ | Leeds United U21 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261125-fleetwood-town-leeds-united-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261125T190000Z
+DTEND:20261125T204500Z
+SUMMARY:Fleetwood Town 2-1 Leeds United U21
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261217-fleetwood-town-everton-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:FLEETWOOD | جام لیگ | یک‌چهارم نهایی | 🏟️ 
+ | Everton 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام لیگ\nورزشگا
+ ه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261217-fleetwood-town-everton@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261217T200000Z
+DTEND:20261217T214500Z
+SUMMARY:Fleetwood Town - Everton
+DESCRIPTION:جام لیگ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20270105-fleetwood-town-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:FLEETWOOD | جام ای‌اف‌ال | مرحله یک‌شانز
+ دهم نهایی - بخش شمالی | 🏟️ | Sheffield Wednesday 🇬
+ 🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20270105-fleetwood-town-sheffield-wednesday@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20270105T194500Z
+DTEND:20270105T213000Z
+SUMMARY:Fleetwood Town - Sheffield Wednesday
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+END:VCALENDAR

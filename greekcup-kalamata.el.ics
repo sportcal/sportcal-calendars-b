@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kalamata · Κύπελλο Ελλάδας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260819-kalamata-panetolikos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:KALAMATA | Κύπελλο Ελλάδας | Δεύτερος γύρ
+ ος πρόκρισης | 🏟️ | Panetolikos 🇬🇷
+DESCRIPTION:Έναρξη: 16:15 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Grigoris Lamprakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260819-kalamata-panetolikos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260819T141500Z
+DTEND:20260819T160000Z
+SUMMARY:Kalamata 4-2 Panetolikos
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Grigoris Lamprakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260901-volos-kalamata-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:KALAMATA | Κύπελλο Ελλάδας | Φάση πρωταθλ
+ ήματος | ✈️ | Volos 🇬🇷
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260901-volos-kalamata@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Volos 2-2 Kalamata
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260917-kalamata-ael-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:KALAMATA | Κύπελλο Ελλάδας | Φάση πρωταθλ
+ ήματος | 🏟️ | AEL 🇬🇷
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Neapoli Stadium\, Nikaia\, Attica
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260917-kalamata-ael@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260917T133000Z
+DTEND:20260917T151500Z
+SUMMARY:Kalamata 1-1 AEL
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Neapoli Stadium\, Nikaia\, Attica
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-nestos-chrysoupoli-kalamata-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:KALAMATA | Κύπελλο Ελλάδας | Φάση πρωταθλ
+ ήματος | ✈️ | Nestos Chrysoupoli 🇬🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Municipal Stadium of Chrysoupoli\, Chrysoupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-nestos-chrysoupoli-kalamata@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T130000Z
+DTEND:20261028T144500Z
+SUMMARY:Nestos Chrysoupoli 0-2 Kalamata
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Municipal Stadium of Chrysoupoli\, Chrysoupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-kalamata-paok-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:KALAMATA | Κύπελλο Ελλάδας | Φάση πρωταθλ
+ ήματος | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Neapoli Stadium\, Nikaia\, Attica
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-kalamata-paok@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:Kalamata 2-2 PAOK
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Neapoli Stadium\, Nikaia\, Attica
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Miguel · كوبا أرجنتينا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260217-aldosivi-san-miguel-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:SAN MIGUEL | كوبا أرجنتينا | دور الـ64 | ✈️ |
+  Aldosivi 🇦🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Norberto "Tito" Tomaghello\, Florencio Varela\
+ , Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260217-aldosivi-san-miguel@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260217T200000Z
+DTEND:20260217T214500Z
+SUMMARY:Aldosivi 3-0 San Miguel
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Norberto "Tito" Tomaghello\, Florencio Varela\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+END:VCALENDAR

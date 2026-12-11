@@ -1,0 +1,402 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DAC Dunajská Streda · Νίκε Λίγκα
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)\; results from Wikipedia (en.wikipedia.org)\, licensed under CC BY
+ -SA 4.0
+BEGIN:VEVENT
+UID:nikeligask-20260726-ruzomberok-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:DAC | Νίκε Λίγκα | 1η | ✈️ | Ružomberok 🇸🇰
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260726-ruzomberok-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260726T150000Z
+DTEND:20260726T164500Z
+SUMMARY:Ružomberok 1-1 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260802-dac-dunajska-streda-dukla-banska-bystrica-dia@sport
+ cal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:DAC | Νίκε Λίγκα | 2η | 🏟️ | Dukla Banská Bystrica 
+ 🇸🇰
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260802-dac-dunajska-streda-dukla-banska-bystrica@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260802T150000Z
+DTEND:20260802T164500Z
+SUMMARY:DAC Dunajská Streda 2-0 Dukla Banská Bystrica
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260816-komarno-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:DAC | Νίκε Λίγκα | 4η | ✈️ | Komárno 🇸🇰
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260816-komarno-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260816T170000Z
+DTEND:20260816T184500Z
+SUMMARY:Komárno 0-3 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260822-dac-dunajska-streda-podbrezova-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:DAC | Νίκε Λίγκα | 5η | 🏟️ | Podbrezová 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260822-dac-dunajska-streda-podbrezova@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260822T160000Z
+DTEND:20260822T174500Z
+SUMMARY:DAC Dunajská Streda 5-0 Podbrezová
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260830-skalica-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:DAC | Νίκε Λίγκα | 6η | ✈️ | Skalica 🇸🇰
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260830-skalica-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260830T150000Z
+DTEND:20260830T164500Z
+SUMMARY:Skalica 1-6 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260905-dac-dunajska-streda-sk-slovan-bratislava-dia@sportc
+ al
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:DAC | Νίκε Λίγκα | 7η | 🏟️ | SK Slovan Bratislava 
+ 🇸🇰
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260905-dac-dunajska-streda-sk-slovan-bratislava@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260905T183000Z
+DTEND:20260905T201500Z
+SUMMARY:DAC Dunajská Streda 2-0 SK Slovan Bratislava
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260912-trencin-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:DAC | Νίκε Λίγκα | 8η | ✈️ | Trenčín 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260912-trencin-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260912T160000Z
+DTEND:20260912T174500Z
+SUMMARY:Trenčín 1-4 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260920-dac-dunajska-streda-spartak-trnava-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:DAC | Νίκε Λίγκα | 9η | 🏟️ | Spartak Trnava 🇸🇰
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20260920-dac-dunajska-streda-spartak-trnava@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20260920T170000Z
+DTEND:20260920T184500Z
+SUMMARY:DAC Dunajská Streda 2-2 Spartak Trnava
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261010-zemplin-michalovce-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:DAC | Νίκε Λίγκα | 10η | ✈️ | Zemplín Michalovce 
+ 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261010-zemplin-michalovce-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261010T160000Z
+DTEND:20261010T174500Z
+SUMMARY:Zemplín Michalovce 0-3 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261018-zilina-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:DAC | Νίκε Λίγκα | 11η | ✈️ | Žilina 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261018-zilina-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261018T160000Z
+DTEND:20261018T174500Z
+SUMMARY:Žilina 2-3 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261024-dac-dunajska-streda-ruzomberok-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DAC | Νίκε Λίγκα | 12η | 🏟️ | Ružomberok 🇸🇰
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261024-dac-dunajska-streda-ruzomberok@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261024T170000Z
+DTEND:20261024T184500Z
+SUMMARY:DAC Dunajská Streda 5-0 Ružomberok
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261028-kosice-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:DAC | Νίκε Λίγκα | 3η | ✈️ | Košice 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261028-kosice-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Košice 0-1 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261101-dukla-banska-bystrica-dac-dunajska-streda-dia@sport
+ cal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:DAC | Νίκε Λίγκα | 13η | ✈️ | Dukla Banská Bystrica 
+ 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261101-dukla-banska-bystrica-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261101T170000Z
+DTEND:20261101T184500Z
+SUMMARY:Dukla Banská Bystrica 0-2 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261107-dac-dunajska-streda-kosice-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:DAC | Νίκε Λίγκα | 14η | 🏟️ | Košice 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261107-dac-dunajska-streda-kosice@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261107T170000Z
+DTEND:20261107T184500Z
+SUMMARY:DAC Dunajská Streda 3-2 Košice
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261122-dac-dunajska-streda-komarno-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:DAC | Νίκε Λίγκα | 15η | 🏟️ | Komárno 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261122-dac-dunajska-streda-komarno@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261122T170000Z
+DTEND:20261122T184500Z
+SUMMARY:DAC Dunajská Streda 3-0 Komárno
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261128-podbrezova-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:DAC | Νίκε Λίγκα | 16η | ✈️ | Podbrezová 🇸🇰
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261128-podbrezova-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261128T143000Z
+DTEND:20261128T161500Z
+SUMMARY:Podbrezová 1-1 DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261206-dac-dunajska-streda-skalica-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:DAC | Νίκε Λίγκα | 17η | 🏟️ | Skalica 🇸🇰
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261206-dac-dunajska-streda-skalica@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261206T143000Z
+DTEND:20261206T161500Z
+SUMMARY:DAC Dunajská Streda 4-1 Skalica
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261213-sk-slovan-bratislava-dac-dunajska-streda-dia@sportc
+ al
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:DAC | Νίκε Λίγκα | 18η | ✈️ | SK Slovan Bratislava 
+ 🇸🇰
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20261213-sk-slovan-bratislava-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART:20261213T170000Z
+DTEND:20261213T184500Z
+SUMMARY:SK Slovan Bratislava - DAC Dunajská Streda
+DESCRIPTION:Σλοβακική Νίκε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270206-dac-dunajska-streda-trencin-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:DAC | Νίκε Λίγκα | 19η | 🏟️ | Trenčín 🇸🇰
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270206-dac-dunajska-streda-trencin@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:DAC Dunajská Streda - Trenčín · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270213-spartak-trnava-dac-dunajska-streda-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:DAC | Νίκε Λίγκα | 20η | ✈️ | Spartak Trnava 🇸🇰
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270213-spartak-trnava-dac-dunajska-streda@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Spartak Trnava - DAC Dunajská Streda · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270220-dac-dunajska-streda-zemplin-michalovce-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:DAC | Νίκε Λίγκα | 21η | 🏟️ | Zemplín Michalovce 
+ 🇸🇰
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270220-dac-dunajska-streda-zemplin-michalovce@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:DAC Dunajská Streda - Zemplín Michalovce · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270227-dac-dunajska-streda-zilina-dia@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:DAC | Νίκε Λίγκα | 22η | 🏟️ | Žilina 🇸🇰
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+BEGIN:VEVENT
+UID:nikeligask-20270227-dac-dunajska-streda-zilina@sportcal
+DTSTAMP:20261211T194519Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:DAC Dunajská Streda - Žilina · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σλοβακική Νί
+ κε Λίγκα
+END:VEVENT
+END:VCALENDAR

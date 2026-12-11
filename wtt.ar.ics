@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:سلسلة كرة الطاولة العالمية
+BEGIN:VEVENT
+UID:wtt-20270119-wtt-champions-asia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270125
+SUMMARY:دبليو تي تي | WTT Champions Asia
+DESCRIPTION:WTT Champions Asia · سلسلة كرة الطاولة العا
+ لمية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270218-singapore-smash@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270301
+SUMMARY:دبليو تي تي | Singapore Smash
+DESCRIPTION:Singapore Smash · سلسلة كرة الطاولة العال
+ مية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270309-wtt-champions-chongqing@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270315
+SUMMARY:دبليو تي تي | WTT Champions Chongqing
+DESCRIPTION:WTT Champions Chongqing · سلسلة كرة الطاولة ا
+ لعالمية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270625-united-states-smash@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270705
+SUMMARY:دبليو تي تي | United States Smash
+DESCRIPTION:United States Smash · سلسلة كرة الطاولة الع
+ المية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270805-europe-smash@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270816
+SUMMARY:دبليو تي تي | Europe Smash
+DESCRIPTION:Europe Smash · سلسلة كرة الطاولة العالمي
+ ة
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270824-wtt-champions-astana@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270830
+SUMMARY:دبليو تي تي | WTT Champions Astana
+DESCRIPTION:WTT Champions Astana · سلسلة كرة الطاولة الع
+ المية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270831-wtt-champions-japan@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270906
+SUMMARY:دبليو تي تي | WTT Champions Japan
+DESCRIPTION:WTT Champions Japan · سلسلة كرة الطاولة الع
+ المية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270914-wtt-champions-asia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270920
+SUMMARY:دبليو تي تي | WTT Champions Asia
+DESCRIPTION:WTT Champions Asia · سلسلة كرة الطاولة العا
+ لمية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20270930-china-smash@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271011
+SUMMARY:دبليو تي تي | China Smash
+DESCRIPTION:China Smash · سلسلة كرة الطاولة العالمي
+ ة
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20271102-wtt-champions-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271108
+SUMMARY:دبليو تي تي | WTT Champions France
+DESCRIPTION:WTT Champions France · سلسلة كرة الطاولة الع
+ المية
+END:VEVENT
+BEGIN:VEVENT
+UID:wtt-20271207-wtt-finals@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271213
+SUMMARY:دبليو تي تي | WTT Finals
+DESCRIPTION:WTT Finals · سلسلة كرة الطاولة العالمية
+END:VEVENT
+END:VCALENDAR

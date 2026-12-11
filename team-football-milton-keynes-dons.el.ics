@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Milton Keynes Dons · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:MK DONS | Κύπελλο Λιγκ | Πρώτος γύρος - Νό
+ τιο τμήμα | ✈️ | Norwich City 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Λιγκ\
+ nΣτάδιο: Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Norwich City 4-1 Milton Keynes Dons
+DESCRIPTION:Κύπελλο Λιγκ
+LOCATION:Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-milton-keynes-dons-crawley-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:MK DONS | Τρόφι EFL | Φάση ομίλων - Νότιο τμ
+ ήμα | 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-milton-keynes-dons-crawley-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Milton Keynes Dons 4-1 Crawley Town
+DESCRIPTION:Τρόφι EFL
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-milton-keynes-dons-brentford-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:MK DONS | Τρόφι EFL | Φάση ομίλων - Νότιο τμ
+ ήμα | 🏟️ | Brentford U21 🇬🇧
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-milton-keynes-dons-brentford-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Milton Keynes Dons 7-1 Brentford U21
+DESCRIPTION:Τρόφι EFL
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-milton-keynes-dons-swindon-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:MK DONS | Κύπελλο Αγγλίας | Πρώτος γύρος |
+  🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-milton-keynes-dons-swindon-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Milton Keynes Dons 2-1 Swindon Town
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bromley-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:MK DONS | Τρόφι EFL | Φάση ομίλων - Νότιο τμ
+ ήμα | ✈️ | Bromley 🇬🇧
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bromley-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T193000Z
+DTEND:20261110T211500Z
+SUMMARY:Bromley 1-2 Milton Keynes Dons
+DESCRIPTION:Τρόφι EFL
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:MK DONS | Κύπελλο Αγγλίας | Δεύτερος γύρο
+ ς | ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261204T194500Z
+DTEND:20261204T213000Z
+SUMMARY:Wycombe Wanderers 0-2 Milton Keynes Dons
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-milton-keynes-dons-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:MK DONS | Τρόφι EFL | Φάση των 32 - Νότιο τμήμ
+ α | 🏟️ | Chelsea U21 🇬🇧
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-milton-keynes-dons-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Milton Keynes Dons 4-1 Chelsea U21
+DESCRIPTION:Τρόφι EFL
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-milton-keynes-dons-cardiff-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:MK DONS | Κύπελλο Αγγλίας | Τρίτος γύρος |
+  🏟️ | Cardiff City 🇬🇧
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-milton-keynes-dons-cardiff-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Milton Keynes Dons - Cardiff City · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+END:VCALENDAR

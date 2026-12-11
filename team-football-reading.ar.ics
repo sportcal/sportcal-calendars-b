@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:READING | كأس الرابطة | الدور الأول - القس
+ م الجنوبي | ✈️ | Bromley 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الر
+ ابطة\nالملعب: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Bromley 1-1 Reading
+DESCRIPTION:كأس الرابطة
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-reading-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:READING | كأس رابطة كرة القدم الإنجليزية 
+ | دور المجموعات - القسم الجنوبي | 🏟️ | Wycomb
+ e Wanderers 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Madejski Stadiu
+ m\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-reading-wycombe-wanderers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Reading 1-1 Wycombe Wanderers
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:READING | كأس الرابطة | الدور الثاني - الق
+ سم الجنوبي | ✈️ | Stevenage 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
+ ابطة\nالملعب: Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:كأس الرابطة
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:READING | كأس الرابطة | الدور الثالث | 🏟️
+  | Brentford 🇬🇧
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس الر
+ ابطة\nالملعب: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:كأس الرابطة
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:READING | كأس رابطة كرة القدم الإنجليزية 
+ | دور المجموعات - القسم الجنوبي | 🏟️ | Chelse
+ a U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Madejski Stadiu
+ m\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Reading 0-2 Chelsea U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:READING | كأس الاتحاد الإنجليزي | الدور ا
+ لأول | ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: London Road Stadium\, Peterboro
+ ugh
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T200000Z
+DTEND:20261107T214500Z
+SUMMARY:Peterborough United 0-5 Reading
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bristol-rovers-reading-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:READING | كأس رابطة كرة القدم الإنجليزية 
+ | دور المجموعات - القسم الجنوبي | ✈️ | Bristol
+  Rovers 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Memorial Stadiu
+ m\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bristol-rovers-reading@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Bristol Rovers 2-2 Reading
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Memorial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:READING | كأس الاتحاد الإنجليزي | الدور ا
+ لثاني | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:READING | كأس الاتحاد الإنجليزي | الدور ا
+ لثالث | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
+ اد الإنجليزي
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس الاتحاد الإنجليزي
+END:VEVENT
+END:VCALENDAR

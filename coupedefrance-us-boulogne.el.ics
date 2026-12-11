@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Boulogne · Κουπ ντε Φρανς
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-as-saint-ouen-l-aumone-us-boulogne-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:BOULOGNE | Κουπ ντε Φρανς | Γύρος 7 | ✈️ | AS 
+ Saint-Ouen-l'Aumône 🇫🇷
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Parc des sports de Saint-Ouen-l'Aumône\, Saint-Ouen-l'A
+ umône
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-as-saint-ouen-l-aumone-us-boulogne@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:AS Saint-Ouen-l'Aumône 1-0 US Boulogne
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Parc des sports de Saint-Ouen-l'Aumône\, Saint-Ouen-l'Aumône
+END:VEVENT
+END:VCALENDAR

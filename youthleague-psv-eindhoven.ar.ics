@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PSV Eindhoven · دوري الشباب الأوروبي
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20260910-psv-eindhoven-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:PSV | دوري الشباب الأوروبي | Jornada 1 | 🏟️ 
+ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · دوري ال
+ شباب الأوروبي\nالملعب: De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260910-psv-eindhoven-shakhtar-donetsk@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20260910T120000Z
+DTEND:20260910T134500Z
+SUMMARY:PSV Eindhoven 1-0 Shakhtar Donetsk
+DESCRIPTION:دوري الشباب الأوروبي
+LOCATION:De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261013-rb-leipzig-psv-eindhoven-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:PSV | دوري الشباب الأوروبي | Jornada 2 | ✈️ |
+  RB Leipzig 🇩🇪
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · دوري ال
+ شباب الأوروبي\nالملعب: RB Leipzig Fußball-Akademie\, Le
+ ipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261013-rb-leipzig-psv-eindhoven@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261013T120000Z
+DTEND:20261013T134500Z
+SUMMARY:RB Leipzig 1-6 PSV Eindhoven
+DESCRIPTION:دوري الشباب الأوروبي
+LOCATION:RB Leipzig Fußball-Akademie\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261020-porto-psv-eindhoven-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:PSV | دوري الشباب الأوروبي | Jornada 3 | ✈️ |
+  Porto
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · دوري ال
+ شباب الأوروبي\nالملعب: Estádio Luís Filipe Menezes\, V
+ ila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261020-porto-psv-eindhoven@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261020T110000Z
+DTEND:20261020T124500Z
+SUMMARY:Porto 3-1 PSV Eindhoven
+DESCRIPTION:دوري الشباب الأوروبي
+LOCATION:Estádio Luís Filipe Menezes\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261104-psv-eindhoven-club-brugge-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:PSV | دوري الشباب الأوروبي | Jornada 4 | 🏟️ 
+ | Club Brugge
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · دوري ال
+ شباب الأوروبي\nالملعب: De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261104-psv-eindhoven-club-brugge@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261104T130000Z
+DTEND:20261104T144500Z
+SUMMARY:PSV Eindhoven 3-2 Club Brugge
+DESCRIPTION:دوري الشباب الأوروبي
+LOCATION:De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261124-real-madrid-psv-eindhoven-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:PSV | دوري الشباب الأوروبي | Jornada 5 | ✈️ |
+  Real Madrid 🇪🇸
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · دوري ال
+ شباب الأوروبي\nالملعب: Alfredo Di Stéfano Stadium\, Mad
+ rid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261124-real-madrid-psv-eindhoven@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261124T150000Z
+DTEND:20261124T164500Z
+SUMMARY:Real Madrid 3-3 PSV Eindhoven
+DESCRIPTION:دوري الشباب الأوروبي
+LOCATION:Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261209-psv-eindhoven-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:PSV | دوري الشباب الأوروبي | Jornada 6 | 🏟️ 
+ | Atlético de Madrid 🇪🇸
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · دوري ال
+ شباب الأوروبي\nالملعب: De Herdgang\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20261209-psv-eindhoven-atletico-madrid@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART:20261209T130000Z
+DTEND:20261209T144500Z
+SUMMARY:PSV Eindhoven 2-4 Atlético de Madrid
+DESCRIPTION:دوري الشباب الأوروبي
+LOCATION:De Herdgang\, Eindhoven
+END:VEVENT
+END:VCALENDAR

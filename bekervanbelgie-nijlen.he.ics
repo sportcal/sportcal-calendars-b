@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nijlen · גביע בלגיה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-nijlen-rupel-boom-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:NIJLEN | גביע בלגיה | סיבוב שישי | 🏟️ | Rupe
+ l Boom 🇧🇪
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · גביע בלג
+ יה\nאצטדיון: Campus KFC Nijlen\, Nijlen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-nijlen-rupel-boom@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260926T180000Z
+DTEND:20260926T194500Z
+SUMMARY:Nijlen 3-1 Rupel Boom
+DESCRIPTION:גביע בלגיה
+LOCATION:Campus KFC Nijlen\, Nijlen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-union-sg-nijlen-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:NIJLEN | גביע בלגיה | סיבוב שביעי | ✈️ | Uni
+ on SG 🇧🇪
+DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · גביע בלג
+ יה\nאצטדיון: Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-union-sg-nijlen@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261018T113000Z
+DTEND:20261018T131500Z
+SUMMARY:Union SG 3-0 Nijlen
+DESCRIPTION:גביע בלגיה
+LOCATION:Joseph Marien Stadium\, Forest
+END:VEVENT
+END:VCALENDAR

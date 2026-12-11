@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Getafe · كأس ملك إسبانيا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261029-lebrijana-getafe-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:GETAFE | كأس ملك إسبانيا | الدور الأول - Gru
+ p 4 | ✈️ | Lebrijana 🇪🇸
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس ملك
+  إسبانيا\nالملعب: Municipal\, Lebrija
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-lebrijana-getafe@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T180000Z
+DTEND:20261029T194500Z
+SUMMARY:Lebrijana 2-3 Getafe
+DESCRIPTION:كأس ملك إسبانيا
+LOCATION:Municipal\, Lebrija
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261203-avila-getafe-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:GETAFE | كأس ملك إسبانيا | الدور الثاني - G
+ rup 1 | ✈️ | Ávila 🇪🇸
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس ملك
+  إسبانيا\nالملعب: Estadio Adolfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261203-avila-getafe@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261203T180000Z
+DTEND:20261203T194500Z
+SUMMARY:Ávila 1-0 Getafe
+DESCRIPTION:كأس ملك إسبانيا
+LOCATION:Estadio Adolfo Suárez\, Ávila
+END:VEVENT
+END:VCALENDAR

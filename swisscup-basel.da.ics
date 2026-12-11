@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basel · Schweizisk pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261016-stade-nyonnais-basel-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:BASEL | Schweizisk pokal | Anden runde | ✈️ | Stade Nyonnais 
+ 🇨🇭
+DESCRIPTION:Kampstart: 19:00 (Europe/Madrid) · Schweizisk pokal\nStadion: 
+ Colovray\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261016-stade-nyonnais-basel@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261016T170000Z
+DTEND:20261016T184500Z
+SUMMARY:Stade Nyonnais 0-3 Basel
+DESCRIPTION:Schweizisk pokal
+LOCATION:Colovray\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-young-boys-basel-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:BASEL | Schweizisk pokal | Tredje runde | ✈️ | Young Boys 🇨
+ 🇭
+DESCRIPTION:Kampstart: 20:30 (Europe/Madrid) · Schweizisk pokal\nStadion: 
+ Stadion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-young-boys-basel@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T193000Z
+DTEND:20261202T211500Z
+SUMMARY:Young Boys 4-0 Basel
+DESCRIPTION:Schweizisk pokal
+LOCATION:Stadion Wankdorf\, Bern
+END:VEVENT
+END:VCALENDAR

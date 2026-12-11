@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shrewsbury Town · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-salford-city-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:SHREWSBURY | Κύπελλο Λιγκ | Πρώτος γύρος - Β
+ όρειο τμήμα | ✈️ | Salford City 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Λιγκ\
+ nΣτάδιο: Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-salford-city-shrewsbury-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Salford City 1-1 Shrewsbury Town
+DESCRIPTION:Κύπελλο Λιγκ
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-fleetwood-town-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:SHREWSBURY | Κύπελλο Λιγκ | Δεύτερος γύρος 
+ - Βόρειο τμήμα | ✈️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ\
+ nΣτάδιο: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-fleetwood-town-shrewsbury-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Fleetwood Town 4-0 Shrewsbury Town
+DESCRIPTION:Κύπελλο Λιγκ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-tranmere-rovers-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:SHREWSBURY | Τρόφι EFL | Φάση ομίλων - Βόρειο 
+ τμήμα | ✈️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Prenton Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-tranmere-rovers-shrewsbury-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Tranmere Rovers 1-0 Shrewsbury Town
+DESCRIPTION:Τρόφι EFL
+LOCATION:Prenton Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-shrewsbury-town-stockport-county-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:SHREWSBURY | Τρόφι EFL | Φάση ομίλων - Βόρειο 
+ τμήμα | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Shrewsbury's New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-shrewsbury-town-stockport-county@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Shrewsbury Town 0-2 Stockport County
+DESCRIPTION:Τρόφι EFL
+LOCATION:Shrewsbury's New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261027-shrewsbury-town-everton-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:SHREWSBURY | Τρόφι EFL | Φάση ομίλων - Βόρειο 
+ τμήμα | 🏟️ | Everton U21 🇬🇧
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Shrewsbury's New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261027-shrewsbury-town-everton-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261027T190000Z
+DTEND:20261027T204500Z
+SUMMARY:Shrewsbury Town 2-1 Everton U21
+DESCRIPTION:Τρόφι EFL
+LOCATION:Shrewsbury's New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-eastleigh-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:SHREWSBURY | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | Eastleigh 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Ten Acres\, Eastleigh
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-eastleigh-shrewsbury-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Eastleigh 1-2 Shrewsbury Town
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Ten Acres\, Eastleigh
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-shrewsbury-town-burton-albion-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:SHREWSBURY | Κύπελλο Αγγλίας | Δεύτερος γύ
+ ρος | 🏟️ | Burton Albion 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-shrewsbury-town-burton-albion@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Shrewsbury Town 3-2 Burton Albion
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-shrewsbury-town-birmingham-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:SHREWSBURY | Κύπελλο Αγγλίας | Τρίτος γύρο
+ ς | 🏟️ | Birmingham City 🇬🇧
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-shrewsbury-town-birmingham-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Shrewsbury Town - Birmingham City · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+END:VCALENDAR

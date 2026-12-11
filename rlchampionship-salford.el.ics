@@ -1,0 +1,461 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salford · Τσάμπιονσιπ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlchampionship-20260116-salford-oldham-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:SALFORD | Τσάμπιονσιπ | 1η | 🏟️ | Oldham 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260116-salford-oldham@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260116T200000Z
+DTEND:20260116T214500Z
+SUMMARY:Salford - Oldham
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260131-barrow-raiders-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:SALFORD | Τσάμπιονσιπ | 2η | ✈️ | Barrow Raiders 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Craven Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260131-barrow-raiders-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260131T180000Z
+DTEND:20260131T194500Z
+SUMMARY:Barrow Raiders - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Craven Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260215-salford-hunslet-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:SALFORD | Τσάμπιονσιπ | 3η | 🏟️ | Hunslet 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260215-salford-hunslet@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260215T150000Z
+DTEND:20260215T164500Z
+SUMMARY:Salford - Hunslet
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260301-doncaster-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:SALFORD | Τσάμπιονσιπ | 4η | ✈️ | Doncaster 🇬
+ 🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Eco-Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260301-doncaster-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260301T150000Z
+DTEND:20260301T164500Z
+SUMMARY:Doncaster - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Eco-Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260308-workington-town-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:SALFORD | Τσάμπιονσιπ | 5η | ✈️ | Workington Town 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260308-workington-town-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260308T150000Z
+DTEND:20260308T164500Z
+SUMMARY:Workington Town - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260322-london-broncos-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:SALFORD | Τσάμπιονσιπ | 6η | ✈️ | London Broncos 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Plough Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260322-london-broncos-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260322T150000Z
+DTEND:20260322T164500Z
+SUMMARY:London Broncos - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Plough Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260327-salford-halifax-panthers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:SALFORD | Τσάμπιονσιπ | 7η | 🏟️ | Halifax Panthers
+  🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260327-salford-halifax-panthers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260327T200000Z
+DTEND:20260327T214500Z
+SUMMARY:Salford - Halifax Panthers
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260405-swinton-lions-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:SALFORD | Τσάμπιονσιπ | 8η | ✈️ | Swinton Lions 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Heywood Road
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260405-swinton-lions-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260405T130000Z
+DTEND:20260405T144500Z
+SUMMARY:Swinton Lions - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Heywood Road
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260412-salford-batley-bulldogs-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:SALFORD | Τσάμπιονσιπ | 9η | 🏟️ | Batley Bulldogs 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260412-salford-batley-bulldogs@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260412T140000Z
+DTEND:20260412T154500Z
+SUMMARY:Salford - Batley Bulldogs
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260426-sheffield-eagles-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:SALFORD | Τσάμπιονσιπ | 9η | ✈️ | Sheffield Eagles 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Steel City Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260426-sheffield-eagles-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260426T140000Z
+DTEND:20260426T154500Z
+SUMMARY:Sheffield Eagles - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Steel City Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260510-salford-widnes-vikings-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:SALFORD | Τσάμπιονσιπ | 12η | 🏟️ | Widnes Vikings 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260510-salford-widnes-vikings@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260510T140000Z
+DTEND:20260510T154500Z
+SUMMARY:Salford - Widnes Vikings
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260524-halifax-panthers-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:SALFORD | Τσάμπιονσιπ | 12η | ✈️ | Halifax Panthers
+  🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: The Shay
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260524-halifax-panthers-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260524T140000Z
+DTEND:20260524T154500Z
+SUMMARY:Halifax Panthers - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:The Shay
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260531-north-wales-crusaders-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:SALFORD | Τσάμπιονσιπ | 13η | ✈️ | North Wales Crus
+ aders 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Eirias Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260531-north-wales-crusaders-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260531T140000Z
+DTEND:20260531T154500Z
+SUMMARY:North Wales Crusaders - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Eirias Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260607-salford-doncaster-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:SALFORD | Τσάμπιονσιπ | 14η | 🏟️ | Doncaster 🇬
+ 🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260607-salford-doncaster@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260607T140000Z
+DTEND:20260607T154500Z
+SUMMARY:Salford - Doncaster
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260614-hunslet-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:SALFORD | Τσάμπιονσιπ | 15η | ✈️ | Hunslet 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: South Leeds Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260614-hunslet-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260614T140000Z
+DTEND:20260614T154500Z
+SUMMARY:Hunslet - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:South Leeds Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260621-salford-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:SALFORD | Τσάμπιονσιπ | 16η | 🏟️ | Workington Town
+  🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260621-salford-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260621T140000Z
+DTEND:20260621T154500Z
+SUMMARY:Salford - Workington Town
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260628-salford-barrow-raiders-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:SALFORD | Τσάμπιονσιπ | 17η | 🏟️ | Barrow Raiders 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260628-salford-barrow-raiders@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260628T140000Z
+DTEND:20260628T154500Z
+SUMMARY:Salford - Barrow Raiders
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260705-salford-north-wales-crusaders-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:SALFORD | Τσάμπιονσιπ | 18η | 🏟️ | North Wales Cru
+ saders 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260705-salford-north-wales-crusaders@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260705T140000Z
+DTEND:20260705T154500Z
+SUMMARY:Salford - North Wales Crusaders
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260712-salford-sheffield-eagles-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:SALFORD | Τσάμπιονσιπ | 17η | 🏟️ | Sheffield Eagle
+ s 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260712-salford-sheffield-eagles@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260712T140000Z
+DTEND:20260712T154500Z
+SUMMARY:Salford - Sheffield Eagles
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260719-salford-london-broncos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:SALFORD | Τσάμπιονσιπ | 18η | 🏟️ | London Broncos 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260719-salford-london-broncos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260719T140000Z
+DTEND:20260719T154500Z
+SUMMARY:Salford - London Broncos
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260724-widnes-vikings-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:SALFORD | Τσάμπιονσιπ | 19η | ✈️ | Widnes Vikings 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Halton Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260724-widnes-vikings-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260724T183000Z
+DTEND:20260724T201500Z
+SUMMARY:Widnes Vikings - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Halton Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260808-salford-swinton-lions-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:SALFORD | Τσάμπιονσιπ | 21η | 🏟️ | Swinton Lions 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260808-salford-swinton-lions@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260808T130000Z
+DTEND:20260808T144500Z
+SUMMARY:Salford - Swinton Lions
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260823-oldham-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:SALFORD | Τσάμπιονσιπ | 23η | ✈️ | Oldham 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260823-oldham-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260823T140000Z
+DTEND:20260823T154500Z
+SUMMARY:Oldham - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260830-batley-bulldogs-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:SALFORD | Τσάμπιονσιπ | 24η | ✈️ | Batley Bulldogs 
+ 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονσιπ\n
+ Στάδιο: Mount Pleasant
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260830-batley-bulldogs-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260830T140000Z
+DTEND:20260830T154500Z
+SUMMARY:Batley Bulldogs - Salford
+DESCRIPTION:Τσάμπιονσιπ
+LOCATION:Mount Pleasant
+END:VEVENT
+END:VCALENDAR

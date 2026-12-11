@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Wimbledon · كأس رابطة كرة القدم الإن
+ جليزية
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260818-leyton-orient-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:WIMBLEDON | كأس رابطة كرة القدم الإنجليزي
+ ة | دور المجموعات - القسم الجنوبي | ✈️ | Leyt
+ on Orient 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Brisbane Road\,
+  Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-leyton-orient-afc-wimbledon@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Leyton Orient 1-1 AFC Wimbledon
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:WIMBLEDON | كأس رابطة كرة القدم الإنجليزي
+ ة | دور المجموعات - القسم الجنوبي | 🏟️ | Bar
+ net 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: The Cherry Red 
+ Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:AFC Wimbledon 0-0 Barnet
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:The Cherry Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261027-afc-wimbledon-arsenal-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:WIMBLEDON | كأس رابطة كرة القدم الإنجليزي
+ ة | دور المجموعات - القسم الجنوبي | 🏟️ | Ars
+ enal U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: The Cherry Red 
+ Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261027-afc-wimbledon-arsenal-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261027T190000Z
+DTEND:20261027T204500Z
+SUMMARY:AFC Wimbledon 1-2 Arsenal U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:The Cherry Red Records Stadium\, Wimbledon
+END:VEVENT
+END:VCALENDAR

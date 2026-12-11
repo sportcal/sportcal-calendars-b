@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Platense · كوبا أرجنتينا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260205-platense-argentino-mm-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:PLATENSE | كوبا أرجنتينا | دور الـ64 | 🏟️ | 
+ Argentino (MM) 🇦🇷
+DESCRIPTION:ضربة البداية: 01:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Ciudad de Caseros\, Caseros\, Pcia. de Buenos 
+ Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260205-platense-argentino-mm@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260205T001500Z
+DTEND:20260205T020000Z
+SUMMARY:Platense 1-0 Argentino (MM)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260513-platense-san-martin-sj-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:PLATENSE | كوبا أرجنتينا | دور الـ32 | 🏟️ | 
+ San Martín (SJ) 🇦🇷
+DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Alfredo Beranger\, Turdera\, Pcia. de Buenos A
+ ires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260513-platense-san-martin-sj@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260513T191500Z
+DTEND:20260513T210000Z
+SUMMARY:Platense 0-0 San Martín (SJ)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260828-platense-instituto-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:PLATENSE | كوبا أرجنتينا | دور الـ16 | 🏟️ | 
+ Instituto 🇦🇷
+DESCRIPTION:ضربة البداية: 02:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260828-platense-instituto@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260828T001500Z
+DTEND:20260828T020000Z
+SUMMARY:Platense 1-1 Instituto
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261002-platense-estudiantes-lp-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:PLATENSE | كوبا أرجنتينا | ربع النهائي | 🏟
+ ️ | Estudiantes (LP) 🇦🇷
+DESCRIPTION:ضربة البداية: 02:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Norberto "Tito" Tomaghello\, Florencio Varela\
+ , Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261002-platense-estudiantes-lp@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261002T001500Z
+DTEND:20261002T020000Z
+SUMMARY:Platense 1-0 Estudiantes (LP)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Norberto "Tito" Tomaghello\, Florencio Varela\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261029-atletico-tucuman-platense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:PLATENSE | كوبا أرجنتينا | نصف النهائي | ✈
+ ️ | Atlético Tucumán 🇦🇷
+DESCRIPTION:ضربة البداية: 01:15 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Padre Ernesto Martearena\, Salta\, Pcia. de Sa
+ lta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261029-atletico-tucuman-platense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261029T001500Z
+DTEND:20261029T020000Z
+SUMMARY:Atlético Tucumán 1-1 Platense
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261203-boca-juniors-platense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:PLATENSE | كوبا أرجنتينا | النهائي | ✈️ | Bo
+ ca Juniors 🇦🇷
+DESCRIPTION:ضربة البداية: 00:00 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Estadio Único Madre de Ciudades\, Santiago de
+ l Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261203-boca-juniors-platense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261202T230000Z
+DTEND:20261203T004500Z
+SUMMARY:Boca Juniors 3-0 Platense
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Estadio Único Madre de Ciudades\, Santiago del Estero
+END:VEVENT
+END:VCALENDAR

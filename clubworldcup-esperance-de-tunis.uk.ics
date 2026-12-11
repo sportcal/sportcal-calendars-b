@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Espérance de Tunis · Клубний чемпіонат св
+ іту
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250617-flamengo-esperance-de-tunis-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:ESPÉRANCE DE TUNIS | Клубний чемпіонат світу 
+ | Група D | ✈️ | Flamengo
+DESCRIPTION:Початок: 03:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Lincoln Financial Field\
+ , Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250617-flamengo-esperance-de-tunis@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250617T010000Z
+DTEND:20250617T024500Z
+SUMMARY:Flamengo 2-0 Espérance de Tunis
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250621-los-angeles-fc-esperance-de-tunis-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:ESPÉRANCE DE TUNIS | Клубний чемпіонат світу 
+ | Група D | ✈️ | Los Angeles FC
+DESCRIPTION:Початок: 00:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Geodis Park\, Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250621-los-angeles-fc-esperance-de-tunis@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250620T220000Z
+DTEND:20250620T234500Z
+SUMMARY:Los Angeles FC 0-1 Espérance de Tunis
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Geodis Park\, Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250625-esperance-de-tunis-chelsea-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250625
+DTEND;VALUE=DATE:20250626
+SUMMARY:ESPÉRANCE DE TUNIS | Клубний чемпіонат світу 
+ | Група D | 🏟️ | Chelsea
+DESCRIPTION:Початок: 03:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Lincoln Financial Field\
+ , Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250625-esperance-de-tunis-chelsea@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250625T010000Z
+DTEND:20250625T024500Z
+SUMMARY:Espérance de Tunis 0-3 Chelsea
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+END:VCALENDAR

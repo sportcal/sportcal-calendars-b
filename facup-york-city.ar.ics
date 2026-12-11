@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:York City · كأس الاتحاد الإنجليزي
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-york-city-northampton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:YORK | كأس الاتحاد الإنجليزي | الدور الأ
+ ول | 🏟️ | Northampton Town 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-york-city-northampton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:York City 4-0 Northampton Town
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-york-city-carlisle-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:YORK | كأس الاتحاد الإنجليزي | الدور الث
+ اني | 🏟️ | Carlisle United 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-york-city-carlisle-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:York City 6-2 Carlisle United
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:YORK | كأس الاتحاد الإنجليزي | الدور الث
+ الث | ✈️ | Barnet 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
+ اد الإنجليزي
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Barnet - York City · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس الاتحاد الإنجليزي
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RB Salzburg · Puchar Austrii
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260725-sv-oberwart-rb-salzburg-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:SALZBURG | Puchar Austrii | Pierwsza runda | ✈️ | SV Oberwart 
+ 🇦🇹
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Austrii\nStadion:
+  Informstadion\, Oberwart
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260725-sv-oberwart-rb-salzburg@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260725T160000Z
+DTEND:20260725T174500Z
+SUMMARY:SV Oberwart 1-7 RB Salzburg
+DESCRIPTION:Puchar Austrii
+LOCATION:Informstadion\, Oberwart
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260906-skn-st-polten-rb-salzburg-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:SALZBURG | Puchar Austrii | Druga runda | ✈️ | SKN St. Pölten 
+ 🇦🇹
+DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Puchar Austrii\nStadion:
+  NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260906-skn-st-polten-rb-salzburg@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260906T150000Z
+DTEND:20260906T164500Z
+SUMMARY:SKN St. Pölten 0-3 RB Salzburg
+DESCRIPTION:Puchar Austrii
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20261028-schwarz-wei-bregenz-rb-salzburg-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SALZBURG | Puchar Austrii | Trzecia runda | ✈️ | Schwarz-Weiß 
+ Bregenz 🇦🇹
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Austrii\nStadion:
+  ImmoAgentur Stadion\, Bregenz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20261028-schwarz-wei-bregenz-rb-salzburg@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Schwarz-Weiß Bregenz 2-3 RB Salzburg
+DESCRIPTION:Puchar Austrii
+LOCATION:ImmoAgentur Stadion\, Bregenz
+END:VEVENT
+END:VCALENDAR

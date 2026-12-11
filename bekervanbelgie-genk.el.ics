@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genk · Κύπελλο Βελγίου
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:GENK | Κύπελλο Βελγίου | Έβδομος γύρος | 
+ ✈️ | Virton 🇧🇪
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Βελγ
+ ίου\nΣτάδιο: Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:Virton 0-2 Genk
+DESCRIPTION:Κύπελλο Βελγίου
+LOCATION:Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:GENK | Κύπελλο Βελγίου | Όγδοος γύρος | 
+ ✈️ | Beerschot 🇧🇪
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Βελγ
+ ίου\nΣτάδιο: Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:Κύπελλο Βελγίου
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:GENK | Κύπελλο Βελγίου | Προημιτελικοί |
+  ✈️ | Charleroi 🇧🇪
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Βελγ
+ ίου
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Βελγ
+ ίου
+END:VEVENT
+END:VCALENDAR

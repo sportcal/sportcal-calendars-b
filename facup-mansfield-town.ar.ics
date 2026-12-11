@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mansfield Town · كأس الاتحاد الإنجليزي
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-mansfield-town-macclesfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:MANSFIELD | كأس الاتحاد الإنجليزي | الدور 
+ الأول | 🏟️ | Macclesfield 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-mansfield-town-macclesfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Mansfield Town 3-0 Macclesfield
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-colchester-united-mansfield-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:MANSFIELD | كأس الاتحاد الإنجليزي | الدور 
+ الثاني | ✈️ | Colchester United 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Colchester Community Stadium\, 
+ Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-colchester-united-mansfield-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Colchester United 0-1 Mansfield Town
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:MANSFIELD | كأس الاتحاد الإنجليزي | الدور 
+ الثالث | 🏟️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
+ اد الإنجليزي
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس الاتحاد الإنجليزي
+END:VEVENT
+END:VCALENDAR

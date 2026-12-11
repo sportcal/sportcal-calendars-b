@@ -1,0 +1,817 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lech Poznań · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Europa League\, Polish S
+ uper Cup\, Polish Cup.
+X-SPORTCAL-COMBINED:ekstraklasa,europa,polishsupercup,pucharpolski
+BEGIN:VEVENT
+UID:polishsupercup-20260716-lech-poznan-gornik-zabrze-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:LECH | كأس السوبر البولندي | النهائي | 🏟
+ ️ | Górnik Zabrze 🇵🇱
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: Enea Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20260716-lech-poznan-gornik-zabrze@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260716T170000Z
+DTEND:20260716T184500Z
+SUMMARY:Lech Poznań 3-1 Górnik Zabrze
+DESCRIPTION:كأس السوبر البولندي
+LOCATION:Enea Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260725-lech-poznan-cracovia-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:LECH | إكستراكلاسا | ج1 | 🏟️ | Cracovia 🇵🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260725-lech-poznan-cracovia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260725T181500Z
+DTEND:20260725T200000Z
+SUMMARY:Lech Poznań 0-0 Cracovia
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260801-wieczysta-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:LECH | إكستراكلاسا | ج2 | ✈️ | Wieczysta Kraków 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260801-wieczysta-krakow-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260801T153000Z
+DTEND:20260801T171500Z
+SUMMARY:Wieczysta Kraków 1-2 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260809-lech-poznan-piast-gliwice-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:LECH | إكستراكلاسا | ج3 | 🏟️ | Piast Gliwice 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260809-lech-poznan-piast-gliwice@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260809T153000Z
+DTEND:20260809T171500Z
+SUMMARY:Lech Poznań 3-0 Piast Gliwice
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260830-widzew-odz-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:LECH | إكستراكلاسا | ج6 | ✈️ | Widzew Łódź 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260830-widzew-odz-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260830T181500Z
+DTEND:20260830T200000Z
+SUMMARY:Widzew Łódź 2-3 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:LECH | إكستراكلاسا | ج5 | 🏟️ | Jagiellonia Białys
+ tok 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260903T183000Z
+DTEND:20260903T201500Z
+SUMMARY:Lech Poznań 2-1 Jagiellonia Białystok
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260906-lech-poznan-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:LECH | إكستراكلاسا | ج7 | 🏟️ | Raków Częstochowa
+  🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260906-lech-poznan-rakow-czestochowa@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260906T153000Z
+DTEND:20260906T171500Z
+SUMMARY:Lech Poznań 1-0 Raków Częstochowa
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260912-gornik-zabrze-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:LECH | إكستراكلاسا | ج8 | ✈️ | Górnik Zabrze 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260912-gornik-zabrze-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260912T153000Z
+DTEND:20260912T171500Z
+SUMMARY:Górnik Zabrze 2-1 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260917-crystal-palace-lech-poznan-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:LECH | الدوري الأوروبي | ج1 | ✈️ | Crystal Palac
+ e 🇬🇧
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260917-crystal-palace-lech-poznan@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20260917T190000Z
+DTEND:20260917T204500Z
+SUMMARY:Crystal Palace 4-0 Lech Poznań
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260920-lech-poznan-radomiak-radom-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:LECH | إكستراكلاسا | ج9 | 🏟️ | Radomiak Radom 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20260920-lech-poznan-radomiak-radom@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20260920T181500Z
+DTEND:20260920T200000Z
+SUMMARY:Lech Poznań 5-1 Radomiak Radom
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:LECH | إكستراكلاسا | ج10 | ✈️ | Śląsk Wrocław 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261010T153000Z
+DTEND:20261010T171500Z
+SUMMARY:Śląsk Wrocław 1-4 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261015-lech-poznan-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:LECH | الدوري الأوروبي | ج2 | 🏟️ | Bayer Leverk
+ usen 🇩🇪
+DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261015-lech-poznan-bayer-leverkusen@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261015T164500Z
+DTEND:20261015T183000Z
+SUMMARY:Lech Poznań 0-4 Bayer Leverkusen
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261018-lech-poznan-korona-kielce-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:LECH | إكستراكلاسا | ج11 | 🏟️ | Korona Kielce 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261018-lech-poznan-korona-kielce@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261018T153000Z
+DTEND:20261018T171500Z
+SUMMARY:Lech Poznań 6-1 Korona Kielce
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261022-lech-poznan-sunderland-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:LECH | الدوري الأوروبي | ج3 | 🏟️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261022-lech-poznan-sunderland@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261022T164500Z
+DTEND:20261022T183000Z
+SUMMARY:Lech Poznań 1-1 Sunderland
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261025-legia-warsaw-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:LECH | إكستراكلاسا | ج12 | ✈️ | Legia Warsaw 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261025-legia-warsaw-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261025T163000Z
+DTEND:20261025T181500Z
+SUMMARY:Legia Warsaw 1-2 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Siarka Tarn
+ obrzeg 🇵🇱
+DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Tarnobrzeg
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T113000Z
+DTEND:20261028T131500Z
+SUMMARY:Siarka Tarnobrzeg 1-0 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Tarnobrzeg
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261031-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:LECH | إكستراكلاسا | ج13 | 🏟️ | Wisła Kraków 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261031-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261031T163000Z
+DTEND:20261031T181500Z
+SUMMARY:Lech Poznań 3-1 Wisła Kraków
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261105-benfica-lech-poznan-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:LECH | الدوري الأوروبي | ج4 | ✈️ | Benfica 🇵
+ 🇹
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261105-benfica-lech-poznan@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261105T200000Z
+DTEND:20261105T214500Z
+SUMMARY:Benfica 3-1 Lech Poznań
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261108-lech-poznan-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:LECH | إكستراكلاسا | ج14 | 🏟️ | Zagłębie Lubin 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261108-lech-poznan-zag-ebie-lubin@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261108T191500Z
+DTEND:20261108T210000Z
+SUMMARY:Lech Poznań 2-2 Zagłębie Lubin
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261122-gks-katowice-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:LECH | إكستراكلاسا | ج15 | ✈️ | GKS Katowice 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261122-gks-katowice-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261122T134500Z
+DTEND:20261122T153000Z
+SUMMARY:GKS Katowice 0-1 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261126-union-saint-gilloise-lech-poznan-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:LECH | الدوري الأوروبي | ج5 | ✈️ | Union Saint-G
+ illoise 🇧🇪
+DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261126-union-saint-gilloise-lech-poznan@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261126T174500Z
+DTEND:20261126T193000Z
+SUMMARY:Union Saint-Gilloise 2-2 Lech Poznań
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261129-lech-poznan-pogon-szczecin-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:LECH | إكستراكلاسا | ج16 | 🏟️ | Pogoń Szczecin 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261129-lech-poznan-pogon-szczecin@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261129T134500Z
+DTEND:20261129T153000Z
+SUMMARY:Lech Poznań 0-3 Pogoń Szczecin
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261205-motor-lublin-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LECH | إكستراكلاسا | ج17 | ✈️ | Motor Lublin 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261205-motor-lublin-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261205T163000Z
+DTEND:20261205T181500Z
+SUMMARY:Motor Lublin 2-2 Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-lech-poznan-ferencvarosi-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:LECH | الدوري الأوروبي | ج6 | 🏟️ | Ferencvarosi
+  🇭🇺
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20261210-lech-poznan-ferencvarosi@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20261210T200000Z
+DTEND:20261210T214500Z
+SUMMARY:Lech Poznań 2-1 Ferencvarosi
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261213-cracovia-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LECH | إكستراكلاسا | ج18 | ✈️ | Cracovia 🇵🇱
+DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261213-cracovia-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20261213T134500Z
+DTEND:20261213T153000Z
+SUMMARY:Cracovia - Lech Poznań
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261217-wis-a-p-ock-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:LECH | إكستراكلاسا | ج4 | ✈️ | Wisła Płock 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20261217-wis-a-p-ock-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Wisła Płock - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-lech-poznan-torreense-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:LECH | الدوري الأوروبي | ج7 | 🏟️ | Torreense 
+ 🇵🇹
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270121-lech-poznan-torreense@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20270121T200000Z
+DTEND:20270121T214500Z
+SUMMARY:Lech Poznań - Torreense
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-ofi-lech-poznan-dia@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:LECH | الدوري الأوروبي | ج8 | ✈️ | OFI 🇬🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
+ الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20270128-ofi-lech-poznan@sportcal
+DTSTAMP:20261211T175857Z
+DTSTART:20270128T200000Z
+DTEND:20270128T214500Z
+SUMMARY:OFI - Lech Poznań
+DESCRIPTION:الدوري الأوروبي
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270131-lech-poznan-wieczysta-krakow-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:LECH | إكستراكلاسا | ج19 | 🏟️ | Wieczysta Kraków 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
+ كلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270131-lech-poznan-wieczysta-krakow@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART:20270131T163000Z
+DTEND:20270131T181500Z
+SUMMARY:Lech Poznań - Wieczysta Kraków
+DESCRIPTION:إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270206-piast-gliwice-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:LECH | إكستراكلاسا | ج20 | ✈️ | Piast Gliwice 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270206-piast-gliwice-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Piast Gliwice - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270213-lech-poznan-wis-a-p-ock-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:LECH | إكستراكلاسا | ج21 | 🏟️ | Wisła Płock 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270213-lech-poznan-wis-a-p-ock@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Lech Poznań - Wisła Płock · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:LECH | إكستراكلاسا | ج22 | ✈️ | Jagiellonia Białys
+ tok 🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Jagiellonia Białystok - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270227-lech-poznan-widzew-odz-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:LECH | إكستراكلاسا | ج23 | 🏟️ | Widzew Łódź 
+ 🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270227-lech-poznan-widzew-odz@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Lech Poznań - Widzew Łódź · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270306-rakow-czestochowa-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:LECH | إكستراكلاسا | ج24 | ✈️ | Raków Częstochowa
+  🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270306-rakow-czestochowa-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Raków Częstochowa - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270313-lech-poznan-gornik-zabrze-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:LECH | إكستراكلاسا | ج25 | 🏟️ | Górnik Zabrze 
+ 🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270313-lech-poznan-gornik-zabrze@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Lech Poznań - Górnik Zabrze · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270320-radomiak-radom-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:LECH | إكستراكلاسا | ج26 | ✈️ | Radomiak Radom 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270320-radomiak-radom-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Radomiak Radom - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:LECH | إكستراكلاسا | ج27 | 🏟️ | Śląsk Wrocław 
+ 🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Lech Poznań - Śląsk Wrocław · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270410-korona-kielce-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:LECH | إكستراكلاسا | ج28 | ✈️ | Korona Kielce 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270410-korona-kielce-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Korona Kielce - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270417-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:LECH | إكستراكلاسا | ج29 | 🏟️ | Legia Warsaw 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270417-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Lech Poznań - Legia Warsaw · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270423-wis-a-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:LECH | إكستراكلاسا | ج30 | ✈️ | Wisła Kraków 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270423-wis-a-krakow-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Wisła Kraków - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270501-zag-ebie-lubin-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:LECH | إكستراكلاسا | ج31 | ✈️ | Zagłębie Lubin 
+ 🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270501-zag-ebie-lubin-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Zagłębie Lubin - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270508-lech-poznan-gks-katowice-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:LECH | إكستراكلاسا | ج32 | 🏟️ | GKS Katowice 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270508-lech-poznan-gks-katowice@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Lech Poznań - GKS Katowice · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270515-pogon-szczecin-lech-poznan-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:LECH | إكستراكلاسا | ج33 | ✈️ | Pogoń Szczecin 
+ 🇵🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270515-pogon-szczecin-lech-poznan@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Pogoń Szczecin - Lech Poznań · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270522-lech-poznan-motor-lublin-dia@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:LECH | إكستراكلاسا | ج34 | 🏟️ | Motor Lublin 🇵
+ 🇱
+DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
+ اسا
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20270522-lech-poznan-motor-lublin@sportcal
+DTSTAMP:20261211T194518Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Lech Poznań - Motor Lublin · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · إكستراكلاسا
+END:VEVENT
+END:VCALENDAR

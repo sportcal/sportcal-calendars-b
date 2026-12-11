@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grêmio · קופה דו ברזיל
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260422-gremio-confianca-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:GRÊMIO | קופה דו ברזיל | סיבוב חמישי | 🏟
+ ️ | Confiança 🇧🇷
+DESCRIPTION:שריקת פתיחה: 00:30 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260422-gremio-confianca@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260421T223000Z
+DTEND:20260422T001500Z
+SUMMARY:Grêmio 2-0 Confiança
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-confianca-gremio-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:GRÊMIO | קופה דו ברזיל | סיבוב חמישי | ✈️
+  | Confiança 🇧🇷
+DESCRIPTION:שריקת פתיחה: 00:00 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Batistão\, Aracaju
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-confianca-gremio@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T220000Z
+DTEND:20260514T234500Z
+SUMMARY:Confiança 0-3 Grêmio
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Batistão\, Aracaju
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-mirassol-gremio-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:GRÊMIO | קופה דו ברזיל | שמינית גמר | ✈️ |
+  Mirassol 🇧🇷
+DESCRIPTION:שריקת פתיחה: 23:00 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Estádio José Maria de Campos Maia\, Mirassol
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-mirassol-gremio@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260802T210000Z
+DTEND:20260802T224500Z
+SUMMARY:Mirassol 1-1 Grêmio
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Estádio José Maria de Campos Maia\, Mirassol
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260806-gremio-mirassol-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:GRÊMIO | קופה דו ברזיל | שמינית גמר | 🏟️ 
+ | Mirassol 🇧🇷
+DESCRIPTION:שריקת פתיחה: 00:30 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260806-gremio-mirassol@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260805T223000Z
+DTEND:20260806T001500Z
+SUMMARY:Grêmio 1-0 Mirassol
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260828-internacional-gremio-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:GRÊMIO | קופה דו ברזיל | רבעי גמר | ✈️ | Int
+ ernacional 🇧🇷
+DESCRIPTION:שריקת פתיחה: 01:00 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260828-internacional-gremio@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260827T230000Z
+DTEND:20260828T004500Z
+SUMMARY:Internacional 0-0 Grêmio
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260904-gremio-internacional-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:GRÊMIO | קופה דו ברזיל | רבעי גמר | 🏟️ | In
+ ternacional 🇧🇷
+DESCRIPTION:שריקת פתיחה: 01:00 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260904-gremio-internacional@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260903T230000Z
+DTEND:20260904T004500Z
+SUMMARY:Grêmio - Internacional
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261101-gremio-atletico-mineiro-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:GRÊMIO | קופה דו ברזיל | חצאי גמר | 🏟️ | At
+ lético Mineiro 🇧🇷
+DESCRIPTION:שריקת פתיחה: 22:30 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261101-gremio-atletico-mineiro@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261101T213000Z
+DTEND:20261101T231500Z
+SUMMARY:Grêmio 2-0 Atlético Mineiro
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261107-atletico-mineiro-gremio-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:GRÊMIO | קופה דו ברזיל | חצאי גמר | ✈️ | Atl
+ ético Mineiro 🇧🇷
+DESCRIPTION:שריקת פתיחה: 22:00 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261107-atletico-mineiro-gremio@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261107T210000Z
+DTEND:20261107T224500Z
+SUMMARY:Atlético Mineiro 1-1 Grêmio
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:GRÊMIO | קופה דו ברזיל | גמר | 🏟️ | Palmeiras 
+ 🇧🇷
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · קופה דו 
+ ברזיל\nאצטדיון: Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20261206-gremio-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261206T190000Z
+DTEND:20261206T204500Z
+SUMMARY:Grêmio 1-2 Palmeiras
+DESCRIPTION:קופה דו ברזיל
+LOCATION:Estádio Nacional Mané Garrincha\, Brasília
+END:VEVENT
+END:VCALENDAR

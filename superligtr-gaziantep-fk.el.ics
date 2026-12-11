@@ -1,0 +1,605 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gaziantep FK · Σούπερ Λιγκ
+X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
+ wikipedia.org)\, licensed under CC BY-SA 4.0
+BEGIN:VEVENT
+UID:superligtr-20260815-gaziantep-fk-alanyaspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 1η | 🏟️ | Alanyaspor 🇹
+ 🇷
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260815-gaziantep-fk-alanyaspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260815T183000Z
+DTEND:20260815T201500Z
+SUMMARY:Gaziantep FK 1-1 Alanyaspor
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260823-eyupspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 2η | ✈️ | Eyüpspor 🇹
+ 🇷
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260823-eyupspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260823T160000Z
+DTEND:20260823T174500Z
+SUMMARY:Eyüpspor 0-1 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260829-gaziantep-fk-rizespor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 3η | 🏟️ | Rizespor 🇹
+ 🇷
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260829-gaziantep-fk-rizespor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260829T183000Z
+DTEND:20260829T201500Z
+SUMMARY:Gaziantep FK 1-2 Rizespor
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260907-goztepe-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 4η | ✈️ | Göztepe 🇹
+ 🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260907-goztepe-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260907T140000Z
+DTEND:20260907T154500Z
+SUMMARY:Göztepe 2-4 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260914-gaziantep-fk-fenerbahce-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 5η | 🏟️ | Fenerbahçe 
+ 🇹🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260914-gaziantep-fk-fenerbahce@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260914T170000Z
+DTEND:20260914T184500Z
+SUMMARY:Gaziantep FK 0-0 Fenerbahçe
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260919-kocaelispor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 6η | ✈️ | Kocaelispor 🇹
+ 🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260919-kocaelispor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Kocaelispor 2-0 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261011-gaziantep-fk-corum-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 7η | 🏟️ | Çorum 🇹🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261011-gaziantep-fk-corum@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Gaziantep FK 0-3 Çorum
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261018-basaksehir-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 8η | ✈️ | Başakşehir 
+ 🇹🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261018-basaksehir-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Başakşehir 2-1 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261025-gaziantep-fk-erzurumspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 9η | 🏟️ | Erzurumspor 
+ 🇹🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261025-gaziantep-fk-erzurumspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Gaziantep FK 1-3 Erzurumspor
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261101-trabzonspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 10η | ✈️ | Trabzonspor 
+ 🇹🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261101-trabzonspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Trabzonspor 2-0 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261108-gaziantep-fk-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 11η | 🏟️ | Kasımpaşa 
+ 🇹🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261108-gaziantep-fk-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Gaziantep FK 0-2 Kasımpaşa
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261122-genclerbirligi-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 12η | ✈️ | Gençlerbirliğ
+ i 🇹🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261122-genclerbirligi-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Gençlerbirliği 1-0 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261129-gaziantep-fk-amedspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 13η | 🏟️ | Amedspor 🇹
+ 🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261129-gaziantep-fk-amedspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Gaziantep FK 1-2 Amedspor
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261206-konyaspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 14η | ✈️ | Konyaspor 🇹
+ 🇷
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261206-konyaspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Konyaspor 2-0 Gaziantep FK
+DESCRIPTION:Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261213-gaziantep-fk-besiktas-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 15η | 🏟️ | Beşiktaş 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261213-gaziantep-fk-besiktas@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Gaziantep FK - Beşiktaş · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261220-samsunspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 16η | ✈️ | Samsunspor 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261220-samsunspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Samsunspor - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270117-gaziantep-fk-galatasaray-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 17η | 🏟️ | Galatasaray 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270117-gaziantep-fk-galatasaray@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Gaziantep FK - Galatasaray · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270124-alanyaspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 18η | ✈️ | Alanyaspor 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270124-alanyaspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Alanyaspor - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270131-gaziantep-fk-eyupspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 19η | 🏟️ | Eyüpspor 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270131-gaziantep-fk-eyupspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Gaziantep FK - Eyüpspor · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270207-rizespor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 20η | ✈️ | Rizespor 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270207-rizespor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Rizespor - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270214-gaziantep-fk-goztepe-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 21η | 🏟️ | Göztepe 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270214-gaziantep-fk-goztepe@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Gaziantep FK - Göztepe · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270221-fenerbahce-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 22η | ✈️ | Fenerbahçe 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270221-fenerbahce-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Fenerbahçe - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270228-gaziantep-fk-kocaelispor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 23η | 🏟️ | Kocaelispor 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270228-gaziantep-fk-kocaelispor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Gaziantep FK - Kocaelispor · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270307-corum-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 24η | ✈️ | Çorum 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270307-corum-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Çorum - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270314-gaziantep-fk-basaksehir-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 25η | 🏟️ | Başakşehir 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270314-gaziantep-fk-basaksehir@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Gaziantep FK - Başakşehir · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270321-erzurumspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 26η | ✈️ | Erzurumspor 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270321-erzurumspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Erzurumspor - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270404-gaziantep-fk-trabzonspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 27η | 🏟️ | Trabzonspor 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270404-gaziantep-fk-trabzonspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Gaziantep FK - Trabzonspor · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270411-kas-mpasa-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 28η | ✈️ | Kasımpaşa 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270411-kas-mpasa-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Kasımpaşa - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270418-gaziantep-fk-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 29η | 🏟️ | Gençlerbirli
+ ği 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270418-gaziantep-fk-genclerbirligi@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Gaziantep FK - Gençlerbirliği · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270425-amedspor-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 30η | ✈️ | Amedspor 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270425-amedspor-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Amedspor - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270502-gaziantep-fk-konyaspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 31η | 🏟️ | Konyaspor 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270502-gaziantep-fk-konyaspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Gaziantep FK - Konyaspor · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270509-besiktas-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 32η | ✈️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270509-besiktas-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Beşiktaş - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270516-gaziantep-fk-samsunspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 33η | 🏟️ | Samsunspor 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270516-gaziantep-fk-samsunspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Gaziantep FK - Samsunspor · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270523-galatasaray-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:GAZIANTEP | Σούπερ Λιγκ | 34η | ✈️ | Galatasaray 
+ 🇹🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270523-galatasaray-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Galatasaray - Gaziantep FK · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+END:VEVENT
+END:VCALENDAR

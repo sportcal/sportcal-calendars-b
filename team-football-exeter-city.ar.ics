@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exeter City · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260810-plymouth-argyle-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:EXETER | كأس الرابطة | الدور الأول - القسم
+  الجنوبي | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس الر
+ ابطة\nالملعب: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260810-plymouth-argyle-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260810T190000Z
+DTEND:20260810T204500Z
+SUMMARY:Plymouth Argyle 2-0 Exeter City
+DESCRIPTION:كأس الرابطة
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-exeter-city-tottenham-hotspur-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:EXETER | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - القسم الجنوبي | 🏟️ | Tottenh
+ am Hotspur U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: St. James' Park
+ \, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-exeter-city-tottenham-hotspur-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260908T180000Z
+DTEND:20260908T194500Z
+SUMMARY:Exeter City 2-0 Tottenham Hotspur U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:St. James' Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-cheltenham-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:EXETER | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - القسم الجنوبي | ✈️ | Cheltenh
+ am Town 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Whaddon Road\, 
+ Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-cheltenham-town-exeter-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Cheltenham Town 2-2 Exeter City
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-exeter-city-oxford-united-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:EXETER | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - القسم الجنوبي | 🏟️ | Oxford 
+ United 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: St. James' Park
+ \, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-exeter-city-oxford-united@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Exeter City 2-2 Oxford United
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:St. James' Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:EXETER | كأس الاتحاد الإنجليزي | الدور ال
+ أول | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Huddersfield Town 1-2 Exeter City
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:EXETER | كأس الاتحاد الإنجليزي | الدور ال
+ ثاني | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Exeter City 3-1 Stevenage
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-cambridge-united-exeter-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:EXETER | كأس رابطة كرة القدم الإنجليزية |
+  دور الـ32 - القسم الجنوبي | ✈️ | Cambridge United 
+ 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Cledara Abbey S
+ tadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-cambridge-united-exeter-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Cambridge United 1-0 Exeter City
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Cledara Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EXETER | كأس الاتحاد الإنجليزي | الدور ال
+ ثالث | 🏟️ | Manchester City 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
+ اد الإنجليزي
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Exeter City - Manchester City · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس الاتحاد الإنجليزي
+END:VEVENT
+END:VCALENDAR

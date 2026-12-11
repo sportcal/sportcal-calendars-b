@@ -1,0 +1,411 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Ried · بوندس‌لیگای اتریش
+X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
+ wikipedia.org)\, licensed under CC BY-SA 4.0
+BEGIN:VEVENT
+UID:bundesligaat-20260802-austria-lustenau-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه1 | ✈️ | Austria 
+ Lustenau 🇦🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260802-austria-lustenau-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260802T150000Z
+DTEND:20260802T164500Z
+SUMMARY:Austria Lustenau 1-1 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260809-sv-ried-sk-rapid-wien-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه2 | 🏟️ | SK Rapi
+ d Wien 🇦🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260809-sv-ried-sk-rapid-wien@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260809T150000Z
+DTEND:20260809T164500Z
+SUMMARY:SV Ried 1-2 SK Rapid Wien
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260814-lask-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه3 | ✈️ | LASK 
+ 🇦🇹
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260814-lask-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260814T173000Z
+DTEND:20260814T191500Z
+SUMMARY:LASK 4-1 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260821-sv-ried-grazer-ak-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه4 | 🏟️ | Grazer 
+ AK 🇦🇹
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260821-sv-ried-grazer-ak@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260821T173000Z
+DTEND:20260821T191500Z
+SUMMARY:SV Ried 1-0 Grazer AK
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260830-tsv-hartberg-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه5 | ✈️ | TSV Hart
+ berg 🇦🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260830-tsv-hartberg-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260830T150000Z
+DTEND:20260830T164500Z
+SUMMARY:TSV Hartberg 3-2 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260911-sv-ried-rb-salzburg-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه6 | 🏟️ | RB Salz
+ burg 🇦🇹
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260911-sv-ried-rb-salzburg@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260911T173000Z
+DTEND:20260911T191500Z
+SUMMARY:SV Ried 1-1 RB Salzburg
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260920-sv-ried-wolfsberger-ac-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه7 | 🏟️ | Wolfsbe
+ rger AC 🇦🇹
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20260920-sv-ried-wolfsberger-ac@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260920T123000Z
+DTEND:20260920T141500Z
+SUMMARY:SV Ried 4-1 Wolfsberger AC
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261010-wsg-tirol-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه8 | ✈️ | WSG Tiro
+ l 🇦🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261010-wsg-tirol-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261010T150000Z
+DTEND:20261010T164500Z
+SUMMARY:WSG Tirol 1-2 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261017-sv-ried-fk-austria-wien-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه9 | 🏟️ | FK Aust
+ ria Wien 🇦🇹
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261017-sv-ried-fk-austria-wien@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261017T173000Z
+DTEND:20261017T191500Z
+SUMMARY:SV Ried 3-2 FK Austria Wien
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261025-sk-sturm-graz-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه10 | ✈️ | SK Stur
+ m Graz 🇦🇹
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261025-sk-sturm-graz-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261025T133000Z
+DTEND:20261025T151500Z
+SUMMARY:SK Sturm Graz 2-2 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261031-scr-altach-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه11 | ✈️ | SCR Alt
+ ach 🇦🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261031-scr-altach-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261031T160000Z
+DTEND:20261031T174500Z
+SUMMARY:SCR Altach 1-1 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261107-sv-ried-lask-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه12 | 🏟️ | LASK 
+ 🇦🇹
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261107-sv-ried-lask@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261107T183000Z
+DTEND:20261107T201500Z
+SUMMARY:SV Ried 2-4 LASK
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261122-wolfsberger-ac-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه13 | ✈️ | Wolfsbe
+ rger AC 🇦🇹
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261122-wolfsberger-ac-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261122T133000Z
+DTEND:20261122T151500Z
+SUMMARY:Wolfsberger AC 1-2 SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261129-sv-ried-tsv-hartberg-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه14 | 🏟️ | TSV Ha
+ rtberg 🇦🇹
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261129-sv-ried-tsv-hartberg@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261129T133000Z
+DTEND:20261129T151500Z
+SUMMARY:SV Ried 0-0 TSV Hartberg
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261206-sv-ried-wsg-tirol-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه15 | 🏟️ | WSG Ti
+ rol 🇦🇹
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261206-sv-ried-wsg-tirol@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261206T133000Z
+DTEND:20261206T151500Z
+SUMMARY:SV Ried 4-2 WSG Tirol
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261212-sk-rapid-wien-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه16 | ✈️ | SK Rapi
+ d Wien 🇦🇹
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · بوندس‌لیگای ات
+ ریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20261212-sk-rapid-wien-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20261212T183000Z
+DTEND:20261212T201500Z
+SUMMARY:SK Rapid Wien - SV Ried
+DESCRIPTION:بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270123-sv-ried-scr-altach-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه17 | 🏟️ | SCR Al
+ tach 🇦🇹
+DESCRIPTION:زمان در انتظار تأیید · بوندس‌لیگا
+ ی اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270123-sv-ried-scr-altach@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:SV Ried - SCR Altach · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270130-rb-salzburg-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه18 | ✈️ | RB Salz
+ burg 🇦🇹
+DESCRIPTION:زمان در انتظار تأیید · بوندس‌لیگا
+ ی اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270130-rb-salzburg-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:RB Salzburg - SV Ried · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270206-grazer-ak-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه19 | ✈️ | Grazer 
+ AK 🇦🇹
+DESCRIPTION:زمان در انتظار تأیید · بوندس‌لیگا
+ ی اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270206-grazer-ak-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Grazer AK - SV Ried · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270213-sv-ried-austria-lustenau-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه20 | 🏟️ | Austri
+ a Lustenau 🇦🇹
+DESCRIPTION:زمان در انتظار تأیید · بوندس‌لیگا
+ ی اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270213-sv-ried-austria-lustenau@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:SV Ried - Austria Lustenau · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270220-sv-ried-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه21 | 🏟️ | SK Stu
+ rm Graz 🇦🇹
+DESCRIPTION:زمان در انتظار تأیید · بوندس‌لیگا
+ ی اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270220-sv-ried-sk-sturm-graz@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:SV Ried - SK Sturm Graz · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · بوندس‌لیگای اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270227-fk-austria-wien-sv-ried-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:RIED | بوندس‌لیگای اتریش | ه22 | ✈️ | FK Aust
+ ria Wien 🇦🇹
+DESCRIPTION:زمان در انتظار تأیید · بوندس‌لیگا
+ ی اتریش
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesligaat-20270227-fk-austria-wien-sv-ried@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:FK Austria Wien - SV Ried · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · بوندس‌لیگای اتریش
+END:VEVENT
+END:VCALENDAR

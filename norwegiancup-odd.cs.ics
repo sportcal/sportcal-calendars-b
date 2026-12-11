@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odd · Norský pohár
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-teie-odd-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:ODD | Norský pohár | První kolo | ✈️ | Teie 🇳🇴
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Norský pohár\nStadion: Teie 
+ Xpert idrettspark\, Nøtterøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-teie-odd@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Teie 0-10 Odd
+DESCRIPTION:Norský pohár
+LOCATION:Teie Xpert idrettspark\, Nøtterøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-notodden-odd-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:ODD | Norský pohár | Druhé kolo | ✈️ | Notodden 🇳🇴
+DESCRIPTION:Výkop: 18:00 (Europe/Madrid) · Norský pohár\nStadion: Idret
+ tsparken\, Notodden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-notodden-odd@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Notodden 2-3 Odd
+DESCRIPTION:Norský pohár
+LOCATION:Idrettsparken\, Notodden
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-odd-sandefjord-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ODD | Norský pohár | Třetí kolo | 🏟️ | Sandefjord 🇳🇴
+DESCRIPTION:Výkop: 18:00 (Europe/Madrid) · Norský pohár\nStadion: Skage
+ rak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-odd-sandefjord@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Odd 3-1 Sandefjord
+DESCRIPTION:Norský pohár
+LOCATION:Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-molde-odd-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ODD | Norský pohár | Čtvrté kolo | ✈️ | Molde 🇳🇴
+DESCRIPTION:Čas čeká na potvrzení · Norský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-molde-odd@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Molde - Odd · TBD
+DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
+  Norský pohár
+END:VEVENT
+END:VCALENDAR

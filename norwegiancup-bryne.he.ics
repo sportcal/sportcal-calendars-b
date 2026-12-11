@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bryne · גביע נורווגיה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260826-rosseland-bryne-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:BRYNE | גביע נורווגיה | סיבוב ראשון | ✈️ 
+ | Rosseland 🇳🇴
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע נור
+ ווגיה\nאצטדיון: Rosselandsbanen\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260826-rosseland-bryne@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T160000Z
+DTEND:20260826T174500Z
+SUMMARY:Rosseland 0-3 Bryne
+DESCRIPTION:גביע נורווגיה
+LOCATION:Rosselandsbanen\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-bjarg-bryne-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:BRYNE | גביע נורווגיה | סיבוב שני | ✈️ | Bj
+ arg 🇳🇴
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע נור
+ ווגיה\nאצטדיון: Stavollen Kunstgress\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-bjarg-bryne@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Bjarg 1-4 Bryne
+DESCRIPTION:גביע נורווגיה
+LOCATION:Stavollen Kunstgress\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-egersund-bryne-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BRYNE | גביע נורווגיה | סיבוב שלישי | ✈️ 
+ | Egersund 🇳🇴
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע נור
+ ווגיה\nאצטדיון: B&G Parken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-egersund-bryne@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Egersund 1-0 Bryne
+DESCRIPTION:גביע נורווגיה
+LOCATION:B&G Parken\, Egersund
+END:VEVENT
+END:VCALENDAR

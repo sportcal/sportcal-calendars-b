@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fleetwood Town · كأس رابطة كرة القدم الإن
+ جليزية
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260922-oldham-athletic-fleetwood-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:FLEETWOOD | كأس رابطة كرة القدم الإنجليزي
+ ة | دور المجموعات - القسم الشمالي | ✈️ | Oldh
+ am Athletic 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Boundary Park\,
+  Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-oldham-athletic-fleetwood-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Oldham Athletic 1-0 Fleetwood Town
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-fleetwood-town-barnsley-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:FLEETWOOD | كأس رابطة كرة القدم الإنجليزي
+ ة | دور المجموعات - القسم الشمالي | 🏟️ | Bar
+ nsley 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Highbury Stadiu
+ m\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-fleetwood-town-barnsley@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Fleetwood Town 4-1 Barnsley
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261125-fleetwood-town-leeds-united-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:FLEETWOOD | كأس رابطة كرة القدم الإنجليزي
+ ة | دور المجموعات - القسم الشمالي | 🏟️ | Lee
+ ds United U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Highbury Stadiu
+ m\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261125-fleetwood-town-leeds-united-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261125T190000Z
+DTEND:20261125T204500Z
+SUMMARY:Fleetwood Town 2-1 Leeds United U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20270105-fleetwood-town-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:FLEETWOOD | كأس رابطة كرة القدم الإنجليزي
+ ة | دور الـ32 - القسم الشمالي | 🏟️ | Sheffield Wed
+ nesday 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Highbury Stadiu
+ m\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20270105-fleetwood-town-sheffield-wednesday@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20270105T194500Z
+DTEND:20270105T213000Z
+SUMMARY:Fleetwood Town - Sheffield Wednesday
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exeter City · Κύπελλο Αγγλίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:EXETER | Κύπελλο Αγγλίας | Πρώτος γύρος | 
+ ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Huddersfield Town 1-2 Exeter City
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:EXETER | Κύπελλο Αγγλίας | Δεύτερος γύρο
+ ς | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Exeter City 3-1 Stevenage
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EXETER | Κύπελλο Αγγλίας | Τρίτος γύρος | 
+ 🏟️ | Manchester City 🇬🇧
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Exeter City - Manchester City · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Αγγλ
+ ίας
+END:VEVENT
+END:VCALENDAR

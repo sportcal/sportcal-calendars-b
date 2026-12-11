@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celje · Кубок Словенії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-velenje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:CELJE | Кубок Словенії | Другий раунд | ✈
+ ️ | Rudar Velenje 🇸🇮
+DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Кубок Слове
+ нії\nСтадіон: Mestni stadion Ob jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-velenje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T163000Z
+DTEND:20260909T181500Z
+SUMMARY:Rudar Velenje 0-3 Celje
+DESCRIPTION:Кубок Словенії
+LOCATION:Mestni stadion Ob jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261025-korotan-prevalje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:CELJE | Кубок Словенії | 1/16 фіналу | ✈️ | 
+ Korotan Prevalje 🇸🇮
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261025-korotan-prevalje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Korotan Prevalje 0-2 Celje
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-beltinci-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:CELJE | Кубок Словенії | 1/8 фіналу | ✈️ | B
+ eltinci 🇸🇮
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-beltinci-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Beltinci 1-3 Celje
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:CELJE | Кубок Словенії | Чвертьфінали | 
+ ✈️ | Radomlje 🇸🇮
+DESCRIPTION:Час очікує підтвердження · Кубок С
+ ловенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Radomlje - Celje · TBD
+DESCRIPTION:Очікує підтвердження: час початку 
+ ще не підтверджено офіційно. · Кубок Сло
+ венії
+END:VEVENT
+END:VCALENDAR

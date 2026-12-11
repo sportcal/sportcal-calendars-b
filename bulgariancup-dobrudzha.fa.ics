@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dobrudzha · جام حذفی بلغارستان
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20261004-belasitsa-dobrudzha-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:DOBRUDZHA | جام حذفی بلغارستان | دور مقدما
+ تی | ✈️ | Belasitsa 🇧🇬
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · جام حذفی بلغارس
+ تان\nورزشگاه: Stadion Tsar Samuil\, Petrich
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261004-belasitsa-dobrudzha@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261004T100000Z
+DTEND:20261004T114500Z
+SUMMARY:Belasitsa 1-2 Dobrudzha
+DESCRIPTION:جام حذفی بلغارستان
+LOCATION:Stadion Tsar Samuil\, Petrich
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261019-dobrudzha-montana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:DOBRUDZHA | جام حذفی بلغارستان | مرحله یک‌
+ شانزدهم نهایی | 🏟️ | Montana 🇧🇬
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی بلغارس
+ تان\nورزشگاه: Stadion Druzhba\, Dobrich
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261019-dobrudzha-montana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261019T150000Z
+DTEND:20261019T164500Z
+SUMMARY:Dobrudzha 2-1 Montana
+DESCRIPTION:جام حذفی بلغارستان
+LOCATION:Stadion Druzhba\, Dobrich
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261213-spartak-varna-dobrudzha-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:DOBRUDZHA | جام حذفی بلغارستان | مرحله یک‌
+ هشتم نهایی | ✈️ | Spartak Varna 🇧🇬
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · جام حذفی بلغارس
+ تان\nورزشگاه: Stadion Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261213-spartak-varna-dobrudzha@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261213T100000Z
+DTEND:20261213T114500Z
+SUMMARY:Spartak Varna - Dobrudzha
+DESCRIPTION:جام حذفی بلغارستان
+LOCATION:Stadion Spartak\, Varna
+END:VEVENT
+END:VCALENDAR

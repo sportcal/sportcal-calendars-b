@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aalesund · Norjan cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:AALESUND | Norjan cup | Ensimmäinen kierros | ✈️ | Langevåg 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Norjan cup\nStadion: Lan
+ gevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Langevåg 0-13 Aalesund
+DESCRIPTION:Norjan cup
+LOCATION:Langevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:AALESUND | Norjan cup | Toinen kierros | ✈️ | Førde 🇳🇴
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Norjan cup\nStadion: Fø
+ rde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Førde 3-4 Aalesund
+DESCRIPTION:Norjan cup
+LOCATION:Førde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:AALESUND | Norjan cup | Kolmas kierros | ✈️ | Kristiansund 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Kri
+ stiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Kristiansund 0-2 Aalesund
+DESCRIPTION:Norjan cup
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:AALESUND | Norjan cup | Neljäs kierros | ✈️ | HamKam 🇳🇴
+DESCRIPTION:Aika vahvistamatta · Norjan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
+  Norjan cup
+END:VEVENT
+END:VCALENDAR
