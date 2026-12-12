@@ -8,17 +8,16 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:youthleague-20260909-vfb-stuttgart-viking-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
-SUMMARY:STUTTGART | Юношеская лига | Jornada 1 | 🏟️ | Vik
- ing
+SUMMARY:STUTTGART | Юношеская лига | Т1 | 🏟️ | Viking
 DESCRIPTION:Начало: 12:30 (Europe/Madrid) · Юношеская ли
  га УЕФА\nСтадион: WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260909-vfb-stuttgart-viking@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260909T103000Z
 DTEND:20260909T121500Z
 SUMMARY:VfB Stuttgart 5-0 Viking
@@ -27,17 +26,17 @@ LOCATION:WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-slovan-bratislava-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:STUTTGART | Юношеская лига | Jornada 2 | ✈️ | Slov
- an Bratislava
+SUMMARY:STUTTGART | Юношеская лига | Т2 | ✈️ | Slovan Bra
+ tislava
 DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Юношеская ли
  га УЕФА\nСтадион: National Training Centre\, Senec
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-slovan-bratislava-vfb-stuttgart@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261014T120000Z
 DTEND:20261014T134500Z
 SUMMARY:Slovan Bratislava 1-0 VfB Stuttgart
@@ -46,17 +45,17 @@ LOCATION:National Training Centre\, Senec
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-vfb-stuttgart-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:STUTTGART | Юношеская лига | Jornada 3 | 🏟️ | Atl
- ético de Madrid 🇪🇸
+SUMMARY:STUTTGART | Юношеская лига | Т3 | 🏟️ | Atlético
+  de Madrid 🇪🇸
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Юношеская ли
  га УЕФА\nСтадион: WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-vfb-stuttgart-atletico-madrid@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T130000Z
 DTEND:20261020T144500Z
 SUMMARY:VfB Stuttgart 2-4 Atlético de Madrid
@@ -65,18 +64,18 @@ LOCATION:WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-galatasaray-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:STUTTGART | Юношеская лига | Jornada 4 | ✈️ | Gala
- tasaray 🇹🇷
+SUMMARY:STUTTGART | Юношеская лига | Т4 | ✈️ | Galatasara
+ y 🇹🇷
 DESCRIPTION:Начало: 11:00 (Europe/Madrid) · Юношеская ли
  га УЕФА\nСтадион: Ümraniye Municipality City Stadium\, Istan
  bul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-galatasaray-vfb-stuttgart@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261103T100000Z
 DTEND:20261103T114500Z
 SUMMARY:Galatasaray 2-2 VfB Stuttgart
@@ -85,17 +84,17 @@ LOCATION:Ümraniye Municipality City Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-inter-milan-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:STUTTGART | Юношеская лига | Jornada 5 | ✈️ | Inte
- r Milan
+SUMMARY:STUTTGART | Юношеская лига | Т5 | ✈️ | Inter Mila
+ n
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Юношеская ли
  га УЕФА\nСтадион: Youth Development Training Center\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-inter-milan-vfb-stuttgart@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261125T140000Z
 DTEND:20261125T154500Z
 SUMMARY:Inter Milan 0-3 VfB Stuttgart
@@ -104,17 +103,17 @@ LOCATION:Youth Development Training Center\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-vfb-stuttgart-lille-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:STUTTGART | Юношеская лига | Jornada 6 | 🏟️ | Lil
- le 🇫🇷
+SUMMARY:STUTTGART | Юношеская лига | Т6 | 🏟️ | Lille 
+ 🇫🇷
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Юношеская ли
  га УЕФА\nСтадион: WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-vfb-stuttgart-lille@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261209T140000Z
 DTEND:20261209T154500Z
 SUMMARY:VfB Stuttgart 2-2 Lille

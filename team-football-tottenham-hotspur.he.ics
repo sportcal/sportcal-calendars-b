@@ -8,24 +8,25 @@ X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
 X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:SPURS | פרמייר ליג | מ1 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:תוצאה: 3 – 0 · פרמייר ליג
+SUMMARY:SPURS | ליגת העל של בלארוס | מ1 | ✈️ | Brentfor
+ d FC 🇬🇧
+DESCRIPTION:תוצאה: 3 – 0 · ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Brentford FC 3-0 Tottenham Hotspur
-DESCRIPTION:תוצאה: 3 – 0 · פרמייר ליג
+DESCRIPTION:תוצאה: 3 – 0 · ליגת העל של בלארוס
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:SPURS | גביע הליגה | סיבוב שני - אזור דרומ
@@ -35,7 +36,7 @@ DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · גביע הלי
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260826T184500Z
 DTEND:20260826T203000Z
 SUMMARY:Tottenham Hotspur 5-1 Charlton Athletic
@@ -44,60 +45,61 @@ LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:SPURS | פרמייר ליג | מ2 | 🏟️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:תוצאה: 0 – 2 · פרמייר ליג
+SUMMARY:SPURS | ליגת העל של בלארוס | מ2 | 🏟️ | Newcast
+ le United 🇬🇧
+DESCRIPTION:תוצאה: 0 – 2 · ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Tottenham Hotspur 0-2 Newcastle United
-DESCRIPTION:תוצאה: 0 – 2 · פרמייר ליג
+DESCRIPTION:תוצאה: 0 – 2 · ליגת העל של בלארוס
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:SPURS | פרמייר ליג | מ3 | ✈️ | Nottingham Forest 🇬
- 🇧
-DESCRIPTION:תוצאה: 0 – 0 · פרמייר ליג
+SUMMARY:SPURS | ליגת העל של בלארוס | מ3 | ✈️ | Nottingh
+ am Forest 🇬🇧
+DESCRIPTION:תוצאה: 0 – 0 · ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Nottingham Forest 0-0 Tottenham Hotspur
-DESCRIPTION:תוצאה: 0 – 0 · פרמייר ליג
+DESCRIPTION:תוצאה: 0 – 0 · ליגת העל של בלארוס
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:SPURS | פרמייר ליג | מ4 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:תוצאה: 0 – 0 · פרמייר ליג
+SUMMARY:SPURS | ליגת העל של בלארוס | מ4 | 🏟️ | Everton
+  🇬🇧
+DESCRIPTION:תוצאה: 0 – 0 · ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Tottenham Hotspur 0-0 Everton
-DESCRIPTION:תוצאה: 0 – 0 · פרמייר ליג
+DESCRIPTION:תוצאה: 0 – 0 · ליגת העל של בלארוס
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:SPURS | גביע הליגה | סיבוב שלישי | ✈️ | Live
@@ -107,7 +109,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע הלי
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260915T190000Z
 DTEND:20260915T204500Z
 SUMMARY:Liverpool 3-1 Tottenham Hotspur
@@ -116,666 +118,684 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-tottenham-hotspur-aston-villa-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:SPURS | פרמייר ליג | מ5 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:תוצאה: 2 – 3 · פרמייר ליג
+SUMMARY:SPURS | ליגת העל של בלארוס | מ5 | 🏟️ | Aston V
+ illa 🇬🇧
+DESCRIPTION:תוצאה: 2 – 3 · ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-tottenham-hotspur-aston-villa@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Tottenham Hotspur 2-3 Aston Villa
-DESCRIPTION:תוצאה: 2 – 3 · פרמייר ליג
+DESCRIPTION:תוצאה: 2 – 3 · ליגת העל של בלארוס
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:SPURS | פרמייר ליג | מ6 | ✈️ | Manchester United 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Old Trafford
+SUMMARY:SPURS | ליגת העל של בלארוס | מ6 | ✈️ | Manchest
+ er United 🇬🇧
+DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Manchester United 1-1 Tottenham Hotspur
-DESCRIPTION:תוצאה: 1 – 1 · אצטדיון: Old Trafford · פרמי
- יר ליג
+DESCRIPTION:תוצאה: 1 – 1 · אצטדיון: Old Trafford · ליגת
+  העל של בלארוס
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:SPURS | פרמייר ליג | מ7 | 🏟️ | Coventry City 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ7 | 🏟️ | Coventr
+ y City 🇬🇧
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261019T190000Z
 DTEND:20261019T204500Z
 SUMMARY:Tottenham Hotspur 3-1 Coventry City
 DESCRIPTION:תוצאה: 3 – 1 · אצטדיון: Tottenham Hotspur Stadiu
- m · פרמייר ליג
+ m · ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-chelsea-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:SPURS | פרמייר ליג | מ8 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Stamford Bridge
+SUMMARY:SPURS | ליגת העל של בלארוס | מ8 | ✈️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-chelsea-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Chelsea 0-2 Tottenham Hotspur
-DESCRIPTION:תוצאה: 0 – 2 · אצטדיון: Stamford Bridge · פר
- מייר ליג
+DESCRIPTION:תוצאה: 0 – 2 · אצטדיון: Stamford Bridge · לי
+ גת העל של בלארוס
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:SPURS | פרמייר ליג | מ9 | 🏟️ | Crystal Palace 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ9 | 🏟️ | Crystal
+  Palace 🇬🇧
+DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Tottenham Hotspur 2-0 Crystal Palace
 DESCRIPTION:תוצאה: 2 – 0 · אצטדיון: Tottenham Hotspur Stadiu
- m · פרמייר ליג
+ m · ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:SPURS | פרמייר ליג | מ10 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Elland Road
+SUMMARY:SPURS | ליגת העל של בלארוס | מ10 | ✈️ | Leeds U
+ nited 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Leeds United 1-0 Tottenham Hotspur
-DESCRIPTION:תוצאה: 1 – 0 · אצטדיון: Elland Road · פרמי
- יר ליג
+DESCRIPTION:תוצאה: 1 – 0 · אצטדיון: Elland Road · ליגת 
+ העל של בלארוס
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:SPURS | פרמייר ליג | מ11 | 🏟️ | Ipswich Town 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ11 | 🏟️ | Ipswic
+ h Town 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Tottenham Hotspur 2-0 Ipswich Town
 DESCRIPTION:תוצאה: 2 – 0 · אצטדיון: Tottenham Hotspur Stadiu
- m · פרמייר ליג
+ m · ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:SPURS | פרמייר ליג | מ12 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Stadium of Light
+SUMMARY:SPURS | ליגת העל של בלארוס | מ12 | ✈️ | Sunderl
+ and 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Sunderland 0-2 Tottenham Hotspur
-DESCRIPTION:תוצאה: 0 – 2 · אצטדיון: Stadium of Light · פר
- מייר ליג
+DESCRIPTION:תוצאה: 0 – 2 · אצטדיון: Stadium of Light · לי
+ גת העל של בלארוס
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:SPURS | פרמייר ליג | מ13 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ13 | 🏟️ | Fulham
+  🇬🇧
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
 SUMMARY:Tottenham Hotspur 1-1 Fulham
 DESCRIPTION:תוצאה: 1 – 1 · אצטדיון: Tottenham Hotspur Stadiu
- m · פרמייר ליג
+ m · ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:SPURS | פרמייר ליג | מ14 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:שריקת פתיחה: 17:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ14 | 🏟️ | Arsena
+ l 🇬🇧
+DESCRIPTION:שריקת פתיחה: 17:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Tottenham Hotspur 1-1 Arsenal
 DESCRIPTION:תוצאה: 1 – 1 · אצטדיון: Tottenham Hotspur Stadiu
- m · פרמייר ליג
+ m · ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:SPURS | פרמייר ליג | מ15 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: MKM Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ15 | ✈️ | Hull Ci
+ ty 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Hull City - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:SPURS | פרמייר ליג | מ16 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Anfield
+SUMMARY:SPURS | ליגת העל של בלארוס | מ16 | ✈️ | Liverpo
+ ol 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Liverpool - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-tottenham-hotspur-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:SPURS | פרמייר ליג | מ17 | 🏟️ | AFC Bournemouth 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ17 | 🏟️ | AFC Bo
+ urnemouth 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-tottenham-hotspur-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Tottenham Hotspur - AFC Bournemouth
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:SPURS | פרמייר ליג | מ18 | 🏟️ | Brighton & Hove Albi
- on FC 🇬🇧
-DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ18 | 🏟️ | Bright
+ on & Hove Albion FC 🇬🇧
+DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Tottenham Hotspur - Brighton & Hove Albion FC
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:SPURS | פרמייר ליג | מ19 | ✈️ | Manchester City 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 17:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Etihad Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ19 | ✈️ | Manches
+ ter City 🇬🇧
+DESCRIPTION:שריקת פתיחה: 17:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Manchester City - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:SPURS | פרמייר ליג | מ20 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Craven Cottage
+SUMMARY:SPURS | ליגת העל של בלארוס | מ20 | ✈️ | Fulham 
+ 🇬🇧
+DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Fulham - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:SPURS | גביע אנגליה | סיבוב שלישי | ✈️ | Ma
  nsfield Town 🇬🇧
-DESCRIPTION:השעה ממתינה לאישור · גביע אנגליה
+DESCRIPTION:שריקת פתיחה: 14:30 (Europe/Madrid) · גביע אנג
+ ליה\nאצטדיון: Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
-DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
- ה רשמית. · גביע אנגליה
+UID:facup-20270110-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Mansfield Town - Tottenham Hotspur
+DESCRIPTION:גביע אנגליה
+LOCATION:Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:SPURS | פרמייר ליג | מ21 | 🏟️ | Leeds United 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ21 | 🏟️ | Leeds 
+ United 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Tottenham Hotspur - Leeds United
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:SPURS | פרמייר ליג | מ22 | ✈️ | Crystal Palace 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Selhurst Park
+SUMMARY:SPURS | ליגת העל של בלארוס | מ22 | ✈️ | Crystal
+  Palace 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Crystal Palace - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:SPURS | פרמייר ליג | מ23 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ23 | 🏟️ | Sunder
+ land 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Tottenham Hotspur - Sunderland
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:SPURS | פרמייר ליג | מ24 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Portman Road
+SUMMARY:SPURS | ליגת העל של בלארוס | מ24 | ✈️ | Ipswich
+  Town 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Ipswich Town - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:SPURS | פרמייר ליג | מ25 | 🏟️ | Manchester City 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ25 | 🏟️ | Manche
+ ster City 🇬🇧
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Tottenham Hotspur - Manchester City
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:SPURS | פרמייר ליג | מ26 | ✈️ | Brighton & Hove Albio
- n FC 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: American Express Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ26 | ✈️ | Brighto
+ n & Hove Albion FC 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brighton & Hove Albion FC - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:SPURS | פרמייר ליג | מ27 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ27 | 🏟️ | Liverp
+ ool 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Tottenham Hotspur - Liverpool
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-afc-bournemouth-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:SPURS | פרמייר ליג | מ28 | ✈️ | AFC Bournemouth 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Vitality Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ28 | ✈️ | AFC Bou
+ rnemouth 🇬🇧
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-afc-bournemouth-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:AFC Bournemouth - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:SPURS | פרמייר ליג | מ29 | 🏟️ | Nottingham Forest 
- 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ29 | 🏟️ | Nottin
+ gham Forest 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Tottenham Hotspur - Nottingham Forest
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:SPURS | פרמייר ליג | מ30 | ✈️ | Everton 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Hill Dickinson Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ30 | ✈️ | Everton
+  🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Everton - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:SPURS | פרמייר ליג | מ31 | 🏟️ | Brentford FC 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ31 | 🏟️ | Brentf
+ ord FC 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Tottenham Hotspur - Brentford FC
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:SPURS | פרמייר ליג | מ32 | ✈️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: St James' Park
+SUMMARY:SPURS | ליגת העל של בלארוס | מ32 | ✈️ | Newcast
+ le United 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Newcastle United - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:SPURS | פרמייר ליג | מ33 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ33 | 🏟️ | Hull C
+ ity 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Tottenham Hotspur - Hull City
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:SPURS | פרמייר ליג | מ34 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Emirates Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ34 | ✈️ | Arsenal
+  🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Arsenal - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-tottenham-hotspur-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:SPURS | פרמייר ליג | מ35 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ35 | 🏟️ | Chelse
+ a 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-tottenham-hotspur-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Tottenham Hotspur - Chelsea
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:SPURS | פרמייר ליג | מ36 | ✈️ | Coventry City 🇬
- 🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Coventry Building Society Arena
+SUMMARY:SPURS | ליגת העל של בלארוס | מ36 | ✈️ | Coventr
+ y City 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Coventry City - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:SPURS | פרמייר ליג | מ37 | 🏟️ | Manchester United 
- 🇬🇧
-DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Tottenham Hotspur Stadium
+SUMMARY:SPURS | ליגת העל של בלארוס | מ37 | 🏟️ | Manche
+ ster United 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Tottenham Hotspur - Manchester United
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-aston-villa-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:SPURS | פרמייר ליג | מ38 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · פרמייר ל
- יג\nאצטדיון: Villa Park
+SUMMARY:SPURS | ליגת העל של בלארוס | מ38 | ✈️ | Aston V
+ illa 🇬🇧
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · ליגת העל
+  של בלארוס\nאצטדיון: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-aston-villa-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Aston Villa - Tottenham Hotspur
-DESCRIPTION:פרמייר ליג
+DESCRIPTION:ליגת העל של בלארוס
 LOCATION:Villa Park
 END:VEVENT
 END:VCALENDAR

@@ -3,60 +3,60 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Queen's University · Storbritanniens pokal
+X-WR-CALNAME:Queen's University · Northern Irelands pokal
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-ballinamallard-united-queen-s-university-dia@sport
  cal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:QUEEN'S UNI | Storbritanniens pokal | Første runde | ✈️ | Ball
- inamallard United 🇬🇧
-DESCRIPTION:Kampstart: 20:45 (Europe/Madrid) · Storbritanniens pokal
+SUMMARY:QUEEN'S UNI | Northern Irelands pokal | Første runde | ✈️ | Ba
+ llinamallard United 🇬🇧
+DESCRIPTION:Kampstart: 20:45 (Europe/Madrid) · Northern Irelands pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-ballinamallard-united-queen-s-university@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Ballinamallard United 1-1 Queen's University
-DESCRIPTION:Storbritanniens pokal\nQueen's University won 3–1 on penaltie
- s.
+DESCRIPTION:Northern Irelands pokal\nQueen's University won 3–1 on penalt
+ ies.
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:QUEEN'S UNI | Storbritanniens pokal | Ottendedelsfinale | ✈️ | 
- Loughgall 🇬🇧
-DESCRIPTION:Kampstart: 20:45 (Europe/Madrid) · Storbritanniens pokal
+SUMMARY:QUEEN'S UNI | Northern Irelands pokal | Ottendedelsfinale | ✈️ 
+ | Loughgall 🇬🇧
+DESCRIPTION:Kampstart: 20:45 (Europe/Madrid) · Northern Irelands pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Loughgall 0-2 Queen's University
-DESCRIPTION:Storbritanniens pokal
+DESCRIPTION:Northern Irelands pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-queen-s-university-cliftonville-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:QUEEN'S UNI | Storbritanniens pokal | Kvartfinaler | 🏟️ | Clif
- tonville 🇬🇧
-DESCRIPTION:Kampstart: 20:45 (Europe/Madrid) · Storbritanniens pokal
+SUMMARY:QUEEN'S UNI | Northern Irelands pokal | Kvartfinaler | 🏟️ | Cl
+ iftonville 🇬🇧
+DESCRIPTION:Kampstart: 20:45 (Europe/Madrid) · Northern Irelands pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-queen-s-university-cliftonville@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261215T194500Z
 DTEND:20261215T213000Z
 SUMMARY:Queen's University - Cliftonville
-DESCRIPTION:Storbritanniens pokal
+DESCRIPTION:Northern Irelands pokal
 END:VEVENT
 END:VCALENDAR

@@ -7,23 +7,22 @@ X-WR-CALNAME:Tottenham Hotspur · Кубок Англии
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:SPURS | Кубок Англии | Третий раунд | ✈️ 
  | Mansfield Town 🇬🇧
-DESCRIPTION:Время ожидает подтверждения · Куб
- ок Англии
+DESCRIPTION:Начало: 14:30 (Europe/Madrid) · Кубок Англии\
+ nСтадион: Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
-DESCRIPTION:Ожидает подтверждения: время нача
- ла пока не подтверждено официально. · Ку
- бок Англии
+UID:facup-20270110-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Mansfield Town - Tottenham Hotspur
+DESCRIPTION:Кубок Англии
+LOCATION:Field Mill\, Mansfield
 END:VEVENT
 END:VCALENDAR

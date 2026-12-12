@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
 BEGIN:VEVENT
 UID:leaguecup-20260803-york-city-crawley-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:YORK | كأس الرابطة | الدور التمهيدي | 🏟
@@ -18,7 +18,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260803-york-city-crawley-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260803T183000Z
 DTEND:20260803T201500Z
 SUMMARY:York City 0-2 Crawley Town
@@ -27,7 +27,7 @@ LOCATION:York Community Stadium\, York
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260915-york-city-newcastle-united-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:YORK | كأس رابطة كرة القدم الإنجليزية | 
@@ -39,7 +39,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260915-york-city-newcastle-united-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260915T180000Z
 DTEND:20260915T194500Z
 SUMMARY:York City 1-3 Newcastle United U21
@@ -48,7 +48,7 @@ LOCATION:York Community Stadium\, York
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-york-city-rotherham-united-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:YORK | كأس رابطة كرة القدم الإنجليزية | 
@@ -60,7 +60,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-york-city-rotherham-united@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:York City 1-1 Rotherham United
@@ -69,7 +69,7 @@ LOCATION:York Community Stadium\, York
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-york-city-northampton-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:YORK | كأس الاتحاد الإنجليزي | الدور الأ
@@ -79,7 +79,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-york-city-northampton-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:York City 4-0 Northampton Town
@@ -88,7 +88,7 @@ LOCATION:York Community Stadium\, York
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-bradford-city-york-city-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:YORK | كأس رابطة كرة القدم الإنجليزية | 
@@ -100,7 +100,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس راب
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-bradford-city-york-city@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261110T193000Z
 DTEND:20261110T211500Z
 SUMMARY:Bradford City 4-0 York City
@@ -109,7 +109,7 @@ LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-york-city-carlisle-united-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:YORK | كأس الاتحاد الإنجليزي | الدور الث
@@ -119,7 +119,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-york-city-carlisle-united@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:York City 6-2 Carlisle United
@@ -128,21 +128,21 @@ LOCATION:York Community Stadium\, York
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-barnet-york-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:YORK | كأس الاتحاد الإنجليزي | الدور الث
  الث | ✈️ | Barnet 🇬🇧
-DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
- اد الإنجليزي
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: The Hive Stadium\, Edgware
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-barnet-york-city@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Barnet - York City · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · كأس الاتحاد الإنجليزي
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Barnet - York City
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:The Hive Stadium\, Edgware
 END:VEVENT
 END:VCALENDAR

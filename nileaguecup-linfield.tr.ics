@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Linfield · Birleşik Krallık Kupası
+X-WR-CALNAME:Linfield · Northern Ireland Kupası
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-harland-wolff-welders-linfield-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LINFIELD | Birleşik Krallık Kupası | Son 16 turu | ✈️ | Harl
- and & Wolff Welders 🇬🇧
-DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · Birleşik Krallık Kupası
+SUMMARY:LINFIELD | Northern Ireland Kupası | Son 16 turu | ✈️ | Harlan
+ d & Wolff Welders 🇬🇧
+DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · Northern Ireland Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-harland-wolff-welders-linfield@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Harland & Wolff Welders 0-1 Linfield
-DESCRIPTION:Birleşik Krallık Kupası
+DESCRIPTION:Northern Ireland Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-ballymena-united-linfield-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:LINFIELD | Birleşik Krallık Kupası | Çeyrek finaller | ✈️ |
-  Ballymena United 🇬🇧
-DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · Birleşik Krallık Kupası
+SUMMARY:LINFIELD | Northern Ireland Kupası | Çeyrek finaller | ✈️ | B
+ allymena United 🇬🇧
+DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · Northern Ireland Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-ballymena-united-linfield@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261215T194500Z
 DTEND:20261215T213000Z
 SUMMARY:Ballymena United - Linfield
-DESCRIPTION:Birleşik Krallık Kupası
+DESCRIPTION:Northern Ireland Kupası
 END:VEVENT
 END:VCALENDAR

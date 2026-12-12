@@ -8,22 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-sunderland-middlesbrough-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:MIDDLESBROUGH | Κύπελλο Αγγλίας | Τρίτος γύρ
  ος | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Αγγλ
- ίας
+DESCRIPTION:Έναρξη: 13:15 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-sunderland-middlesbrough@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Sunderland - Middlesbrough · TBD
-DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
- ς δεν είναι ακόμη επίσημη. · Κύπελλο Αγγλ
- ίας
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T121500Z
+DTEND:20270109T140000Z
+SUMMARY:Sunderland - Middlesbrough
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 END:VCALENDAR

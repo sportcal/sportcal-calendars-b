@@ -7,22 +7,22 @@ X-WR-CALNAME:Tottenham Hotspur · كأس الاتحاد الإنجليزي
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:SPURS | كأس الاتحاد الإنجليزي | الدور ال
  ثالث | ✈️ | Mansfield Town 🇬🇧
-DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
- اد الإنجليزي
+DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · كأس الاتحاد الإنجليزي
+UID:facup-20270110-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Mansfield Town - Tottenham Hotspur
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Field Mill\, Mansfield
 END:VEVENT
 END:VCALENDAR

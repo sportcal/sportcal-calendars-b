@@ -8,27 +8,27 @@ X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
 X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-everton-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج1 | 
- 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:النتيجة: 2 – 0 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج1 | 🏟
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:النتيجة: 2 – 0 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-everton-crystal-palace@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Everton 2-0 Crystal Palace
-DESCRIPTION:النتيجة: 2 – 0 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 2 – 0 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-preston-north-end-everton-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:EVERTON | كأس الرابطة | الدور الثاني - الق
@@ -38,7 +38,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-preston-north-end-everton@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260826T190000Z
 DTEND:20260826T204500Z
 SUMMARY:Preston North End 0-4 Everton
@@ -47,67 +47,67 @@ LOCATION:Deepdale\, Preston
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-afc-bournemouth-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج2 | 
- ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:النتيجة: 1 – 1 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج2 | ✈️
+  | AFC Bournemouth 🇬🇧
+DESCRIPTION:النتيجة: 1 – 1 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-afc-bournemouth-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:AFC Bournemouth 1-1 Everton
-DESCRIPTION:النتيجة: 1 – 1 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 1 – 1 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-everton-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج3 | 
- 🏟️ | Manchester United 🇬🇧
-DESCRIPTION:النتيجة: 2 – 2 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج3 | 🏟
+ ️ | Manchester United 🇬🇧
+DESCRIPTION:النتيجة: 2 – 2 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-everton-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Everton 2-2 Manchester United
-DESCRIPTION:النتيجة: 2 – 2 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 2 – 2 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج4 | 
- ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:النتيجة: 0 – 0 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج4 | ✈️
+  | Tottenham Hotspur 🇬🇧
+DESCRIPTION:النتيجة: 0 – 0 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Tottenham Hotspur 0-0 Everton
-DESCRIPTION:النتيجة: 0 – 0 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 0 – 0 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260916-everton-wolverhampton-wanderers-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:EVERTON | كأس الرابطة | الدور الثالث | 🏟️
@@ -117,7 +117,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260916-everton-wolverhampton-wanderers@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260916T184500Z
 DTEND:20260916T203000Z
 SUMMARY:Everton 1-0 Wolverhampton Wanderers
@@ -126,90 +126,90 @@ LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج5 | 
- 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:النتيجة: 1 – 0 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج5 | 🏟
+ ️ | Ipswich Town 🇬🇧
+DESCRIPTION:النتيجة: 1 – 0 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Everton 1-0 Ipswich Town
-DESCRIPTION:النتيجة: 1 – 0 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 1 – 0 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-hull-city-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج6 | 
- ✈️ | Hull City 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج6 | ✈️
+  | Hull City 🇬🇧
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: MKM Stadium
+ الممتاز بيلاروس\nالملعب: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-hull-city-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Hull City 2-2 Everton
 DESCRIPTION:النتيجة: 2 – 2 · الملعب: MKM Stadium · الد
- وري الإنجليزي الممتاز
+ وري الممتاز بيلاروس
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-everton-chelsea-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج7 | 
- 🏟️ | Chelsea 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج7 | 🏟
+ ️ | Chelsea 🇬🇧
 DESCRIPTION:ضربة البداية: 13:30 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-everton-chelsea@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261017T113000Z
 DTEND:20261017T131500Z
 SUMMARY:Everton 0-2 Chelsea
 DESCRIPTION:النتيجة: 0 – 2 · الملعب: Hill Dickinson Stadium
-  · الدوري الإنجليزي الممتاز
+  · الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-arsenal-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج8 | 
- ✈️ | Arsenal 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج8 | ✈️
+  | Arsenal 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Emirates Stadium
+ الممتاز بيلاروس\nالملعب: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-arsenal-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Arsenal 2-0 Everton
 DESCRIPTION:النتيجة: 2 – 0 · الملعب: Emirates Stadium · ا
- لدوري الإنجليزي الممتاز
+ لدوري الممتاز بيلاروس
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261029-everton-newcastle-united-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:EVERTON | كأس الرابطة | الدور الرابع | 🏟️
@@ -219,7 +219,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261029-everton-newcastle-united@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261029T194500Z
 DTEND:20261029T213000Z
 SUMMARY:Everton 3-1 Newcastle United
@@ -228,153 +228,152 @@ LOCATION:Hill Dickinson Stadium\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261102-newcastle-united-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج9 | 
- ✈️ | Newcastle United 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج9 | ✈️
+  | Newcastle United 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: St James' Park
+ الممتاز بيلاروس\nالملعب: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261102-newcastle-united-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261102T200000Z
 DTEND:20261102T214500Z
 SUMMARY:Newcastle United 0-1 Everton
 DESCRIPTION:النتيجة: 0 – 1 · الملعب: St James' Park · ال
- دوري الإنجليزي الممتاز
+ دوري الممتاز بيلاروس
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-everton-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج10 | 
- 🏟️ | Coventry City 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج10 | 🏟
+ ️ | Coventry City 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-everton-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Everton 3-1 Coventry City
 DESCRIPTION:النتيجة: 3 – 1 · الملعب: Hill Dickinson Stadium
-  · الدوري الإنجليزي الممتاز
+  · الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-brentford-fc-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج11 | 
- ✈️ | Brentford FC 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج11 | ✈
+ ️ | Brentford FC 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Brentford Community Stadi
- um
+ الممتاز بيلاروس\nالملعب: Brentford Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-brentford-fc-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Brentford FC 4-0 Everton
 DESCRIPTION:النتيجة: 4 – 0 · الملعب: Brentford Community St
- adium · الدوري الإنجليزي الممتاز
+ adium · الدوري الممتاز بيلاروس
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-everton-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج12 | 
- 🏟️ | Liverpool 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج12 | 🏟
+ ️ | Liverpool 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-everton-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Everton 1-1 Liverpool
 DESCRIPTION:النتيجة: 1 – 1 · الملعب: Hill Dickinson Stadium
-  · الدوري الإنجليزي الممتاز
+  · الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-aston-villa-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج13 | 
- ✈️ | Aston Villa 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج13 | ✈
+ ️ | Aston Villa 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Villa Park
+ الممتاز بيلاروس\nالملعب: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-aston-villa-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Aston Villa 2-1 Everton
 DESCRIPTION:النتيجة: 2 – 1 · الملعب: Villa Park · الدو
- ري الإنجليزي الممتاز
+ ري الممتاز بيلاروس
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-everton-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج14 | 
- 🏟️ | Fulham 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج14 | 🏟
+ ️ | Fulham 🇬🇧
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-everton-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Everton 2-2 Fulham
 DESCRIPTION:النتيجة: 2 – 2 · الملعب: Hill Dickinson Stadium
-  · الدوري الإنجليزي الممتاز
+  · الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-brighton-hove-albion-fc-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج15 | 
- ✈️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج15 | ✈
+ ️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: American Express Stadium
+ الممتاز بيلاروس\nالملعب: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-brighton-hove-albion-fc-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Brighton & Hove Albion FC - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261217-fleetwood-town-everton-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:EVERTON | كأس الرابطة | ربع النهائي | ✈️ | 
@@ -384,7 +383,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261217-fleetwood-town-everton@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Fleetwood Town - Everton
@@ -393,459 +392,460 @@ LOCATION:Highbury Stadium\, Fleetwood
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-nottingham-forest-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج16 | 
- ✈️ | Nottingham Forest 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج16 | ✈
+ ️ | Nottingham Forest 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: City Ground
+ الممتاز بيلاروس\nالملعب: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-nottingham-forest-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Nottingham Forest - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-everton-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج17 | 
- 🏟️ | Sunderland 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج17 | 🏟
+ ️ | Sunderland 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-everton-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Everton - Sunderland
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-everton-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج18 | 
- 🏟️ | Manchester City 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج18 | 🏟
+ ️ | Manchester City 🇬🇧
 DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-everton-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261229T201500Z
 DTEND:20261229T220000Z
 SUMMARY:Everton - Manchester City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270101-leeds-united-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج19 | 
- ✈️ | Leeds United 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج19 | ✈
+ ️ | Leeds United 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Elland Road
+ الممتاز بيلاروس\nالملعب: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270101-leeds-united-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270101T200000Z
 DTEND:20270101T214500Z
 SUMMARY:Leeds United - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-everton-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج20 | 
- 🏟️ | Aston Villa 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج20 | 🏟
+ ️ | Aston Villa 🇬🇧
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-everton-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Everton - Aston Villa
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-wolverhampton-wanderers-everton-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:EVERTON | كأس الاتحاد الإنجليزي | الدور ا
  لثالث | ✈️ | Wolverhampton Wanderers 🇬🇧
-DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
- اد الإنجليزي
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي\nالملعب: Molineux Stadium\, Wolverhampto
+ n
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-wolverhampton-wanderers-everton@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Wolverhampton Wanderers - Everton · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · كأس الاتحاد الإنجليزي
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Wolverhampton Wanderers - Everton
+DESCRIPTION:كأس الاتحاد الإنجليزي
+LOCATION:Molineux Stadium\, Wolverhampton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-coventry-city-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج21 | 
- ✈️ | Coventry City 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج21 | ✈
+ ️ | Coventry City 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-coventry-city-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Coventry City - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-everton-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج22 | 
- 🏟️ | Brentford FC 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج22 | 🏟
+ ️ | Brentford FC 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-everton-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Everton - Brentford FC
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-liverpool-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج23 | 
- ✈️ | Liverpool 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج23 | ✈
+ ️ | Liverpool 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Anfield
+ الممتاز بيلاروس\nالملعب: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-liverpool-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Liverpool - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-everton-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج24 | 
- 🏟️ | Newcastle United 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج24 | 🏟
+ ️ | Newcastle United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-everton-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Everton - Newcastle United
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-everton-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج25 | 
- 🏟️ | Leeds United 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج25 | 🏟
+ ️ | Leeds United 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-everton-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Everton - Leeds United
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-sunderland-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج26 | 
- ✈️ | Sunderland 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج26 | ✈
+ ️ | Sunderland 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Stadium of Light
+ الممتاز بيلاروس\nالملعب: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-sunderland-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Sunderland - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-everton-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج27 | 
- 🏟️ | Nottingham Forest 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج27 | 🏟
+ ️ | Nottingham Forest 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-everton-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Everton - Nottingham Forest
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-manchester-city-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج28 | 
- ✈️ | Manchester City 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج28 | ✈
+ ️ | Manchester City 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Etihad Stadium
+ الممتاز بيلاروس\nالملعب: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-manchester-city-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Manchester City - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-manchester-united-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج29 | 
- ✈️ | Manchester United 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج29 | ✈
+ ️ | Manchester United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Old Trafford
+ الممتاز بيلاروس\nالملعب: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-manchester-united-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Manchester United - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج30 | 
- 🏟️ | Tottenham Hotspur 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج30 | 🏟
+ ️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Everton - Tottenham Hotspur
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-crystal-palace-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج31 | 
- ✈️ | Crystal Palace 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج31 | ✈
+ ️ | Crystal Palace 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Selhurst Park
+ الممتاز بيلاروس\nالملعب: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-crystal-palace-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Crystal Palace - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-everton-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج32 | 
- 🏟️ | AFC Bournemouth 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج32 | 🏟
+ ️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-everton-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Everton - AFC Bournemouth
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-everton-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج33 | 
- 🏟️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج33 | 🏟
+ ️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-everton-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Everton - Brighton & Hove Albion FC
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-fulham-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج34 | 
- ✈️ | Fulham 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج34 | ✈
+ ️ | Fulham 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Craven Cottage
+ الممتاز بيلاروس\nالملعب: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-fulham-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Fulham - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-everton-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج35 | 
- 🏟️ | Hull City 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج35 | 🏟
+ ️ | Hull City 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-everton-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Everton - Hull City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-chelsea-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج36 | 
- ✈️ | Chelsea 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج36 | ✈
+ ️ | Chelsea 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Stamford Bridge
+ الممتاز بيلاروس\nالملعب: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-chelsea-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Chelsea - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-everton-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج37 | 
- 🏟️ | Arsenal 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج37 | 🏟
+ ️ | Arsenal 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-everton-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Everton - Arsenal
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:EVERTON | الدوري الإنجليزي الممتاز | ج38 | 
- ✈️ | Ipswich Town 🇬🇧
+SUMMARY:EVERTON | الدوري الممتاز بيلاروس | ج38 | ✈
+ ️ | Ipswich Town 🇬🇧
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Portman Road
+ الممتاز بيلاروس\nالملعب: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Ipswich Town - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Portman Road
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20261107-boreham-wood-wigan-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WIGAN | جام حذفی انگلیس | دور اول | ✈️ | Bor
@@ -18,7 +18,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی انگلیس
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-boreham-wood-wigan-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Boreham Wood 0-3 Wigan Athletic
@@ -27,7 +27,7 @@ LOCATION:Meadow Park\, Borehamwood
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-wigan-athletic-barnsley-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:WIGAN | جام حذفی انگلیس | دور دوم | 🏟️ | Ba
@@ -37,7 +37,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی انگلیس
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-wigan-athletic-barnsley@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Wigan Athletic 2-1 Barnsley
@@ -46,21 +46,21 @@ LOCATION:Brick Community Stadium\, Wigan
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:WIGAN | جام حذفی انگلیس | دور سوم | ✈️ | Lei
  cester City 🇬🇧
-DESCRIPTION:زمان در انتظار تأیید · جام حذفی انگ
- لیس
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی انگلیس
+ \nورزشگاه: King Power Stadium\, Leicester
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leicester-city-wigan-athletic@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Leicester City - Wigan Athletic · TBD
-DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
- ی نیست. · جام حذفی انگلیس
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Leicester City - Wigan Athletic
+DESCRIPTION:جام حذفی انگلیس
+LOCATION:King Power Stadium\, Leicester
 END:VEVENT
 END:VCALENDAR

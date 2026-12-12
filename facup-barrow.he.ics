@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20261107-gillingham-barrow-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BARROW | גביע אנגליה | סיבוב ראשון | ✈️ | G
@@ -18,7 +18,7 @@ DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע אנג
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-gillingham-barrow@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Gillingham 0-1 Barrow
@@ -27,7 +27,7 @@ LOCATION:Priestfield Stadium\, Gillingham
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-barrow-kidderminster-harriers-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:BARROW | גביע אנגליה | סיבוב שני | 🏟️ | Kidd
@@ -37,7 +37,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע אנג
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-barrow-kidderminster-harriers@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Barrow 3-3 Kidderminster Harriers
@@ -45,21 +45,22 @@ DESCRIPTION:גביע אנגליה
 LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-coventry-city-barrow-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-coventry-city-barrow-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:BARROW | גביע אנגליה | סיבוב שלישי | ✈️ | C
  oventry City 🇬🇧
-DESCRIPTION:השעה ממתינה לאישור · גביע אנגליה
+DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · גביע אנג
+ ליה\nאצטדיון: Coventry Building Society Arena\, Coventry
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-coventry-city-barrow@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Coventry City - Barrow · TBD
-DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
- ה רשמית. · גביע אנגליה
+UID:facup-20270110-coventry-city-barrow@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T120000Z
+DTEND:20270110T134500Z
+SUMMARY:Coventry City - Barrow
+DESCRIPTION:גביע אנגליה
+LOCATION:Coventry Building Society Arena\, Coventry
 END:VEVENT
 END:VCALENDAR

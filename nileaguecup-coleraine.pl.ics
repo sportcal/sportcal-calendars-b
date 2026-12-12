@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Coleraine · Puchar Wielka Brytania
+X-WR-CALNAME:Coleraine · Puchar Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-dungannon-swifts-coleraine-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:COLERAINE | Puchar Wielka Brytania | 1/8 finału | ✈️ | Dungann
- on Swifts 🇬🇧
-DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Puchar Wielka Brytania
+SUMMARY:COLERAINE | Puchar Northern Ireland | 1/8 finału | ✈️ | Dungan
+ non Swifts 🇬🇧
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Puchar Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-dungannon-swifts-coleraine@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Dungannon Swifts 1-5 Coleraine
-DESCRIPTION:Puchar Wielka Brytania
+DESCRIPTION:Puchar Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-coleraine-carrick-rangers-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:COLERAINE | Puchar Wielka Brytania | Ćwierćfinały | 🏟️ | Ca
- rrick Rangers 🇬🇧
-DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Puchar Wielka Brytania
+SUMMARY:COLERAINE | Puchar Northern Ireland | Ćwierćfinały | 🏟️ | C
+ arrick Rangers 🇬🇧
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Puchar Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-coleraine-carrick-rangers@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Coleraine - Carrick Rangers
-DESCRIPTION:Puchar Wielka Brytania
+DESCRIPTION:Puchar Northern Ireland
 END:VEVENT
 END:VCALENDAR

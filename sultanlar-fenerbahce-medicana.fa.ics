@@ -7,18 +7,35 @@ X-WR-CALNAME:Fenerbahçe Medicana · لیگ سلطان‌ها
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sultanlar-20261213-kuzeyboru-fenerbahce-medicana-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:FENERBAHÇE MEDICANA | لیگ سلطان‌ها | ه13 | ✈️ | K
+ uzeyboru 🇹🇷
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ سلطان‌ها
+END:VEVENT
+BEGIN:VEVENT
+UID:sultanlar-20261213-kuzeyboru-fenerbahce-medicana@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20261213T100000Z
+DTEND:20261213T114500Z
+SUMMARY:Kuzeyboru - Fenerbahçe Medicana
+DESCRIPTION:لیگ سلطان‌ها
+END:VEVENT
+BEGIN:VEVENT
 UID:sultanlar-20261222-aras-kargo-fenerbahce-medicana-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:FENERBAHÇE MEDICANA | لیگ سلطان‌ها | ه11 | ✈️ | A
+SUMMARY:FENERBAHÇE MEDICANA | لیگ سلطان‌ها | ه12 | ✈️ | A
  ras Kargo 🇹🇷
 DESCRIPTION:زمان در انتظار تأیید · لیگ سلطان‌ه
  ا
 END:VEVENT
 BEGIN:VEVENT
 UID:sultanlar-20261222-aras-kargo-fenerbahce-medicana@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Aras Kargo - Fenerbahçe Medicana · TBD
@@ -27,16 +44,16 @@ DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
 END:VEVENT
 BEGIN:VEVENT
 UID:sultanlar-20270106-vak-fbank-fenerbahce-medicana-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:FENERBAHÇE MEDICANA | لیگ سلطان‌ها | ه12 | ✈️ | V
+SUMMARY:FENERBAHÇE MEDICANA | لیگ سلطان‌ها | ه14 | ✈️ | V
  akıfBank 🇹🇷
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ سلطان‌ها
 END:VEVENT
 BEGIN:VEVENT
 UID:sultanlar-20270106-vak-fbank-fenerbahce-medicana@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T150000Z
 DTEND:20270106T164500Z
 SUMMARY:VakıfBank - Fenerbahçe Medicana

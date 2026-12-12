@@ -3,41 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Moyola Park · جام بریتانیا
+X-WR-CALNAME:Moyola Park · جام Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-dundela-moyola-park-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:MOYOLA PARK | جام بریتانیا | دور اول | ✈️ | Du
+SUMMARY:MOYOLA PARK | جام Northern Ireland | دور اول | ✈️ | Du
  ndela 🇬🇧
-DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام بریتانیا
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-dundela-moyola-park@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Dundela 1-4 Moyola Park
-DESCRIPTION:جام بریتانیا
+DESCRIPTION:جام Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-moyola-park-ballymena-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:MOYOLA PARK | جام بریتانیا | مرحله یک‌هشتم 
+SUMMARY:MOYOLA PARK | جام Northern Ireland | مرحله یک‌هشتم 
  نهایی | 🏟️ | Ballymena United 🇬🇧
-DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام بریتانیا
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-moyola-park-ballymena-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Moyola Park 0-3 Ballymena United
-DESCRIPTION:جام بریتانیا
+DESCRIPTION:جام Northern Ireland
 END:VEVENT
 END:VCALENDAR

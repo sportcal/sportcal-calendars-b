@@ -3,742 +3,752 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sunderland · Премьер-лига
+X-WR-CALNAME:Sunderland · Премьер-лига Беларусь
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:SUNDERLAND | Премьер-лига | Т1 | ✈️ | Ipswich Town 
- 🇬🇧
-DESCRIPTION:Результат: 2 – 1 · Премьер-лига
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т1 | ✈
+ ️ | Ipswich Town 🇬🇧
+DESCRIPTION:Результат: 2 – 1 · Премьер-лига Бела
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Ipswich Town 2-1 Sunderland
-DESCRIPTION:Результат: 2 – 1 · Премьер-лига
+DESCRIPTION:Результат: 2 – 1 · Премьер-лига Бела
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-sunderland-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:SUNDERLAND | Премьер-лига | Т2 | 🏟️ | Fulham 🇬
- 🇧
-DESCRIPTION:Результат: 1 – 0 · Премьер-лига
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т2 | 🏟
+ ️ | Fulham 🇬🇧
+DESCRIPTION:Результат: 1 – 0 · Премьер-лига Бела
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-sunderland-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Sunderland 1-0 Fulham
-DESCRIPTION:Результат: 1 – 0 · Премьер-лига
+DESCRIPTION:Результат: 1 – 0 · Премьер-лига Бела
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brentford-fc-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:SUNDERLAND | Премьер-лига | Т3 | ✈️ | Brentford FC 
- 🇬🇧
-DESCRIPTION:Результат: 1 – 1 · Премьер-лига
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т3 | ✈
+ ️ | Brentford FC 🇬🇧
+DESCRIPTION:Результат: 1 – 1 · Премьер-лига Бела
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brentford-fc-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Brentford FC 1-1 Sunderland
-DESCRIPTION:Результат: 1 – 1 · Премьер-лига
+DESCRIPTION:Результат: 1 – 1 · Премьер-лига Бела
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-sunderland-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:SUNDERLAND | Премьер-лига | Т4 | 🏟️ | Arsenal 🇬
- 🇧
-DESCRIPTION:Результат: 0 – 2 · Премьер-лига
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т4 | 🏟
+ ️ | Arsenal 🇬🇧
+DESCRIPTION:Результат: 0 – 2 · Премьер-лига Бела
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-sunderland-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Sunderland 0-2 Arsenal
-DESCRIPTION:Результат: 0 – 2 · Премьер-лига
+DESCRIPTION:Результат: 0 – 2 · Премьер-лига Бела
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-manchester-city-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:SUNDERLAND | Премьер-лига | Т5 | ✈️ | Manchester Ci
- ty 🇬🇧
-DESCRIPTION:Результат: 5 – 3 · Премьер-лига
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т5 | ✈
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:Результат: 5 – 3 · Премьер-лига Бела
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-manchester-city-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Manchester City 5-3 Sunderland
-DESCRIPTION:Результат: 5 – 3 · Премьер-лига
+DESCRIPTION:Результат: 5 – 3 · Премьер-лига Бела
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:SUNDERLAND | Премьер-лига | Т6 | 🏟️ | Brighton & H
- ove Albion FC 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т6 | 🏟
+ ️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Sunderland 0-2 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 0 – 2 · Стадион: Stadium of Light
-  · Премьер-лига
+  · Премьер-лига Беларусь
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-afc-bournemouth-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:SUNDERLAND | Премьер-лига | Т7 | ✈️ | AFC Bournemou
- th 🇬🇧
-DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Dean Court
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т7 | ✈
+ ️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-afc-bournemouth-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:AFC Bournemouth 2-0 Sunderland
 DESCRIPTION:Результат: 2 – 0 · Стадион: Dean Court · П
- ремьер-лига
+ ремьер-лига Беларусь
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-sunderland-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:SUNDERLAND | Премьер-лига | Т8 | 🏟️ | Leeds United
-  🇬🇧
-DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т8 | 🏟
+ ️ | Leeds United 🇬🇧
+DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-sunderland-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:Sunderland 0-0 Leeds United
 DESCRIPTION:Результат: 0 – 0 · Стадион: Stadium of Light
-  · Премьер-лига
+  · Премьер-лига Беларусь
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-coventry-city-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:SUNDERLAND | Премьер-лига | Т9 | ✈️ | Coventry City
-  🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Coventry Building Society Arena
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т9 | ✈
+ ️ | Coventry City 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-coventry-city-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Coventry City 3-1 Sunderland
 DESCRIPTION:Результат: 3 – 1 · Стадион: Coventry Buildin
- g Society Arena · Премьер-лига
+ g Society Arena · Премьер-лига Беларусь
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-sunderland-chelsea-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:SUNDERLAND | Премьер-лига | Т10 | 🏟️ | Chelsea 
- 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т10 | 🏟
+ ️ | Chelsea 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-sunderland-chelsea@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Sunderland 1-0 Chelsea
 DESCRIPTION:Результат: 1 – 0 · Стадион: Stadium of Light
-  · Премьер-лига
+  · Премьер-лига Беларусь
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-aston-villa-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:SUNDERLAND | Премьер-лига | Т11 | ✈️ | Aston Villa 
- 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Villa Park
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т11 | ✈
+ ️ | Aston Villa 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-aston-villa-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Aston Villa 0-0 Sunderland
 DESCRIPTION:Результат: 0 – 0 · Стадион: Villa Park · П
- ремьер-лига
+ ремьер-лига Беларусь
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:SUNDERLAND | Премьер-лига | Т12 | 🏟️ | Tottenham H
- otspur 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т12 | 🏟
+ ️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Sunderland 0-2 Tottenham Hotspur
 DESCRIPTION:Результат: 0 – 2 · Стадион: Stadium of Light
-  · Премьер-лига
+  · Премьер-лига Беларусь
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-liverpool-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:SUNDERLAND | Премьер-лига | Т13 | ✈️ | Liverpool 
- 🇬🇧
-DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Anfield
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т13 | ✈
+ ️ | Liverpool 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-liverpool-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Liverpool 2-1 Sunderland
 DESCRIPTION:Результат: 2 – 1 · Стадион: Anfield · Пр
- емьер-лига
+ емьер-лига Беларусь
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-newcastle-united-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:SUNDERLAND | Премьер-лига | Т14 | ✈️ | Newcastle Un
- ited 🇬🇧
-DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: St James' Park
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т14 | ✈
+ ️ | Newcastle United 🇬🇧
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-newcastle-united-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Newcastle United 0-1 Sunderland
 DESCRIPTION:Результат: 0 – 1 · Стадион: St James' Park 
- · Премьер-лига
+ · Премьер-лига Беларусь
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-sunderland-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:SUNDERLAND | Премьер-лига | Т15 | 🏟️ | Nottingham 
- Forest 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т15 | 🏟
+ ️ | Nottingham Forest 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-sunderland-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Sunderland - Nottingham Forest
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-sunderland-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:SUNDERLAND | Премьер-лига | Т16 | 🏟️ | Crystal Pal
- ace 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т16 | 🏟
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-sunderland-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Sunderland - Crystal Palace
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-everton-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:SUNDERLAND | Премьер-лига | Т17 | ✈️ | Everton 🇬
- 🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Hill Dickinson Stadium
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т17 | ✈
+ ️ | Everton 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-everton-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Everton - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-manchester-united-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:SUNDERLAND | Премьер-лига | Т18 | ✈️ | Manchester U
- nited 🇬🇧
-DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Премьер-лига\
- nСтадион: Old Trafford
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т18 | ✈
+ ️ | Manchester United 🇬🇧
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-manchester-united-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Manchester United - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-sunderland-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:SUNDERLAND | Премьер-лига | Т19 | 🏟️ | Hull City 
- 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т19 | 🏟
+ ️ | Hull City 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-sunderland-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Sunderland - Hull City
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-sunderland-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:SUNDERLAND | Премьер-лига | Т20 | 🏟️ | Liverpool 
- 🇬🇧
-DESCRIPTION:Начало: 21:15 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т20 | 🏟
+ ️ | Liverpool 🇬🇧
+DESCRIPTION:Начало: 21:15 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-sunderland-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270105T201500Z
 DTEND:20270105T220000Z
 SUMMARY:Sunderland - Liverpool
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-chelsea-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:SUNDERLAND | Премьер-лига | Т21 | ✈️ | Chelsea 🇬
- 🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stamford Bridge
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т21 | ✈
+ ️ | Chelsea 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-chelsea-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Chelsea - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-sunderland-coventry-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:SUNDERLAND | Премьер-лига | Т22 | 🏟️ | Coventry Ci
- ty 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т22 | 🏟
+ ️ | Coventry City 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-sunderland-coventry-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Sunderland - Coventry City
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:SUNDERLAND | Премьер-лига | Т23 | ✈️ | Tottenham Ho
- tspur 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Tottenham Hotspur Stadium
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т23 | ✈
+ ️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Tottenham Hotspur - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-sunderland-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:SUNDERLAND | Премьер-лига | Т24 | 🏟️ | Aston Villa
-  🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т24 | 🏟
+ ️ | Aston Villa 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-sunderland-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Sunderland - Aston Villa
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-hull-city-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:SUNDERLAND | Премьер-лига | Т25 | ✈️ | Hull City 
- 🇬🇧
-DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: MKM Stadium
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т25 | ✈
+ ️ | Hull City 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-hull-city-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Hull City - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-sunderland-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:SUNDERLAND | Премьер-лига | Т26 | 🏟️ | Everton 
- 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т26 | 🏟
+ ️ | Everton 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-sunderland-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Sunderland - Everton
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-crystal-palace-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:SUNDERLAND | Премьер-лига | Т27 | ✈️ | Crystal Pala
- ce 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Selhurst Park
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т27 | ✈
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-crystal-palace-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Crystal Palace - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-sunderland-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:SUNDERLAND | Премьер-лига | Т28 | 🏟️ | Manchester 
- United 🇬🇧
-DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т28 | 🏟
+ ️ | Manchester United 🇬🇧
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-sunderland-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Sunderland - Manchester United
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-sunderland-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:SUNDERLAND | Премьер-лига | Т29 | 🏟️ | Brentford F
- C 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т29 | 🏟
+ ️ | Brentford FC 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-sunderland-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Sunderland - Brentford FC
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-arsenal-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:SUNDERLAND | Премьер-лига | Т30 | ✈️ | Arsenal 🇬
- 🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Emirates Stadium
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т30 | ✈
+ ️ | Arsenal 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-arsenal-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Arsenal - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:SUNDERLAND | Премьер-лига | Т31 | 🏟️ | Ipswich Tow
- n 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т31 | 🏟
+ ️ | Ipswich Town 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Sunderland - Ipswich Town
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-fulham-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:SUNDERLAND | Премьер-лига | Т32 | ✈️ | Fulham 🇬
- 🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Craven Cottage
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т32 | ✈
+ ️ | Fulham 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-fulham-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Fulham - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-nottingham-forest-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:SUNDERLAND | Премьер-лига | Т33 | ✈️ | Nottingham F
- orest 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: City Ground
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т33 | ✈
+ ️ | Nottingham Forest 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-nottingham-forest-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Nottingham Forest - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-sunderland-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:SUNDERLAND | Премьер-лига | Т34 | 🏟️ | Newcastle U
- nited 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т34 | 🏟
+ ️ | Newcastle United 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-sunderland-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Sunderland - Newcastle United
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brighton-hove-albion-fc-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:SUNDERLAND | Премьер-лига | Т35 | ✈️ | Brighton & H
- ove Albion FC 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: American Express Stadium
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т35 | ✈
+ ️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brighton-hove-albion-fc-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Brighton & Hove Albion FC - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-sunderland-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:SUNDERLAND | Премьер-лига | Т36 | 🏟️ | AFC Bournem
- outh 🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т36 | 🏟
+ ️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-sunderland-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Sunderland - AFC Bournemouth
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-leeds-united-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:SUNDERLAND | Премьер-лига | Т37 | ✈️ | Leeds United
-  🇬🇧
-DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Elland Road
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т37 | ✈
+ ️ | Leeds United 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-leeds-united-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Leeds United - Sunderland
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-sunderland-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:SUNDERLAND | Премьер-лига | Т38 | 🏟️ | Manchester 
- City 🇬🇧
-DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Премьер-лига\
- nСтадион: Stadium of Light
+SUMMARY:SUNDERLAND | Премьер-лига Беларусь | Т38 | 🏟
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Премьер-лига 
+ Беларусь\nСтадион: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-sunderland-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Sunderland - Manchester City
-DESCRIPTION:Премьер-лига
+DESCRIPTION:Премьер-лига Беларусь
 LOCATION:Stadium of Light
 END:VEVENT
 END:VCALENDAR

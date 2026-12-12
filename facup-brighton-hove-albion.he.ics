@@ -8,20 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-fulham-brighton-hove-albion-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BRIGHTON | גביע אנגליה | סיבוב שלישי | ✈️ |
   Fulham 🇬🇧
-DESCRIPTION:השעה ממתינה לאישור · גביע אנגליה
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע אנג
+ ליה\nאצטדיון: Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-fulham-brighton-hove-albion@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Fulham - Brighton & Hove Albion · TBD
-DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
- ה רשמית. · גביע אנגליה
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Fulham - Brighton & Hove Albion
+DESCRIPTION:גביע אנגליה
+LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 END:VCALENDAR

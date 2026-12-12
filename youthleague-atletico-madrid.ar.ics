@@ -8,18 +8,18 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:youthleague-20260909-liverpool-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
-SUMMARY:ATLETI | دوري الشباب الأوروبي | Jornada 1 | ✈
- ️ | Liverpool 🇬🇧
+SUMMARY:ATLETI | دوري الشباب الأوروبي | ج1 | ✈️ | Li
+ verpool 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · دوري ال
  شباب الأوروبي\nالملعب: Liverpool Training Centre\, Kirkb
  y
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260909-liverpool-atletico-madrid@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260909T140000Z
 DTEND:20260909T154500Z
 SUMMARY:Liverpool 2-2 Atlético de Madrid
@@ -28,18 +28,18 @@ LOCATION:Liverpool Training Centre\, Kirkby
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-atletico-madrid-manchester-united-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:ATLETI | دوري الشباب الأوروبي | Jornada 2 | 🏟
- ️ | Manchester United 🇬🇧
+SUMMARY:ATLETI | دوري الشباب الأوروبي | ج2 | 🏟️ | M
+ anchester United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · دوري ال
  شباب الأوروبي\nالملعب: Centro Deportivo Wanda Alcalá de
   Henares\, Alcalá de Henares
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-atletico-madrid-manchester-united@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261013T140000Z
 DTEND:20261013T154500Z
 SUMMARY:Atlético de Madrid 3-0 Manchester United
@@ -48,17 +48,17 @@ LOCATION:Centro Deportivo Wanda Alcalá de Henares\, Alcalá de Henares
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-vfb-stuttgart-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:ATLETI | دوري الشباب الأوروبي | Jornada 3 | ✈
- ️ | VfB Stuttgart 🇩🇪
+SUMMARY:ATLETI | دوري الشباب الأوروبي | ج3 | ✈️ | Vf
+ B Stuttgart 🇩🇪
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · دوري ال
  شباب الأوروبي\nالملعب: WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-vfb-stuttgart-atletico-madrid@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T130000Z
 DTEND:20261020T144500Z
 SUMMARY:VfB Stuttgart 2-4 Atlético de Madrid
@@ -67,18 +67,18 @@ LOCATION:WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-atletico-madrid-bayern-munich-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:ATLETI | دوري الشباب الأوروبي | Jornada 4 | 🏟
- ️ | Bayern Munich 🇩🇪
+SUMMARY:ATLETI | دوري الشباب الأوروبي | ج4 | 🏟️ | B
+ ayern Munich 🇩🇪
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · دوري ال
  شباب الأوروبي\nالملعب: Centro Deportivo Wanda Alcalá de
   Henares\, Alcalá de Henares
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-atletico-madrid-bayern-munich@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261103T150000Z
 DTEND:20261103T164500Z
 SUMMARY:Atlético de Madrid 4-1 Bayern Munich
@@ -87,18 +87,18 @@ LOCATION:Centro Deportivo Wanda Alcalá de Henares\, Alcalá de Henares
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-atletico-madrid-viking-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:ATLETI | دوري الشباب الأوروبي | Jornada 5 | 🏟
- ️ | Viking
+SUMMARY:ATLETI | دوري الشباب الأوروبي | ج5 | 🏟️ | V
+ iking
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · دوري ال
  شباب الأوروبي\nالملعب: Atlético de Madrid Centro Deport
  ivo Alcalá de Henares\, Alcalá de Henares
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-atletico-madrid-viking@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261125T150000Z
 DTEND:20261125T164500Z
 SUMMARY:Atlético de Madrid 2-0 Viking
@@ -108,17 +108,17 @@ LOCATION:Atlético de Madrid Centro Deportivo Alcalá de Henares\, Alcalá
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-psv-eindhoven-atletico-madrid-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:ATLETI | دوري الشباب الأوروبي | Jornada 6 | ✈
- ️ | PSV Eindhoven 🇳🇱
+SUMMARY:ATLETI | دوري الشباب الأوروبي | ج6 | ✈️ | PS
+ V Eindhoven 🇳🇱
 DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · دوري ال
  شباب الأوروبي\nالملعب: De Herdgang\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-psv-eindhoven-atletico-madrid@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261209T130000Z
 DTEND:20261209T144500Z
 SUMMARY:PSV Eindhoven 2-4 Atlético de Madrid
