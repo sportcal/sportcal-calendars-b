@@ -1,0 +1,578 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kırklarelispor · 2. Lig
+X-WR-CALDESC:Data from Wikipedia (tr.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lig2tr-20260913-iskenderunspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:KIRKLARELI | 2. Lig | ه2 | ✈️ | İskenderunspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Fuat Tosyalı Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20260913-iskenderunspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:İskenderunspor 0-1 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Fuat Tosyalı Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20260920-k-rklarelispor-beyoglu-yeni-cars-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:KIRKLARELI | 2. Lig | ه3 | 🏟️ | Beyoğlu Yeni Çarşı 🇹
+ 🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20260920-k-rklarelispor-beyoglu-yeni-cars@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Kırklarelispor 1-2 Beyoğlu Yeni Çarşı
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20260927-erzincanspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:KIRKLARELI | 2. Lig | ه4 | ✈️ | Erzincanspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Erzincan 13 Şubat Şehir Stadyum
+ u
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20260927-erzincanspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Erzincanspor 0-0 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Erzincan 13 Şubat Şehir Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261004-k-rklarelispor-sakaryaspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:KIRKLARELI | 2. Lig | ه5 | 🏟️ | Sakaryaspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261004-k-rklarelispor-sakaryaspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Kırklarelispor 1-3 Sakaryaspor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261011-52-orduspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:KIRKLARELI | 2. Lig | ه6 | ✈️ | 52 Orduspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: 19 Eylül Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261011-52-orduspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:52 Orduspor 2-1 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:19 Eylül Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261018-k-rklarelispor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:KIRKLARELI | 2. Lig | ه7 | 🏟️ | Ankara Demirspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261018-k-rklarelispor-ankara-demirspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Kırklarelispor 2-4 Ankara Demirspor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261025-12-bingolspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:KIRKLARELI | 2. Lig | ه8 | ✈️ | 12 Bingölspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261025-12-bingolspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:12 Bingölspor 0-0 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261101-k-rklarelispor-serikspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:KIRKLARELI | 2. Lig | ه9 | 🏟️ | Serikspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261101-k-rklarelispor-serikspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Kırklarelispor 0-3 Serikspor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261108-karacabey-belediyespor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:KIRKLARELI | 2. Lig | ه10 | ✈️ | Karacabey Belediyespor 🇹
+ 🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Karacabey M. Fehmi Gerçeker Stad
+ ı
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261108-karacabey-belediyespor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Karacabey Belediyespor 1-1 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Karacabey M. Fehmi Gerçeker Stadı
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261114-k-rklarelispor-inegolspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:KIRKLARELI | 2. Lig | ه11 | 🏟️ | İnegölspor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261114-k-rklarelispor-inegolspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Kırklarelispor 1-0 İnegölspor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261118-ankaragucu-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:KIRKLARELI | 2. Lig | ه12 | ✈️ | Ankaragücü 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Eryaman Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261118-ankaragucu-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Ankaragücü 1-1 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Eryaman Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261122-k-rklarelispor-fethiyespor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:KIRKLARELI | 2. Lig | ه13 | 🏟️ | Fethiyespor 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261122-k-rklarelispor-fethiyespor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Kırklarelispor 5-0 Fethiyespor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261129-1461-trabzon-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:KIRKLARELI | 2. Lig | ه14 | ✈️ | 1461 Trabzon 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Yavuz Selim Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261129-1461-trabzon-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:1461 Trabzon 2-0 Kırklarelispor
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Yavuz Selim Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261206-k-rklarelispor-adana-01-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:KIRKLARELI | 2. Lig | ه15 | 🏟️ | Adana 01 🇹🇷
+DESCRIPTION:لیگ 2 TFF\nورزشگاه: Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261206-k-rklarelispor-adana-01@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Kırklarelispor 1-1 Adana 01
+DESCRIPTION:لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261213-kahramanmaras-istiklalspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:KIRKLARELI | 2. Lig | ه16 | ✈️ | Kahramanmaraş İstiklalspor 
+ 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261213-kahramanmaras-istiklalspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Kahramanmaraş İstiklalspor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Merkez Spor Kompleksi Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261220-k-rklarelispor-kutahyaspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:KIRKLARELI | 2. Lig | ه17 | 🏟️ | Kütahyaspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20261220-k-rklarelispor-kutahyaspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kırklarelispor - Kütahyaspor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270124-k-rklarelispor-iskenderunspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:KIRKLARELI | 2. Lig | ه19 | 🏟️ | İskenderunspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270124-k-rklarelispor-iskenderunspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Kırklarelispor - İskenderunspor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270131-beyoglu-yeni-cars-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:KIRKLARELI | 2. Lig | ه20 | ✈️ | Beyoğlu Yeni Çarşı 🇹
+ 🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270131-beyoglu-yeni-cars-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Beyoğlu Yeni Çarşı - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Bayrampaşa Çetin Emeç Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270207-k-rklarelispor-erzincanspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:KIRKLARELI | 2. Lig | ه21 | 🏟️ | Erzincanspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270207-k-rklarelispor-erzincanspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Kırklarelispor - Erzincanspor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270214-sakaryaspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:KIRKLARELI | 2. Lig | ه22 | ✈️ | Sakaryaspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270214-sakaryaspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Sakaryaspor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Sakarya Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270220-k-rklarelispor-52-orduspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:KIRKLARELI | 2. Lig | ه23 | 🏟️ | 52 Orduspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270220-k-rklarelispor-52-orduspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Kırklarelispor - 52 Orduspor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270224-ankara-demirspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:KIRKLARELI | 2. Lig | ه24 | ✈️ | Ankara Demirspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270224-ankara-demirspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Ankara Demirspor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:TCDD Ankara Demirspor Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270228-k-rklarelispor-12-bingolspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:KIRKLARELI | 2. Lig | ه25 | 🏟️ | 12 Bingölspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270228-k-rklarelispor-12-bingolspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kırklarelispor - 12 Bingölspor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270307-serikspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:KIRKLARELI | 2. Lig | ه26 | ✈️ | Serikspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270307-serikspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Serikspor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Serik İsmail Oğan
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270314-k-rklarelispor-karacabey-belediyespor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:KIRKLARELI | 2. Lig | ه27 | 🏟️ | Karacabey Belediyespor 🇹
+ 🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270314-k-rklarelispor-karacabey-belediyespor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Kırklarelispor - Karacabey Belediyespor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270320-inegolspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:KIRKLARELI | 2. Lig | ه28 | ✈️ | İnegölspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270320-inegolspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:İnegölspor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:İnegöl İlçe Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270324-k-rklarelispor-ankaragucu-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:KIRKLARELI | 2. Lig | ه29 | 🏟️ | Ankaragücü 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270324-k-rklarelispor-ankaragucu@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Kırklarelispor - Ankaragücü · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270328-fethiyespor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:KIRKLARELI | 2. Lig | ه30 | ✈️ | Fethiyespor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270328-fethiyespor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Fethiyespor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Fethiye İlçe Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270404-k-rklarelispor-1461-trabzon-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:KIRKLARELI | 2. Lig | ه31 | 🏟️ | 1461 Trabzon 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270404-k-rklarelispor-1461-trabzon@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Kırklarelispor - 1461 Trabzon · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270411-adana-01-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:KIRKLARELI | 2. Lig | ه32 | ✈️ | Adana 01 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270411-adana-01-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Adana 01 - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Ali Hoşfikirer Stadı
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270418-k-rklarelispor-kahramanmaras-istiklalspor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:KIRKLARELI | 2. Lig | ه33 | 🏟️ | Kahramanmaraş İstiklalspor
+  🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270418-k-rklarelispor-kahramanmaras-istiklalspor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Kırklarelispor - Kahramanmaraş İstiklalspor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Kırklareli Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270424-kutahyaspor-k-rklarelispor-dia@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:KIRKLARELI | 2. Lig | ه34 | ✈️ | Kütahyaspor 🇹🇷
+DESCRIPTION:زمان در انتظار تأیید · لیگ 2 TFF
+END:VEVENT
+BEGIN:VEVENT
+UID:lig2tr-20270424-kutahyaspor-k-rklarelispor@sportcal
+DTSTAMP:20261212T011122Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Kütahyaspor - Kırklarelispor · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · لیگ 2 TFF
+LOCATION:Dumlupınar Stadyumu
+END:VEVENT
+END:VCALENDAR

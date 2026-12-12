@@ -1,0 +1,619 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Audace Cerignola · Σέριε Γ
+X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:seriec-20260822-audace-cerignola-cosenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:CERIGNOLA | Σέριε Γ | 1η | 🏟️ | Cosenza 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260822-audace-cerignola-cosenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Audace Cerignola 3-1 Cosenza
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260828-cavese-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:CERIGNOLA | Σέριε Γ | 2η | ✈️ | Cavese 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260828-cavese-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:Cavese 3-1 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260906-foggia-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:CERIGNOLA | Σέριε Γ | 3η | ✈️ | Foggia 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260906-foggia-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Foggia 0-2 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260911-audace-cerignola-giugliano-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:CERIGNOLA | Σέριε Γ | 4η | 🏟️ | Giugliano 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260911-audace-cerignola-giugliano@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Audace Cerignola 4-0 Giugliano
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260915-casarano-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:CERIGNOLA | Σέριε Γ | 5η | ✈️ | Casarano 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260915-casarano-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Casarano 1-0 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260919-audace-cerignola-casertana-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:CERIGNOLA | Σέριε Γ | 6η | 🏟️ | Casertana 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260919-audace-cerignola-casertana@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Audace Cerignola 0-0 Casertana
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260926-az-picerno-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:CERIGNOLA | Σέριε Γ | 7η | ✈️ | AZ Picerno 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260926-az-picerno-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:AZ Picerno 2-1 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261004-audace-cerignola-altamura-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:CERIGNOLA | Σέριε Γ | 8η | 🏟️ | Altamura 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261004-audace-cerignola-altamura@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Audace Cerignola 0-0 Altamura
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261010-crotone-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:CERIGNOLA | Σέριε Γ | 9η | ✈️ | Crotone 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261010-crotone-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Crotone 2-3 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261018-audace-cerignola-savoia-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:CERIGNOLA | Σέριε Γ | 10η | 🏟️ | Savoia 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261018-audace-cerignola-savoia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Audace Cerignola 4-0 Savoia
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261025-monopoli-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:CERIGNOLA | Σέριε Γ | 11η | ✈️ | Monopoli 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261025-monopoli-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Monopoli 2-0 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261031-audace-cerignola-catania-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:CERIGNOLA | Σέριε Γ | 12η | 🏟️ | Catania 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261031-audace-cerignola-catania@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Audace Cerignola 1-0 Catania
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261107-scafatese-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:CERIGNOLA | Σέριε Γ | 13η | ✈️ | Scafatese 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261107-scafatese-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Scafatese 4-1 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261121-audace-cerignola-barletta-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:CERIGNOLA | Σέριε Γ | 15η | 🏟️ | Barletta 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261121-audace-cerignola-barletta@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Audace Cerignola 1-1 Barletta
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261125-audace-cerignola-inter-u23-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:CERIGNOLA | Σέριε Γ | 14η | 🏟️ | Inter U23 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261125-audace-cerignola-inter-u23@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Audace Cerignola 3-0 Inter U23
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261129-potenza-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:CERIGNOLA | Σέριε Γ | 16η | ✈️ | Potenza 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261129-potenza-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Potenza 3-2 Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261204-audace-cerignola-sorrento-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:CERIGNOLA | Σέριε Γ | 17η | 🏟️ | Sorrento 🇮🇹
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261204-audace-cerignola-sorrento@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Audace Cerignola 3-2 Sorrento
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261219-audace-cerignola-bari-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:CERIGNOLA | Σέριε Γ | 19η | 🏟️ | Bari 🇮🇹
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261219-audace-cerignola-bari@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART:20261219T163000Z
+DTEND:20261219T181500Z
+SUMMARY:Audace Cerignola - Bari
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270102-cosenza-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:CERIGNOLA | Σέριε Γ | 20η | ✈️ | Cosenza 🇮🇹
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270102-cosenza-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART:20270102T163000Z
+DTEND:20270102T181500Z
+SUMMARY:Cosenza - Audace Cerignola
+DESCRIPTION:Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270110-audace-cerignola-cavese-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CERIGNOLA | Σέριε Γ | 21η | 🏟️ | Cavese 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270110-audace-cerignola-cavese@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Audace Cerignola - Cavese · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270117-audace-cerignola-foggia-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:CERIGNOLA | Σέριε Γ | 22η | 🏟️ | Foggia 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270117-audace-cerignola-foggia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Audace Cerignola - Foggia · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270124-giugliano-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:CERIGNOLA | Σέριε Γ | 23η | ✈️ | Giugliano 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270124-giugliano-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Giugliano - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270131-audace-cerignola-casarano-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:CERIGNOLA | Σέριε Γ | 24η | 🏟️ | Casarano 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270131-audace-cerignola-casarano@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Audace Cerignola - Casarano · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270207-casertana-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:CERIGNOLA | Σέριε Γ | 25η | ✈️ | Casertana 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270207-casertana-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Casertana - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270210-audace-cerignola-az-picerno-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:CERIGNOLA | Σέριε Γ | 26η | 🏟️ | AZ Picerno 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270210-audace-cerignola-az-picerno@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Audace Cerignola - AZ Picerno · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270214-altamura-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CERIGNOLA | Σέριε Γ | 27η | ✈️ | Altamura 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270214-altamura-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Altamura - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270221-audace-cerignola-crotone-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:CERIGNOLA | Σέριε Γ | 28η | 🏟️ | Crotone 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270221-audace-cerignola-crotone@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Audace Cerignola - Crotone · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270228-savoia-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:CERIGNOLA | Σέριε Γ | 29η | ✈️ | Savoia 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270228-savoia-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Savoia - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270303-audace-cerignola-monopoli-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:CERIGNOLA | Σέριε Γ | 30η | 🏟️ | Monopoli 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270303-audace-cerignola-monopoli@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Audace Cerignola - Monopoli · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270307-catania-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:CERIGNOLA | Σέριε Γ | 31η | ✈️ | Catania 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270307-catania-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Catania - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270314-audace-cerignola-scafatese-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:CERIGNOLA | Σέριε Γ | 32η | 🏟️ | Scafatese 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270314-audace-cerignola-scafatese@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Audace Cerignola - Scafatese · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270321-inter-u23-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:CERIGNOLA | Σέριε Γ | 33η | ✈️ | Inter U23 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270321-inter-u23-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Inter U23 - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270327-barletta-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:CERIGNOLA | Σέριε Γ | 34η | ✈️ | Barletta 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270327-barletta-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Barletta - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270404-audace-cerignola-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CERIGNOLA | Σέριε Γ | 35η | 🏟️ | Potenza 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270404-audace-cerignola-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Audace Cerignola - Potenza · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270411-sorrento-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:CERIGNOLA | Σέριε Γ | 36η | ✈️ | Sorrento 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270411-sorrento-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sorrento - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270418-audace-cerignola-salernitana-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:CERIGNOLA | Σέριε Γ | 37η | 🏟️ | Salernitana 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270418-audace-cerignola-salernitana@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Audace Cerignola - Salernitana · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270425-bari-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:CERIGNOLA | Σέριε Γ | 38η | ✈️ | Bari 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270425-bari-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Bari - Audace Cerignola · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ
+END:VEVENT
+END:VCALENDAR
