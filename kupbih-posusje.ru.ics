@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Posušje · Кубок Босния и Герцеговина
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-posusje-vitez-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:POSUŠJE | Кубок Босния и Герцеговина | 1/16
+  финала | 🏟️ | Vitez 🇧🇦
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Кубок Босния 
+ и Герцеговина\nСтадион: Mokri Dolac\, Posušje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-posusje-vitez@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Posušje 3-1 Vitez
+DESCRIPTION:Кубок Босния и Герцеговина
+LOCATION:Mokri Dolac\, Posušje
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:POSUŠJE | Кубок Босния и Герцеговина | 1/8 
+ финала | ✈️ | Famos Vojkovići 🇧🇦
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Босния и Герцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Famos Vojkovići - Posušje · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Босния и Герцеговина
+END:VEVENT
+END:VCALENDAR

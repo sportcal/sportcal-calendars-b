@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sisu · גביע פינלנד
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260318-sisu-apv-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:SISU | גביע פינלנד | Group 9 (Ostrobothnia\, South Ostrob
+ othnia\, Central Ostrobothnia) | 🏟️ | APV 🇫🇮
+DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · גביע פינ
+ לנד\nאצטדיון: OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260318-sisu-apv@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260318T173000Z
+DTEND:20260318T191500Z
+SUMMARY:Sisu 3-1 APV
+DESCRIPTION:גביע פינלנד
+LOCATION:OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-lappbk-sisu-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:SISU | גביע פינלנד | סיבוב 2 - Grup 6 | ✈️ | Lap
+ pBK 🇫🇮
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע פינ
+ לנד\nאצטדיון: Braheplan TN\, Kristinestad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-lappbk-sisu@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260327T170000Z
+DTEND:20260327T184500Z
+SUMMARY:LappBK 2-1 Sisu
+DESCRIPTION:גביע פינלנד
+LOCATION:Braheplan TN\, Kristinestad
+END:VEVENT
+END:VCALENDAR

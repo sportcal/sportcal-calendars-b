@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BSK Banja Luka · Puchar Bośnia i Hercegowina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261027-igman-konjic-bsk-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:BSK BANJA LUKA | Puchar Bośnia i Hercegowina | 1/16 finału | ✈
+ ️ | Igman Konjic 🇧🇦
+DESCRIPTION:Rozpoczęcie: 13:00 (Europe/Madrid) · Puchar Bośnia i Hercego
+ wina\nStadion: Gradski stadion Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261027-igman-konjic-bsk-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261027T120000Z
+DTEND:20261027T134500Z
+SUMMARY:Igman Konjic 0-3 BSK Banja Luka
+DESCRIPTION:Puchar Bośnia i Hercegowina\nAwarded. Penalties 3–5.
+LOCATION:Gradski stadion Konjic
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:BSK BANJA LUKA | Puchar Bośnia i Hercegowina | 1/8 finału | ✈
+ ️ | Sloga Doboj 🇧🇦
+DESCRIPTION:Godzina do potwierdzenia · Puchar Bośnia i Hercegowina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-sloga-doboj-bsk-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sloga Doboj - BSK Banja Luka · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Bośnia i Hercegowina
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ýmir · Islands pokal
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260320-ymir-falkar-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:ÝMIR | Islands pokal | 32-delsfinale | 🏟️ | Fálkar 🇮🇸
+DESCRIPTION:Kampstart: 21:00 (Europe/Madrid) · Islands pokal\nStadion: Kó
+ rinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260320-ymir-falkar@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260320T200000Z
+DTEND:20260320T214500Z
+SUMMARY:Ýmir 7-0 Fálkar
+DESCRIPTION:Islands pokal
+LOCATION:Kórinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260328-ymir-kfs-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:ÝMIR | Islands pokal | 32-delsfinale | 🏟️ | KFS 🇮🇸
+DESCRIPTION:Kampstart: 15:15 (Europe/Madrid) · Islands pokal\nStadion: Kó
+ rinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260328-ymir-kfs@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260328T141500Z
+DTEND:20260328T160000Z
+SUMMARY:Ýmir 10-0 KFS
+DESCRIPTION:Islands pokal
+LOCATION:Kórinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260403-afturelding-ymir-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:ÝMIR | Islands pokal | 16-delsfinale | ✈️ | Afturelding 🇮
+ 🇸
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Islands pokal\nStadion: Mal
+ bikstöðin að Varmá
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260403-afturelding-ymir@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260403T130000Z
+DTEND:20260403T144500Z
+SUMMARY:Afturelding 6-1 Ýmir
+DESCRIPTION:Islands pokal
+LOCATION:Malbikstöðin að Varmá
+END:VEVENT
+END:VCALENDAR

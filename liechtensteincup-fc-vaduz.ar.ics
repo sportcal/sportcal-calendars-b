@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Vaduz · كأس ليختنشتاين
+X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:liechtensteincup-20261103-fc-schaan-ii-fc-vaduz-dia@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:VADUZ | كأس ليختنشتاين | ربع النهائي | ✈
+ ️ | FC Schaan II 🇱🇮
+DESCRIPTION:كأس ليختنشتاين
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20261103-fc-schaan-ii-fc-vaduz@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:FC Schaan II 0-20 FC Vaduz
+DESCRIPTION:كأس ليختنشتاين
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20270406-fc-ruggell-fc-vaduz-dia@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:VADUZ | كأس ليختنشتاين | نصف النهائي | ✈
+ ️ | FC Ruggell 🇱🇮
+DESCRIPTION:الموعد بانتظار التأكيد · كأس ليختن
+ شتاين
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20270406-fc-ruggell-fc-vaduz@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:FC Ruggell - FC Vaduz · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس ليختنشتاين
+END:VEVENT
+END:VCALENDAR

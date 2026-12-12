@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ringmahon Rangers · Кубок Ірландія
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:RINGMAHON RANGERS | Кубок Ірландія | Перший ра
+ унд | ✈️ | Liffey Wanderers 🇮🇪
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Ірлан
+ дія\nСтадіон: Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260516T120000Z
+DTEND:20260516T134500Z
+SUMMARY:Liffey Wanderers 1-1 Ringmahon Rangers
+DESCRIPTION:Кубок Ірландія\nRingmahon Rangers won 4–3 on pen
+ alties.
+LOCATION:Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:RINGMAHON RANGERS | Кубок Ірландія | Другий ра
+ унд | 🏟️ | Bohemians 🇮🇪
+DESCRIPTION:Час очікує підтвердження · Кубок І
+ рландія
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Ringmahon Rangers - Bohemians · TBD
+DESCRIPTION:Очікує підтвердження: час початку 
+ ще не підтверджено офіційно. · Кубок Ірл
+ андія
+LOCATION:N/A\, N/A
+END:VEVENT
+END:VCALENDAR

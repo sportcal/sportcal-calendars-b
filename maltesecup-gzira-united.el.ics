@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gżira United · Κύπελλο Μάλτα
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20261218-gzira-united-sk-victoria-wanderers-dia@sportcal
+DTSTAMP:20261212T025330Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:GŻIRA | Κύπελλο Μάλτα | Φάση των 32 | 🏟️ |
+  SK Victoria Wanderers 🇲🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Μάλτ
+ α\nΣτάδιο: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20261218-gzira-united-sk-victoria-wanderers@sportcal
+DTSTAMP:20261212T025330Z
+DTSTART:20261218T170000Z
+DTEND:20261218T184500Z
+SUMMARY:Gżira United - SK Victoria Wanderers
+DESCRIPTION:Κύπελλο Μάλτα
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+END:VCALENDAR

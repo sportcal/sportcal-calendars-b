@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Skënderbeu · גביע אלבניה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-skenderbeu-naftetari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:SKËNDERBEU | גביע אלבניה | 1/32 גמר | 🏟️ | Naft
+ ëtari 🇦🇱
+DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · גביע אלב
+ ניה\nאצטדיון: Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-skenderbeu-naftetari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261006T113000Z
+DTEND:20261006T131500Z
+SUMMARY:Skënderbeu 4-1 Naftëtari
+DESCRIPTION:גביע אלבניה
+LOCATION:Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-skenderbeu-apolonia-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:SKËNDERBEU | גביע אלבניה | 1/16 גמר | 🏟️ | Apolo
+ nia 🇦🇱
+DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · גביע אלב
+ ניה\nאצטדיון: Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-skenderbeu-apolonia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261117T120000Z
+DTEND:20261117T134500Z
+SUMMARY:Skënderbeu 2-1 Apolonia
+DESCRIPTION:גביע אלבניה
+LOCATION:Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-partizani-skenderbeu-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:SKËNDERBEU | גביע אלבניה | שמינית גמר | ✈️ 
+ | Partizani 🇦🇱
+DESCRIPTION:השעה ממתינה לאישור · גביע אלבניה
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-partizani-skenderbeu@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Partizani - Skënderbeu · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · גביע אלבניה
+END:VEVENT
+END:VCALENDAR

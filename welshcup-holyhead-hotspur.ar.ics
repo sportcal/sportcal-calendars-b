@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holyhead Hotspur · كأس Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260919-holyhead-hotspur-caersws-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:HOLYHEAD HOTSPUR | كأس Wales | الدور الأول | 🏟️ |
+  Caersws 🇬🇧
+DESCRIPTION:كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260919-holyhead-hotspur-caersws@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Holyhead Hotspur 3-2 Caersws
+DESCRIPTION:كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-bala-town-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:HOLYHEAD HOTSPUR | كأس Wales | الدور الثاني | ✈️ 
+ | Bala Town 🇬🇧
+DESCRIPTION:كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-bala-town-holyhead-hotspur@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Bala Town 3-4 Holyhead Hotspur
+DESCRIPTION:كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-holyhead-hotspur-blaen-y-maes-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:HOLYHEAD HOTSPUR | كأس Wales | الدور الثالث | 🏟️
+  | Blaen-y-Maes 🇬🇧
+DESCRIPTION:كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-holyhead-hotspur-blaen-y-maes@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Holyhead Hotspur 5-0 Blaen-y-Maes
+DESCRIPTION:كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-penybont-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:HOLYHEAD HOTSPUR | كأس Wales | الدور الرابع | ✈️ 
+ | Penybont 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-penybont-holyhead-hotspur@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Penybont - Holyhead Hotspur · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس Wales
+END:VEVENT
+END:VCALENDAR

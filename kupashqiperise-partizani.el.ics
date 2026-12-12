@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Partizani · Κύπελλο Αλβανία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-partizani-skenderbeu-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:PARTIZANI | Κύπελλο Αλβανία | Φάση των 16 | 
+ 🏟️ | Skënderbeu 🇦🇱
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Αλβα
+ νία
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-partizani-skenderbeu@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Partizani - Skënderbeu · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Αλβα
+ νία
+END:VEVENT
+END:VCALENDAR

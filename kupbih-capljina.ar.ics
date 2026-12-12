@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Čapljina · كأس البوسنة والهرسك
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-slavija-sarajevo-capljina-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ČAPLJINA | كأس البوسنة والهرسك | دور الـ32 
+ | ✈️ | Slavija Sarajevo 🇧🇦
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الب
+ وسنة والهرسك\nالملعب: Gradski stadion Slavija\, Istočno 
+ Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-slavija-sarajevo-capljina@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Slavija Sarajevo 0-1 Čapljina
+DESCRIPTION:كأس البوسنة والهرسك
+LOCATION:Gradski stadion Slavija\, Istočno Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-capljina-bosna-visoko-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ČAPLJINA | كأس البوسنة والهرسك | دور الـ16 
+ | 🏟️ | Bosna Visoko 🇧🇦
+DESCRIPTION:الموعد بانتظار التأكيد · كأس البوس
+ نة والهرسك
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-capljina-bosna-visoko@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Čapljina - Bosna Visoko · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس البوسنة والهرسك
+END:VEVENT
+END:VCALENDAR

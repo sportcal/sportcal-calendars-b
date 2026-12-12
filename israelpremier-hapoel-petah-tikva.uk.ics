@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Hapoel Petah Tikva · Прем'єр-ліга
+X-WR-CALNAME:Hapoel Petah Tikva · Прем'єр-ліга Білорусь
 X-WR-CALDESC:Data from Wikipedia (he.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:israelpremier-20260822-ironi-tiberias-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т1 | ✈️ | Ironi Tib
- erias 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т1 | 
+ ✈️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Barel Stadium\, Nof HaGalil
 END:VEVENT
@@ -30,8 +30,8 @@ UID:israelpremier-20260829-hapoel-petah-tikva-hapoel-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т2 | 🏟️ | Hapoel J
- erusalem 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т2 | 
+ 🏟️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -49,8 +49,8 @@ UID:israelpremier-20260905-maccabi-haifa-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т3 | ✈️ | Maccabi H
- aifa 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т3 | 
+ ✈️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Початок: 19:30 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -69,8 +69,8 @@ UID:israelpremier-20260913-hapoel-petah-tikva-hapoel-be-er-sheva-dia@sportc
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т4 | 🏟️ | Hapoel B
- e'er Sheva 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т4 | 
+ 🏟️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Початок: 19:30 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -88,8 +88,8 @@ UID:israelpremier-20260918-hapoel-tel-aviv-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т5 | ✈️ | Hapoel Te
- l Aviv 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т5 | 
+ ✈️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Початок: 14:45 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -107,8 +107,8 @@ UID:israelpremier-20261010-hapoel-petah-tikva-maccabi-netanya-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т6 | 🏟️ | Maccabi 
- Netanya 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т6 | 
+ 🏟️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Початок: 18:15 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -127,8 +127,8 @@ UID:israelpremier-20261017-bnei-sakhnin-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т7 | ✈️ | Bnei Sakh
- nin 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т7 | 
+ ✈️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Початок: 18:15 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Doha Stadium\, Sakhnin
 END:VEVENT
@@ -146,8 +146,8 @@ UID:israelpremier-20261025-hapoel-petah-tikva-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т8 | 🏟️ | Beitar J
- erusalem 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т8 | 
+ 🏟️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:Початок: 19:15 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -165,8 +165,8 @@ UID:israelpremier-20261031-hapoel-haifa-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т9 | ✈️ | Hapoel Ha
- ifa 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т9 | 
+ ✈️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Початок: 16:30 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -184,8 +184,8 @@ UID:israelpremier-20261107-hapoel-petah-tikva-hapoel-ramat-gan-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т10 | 🏟️ | Hapoel 
- Ramat Gan 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т10 | 
+ 🏟️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -203,8 +203,8 @@ UID:israelpremier-20261128-maccabi-tel-aviv-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т11 | ✈️ | Maccabi 
- Tel Aviv 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т11 | 
+ ✈️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -223,8 +223,8 @@ UID:israelpremier-20261201-maccabi-petah-tikva-hapoel-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т12 | ✈️ | Maccabi 
- Petah Tikva 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т12 | 
+ ✈️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -243,8 +243,8 @@ UID:israelpremier-20261205-hapoel-petah-tikva-ironi-kiryat-shmona-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т13 | 🏟️ | Ironi K
- iryat Shmona 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т13 | 
+ 🏟️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:Початок: 16:30 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -262,8 +262,8 @@ UID:israelpremier-20261211-hapoel-petah-tikva-ironi-tiberias-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т14 | 🏟️ | Ironi T
- iberias 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т14 | 
+ 🏟️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -281,8 +281,8 @@ UID:israelpremier-20261218-hapoel-jerusalem-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т15 | ✈️ | Hapoel J
- erusalem 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т15 | 
+ ✈️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -300,8 +300,8 @@ UID:israelpremier-20261229-hapoel-petah-tikva-maccabi-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т16 | 🏟️ | Maccabi
-  Haifa 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т16 | 
+ 🏟️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -320,8 +320,8 @@ UID:israelpremier-20270103-hapoel-be-er-sheva-hapoel-petah-tikva-dia@sportc
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т17 | ✈️ | Hapoel B
- e'er Sheva 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т17 | 
+ ✈️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Початок: 19:15 (Europe/Madrid) · Ізраїльська
   Прем'єр-ліга\nСтадіон: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -339,8 +339,8 @@ UID:israelpremier-20270109-hapoel-petah-tikva-hapoel-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т18 | 🏟️ | Hapoel 
- Tel Aviv 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т18 | 
+ 🏟️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -359,8 +359,8 @@ UID:israelpremier-20270116-maccabi-netanya-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т19 | ✈️ | Maccabi 
- Netanya 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т19 | 
+ ✈️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -379,8 +379,8 @@ UID:israelpremier-20270123-hapoel-petah-tikva-bnei-sakhnin-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т20 | 🏟️ | Bnei Sa
- khnin 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т20 | 
+ 🏟️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -399,8 +399,8 @@ UID:israelpremier-20270130-beitar-jerusalem-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т21 | ✈️ | Beitar J
- erusalem 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т21 | 
+ ✈️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -419,8 +419,8 @@ UID:israelpremier-20270206-hapoel-petah-tikva-hapoel-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т22 | 🏟️ | Hapoel 
- Haifa 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т22 | 
+ 🏟️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -439,8 +439,8 @@ UID:israelpremier-20270213-hapoel-ramat-gan-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т23 | ✈️ | Hapoel R
- amat Gan 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т23 | 
+ ✈️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -459,8 +459,8 @@ UID:israelpremier-20270220-hapoel-petah-tikva-maccabi-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т24 | 🏟️ | Maccabi
-  Tel Aviv 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т24 | 
+ 🏟️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -480,8 +480,8 @@ UID:israelpremier-20270227-hapoel-petah-tikva-maccabi-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т25 | 🏟️ | Maccabi
-  Petah Tikva 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т25 | 
+ 🏟️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT
@@ -501,8 +501,8 @@ UID:israelpremier-20270306-ironi-kiryat-shmona-hapoel-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга | Т26 | ✈️ | Ironi Ki
- ryat Shmona 🇮🇱
+SUMMARY:HAPOEL P. TIKVA | Прем'єр-ліга Білорусь | Т26 | 
+ ✈️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:Час очікує підтвердження · Ізраїл
  ьська Прем'єр-ліга
 END:VEVENT

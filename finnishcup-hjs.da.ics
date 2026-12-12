@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HJS · Finlands pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260411-ylojarvi-united-fc-hjs-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:HJS | Finlands pokal | Runde 3 - Grup 2 | ✈️ | Ylöjärvi Unite
+ d FC 🇫🇮
+DESCRIPTION:Kampstart: 11:15 (Europe/Madrid) · Finlands pokal\nStadion: So
+ ppeenharju TN\, Ylöjärvi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260411-ylojarvi-united-fc-hjs@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260411T091500Z
+DTEND:20260411T110000Z
+SUMMARY:Ylöjärvi United FC 0-7 HJS
+DESCRIPTION:Finlands pokal
+LOCATION:Soppeenharju TN\, Ylöjärvi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-ppj-hjs-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:HJS | Finlands pokal | Runde 4 - Grup 1 | ✈️ | PPJ 🇫🇮
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Finlands pokal\nStadion: J
+ ätkäsaari TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-ppj-hjs@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260429T160000Z
+DTEND:20260429T174500Z
+SUMMARY:PPJ 0-1 HJS
+DESCRIPTION:Finlands pokal
+LOCATION:Jätkäsaari TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-tps-hjs-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:HJS | Finlands pokal | Runde 5 | ✈️ | TPS 🇫🇮
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Finlands pokal\nStadion: Ve
+ ritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260513-tps-hjs@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:TPS 3-0 HJS
+DESCRIPTION:Finlands pokal
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+END:VCALENDAR

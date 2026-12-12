@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iskra Rîbnița · Κύπελλο Μολδαβία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20260902-iskra-ribnita-tarigrad-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:ISKRA RÎBNIȚA | Κύπελλο Μολδαβία | Τρίτος π
+ ροκριματικός γύρος | 🏟️ | Țarigrad 🇲🇩
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Μολδ
+ αβία\nΣτάδιο: Real Succes\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260902-iskra-ribnita-tarigrad@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20260902T133000Z
+DTEND:20260902T151500Z
+SUMMARY:Iskra Rîbnița 4-1 Țarigrad
+DESCRIPTION:Κύπελλο Μολδαβία
+LOCATION:Real Succes\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-balti-iskra-ribnita-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ISKRA RÎBNIȚA | Κύπελλο Μολδαβία | Φάση των
+  16 | ✈️ | Bălți 🇲🇩
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Μολδ
+ αβία\nΣτάδιο: Bălți Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-balti-iskra-ribnita@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T110000Z
+DTEND:20261028T124500Z
+SUMMARY:Bălți 1-2 Iskra Rîbnița
+DESCRIPTION:Κύπελλο Μολδαβία
+LOCATION:Bălți Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-politehnica-utm-iskra-ribnita-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:ISKRA RÎBNIȚA | Κύπελλο Μολδαβία | Προημιτ
+ ελικοί | ✈️ | Politehnica UTM 🇲🇩
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Μολδ
+ αβία
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-politehnica-utm-iskra-ribnita@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Politehnica UTM - Iskra Rîbnița · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Μολδ
+ αβία
+LOCATION:UTM Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-iskra-ribnita-politehnica-utm-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:ISKRA RÎBNIȚA | Κύπελλο Μολδαβία | Προημιτ
+ ελικοί | 🏟️ | Politehnica UTM 🇲🇩
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Μολδ
+ αβία
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-iskra-ribnita-politehnica-utm@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Iskra Rîbnița - Politehnica UTM · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Μολδ
+ αβία
+LOCATION:Real Succes\, Chișinău
+END:VEVENT
+END:VCALENDAR

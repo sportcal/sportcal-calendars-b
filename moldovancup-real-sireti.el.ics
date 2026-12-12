@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Sireți · Κύπελλο Μολδαβία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-real-sireti-victoria-ialoveni-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:REAL SIREȚI | Κύπελλο Μολδαβία | Φάση των 16
+  | 🏟️ | Victoria Ialoveni 🇲🇩
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Μολδ
+ αβία\nΣτάδιο: Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-real-sireti-victoria-ialoveni@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T110000Z
+DTEND:20261028T124500Z
+SUMMARY:Real Sireți 8-0 Victoria Ialoveni
+DESCRIPTION:Κύπελλο Μολδαβία
+LOCATION:Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-dacia-buiucani-real-sireti-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:REAL SIREȚI | Κύπελλο Μολδαβία | Προημιτελ
+ ικοί | ✈️ | Dacia Buiucani 🇲🇩
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Μολδ
+ αβία
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-dacia-buiucani-real-sireti@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Dacia Buiucani - Real Sireți · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Μολδ
+ αβία
+LOCATION:Nisporeni Stadium\, Nisporeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-real-sireti-dacia-buiucani-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:REAL SIREȚI | Κύπελλο Μολδαβία | Προημιτελ
+ ικοί | 🏟️ | Dacia Buiucani 🇲🇩
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Μολδ
+ αβία
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-real-sireti-dacia-buiucani@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Real Sireți - Dacia Buiucani · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Μολδ
+ αβία
+LOCATION:Nicolae Simatoc\, Lozova
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yelimay · Κύπελλο Καζακστάν
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-turan-yelimay-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:YELIMAY | Κύπελλο Καζακστάν | Πρώτος γύρο
+ ς | ✈️ | Turan 🇰🇿
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Καζα
+ κστάν\nΣτάδιο: Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-turan-yelimay@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T130000Z
+DTEND:20260408T144500Z
+SUMMARY:Turan 1-4 Yelimay
+DESCRIPTION:Κύπελλο Καζακστάν
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260430-aktobe-yelimay-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:YELIMAY | Κύπελλο Καζακστάν | Δεύτερος γύ
+ ρος | ✈️ | Aktobe 🇰🇿
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Καζα
+ κστάν\nΣτάδιο: Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260430-aktobe-yelimay@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260430T140000Z
+DTEND:20260430T154500Z
+SUMMARY:Aktobe 2-1 Yelimay
+DESCRIPTION:Κύπελλο Καζακστάν
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+END:VCALENDAR

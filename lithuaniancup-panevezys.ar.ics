@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panevėžys · كأس ليتوانيا
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260429-fsk-radviliskis-panevezys-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:PANEVĖŽYS | كأس ليتوانيا | دور الـ32 | ✈️ | 
+ FSK Radviliškis 🇱🇹
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس ليت
+ وانيا\nالملعب: Aukštaitijos stadionas\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260429-fsk-radviliskis-panevezys@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260429T163000Z
+DTEND:20260429T181500Z
+SUMMARY:FSK Radviliškis 0-2 Panevėžys
+DESCRIPTION:كأس ليتوانيا
+LOCATION:Aukštaitijos stadionas\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-atmosfera-panevezys-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:PANEVĖŽYS | كأس ليتوانيا | دور الـ16 | ✈️ | 
+ Atmosfera 🇱🇹
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس ليت
+ وانيا\nالملعب: Mažeikių miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-atmosfera-panevezys@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260520T160000Z
+DTEND:20260520T174500Z
+SUMMARY:Atmosfera 0-3 Panevėžys
+DESCRIPTION:كأس ليتوانيا
+LOCATION:Mažeikių miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260623-minija-panevezys-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:PANEVĖŽYS | كأس ليتوانيا | ربع النهائي | ✈
+ ️ | Minija 🇱🇹
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كأس ليت
+ وانيا\nالملعب: Kretingos miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260623-minija-panevezys@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260623T153000Z
+DTEND:20260623T171500Z
+SUMMARY:Minija 2-1 Panevėžys
+DESCRIPTION:كأس ليتوانيا
+LOCATION:Kretingos miesto stadionas
+END:VEVENT
+END:VCALENDAR

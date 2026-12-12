@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FK Aliance · Letlands pokal
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20260517-fk-aliance-fk-dinamo-riga-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:FK ALIANCE | Letlands pokal | 64-delsfinale | 🏟️ | FK Dinamo R
+ īga 🇱🇻
+DESCRIPTION:Kampstart: 10:30 (Europe/Madrid) · Letlands pokal\nStadion: Fu
+ tbola centrs Rūpnīca
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260517-fk-aliance-fk-dinamo-riga@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260517T083000Z
+DTEND:20260517T101500Z
+SUMMARY:FK Aliance 2-2 FK Dinamo Rīga
+DESCRIPTION:Letlands pokal\nFK Aliance won 7–6 on penalties.
+LOCATION:Futbola centrs Rūpnīca
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260530-fk-valka-fk-aliance-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:FK ALIANCE | Letlands pokal | 32-delsfinale | ✈️ | FK Valka 
+ 🇱🇻
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Letlands pokal\nStadion: Va
+ lkas pilsētas stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260530-fk-valka-fk-aliance@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260530T120000Z
+DTEND:20260530T134500Z
+SUMMARY:FK Valka 1-5 FK Aliance
+DESCRIPTION:Letlands pokal
+LOCATION:Valkas pilsētas stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260619-marupes-sc-fk-aliance-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:FK ALIANCE | Letlands pokal | 16-delsfinale | ✈️ | Mārupes SC 
+ 🇱🇻
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Letlands pokal\nStadion: Ja
+ unmārupes stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260619-marupes-sc-fk-aliance@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260619T160000Z
+DTEND:20260619T174500Z
+SUMMARY:Mārupes SC 4-2 FK Aliance
+DESCRIPTION:Letlands pokal
+LOCATION:Jaunmārupes stadions
+END:VEVENT
+END:VCALENDAR

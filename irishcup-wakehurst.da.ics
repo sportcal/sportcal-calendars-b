@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wakehurst · Northern Irelands pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:WAKEHURST | Northern Irelands pokal | Første runde | ✈️ | Gree
+ nisland 🇬🇧
+DESCRIPTION:Tidspunkt afventer bekræftelse · Northern Irelands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260808-greenisland-wakehurst@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:Greenisland - Wakehurst · TBD
+DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
+ . · Northern Irelands pokal
+END:VEVENT
+END:VCALENDAR

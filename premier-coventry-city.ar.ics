@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Coventry City · الدوري الإنجليزي الممتا
- ز
+X-WR-CALNAME:Coventry City · الدوري الممتاز بيلاروس
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
@@ -12,10 +11,10 @@ UID:premier-hist-20260821-arsenal-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج1 | 
- ✈️ | Arsenal 🇬🇧
-DESCRIPTION:النتيجة: 3 – 0 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج1 | ✈
+ ️ | Arsenal 🇬🇧
+DESCRIPTION:النتيجة: 3 – 0 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260821-arsenal-coventry-city@sportcal
@@ -23,8 +22,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Arsenal 3-0 Coventry City
-DESCRIPTION:النتيجة: 3 – 0 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 3 – 0 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -32,10 +31,10 @@ UID:premier-hist-20260829-coventry-city-hull-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج2 | 
- 🏟️ | Hull City 🇬🇧
-DESCRIPTION:النتيجة: 0 – 1 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج2 | 🏟
+ ️ | Hull City 🇬🇧
+DESCRIPTION:النتيجة: 0 – 1 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city@sportcal
@@ -43,8 +42,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Coventry City 0-1 Hull City
-DESCRIPTION:النتيجة: 0 – 1 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 0 – 1 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -52,10 +51,10 @@ UID:premier-hist-20260905-manchester-city-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج3 | 
- ✈️ | Manchester City 🇬🇧
-DESCRIPTION:النتيجة: 1 – 0 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج3 | ✈
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:النتيجة: 1 – 0 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-manchester-city-coventry-city@sportcal
@@ -63,8 +62,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Manchester City 1-0 Coventry City
-DESCRIPTION:النتيجة: 1 – 0 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 1 – 0 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -73,10 +72,10 @@ UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc-dia@sportca
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج4 | 
- 🏟️ | Brighton & Hove Albion FC 🇬🇧
-DESCRIPTION:النتيجة: 0 – 5 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج4 | 🏟
+ ️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:النتيجة: 0 – 5 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc@sportcal
@@ -84,8 +83,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Coventry City 0-5 Brighton & Hove Albion FC
-DESCRIPTION:النتيجة: 0 – 5 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 0 – 5 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -93,10 +92,10 @@ UID:premier-hist-20260919-nottingham-forest-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج5 | 
- ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:النتيجة: 0 – 1 · الدوري الإنجليزي ال
- ممتاز
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج5 | ✈
+ ️ | Nottingham Forest 🇬🇧
+DESCRIPTION:النتيجة: 0 – 1 · الدوري الممتاز بيلا
+ روس
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city@sportcal
@@ -104,8 +103,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nottingham Forest 0-1 Coventry City
-DESCRIPTION:النتيجة: 0 – 1 · الدوري الإنجليزي ال
- ممتاز
+DESCRIPTION:النتيجة: 0 – 1 · الدوري الممتاز بيلا
+ روس
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -113,11 +112,11 @@ UID:premier-hist-20261012-coventry-city-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج6 | 
- 🏟️ | Newcastle United 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج6 | 🏟
+ ️ | Newcastle United 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261012-coventry-city-newcastle-united@sportcal
@@ -126,7 +125,7 @@ DTSTART:20261012T190000Z
 DTEND:20261012T204500Z
 SUMMARY:Coventry City 4-1 Newcastle United
 DESCRIPTION:النتيجة: 4 – 1 · الملعب: Coventry Building Soci
- ety Arena · الدوري الإنجليزي الممتاز
+ ety Arena · الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -135,10 +134,10 @@ UID:premier-hist-20261019-tottenham-hotspur-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج7 | 
- ✈️ | Tottenham Hotspur 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج7 | ✈
+ ️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Tottenham Hotspur Stadium
+ الممتاز بيلاروس\nالملعب: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city@sportcal
@@ -147,7 +146,7 @@ DTSTART:20261019T190000Z
 DTEND:20261019T204500Z
 SUMMARY:Tottenham Hotspur 3-1 Coventry City
 DESCRIPTION:النتيجة: 3 – 1 · الملعب: Tottenham Hotspur Stad
- ium · الدوري الإنجليزي الممتاز
+ ium · الدوري الممتاز بيلاروس
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -156,11 +155,11 @@ UID:premier-hist-20261024-coventry-city-fulham-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج8 | 
- 🏟️ | Fulham 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج8 | 🏟
+ ️ | Fulham 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-coventry-city-fulham@sportcal
@@ -169,7 +168,7 @@ DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Coventry City 0-1 Fulham
 DESCRIPTION:النتيجة: 0 – 1 · الملعب: Coventry Building Soci
- ety Arena · الدوري الإنجليزي الممتاز
+ ety Arena · الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -178,11 +177,11 @@ UID:premier-hist-20261031-coventry-city-sunderland-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج9 | 
- 🏟️ | Sunderland 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج9 | 🏟
+ ️ | Sunderland 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-coventry-city-sunderland@sportcal
@@ -191,7 +190,7 @@ DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Coventry City 3-1 Sunderland
 DESCRIPTION:النتيجة: 3 – 1 · الملعب: Coventry Building Soci
- ety Arena · الدوري الإنجليزي الممتاز
+ ety Arena · الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -200,10 +199,10 @@ UID:premier-hist-20261107-everton-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج10 | 
- ✈️ | Everton 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج10 | ✈
+ ️ | Everton 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Hill Dickinson Stadium
+ الممتاز بيلاروس\nالملعب: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-everton-coventry-city@sportcal
@@ -212,7 +211,7 @@ DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Everton 3-1 Coventry City
 DESCRIPTION:النتيجة: 3 – 1 · الملعب: Hill Dickinson Stadium
-  · الدوري الإنجليزي الممتاز
+  · الدوري الممتاز بيلاروس
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -221,11 +220,11 @@ UID:premier-hist-20261121-coventry-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج11 | 
- 🏟️ | Crystal Palace 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج11 | 🏟
+ ️ | Crystal Palace 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-coventry-city-crystal-palace@sportcal
@@ -234,7 +233,7 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Coventry City 3-2 Crystal Palace
 DESCRIPTION:النتيجة: 3 – 2 · الملعب: Coventry Building Soci
- ety Arena · الدوري الإنجليزي الممتاز
+ ety Arena · الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -243,10 +242,10 @@ UID:premier-hist-20261128-leeds-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج12 | 
- ✈️ | Leeds United 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج12 | ✈
+ ️ | Leeds United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Elland Road
+ الممتاز بيلاروس\nالملعب: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-leeds-united-coventry-city@sportcal
@@ -255,7 +254,7 @@ DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Leeds United 3-0 Coventry City
 DESCRIPTION:النتيجة: 3 – 0 · الملعب: Elland Road · الد
- وري الإنجليزي الممتاز
+ وري الممتاز بيلاروس
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -264,11 +263,11 @@ UID:premier-hist-20261202-coventry-city-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج13 | 
- 🏟️ | Ipswich Town 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج13 | 🏟
+ ️ | Ipswich Town 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town@sportcal
@@ -277,7 +276,7 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Coventry City 2-0 Ipswich Town
 DESCRIPTION:النتيجة: 2 – 0 · الملعب: Coventry Building Soci
- ety Arena · الدوري الإنجليزي الممتاز
+ ety Arena · الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -286,10 +285,10 @@ UID:premier-hist-20261205-manchester-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج14 | 
- ✈️ | Manchester United 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج14 | ✈
+ ️ | Manchester United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Old Trafford
+ الممتاز بيلاروس\nالملعب: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-manchester-united-coventry-city@sportcal
@@ -298,7 +297,7 @@ DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Manchester United 3-1 Coventry City
 DESCRIPTION:النتيجة: 3 – 1 · الملعب: Old Trafford · الد
- وري الإنجليزي الممتاز
+ وري الممتاز بيلاروس
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -307,11 +306,11 @@ UID:premier-20261212-coventry-city-aston-villa-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج15 | 
- 🏟️ | Aston Villa 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج15 | 🏟
+ ️ | Aston Villa 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-coventry-city-aston-villa@sportcal
@@ -319,7 +318,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Coventry City - Aston Villa
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -327,10 +326,10 @@ UID:premier-20261219-afc-bournemouth-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج16 | 
- ✈️ | AFC Bournemouth 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج16 | ✈
+ ️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Vitality Stadium
+ الممتاز بيلاروس\nالملعب: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-afc-bournemouth-coventry-city@sportcal
@@ -338,7 +337,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:AFC Bournemouth - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -346,11 +345,11 @@ UID:premier-20261227-coventry-city-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج17 | 
- 🏟️ | Chelsea 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج17 | 🏟
+ ️ | Chelsea 🇬🇧
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-coventry-city-chelsea@sportcal
@@ -358,7 +357,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261227T140000Z
 DTEND:20261227T154500Z
 SUMMARY:Coventry City - Chelsea
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -366,11 +365,11 @@ UID:premier-20261230-coventry-city-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج18 | 
- 🏟️ | Brentford FC 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج18 | 🏟
+ ️ | Brentford FC 🇬🇧
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-coventry-city-brentford-fc@sportcal
@@ -378,7 +377,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Coventry City - Brentford FC
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -386,10 +385,10 @@ UID:premier-20270102-liverpool-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج19 | 
- ✈️ | Liverpool 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج19 | ✈
+ ️ | Liverpool 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Anfield
+ الممتاز بيلاروس\nالملعب: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-liverpool-coventry-city@sportcal
@@ -397,7 +396,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Liverpool - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
@@ -405,10 +404,10 @@ UID:premier-20270106-ipswich-town-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج20 | 
- ✈️ | Ipswich Town 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج20 | ✈
+ ️ | Ipswich Town 🇬🇧
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Portman Road
+ الممتاز بيلاروس\nالملعب: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city@sportcal
@@ -416,7 +415,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Ipswich Town - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -424,11 +423,11 @@ UID:premier-20270116-coventry-city-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج21 | 
- 🏟️ | Everton 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج21 | 🏟
+ ️ | Everton 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-coventry-city-everton@sportcal
@@ -436,7 +435,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Coventry City - Everton
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -444,10 +443,10 @@ UID:premier-20270123-sunderland-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج22 | 
- ✈️ | Sunderland 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج22 | ✈
+ ️ | Sunderland 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Stadium of Light
+ الممتاز بيلاروس\nالملعب: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-sunderland-coventry-city@sportcal
@@ -455,7 +454,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Sunderland - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -463,11 +462,11 @@ UID:premier-20270130-coventry-city-leeds-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج23 | 
- 🏟️ | Leeds United 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج23 | 🏟
+ ️ | Leeds United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-coventry-city-leeds-united@sportcal
@@ -475,7 +474,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Coventry City - Leeds United
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -483,10 +482,10 @@ UID:premier-20270206-crystal-palace-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج24 | 
- ✈️ | Crystal Palace 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج24 | ✈
+ ️ | Crystal Palace 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Selhurst Park
+ الممتاز بيلاروس\nالملعب: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-crystal-palace-coventry-city@sportcal
@@ -494,7 +493,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Crystal Palace - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -502,11 +501,11 @@ UID:premier-20270210-coventry-city-liverpool-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج25 | 
- 🏟️ | Liverpool 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج25 | 🏟
+ ️ | Liverpool 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-coventry-city-liverpool@sportcal
@@ -514,7 +513,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Coventry City - Liverpool
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -522,10 +521,10 @@ UID:premier-20270220-brentford-fc-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج26 | 
- ✈️ | Brentford FC 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج26 | ✈
+ ️ | Brentford FC 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Gtech Community Stadium
+ الممتاز بيلاروس\nالملعب: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brentford-fc-coventry-city@sportcal
@@ -533,7 +532,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brentford FC - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -541,11 +540,11 @@ UID:premier-20270227-coventry-city-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج27 | 
- 🏟️ | AFC Bournemouth 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج27 | 🏟
+ ️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-coventry-city-afc-bournemouth@sportcal
@@ -553,7 +552,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Coventry City - AFC Bournemouth
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -561,10 +560,10 @@ UID:premier-20270303-chelsea-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج28 | 
- ✈️ | Chelsea 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج28 | ✈
+ ️ | Chelsea 🇬🇧
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Stamford Bridge
+ الممتاز بيلاروس\nالملعب: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-chelsea-coventry-city@sportcal
@@ -572,7 +571,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Chelsea - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
@@ -580,11 +579,11 @@ UID:premier-20270313-coventry-city-manchester-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج29 | 
- 🏟️ | Manchester City 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج29 | 🏟
+ ️ | Manchester City 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-coventry-city-manchester-city@sportcal
@@ -592,7 +591,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Coventry City - Manchester City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -600,10 +599,10 @@ UID:premier-20270320-brighton-hove-albion-fc-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج30 | 
- ✈️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج30 | ✈
+ ️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: American Express Stadium
+ الممتاز بيلاروس\nالملعب: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brighton-hove-albion-fc-coventry-city@sportcal
@@ -611,7 +610,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Brighton & Hove Albion FC - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -619,11 +618,11 @@ UID:premier-20270410-coventry-city-arsenal-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج31 | 
- 🏟️ | Arsenal 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج31 | 🏟
+ ️ | Arsenal 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-coventry-city-arsenal@sportcal
@@ -631,7 +630,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Coventry City - Arsenal
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -639,10 +638,10 @@ UID:premier-20270417-hull-city-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج32 | 
- ✈️ | Hull City 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج32 | ✈
+ ️ | Hull City 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: MKM Stadium
+ الممتاز بيلاروس\nالملعب: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-hull-city-coventry-city@sportcal
@@ -650,7 +649,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Hull City - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -658,10 +657,10 @@ UID:premier-20270424-aston-villa-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج33 | 
- ✈️ | Aston Villa 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج33 | ✈
+ ️ | Aston Villa 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Villa Park
+ الممتاز بيلاروس\nالملعب: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-aston-villa-coventry-city@sportcal
@@ -669,7 +668,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Aston Villa - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
@@ -677,11 +676,11 @@ UID:premier-20270501-coventry-city-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج34 | 
- 🏟️ | Manchester United 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج34 | 🏟
+ ️ | Manchester United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-coventry-city-manchester-united@sportcal
@@ -689,7 +688,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Coventry City - Manchester United
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -697,10 +696,10 @@ UID:premier-20270508-newcastle-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج35 | 
- ✈️ | Newcastle United 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج35 | ✈
+ ️ | Newcastle United 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: St James' Park
+ الممتاز بيلاروس\nالملعب: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-newcastle-united-coventry-city@sportcal
@@ -708,7 +707,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Newcastle United - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -716,11 +715,11 @@ UID:premier-20270515-coventry-city-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج36 | 
- 🏟️ | Tottenham Hotspur 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج36 | 🏟
+ ️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur@sportcal
@@ -728,7 +727,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Coventry City - Tottenham Hotspur
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
@@ -736,10 +735,10 @@ UID:premier-20270523-fulham-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج37 | 
- ✈️ | Fulham 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج37 | ✈
+ ️ | Fulham 🇬🇧
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Craven Cottage
+ الممتاز بيلاروس\nالملعب: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-fulham-coventry-city@sportcal
@@ -747,7 +746,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Fulham - Coventry City
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
@@ -755,11 +754,11 @@ UID:premier-20270530-coventry-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:COVENTRY | الدوري الإنجليزي الممتاز | ج38 | 
- 🏟️ | Nottingham Forest 🇬🇧
+SUMMARY:COVENTRY | الدوري الممتاز بيلاروس | ج38 | 🏟
+ ️ | Nottingham Forest 🇬🇧
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- الإنجليزي الممتاز\nالملعب: Coventry Building Society
-  Arena
+ الممتاز بيلاروس\nالملعب: Coventry Building Society Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-coventry-city-nottingham-forest@sportcal
@@ -767,7 +766,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Coventry City - Nottingham Forest
-DESCRIPTION:الدوري الإنجليزي الممتاز
+DESCRIPTION:الدوري الممتاز بيلاروس
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 END:VCALENDAR

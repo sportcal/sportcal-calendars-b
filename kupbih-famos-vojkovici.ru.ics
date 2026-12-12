@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Famos Vojkovići · Кубок Босния и Герцего
+ вина
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-famos-vojkovici-leotar-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FAMOS VOJKOVIĆI | Кубок Босния и Герцеговин
+ а | 1/16 финала | 🏟️ | Leotar 🇧🇦
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Кубок Босния 
+ и Герцеговина\nСтадион: SRC Istočna Ilidža
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-famos-vojkovici-leotar@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Famos Vojkovići 1-0 Leotar
+DESCRIPTION:Кубок Босния и Герцеговина
+LOCATION:SRC Istočna Ilidža
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:FAMOS VOJKOVIĆI | Кубок Босния и Герцеговин
+ а | 1/8 финала | 🏟️ | Posušje 🇧🇦
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Босния и Герцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-famos-vojkovici-posusje@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Famos Vojkovići - Posušje · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Босния и Герцеговина
+END:VEVENT
+END:VCALENDAR

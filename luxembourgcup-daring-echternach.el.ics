@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Daring Echternach · Κύπελλο Λουξεμβούργο
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260904-daring-echternach-bourscheid-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:DARING ECHTERNACH | Κύπελλο Λουξεμβούργο | Πρ
+ ώτος γύρος | 🏟️ | Bourscheid 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260904-daring-echternach-bourscheid@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Daring Echternach 3-1 Bourscheid
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-daring-echternach-swift-hesperange-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:DARING ECHTERNACH | Κύπελλο Λουξεμβούργο | Δε
+ ύτερος γύρος | 🏟️ | Swift Hesperange 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-daring-echternach-swift-hesperange@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Daring Echternach 2-1 Swift Hesperange
+DESCRIPTION:Κύπελλο Λουξεμβούργο\nΜετά την παρ
+ άταση.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-daring-echternach-grevenmacher-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:DARING ECHTERNACH | Κύπελλο Λουξεμβούργο | Φά
+ ση των 32 | 🏟️ | Grevenmacher 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-daring-echternach-grevenmacher@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Daring Echternach 2-2 Grevenmacher
+DESCRIPTION:Κύπελλο Λουξεμβούργο\nDaring Echternach won 
+ 4–1 on penalties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-daring-echternach-rodange-91-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:DARING ECHTERNACH | Κύπελλο Λουξεμβούργο | Φά
+ ση των 16 | 🏟️ | Rodange 91 🇱🇺
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Λουξ
+ εμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-daring-echternach-rodange-91@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Daring Echternach - Rodange 91 · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Κύπελλο Λουξ
+ εμβούργο
+END:VEVENT
+END:VCALENDAR

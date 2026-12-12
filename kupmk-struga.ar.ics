@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Struga · كأس مقدونيا الشمالية
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20260902-pobeda-valandovo-struga-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:STRUGA | كأس مقدونيا الشمالية | الدور الأ
+ ول | ✈️ | Pobeda Valandovo 🇲🇰
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كأس مقد
+ ونيا الشمالية\nالملعب: Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20260902-pobeda-valandovo-struga@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20260902T143000Z
+DTEND:20260902T161500Z
+SUMMARY:Pobeda Valandovo 1-10 Struga
+DESCRIPTION:كأس مقدونيا الشمالية
+LOCATION:Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20261028-struga-belasica-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:STRUGA | كأس مقدونيا الشمالية | الدور الث
+ اني | 🏟️ | Belasica 🇲🇰
+DESCRIPTION:ضربة البداية: 13:30 (Europe/Madrid) · كأس مقد
+ ونيا الشمالية\nالملعب: Gradska Plazha\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20261028-struga-belasica@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20261028T123000Z
+DTEND:20261028T141500Z
+SUMMARY:Struga 2-0 Belasica
+DESCRIPTION:كأس مقدونيا الشمالية
+LOCATION:Gradska Plazha\, Struga
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travnik · Кубок Боснія і Герцеговина
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-brotnjo-travnik-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TRAVNIK | Кубок Боснія і Герцеговина | 1/16 
+ фіналу | ✈️ | Brotnjo 🇧🇦
+DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Кубок Босні
+ я і Герцеговина\nСтадіон: Stadion Bare\, Čitluk
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-brotnjo-travnik@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Brotnjo 1-2 Travnik
+DESCRIPTION:Кубок Боснія і Герцеговина
+LOCATION:Stadion Bare\, Čitluk
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-tomislav-travnik-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TRAVNIK | Кубок Боснія і Герцеговина | 1/8 
+ фіналу | ✈️ | Tomislav 🇧🇦
+DESCRIPTION:Час очікує підтвердження · Кубок Б
+ оснія і Герцеговина
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-tomislav-travnik@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Tomislav - Travnik · TBD
+DESCRIPTION:Очікує підтвердження: час початку 
+ ще не підтверджено офіційно. · Кубок Бос
+ нія і Герцеговина
+END:VEVENT
+END:VCALENDAR

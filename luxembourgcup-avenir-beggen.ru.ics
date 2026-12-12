@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avenir Beggen · Кубок Люксембург
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:AVENIR BEGGEN | Кубок Люксембург | Второй ра
+ унд | ✈️ | Les Ardoisiers Perlé 🇱🇺
+DESCRIPTION:Кубок Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Les Ardoisiers Perlé 0-7 Avenir Beggen
+DESCRIPTION:Кубок Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-avenir-beggen-una-strassen-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:AVENIR BEGGEN | Кубок Люксембург | 1/16 финала
+  | 🏟️ | UNA Strassen 🇱🇺
+DESCRIPTION:Кубок Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-avenir-beggen-una-strassen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Avenir Beggen 3-0 UNA Strassen
+DESCRIPTION:Кубок Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AVENIR BEGGEN | Кубок Люксембург | 1/8 финала 
+ | 🏟️ | Union Titus Pétange 🇱🇺
+DESCRIPTION:Время ожидает подтверждения · Куб
+ ок Люксембург
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Avenir Beggen - Union Titus Pétange · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Ку
+ бок Люксембург
+END:VEVENT
+END:VCALENDAR

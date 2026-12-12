@@ -11,9 +11,10 @@ UID:premier-hist-20260823-brighton-hove-albion-fc-aston-villa-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т1 | 🏟️ | Aston Villa 
- 🇬🇧
-DESCRIPTION:Результат: 4 – 0 · Прем'єр-ліга
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т1 | 🏟️ 
+ | Aston Villa 🇬🇧
+DESCRIPTION:Результат: 4 – 0 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-brighton-hove-albion-fc-aston-villa@sportcal
@@ -21,7 +22,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Brighton & Hove Albion FC 4-0 Aston Villa
-DESCRIPTION:Результат: 4 – 0 · Прем'єр-ліга
+DESCRIPTION:Результат: 4 – 0 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -29,8 +31,10 @@ UID:premier-hist-20260830-chelsea-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т2 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Результат: 4 – 3 · Прем'єр-ліга
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т2 | ✈️ |
+  Chelsea 🇬🇧
+DESCRIPTION:Результат: 4 – 3 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-chelsea-brighton-hove-albion-fc@sportcal
@@ -38,7 +42,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Chelsea 4-3 Brighton & Hove Albion FC
-DESCRIPTION:Результат: 4 – 3 · Прем'єр-ліга
+DESCRIPTION:Результат: 4 – 3 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -46,9 +51,10 @@ UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т3 | 🏟️ | Leeds United 
- 🇬🇧
-DESCRIPTION:Результат: 1 – 1 · Прем'єр-ліга
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т3 | 🏟️ 
+ | Leeds United 🇬🇧
+DESCRIPTION:Результат: 1 – 1 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united@sportcal
@@ -56,7 +62,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Brighton & Hove Albion FC 1-1 Leeds United
-DESCRIPTION:Результат: 1 – 1 · Прем'єр-ліга
+DESCRIPTION:Результат: 1 – 1 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -65,9 +72,10 @@ UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc-dia@sportca
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т4 | ✈️ | Coventry City 
- 🇬🇧
-DESCRIPTION:Результат: 0 – 5 · Прем'єр-ліга
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т4 | ✈️ |
+  Coventry City 🇬🇧
+DESCRIPTION:Результат: 0 – 5 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-coventry-city-brighton-hove-albion-fc@sportcal
@@ -75,7 +83,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Coventry City 0-5 Brighton & Hove Albion FC
-DESCRIPTION:Результат: 0 – 5 · Прем'єр-ліга
+DESCRIPTION:Результат: 0 – 5 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -83,9 +92,10 @@ UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т5 | 🏟️ | Arsenal 🇬
- 🇧
-DESCRIPTION:Результат: 3 – 0 · Прем'єр-ліга
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т5 | 🏟️ 
+ | Arsenal 🇬🇧
+DESCRIPTION:Результат: 3 – 0 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal@sportcal
@@ -93,7 +103,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Brighton & Hove Albion FC 3-0 Arsenal
-DESCRIPTION:Результат: 3 – 0 · Прем'єр-ліга
+DESCRIPTION:Результат: 3 – 0 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -101,10 +112,10 @@ UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т6 | ✈️ | Sunderland 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т6 | ✈️ |
+  Sunderland 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Stadium of Light
+  Білорусь\nСтадіон: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-sunderland-brighton-hove-albion-fc@sportcal
@@ -113,7 +124,7 @@ DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Sunderland 0-2 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 0 – 2 · Стадіон: Stadium of Light
-  · Прем'єр-ліга
+  · Прем'єр-ліга Білорусь
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -142,10 +153,10 @@ UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace-dia@sportc
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т7 | 🏟️ | Crystal Palace 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т7 | 🏟️ 
+ | Crystal Palace 🇬🇧
 DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Falmer Stadium
+  Білорусь\nСтадіон: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace@sportcal
@@ -154,7 +165,7 @@ DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Brighton & Hove Albion FC 5-0 Crystal Palace
 DESCRIPTION:Результат: 5 – 0 · Стадіон: Falmer Stadium 
- · Прем'єр-ліга
+ · Прем'єр-ліга Білорусь
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -181,10 +192,10 @@ UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т8 | ✈️ | Liverpool 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т8 | ✈️ |
+  Liverpool 🇬🇧
 DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Anfield
+  Білорусь\nСтадіон: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc@sportcal
@@ -193,7 +204,7 @@ DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Liverpool 2-0 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 2 – 0 · Стадіон: Anfield · Пр
- ем'єр-ліга
+ ем'єр-ліга Білорусь
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -203,10 +214,10 @@ UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc-dia@sport
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т9 | ✈️ | Manchester City 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т9 | ✈️ |
+  Manchester City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: City of Manchester Stadium
+  Білорусь\nСтадіон: City of Manchester Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-manchester-city-brighton-hove-albion-fc@sportcal
@@ -215,7 +226,7 @@ DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Manchester City 0-1 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 0 – 1 · Стадіон: City of Manchest
- er Stadium · Прем'єр-ліга
+ er Stadium · Прем'єр-ліга Білорусь
 LOCATION:City of Manchester Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -242,10 +253,10 @@ UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т10 | 🏟️ | Brentford FC 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т10 | 🏟️
+  | Brentford FC 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Falmer Stadium
+  Білорусь\nСтадіон: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc@sportcal
@@ -254,7 +265,7 @@ DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Brighton & Hove Albion FC 2-0 Brentford FC
 DESCRIPTION:Результат: 2 – 0 · Стадіон: Falmer Stadium 
- · Прем'єр-ліга
+ · Прем'єр-ліга Білорусь
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -263,10 +274,10 @@ UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т11 | ✈️ | Hull City 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т11 | ✈️ 
+ | Hull City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: MKM Stadium
+  Білорусь\nСтадіон: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc@sportcal
@@ -275,7 +286,7 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Hull City 2-0 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 2 – 0 · Стадіон: MKM Stadium · 
- Прем'єр-ліга
+ Прем'єр-ліга Білорусь
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -305,10 +316,10 @@ UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united-dia@spor
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т12 | 🏟️ | Newcastle Unit
- ed 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т12 | 🏟️
+  | Newcastle United 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Falmer Stadium
+  Білорусь\nСтадіон: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united@sportcal
@@ -317,7 +328,7 @@ DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Brighton & Hove Albion FC 0-1 Newcastle United
 DESCRIPTION:Результат: 0 – 1 · Стадіон: Falmer Stadium 
- · Прем'єр-ліга
+ · Прем'єр-ліга Білорусь
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -327,10 +338,10 @@ UID:premier-hist-20261202-afc-bournemouth-brighton-hove-albion-fc-dia@sport
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т13 | ✈️ | AFC Bournemouth
-  🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т13 | ✈️ 
+ | AFC Bournemouth 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Dean Court
+  Білорусь\nСтадіон: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-afc-bournemouth-brighton-hove-albion-fc@sportcal
@@ -339,7 +350,7 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:AFC Bournemouth 0-0 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 0 – 0 · Стадіон: Dean Court · П
- рем'єр-ліга
+ рем'єр-ліга Білорусь
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -349,10 +360,10 @@ UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc-dia@spo
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т14 | ✈️ | Nottingham Fore
- st 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т14 | ✈️ 
+ | Nottingham Forest 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: City Ground
+  Білорусь\nСтадіон: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc@sportca
@@ -362,7 +373,7 @@ DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Nottingham Forest 0-0 Brighton & Hove Albion FC
 DESCRIPTION:Результат: 0 – 0 · Стадіон: City Ground · 
- Прем'єр-ліга
+ Прем'єр-ліга Білорусь
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -389,10 +400,10 @@ UID:premier-20261212-brighton-hove-albion-fc-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т15 | 🏟️ | Everton 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т15 | 🏟️
+  | Everton 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-brighton-hove-albion-fc-everton@sportcal
@@ -400,7 +411,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Brighton & Hove Albion FC - Everton
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -426,10 +437,10 @@ UID:premier-20261219-brighton-hove-albion-fc-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т16 | 🏟️ | Ipswich Town 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т16 | 🏟️
+  | Ipswich Town 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town@sportcal
@@ -437,7 +448,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Brighton & Hove Albion FC - Ipswich Town
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -445,9 +456,10 @@ UID:premier-20261226-fulham-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т17 | ✈️ | Fulham 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т17 | ✈️ 
+ | Fulham 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Craven Cottage
+  Білорусь\nСтадіон: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-fulham-brighton-hove-albion-fc@sportcal
@@ -455,7 +467,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Fulham - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
@@ -463,10 +475,10 @@ UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т18 | ✈️ | Tottenham Hotsp
- ur 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т18 | ✈️ 
+ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Tottenham Hotspur Stadium
+  Білорусь\nСтадіон: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc@sportcal
@@ -474,7 +486,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Tottenham Hotspur - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -482,10 +494,10 @@ UID:premier-20270102-brighton-hove-albion-fc-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т19 | 🏟️ | Manchester Uni
- ted 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т19 | 🏟️
+  | Manchester United 🇬🇧
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united@sportcal
@@ -493,7 +505,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T123000Z
 DTEND:20270102T141500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester United
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -501,10 +513,10 @@ UID:premier-20270105-brighton-hove-albion-fc-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т20 | 🏟️ | AFC Bournemout
- h 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т20 | 🏟️
+  | AFC Bournemouth 🇬🇧
 DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-brighton-hove-albion-fc-afc-bournemouth@sportcal
@@ -512,7 +524,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Brighton & Hove Albion FC - AFC Bournemouth
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -520,10 +532,10 @@ UID:premier-20270116-brentford-fc-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т21 | ✈️ | Brentford FC 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т21 | ✈️ 
+ | Brentford FC 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Gtech Community Stadium
+  Білорусь\nСтадіон: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-brentford-fc-brighton-hove-albion-fc@sportcal
@@ -531,7 +543,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Brentford FC - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -539,10 +551,10 @@ UID:premier-20270123-brighton-hove-albion-fc-manchester-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т22 | 🏟️ | Manchester Cit
- y 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т22 | 🏟️
+  | Manchester City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-brighton-hove-albion-fc-manchester-city@sportcal
@@ -550,7 +562,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester City
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -558,10 +570,10 @@ UID:premier-20270130-newcastle-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т23 | ✈️ | Newcastle Unite
- d 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т23 | ✈️ 
+ | Newcastle United 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: St James' Park
+  Білорусь\nСтадіон: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-newcastle-united-brighton-hove-albion-fc@sportcal
@@ -569,7 +581,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Newcastle United - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -577,10 +589,10 @@ UID:premier-20270206-brighton-hove-albion-fc-hull-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т24 | 🏟️ | Hull City 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т24 | 🏟️
+  | Hull City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city@sportcal
@@ -588,7 +600,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Brighton & Hove Albion FC - Hull City
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -596,10 +608,10 @@ UID:premier-20270210-manchester-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т25 | ✈️ | Manchester Unit
- ed 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т25 | ✈️ 
+ | Manchester United 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Old Trafford
+  Білорусь\nСтадіон: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc@sportcal
@@ -607,7 +619,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Manchester United - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -615,10 +627,10 @@ UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т26 | 🏟️ | Tottenham Hots
- pur 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т26 | 🏟️
+  | Tottenham Hotspur 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur@sportcal
@@ -626,7 +638,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brighton & Hove Albion FC - Tottenham Hotspur
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -634,10 +646,10 @@ UID:premier-20270227-ipswich-town-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т27 | ✈️ | Ipswich Town 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т27 | ✈️ 
+ | Ipswich Town 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Portman Road
+  Білорусь\nСтадіон: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc@sportcal
@@ -645,7 +657,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Ipswich Town - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -653,10 +665,10 @@ UID:premier-20270303-brighton-hove-albion-fc-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т28 | 🏟️ | Fulham 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т28 | 🏟️
+  | Fulham 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brighton-hove-albion-fc-fulham@sportcal
@@ -664,7 +676,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Brighton & Hove Albion FC - Fulham
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -672,10 +684,10 @@ UID:premier-20270313-leeds-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т29 | ✈️ | Leeds United 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т29 | ✈️ 
+ | Leeds United 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Elland Road
+  Білорусь\nСтадіон: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-leeds-united-brighton-hove-albion-fc@sportcal
@@ -683,7 +695,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Leeds United - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
@@ -691,10 +703,10 @@ UID:premier-20270320-brighton-hove-albion-fc-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т30 | 🏟️ | Coventry City 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т30 | 🏟️
+  | Coventry City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brighton-hove-albion-fc-coventry-city@sportcal
@@ -702,7 +714,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Brighton & Hove Albion FC - Coventry City
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -710,10 +722,10 @@ UID:premier-20270410-aston-villa-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т31 | ✈️ | Aston Villa 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т31 | ✈️ 
+ | Aston Villa 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Villa Park
+  Білорусь\nСтадіон: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-aston-villa-brighton-hove-albion-fc@sportcal
@@ -721,7 +733,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Aston Villa - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
@@ -729,10 +741,10 @@ UID:premier-20270417-brighton-hove-albion-fc-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т32 | 🏟️ | Chelsea 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т32 | 🏟️
+  | Chelsea 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brighton-hove-albion-fc-chelsea@sportcal
@@ -740,7 +752,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Brighton & Hove Albion FC - Chelsea
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -748,10 +760,10 @@ UID:premier-20270424-everton-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т33 | ✈️ | Everton 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т33 | ✈️ 
+ | Everton 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Hill Dickinson Stadium
+  Білорусь\nСтадіон: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-everton-brighton-hove-albion-fc@sportcal
@@ -759,7 +771,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Everton - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -767,10 +779,10 @@ UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т34 | 🏟️ | Nottingham For
- est 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т34 | 🏟️
+  | Nottingham Forest 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest@sportcal
@@ -778,7 +790,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Brighton & Hove Albion FC - Nottingham Forest
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -786,10 +798,10 @@ UID:premier-20270508-brighton-hove-albion-fc-sunderland-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т35 | 🏟️ | Sunderland 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т35 | 🏟️
+  | Sunderland 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brighton-hove-albion-fc-sunderland@sportcal
@@ -797,7 +809,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Brighton & Hove Albion FC - Sunderland
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -805,10 +817,10 @@ UID:premier-20270515-crystal-palace-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т36 | ✈️ | Crystal Palace 
- 🇬🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т36 | ✈️ 
+ | Crystal Palace 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-crystal-palace-brighton-hove-albion-fc@sportcal
@@ -816,7 +828,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Crystal Palace - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -824,10 +836,10 @@ UID:premier-20270523-brighton-hove-albion-fc-liverpool-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т37 | 🏟️ | Liverpool 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т37 | 🏟️
+  | Liverpool 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: American Express Stadium
+  Білорусь\nСтадіон: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool@sportcal
@@ -835,7 +847,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Brighton & Hove Albion FC - Liverpool
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -843,10 +855,10 @@ UID:premier-20270530-arsenal-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:BRIGHTON | Прем'єр-ліга | Т38 | ✈️ | Arsenal 🇬
- 🇧
+SUMMARY:BRIGHTON | Прем'єр-ліга Білорусь | Т38 | ✈️ 
+ | Arsenal 🇬🇧
 DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Emirates Stadium
+  Білорусь\nСтадіон: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-arsenal-brighton-hove-albion-fc@sportcal
@@ -854,7 +866,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Arsenal - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Emirates Stadium
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jeunesse Canach · Puchar Luksemburg
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260918-sc-ell-jeunesse-canach-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:JEUNESSE CANACH | Puchar Luksemburg | Druga runda | ✈️ | SC Ell
+  🇱🇺
+DESCRIPTION:Puchar Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260918-sc-ell-jeunesse-canach@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:SC Ell 1-4 Jeunesse Canach
+DESCRIPTION:Puchar Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-luxembourg-city-jeunesse-canach-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:JEUNESSE CANACH | Puchar Luksemburg | 1/16 finału | ✈️ | Luxem
+ bourg City 🇱🇺
+DESCRIPTION:Puchar Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-luxembourg-city-jeunesse-canach@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Luxembourg City 1-2 Jeunesse Canach
+DESCRIPTION:Puchar Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-jeunesse-canach-us-feulen-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:JEUNESSE CANACH | Puchar Luksemburg | 1/8 finału | 🏟️ | US Fe
+ ulen 🇱🇺
+DESCRIPTION:Godzina do potwierdzenia · Puchar Luksemburg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-jeunesse-canach-us-feulen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Jeunesse Canach - US Feulen · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Luksemburg
+END:VEVENT
+END:VCALENDAR

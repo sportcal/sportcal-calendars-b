@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alisontia Steinsel · גביע לוקסמבורג
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-wincrange-alisontia-steinsel-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:ALISONTIA STEINSEL | גביע לוקסמבורג | סיבוב רא
+ שון | ✈️ | Wincrange 🇱🇺
+DESCRIPTION:גביע לוקסמבורג
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-wincrange-alisontia-steinsel@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Wincrange 1-3 Alisontia Steinsel
+DESCRIPTION:גביע לוקסמבורג
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-alisontia-steinsel-hostert-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:ALISONTIA STEINSEL | גביע לוקסמבורג | סיבוב שנ
+ י | 🏟️ | Hostert 🇱🇺
+DESCRIPTION:גביע לוקסמבורג
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-alisontia-steinsel-hostert@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Alisontia Steinsel 1-1 Hostert
+DESCRIPTION:גביע לוקסמבורג\nHostert won 2–1 on penalties. Af
+ ter extra time.
+END:VEVENT
+END:VCALENDAR

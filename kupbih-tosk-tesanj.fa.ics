@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TOŠK Tešanj · جام بوسنی و هرزگوین
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-tosk-tesanj-rudar-prijedor-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TOŠK TEŠANJ | جام بوسنی و هرزگوین | مرحله ی
+ ک‌شانزدهم نهایی | 🏟️ | Rudar Prijedor 🇧🇦
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام بوسنی و هرز
+ گوین\nورزشگاه: Gradski stadion Luke Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-tosk-tesanj-rudar-prijedor@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:TOŠK Tešanj 5-2 Rudar Prijedor
+DESCRIPTION:جام بوسنی و هرزگوین
+LOCATION:Gradski stadion Luke Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-radnik-bijeljina-tosk-tesanj-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TOŠK TEŠANJ | جام بوسنی و هرزگوین | مرحله ی
+ ک‌هشتم نهایی | ✈️ | Radnik Bijeljina 🇧🇦
+DESCRIPTION:زمان در انتظار تأیید · جام بوسنی و 
+ هرزگوین
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-radnik-bijeljina-tosk-tesanj@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Radnik Bijeljina - TOŠK Tešanj · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · جام بوسنی و هرزگوین
+END:VEVENT
+END:VCALENDAR

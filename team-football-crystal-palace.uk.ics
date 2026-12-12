@@ -12,8 +12,10 @@ UID:premier-hist-20260822-everton-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:PALACE | Прем'єр-ліга | Т1 | ✈️ | Everton 🇬🇧
-DESCRIPTION:Результат: 2 – 0 · Прем'єр-ліга
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т1 | ✈️ | E
+ verton 🇬🇧
+DESCRIPTION:Результат: 2 – 0 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-everton-crystal-palace@sportcal
@@ -21,7 +23,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Everton 2-0 Crystal Palace
-DESCRIPTION:Результат: 2 – 0 · Прем'єр-ліга
+DESCRIPTION:Результат: 2 – 0 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -29,9 +32,10 @@ UID:premier-hist-20260828-crystal-palace-manchester-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
-SUMMARY:PALACE | Прем'єр-ліга | Т2 | 🏟️ | Manchester City 
- 🇬🇧
-DESCRIPTION:Результат: 1 – 4 · Прем'єр-ліга
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т2 | 🏟️ | 
+ Manchester City 🇬🇧
+DESCRIPTION:Результат: 1 – 4 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260828-crystal-palace-manchester-city@sportcal
@@ -39,7 +43,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Crystal Palace 1-4 Manchester City
-DESCRIPTION:Результат: 1 – 4 · Прем'єр-ліга
+DESCRIPTION:Результат: 1 – 4 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -47,8 +52,10 @@ UID:premier-hist-20260905-fulham-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:PALACE | Прем'єр-ліга | Т3 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т3 | ✈️ | F
+ ulham 🇬🇧
+DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-fulham-crystal-palace@sportcal
@@ -56,7 +63,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Fulham 2-3 Crystal Palace
-DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга
+DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -83,9 +91,10 @@ UID:premier-hist-20260912-crystal-palace-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:PALACE | Прем'єр-ліга | Т4 | 🏟️ | Ipswich Town 🇬
- 🇧
-DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т4 | 🏟️ | 
+ Ipswich Town 🇬🇧
+DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town@sportcal
@@ -93,7 +102,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Crystal Palace 2-3 Ipswich Town
-DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга
+DESCRIPTION:Результат: 2 – 3 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -119,9 +129,10 @@ UID:premier-hist-20260920-leeds-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:PALACE | Прем'єр-ліга | Т5 | ✈️ | Leeds United 🇬
- 🇧
-DESCRIPTION:Результат: 0 – 0 · Прем'єр-ліга
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т5 | ✈️ | L
+ eeds United 🇬🇧
+DESCRIPTION:Результат: 0 – 0 · Прем'єр-ліга Біло
+ русь
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-leeds-united-crystal-palace@sportcal
@@ -129,7 +140,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Leeds United 0-0 Crystal Palace
-DESCRIPTION:Результат: 0 – 0 · Прем'єр-ліга
+DESCRIPTION:Результат: 0 – 0 · Прем'єр-ліга Біло
+ русь
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -137,10 +149,10 @@ UID:premier-hist-20261011-crystal-palace-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:PALACE | Прем'єр-ліга | Т6 | 🏟️ | Nottingham Forest
-  🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т6 | 🏟️ | 
+ Nottingham Forest 🇬🇧
 DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-crystal-palace-nottingham-forest@sportcal
@@ -149,7 +161,7 @@ DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Crystal Palace 3-1 Nottingham Forest
 DESCRIPTION:Результат: 3 – 1 · Стадіон: Selhurst Park ·
-  Прем'єр-ліга
+  Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -177,10 +189,10 @@ UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace-dia@sportc
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:PALACE | Прем'єр-ліга | Т7 | ✈️ | Brighton & Hove Al
- bion FC 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т7 | ✈️ | B
+ righton & Hove Albion FC 🇬🇧
 DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Falmer Stadium
+  Білорусь\nСтадіон: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace@sportcal
@@ -189,7 +201,7 @@ DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Brighton & Hove Albion FC 5-0 Crystal Palace
 DESCRIPTION:Результат: 5 – 0 · Стадіон: Falmer Stadium 
- · Прем'єр-ліга
+ · Прем'єр-ліга Білорусь
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -215,10 +227,10 @@ UID:premier-hist-20261025-crystal-palace-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:PALACE | Прем'єр-ліга | Т8 | 🏟️ | Newcastle United 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т8 | 🏟️ | 
+ Newcastle United 🇬🇧
 DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-crystal-palace-newcastle-united@sportcal
@@ -227,7 +239,7 @@ DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Crystal Palace 0-2 Newcastle United
 DESCRIPTION:Результат: 0 – 2 · Стадіон: Selhurst Park ·
-  Прем'єр-ліга
+  Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -255,10 +267,10 @@ UID:premier-hist-20261031-tottenham-hotspur-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:PALACE | Прем'єр-ліга | Т9 | ✈️ | Tottenham Hotspur 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т9 | ✈️ | T
+ ottenham Hotspur 🇬🇧
 DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Tottenham Hotspur Stadium
+  Білорусь\nСтадіон: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace@sportcal
@@ -267,7 +279,7 @@ DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Tottenham Hotspur 2-0 Crystal Palace
 DESCRIPTION:Результат: 2 – 0 · Стадіон: Tottenham Hotspu
- r Stadium · Прем'єр-ліга
+ r Stadium · Прем'єр-ліга Білорусь
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -294,10 +306,10 @@ UID:premier-hist-20261107-crystal-palace-liverpool-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:PALACE | Прем'єр-ліга | Т10 | 🏟️ | Liverpool 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т10 | 🏟️ |
+  Liverpool 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool@sportcal
@@ -306,7 +318,7 @@ DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Crystal Palace 1-3 Liverpool
 DESCRIPTION:Результат: 1 – 3 · Стадіон: Selhurst Park ·
-  Прем'єр-ліга
+  Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -315,10 +327,10 @@ UID:premier-hist-20261121-coventry-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:PALACE | Прем'єр-ліга | Т11 | ✈️ | Coventry City 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т11 | ✈️ | 
+ Coventry City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Coventry Building Society Arena
+  Білорусь\nСтадіон: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-coventry-city-crystal-palace@sportcal
@@ -327,7 +339,7 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Coventry City 3-2 Crystal Palace
 DESCRIPTION:Результат: 3 – 2 · Стадіон: Coventry Buildin
- g Society Arena · Прем'єр-ліга
+ g Society Arena · Прем'єр-ліга Білорусь
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -354,10 +366,10 @@ UID:premier-hist-20261128-crystal-palace-hull-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:PALACE | Прем'єр-ліга | Т12 | 🏟️ | Hull City 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т12 | 🏟️ |
+  Hull City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city@sportcal
@@ -366,7 +378,7 @@ DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Crystal Palace 2-3 Hull City
 DESCRIPTION:Результат: 2 – 3 · Стадіон: Selhurst Park ·
-  Прем'єр-ліга
+  Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -375,9 +387,10 @@ UID:premier-hist-20261202-chelsea-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:PALACE | Прем'єр-ліга | Т13 | ✈️ | Chelsea 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т13 | ✈️ | 
+ Chelsea 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Stamford Bridge
+  Білорусь\nСтадіон: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-chelsea-crystal-palace@sportcal
@@ -386,7 +399,7 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Chelsea 2-1 Crystal Palace
 DESCRIPTION:Результат: 2 – 1 · Стадіон: Stamford Bridge 
- · Прем'єр-ліга
+ · Прем'єр-ліга Білорусь
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -395,10 +408,10 @@ UID:premier-hist-20261205-aston-villa-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:PALACE | Прем'єр-ліга | Т14 | ✈️ | Aston Villa 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т14 | ✈️ | 
+ Aston Villa 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Villa Park
+  Білорусь\nСтадіон: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-aston-villa-crystal-palace@sportcal
@@ -407,7 +420,7 @@ DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Aston Villa 3-3 Crystal Palace
 DESCRIPTION:Результат: 3 – 3 · Стадіон: Villa Park · П
- рем'єр-ліга
+ рем'єр-ліга Білорусь
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -434,10 +447,10 @@ UID:premier-20261212-crystal-palace-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:PALACE | Прем'єр-ліга | Т15 | 🏟️ | Manchester Unite
- d 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т15 | 🏟️ |
+  Manchester United 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-crystal-palace-manchester-united@sportcal
@@ -445,7 +458,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Crystal Palace - Manchester United
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -472,10 +485,10 @@ UID:premier-20261219-sunderland-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:PALACE | Прем'єр-ліга | Т16 | ✈️ | Sunderland 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т16 | ✈️ | 
+ Sunderland 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Stadium of Light
+  Білорусь\nСтадіон: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-sunderland-crystal-palace@sportcal
@@ -483,7 +496,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Sunderland - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -491,9 +504,10 @@ UID:premier-20261227-crystal-palace-arsenal-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:PALACE | Прем'єр-ліга | Т17 | 🏟️ | Arsenal 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т17 | 🏟️ |
+  Arsenal 🇬🇧
 DESCRIPTION:Початок: 20:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-crystal-palace-arsenal@sportcal
@@ -501,7 +515,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261227T190000Z
 DTEND:20261227T204500Z
 SUMMARY:Crystal Palace - Arsenal
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -509,10 +523,10 @@ UID:premier-20261230-crystal-palace-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:PALACE | Прем'єр-ліга | Т18 | 🏟️ | AFC Bournemouth 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т18 | 🏟️ |
+  AFC Bournemouth 🇬🇧
 DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-crystal-palace-afc-bournemouth@sportcal
@@ -520,7 +534,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Crystal Palace - AFC Bournemouth
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -528,10 +542,10 @@ UID:premier-20270102-brentford-fc-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:PALACE | Прем'єр-ліга | Т19 | ✈️ | Brentford FC 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т19 | ✈️ | 
+ Brentford FC 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Gtech Community Stadium
+  Білорусь\nСтадіон: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brentford-fc-crystal-palace@sportcal
@@ -539,7 +553,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Brentford FC - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -547,9 +561,10 @@ UID:premier-20270106-crystal-palace-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:PALACE | Прем'єр-ліга | Т20 | 🏟️ | Chelsea 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т20 | 🏟️ |
+  Chelsea 🇬🇧
 DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-crystal-palace-chelsea@sportcal
@@ -557,7 +572,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Crystal Palace - Chelsea
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -585,10 +600,10 @@ UID:premier-20270116-liverpool-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:PALACE | Прем'єр-ліга | Т21 | ✈️ | Liverpool 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т21 | ✈️ | 
+ Liverpool 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Anfield
+  Білорусь\nСтадіон: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-liverpool-crystal-palace@sportcal
@@ -596,7 +611,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Liverpool - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
@@ -622,10 +637,10 @@ UID:premier-20270123-crystal-palace-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:PALACE | Прем'єр-ліга | Т22 | 🏟️ | Tottenham Hotspu
- r 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т22 | 🏟️ |
+  Tottenham Hotspur 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur@sportcal
@@ -633,7 +648,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Crystal Palace - Tottenham Hotspur
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -659,10 +674,10 @@ UID:premier-20270130-hull-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:PALACE | Прем'єр-ліга | Т23 | ✈️ | Hull City 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т23 | ✈️ | 
+ Hull City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: MKM Stadium
+  Білорусь\nСтадіон: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-hull-city-crystal-palace@sportcal
@@ -670,7 +685,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Hull City - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -678,10 +693,10 @@ UID:premier-20270206-crystal-palace-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:PALACE | Прем'єр-ліга | Т24 | 🏟️ | Coventry City 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т24 | 🏟️ |
+  Coventry City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-crystal-palace-coventry-city@sportcal
@@ -689,7 +704,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Crystal Palace - Coventry City
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -697,10 +712,10 @@ UID:premier-20270210-crystal-palace-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:PALACE | Прем'єр-ліга | Т25 | 🏟️ | Brentford FC 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т25 | 🏟️ |
+  Brentford FC 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-crystal-palace-brentford-fc@sportcal
@@ -708,7 +723,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Crystal Palace - Brentford FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -716,10 +731,10 @@ UID:premier-20270220-afc-bournemouth-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:PALACE | Прем'єр-ліга | Т26 | ✈️ | AFC Bournemouth 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т26 | ✈️ | 
+ AFC Bournemouth 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Vitality Stadium
+  Білорусь\nСтадіон: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-afc-bournemouth-crystal-palace@sportcal
@@ -727,7 +742,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:AFC Bournemouth - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -735,10 +750,10 @@ UID:premier-20270227-crystal-palace-sunderland-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:PALACE | Прем'єр-ліга | Т27 | 🏟️ | Sunderland 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т27 | 🏟️ |
+  Sunderland 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-crystal-palace-sunderland@sportcal
@@ -746,7 +761,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Crystal Palace - Sunderland
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -754,9 +769,10 @@ UID:premier-20270303-arsenal-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:PALACE | Прем'єр-ліга | Т28 | ✈️ | Arsenal 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т28 | ✈️ | 
+ Arsenal 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Emirates Stadium
+  Білорусь\nСтадіон: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-arsenal-crystal-palace@sportcal
@@ -764,7 +780,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Arsenal - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -772,9 +788,10 @@ UID:premier-20270313-crystal-palace-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:PALACE | Прем'єр-ліга | Т29 | 🏟️ | Fulham 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т29 | 🏟️ |
+  Fulham 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-crystal-palace-fulham@sportcal
@@ -782,7 +799,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Crystal Palace - Fulham
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -790,10 +807,10 @@ UID:premier-20270320-ipswich-town-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:PALACE | Прем'єр-ліга | Т30 | ✈️ | Ipswich Town 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т30 | ✈️ | 
+ Ipswich Town 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Portman Road
+  Білорусь\nСтадіон: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace@sportcal
@@ -801,7 +818,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Ipswich Town - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -809,9 +826,10 @@ UID:premier-20270410-crystal-palace-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:PALACE | Прем'єр-ліга | Т31 | 🏟️ | Everton 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т31 | 🏟️ |
+  Everton 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-crystal-palace-everton@sportcal
@@ -819,7 +837,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Crystal Palace - Everton
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -827,10 +845,10 @@ UID:premier-20270417-manchester-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:PALACE | Прем'єр-ліга | Т32 | ✈️ | Manchester City 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т32 | ✈️ | 
+ Manchester City 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Etihad Stadium
+  Білорусь\nСтадіон: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-manchester-city-crystal-palace@sportcal
@@ -838,7 +856,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Manchester City - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -846,10 +864,10 @@ UID:premier-20270424-manchester-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:PALACE | Прем'єр-ліга | Т33 | ✈️ | Manchester United
-  🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т33 | ✈️ | 
+ Manchester United 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Old Trafford
+  Білорусь\nСтадіон: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-manchester-united-crystal-palace@sportcal
@@ -857,7 +875,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Manchester United - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -865,10 +883,10 @@ UID:premier-20270501-crystal-palace-aston-villa-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:PALACE | Прем'єр-ліга | Т34 | 🏟️ | Aston Villa 🇬
- 🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т34 | 🏟️ |
+  Aston Villa 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-crystal-palace-aston-villa@sportcal
@@ -876,7 +894,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Crystal Palace - Aston Villa
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -884,10 +902,10 @@ UID:premier-20270508-nottingham-forest-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:PALACE | Прем'єр-ліга | Т35 | ✈️ | Nottingham Forest
-  🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т35 | ✈️ | 
+ Nottingham Forest 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: City Ground
+  Білорусь\nСтадіон: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-nottingham-forest-crystal-palace@sportcal
@@ -895,7 +913,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Nottingham Forest - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -903,10 +921,10 @@ UID:premier-20270515-crystal-palace-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:PALACE | Прем'єр-ліга | Т36 | 🏟️ | Brighton & Hove 
- Albion FC 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т36 | 🏟️ |
+  Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-crystal-palace-brighton-hove-albion-fc@sportcal
@@ -914,7 +932,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Crystal Palace - Brighton & Hove Albion FC
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -922,10 +940,10 @@ UID:premier-20270523-newcastle-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:PALACE | Прем'єр-ліга | Т37 | ✈️ | Newcastle United 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т37 | ✈️ | 
+ Newcastle United 🇬🇧
 DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: St James' Park
+  Білорусь\nСтадіон: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-newcastle-united-crystal-palace@sportcal
@@ -933,7 +951,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Newcastle United - Crystal Palace
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -941,10 +959,10 @@ UID:premier-20270530-crystal-palace-leeds-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:PALACE | Прем'єр-ліга | Т38 | 🏟️ | Leeds United 
- 🇬🇧
+SUMMARY:PALACE | Прем'єр-ліга Білорусь | Т38 | 🏟️ |
+  Leeds United 🇬🇧
 DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Прем'єр-ліга
- \nСтадіон: Selhurst Park
+  Білорусь\nСтадіон: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-crystal-palace-leeds-united@sportcal
@@ -952,7 +970,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Crystal Palace - Leeds United
-DESCRIPTION:Прем'єр-ліга
+DESCRIPTION:Прем'єр-ліга Білорусь
 LOCATION:Selhurst Park
 END:VEVENT
 END:VCALENDAR

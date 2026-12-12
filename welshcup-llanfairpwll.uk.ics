@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Llanfairpwll · Кубок Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-glantraeth-llanfairpwll-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:LLANFAIRPWLL | Кубок Wales | Перший кваліфікац
+ ійний раунд | ✈️ | Glantraeth 🇬🇧
+DESCRIPTION:Кубок Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-glantraeth-llanfairpwll@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Glantraeth 1-8 Llanfairpwll
+DESCRIPTION:Кубок Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-llanfairpwll-gaerwen-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:LLANFAIRPWLL | Кубок Wales | Другий кваліфікац
+ ійний раунд | 🏟️ | Gaerwen 🇬🇧
+DESCRIPTION:Кубок Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260822-llanfairpwll-gaerwen@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Llanfairpwll 3-3 Gaerwen
+DESCRIPTION:Кубок Wales\nПісля додаткового часу.
+END:VEVENT
+END:VCALENDAR

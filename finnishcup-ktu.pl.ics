@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KTU · Puchar Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260307-sopa-ktu-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:KTU | Puchar Finlandia | Group 10 (North Ostrobothnia\, Lapland\, K
+ emi) | ✈️ | SoPa 🇫🇮
+DESCRIPTION:Rozpoczęcie: 15:45 (Europe/Madrid) · Puchar Finlandia\nStadio
+ n: Ounashalli TN\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260307-sopa-ktu@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260307T144500Z
+DTEND:20260307T163000Z
+SUMMARY:SoPa 1-3 KTU
+DESCRIPTION:Puchar Finlandia
+LOCATION:Ounashalli TN\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-ktu-heinapaan-hanhet-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:KTU | Puchar Finlandia | Runda 2 - Grup 7 | 🏟️ | Heinäpään 
+ Hanhet 🇫🇮
+DESCRIPTION:Rozpoczęcie: 11:00 (Europe/Madrid) · Puchar Finlandia\nStadio
+ n: Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260329-ktu-heinapaan-hanhet@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260329T090000Z
+DTEND:20260329T104500Z
+SUMMARY:KTU 2-2 Heinäpään Hanhet
+DESCRIPTION:Puchar Finlandia\nHeinäpään Hanhet won 5–4 on penalties.
+LOCATION:Heinäpää PH TN\, Oulu
+END:VEVENT
+END:VCALENDAR

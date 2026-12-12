@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Čelik Zenica · Puchar Bośnia i Hercegowina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ČELIK | Puchar Bośnia i Hercegowina | 1/16 finału | ✈️ | Pro
+ leter Dvorovi 🇧🇦
+DESCRIPTION:Rozpoczęcie: 13:00 (Europe/Madrid) · Puchar Bośnia i Hercego
+ wina\nStadion: Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Proleter Dvorovi 1-1 Čelik Zenica
+DESCRIPTION:Puchar Bośnia i Hercegowina\nČelik Zenica won 4–1 on penalt
+ ies.
+LOCATION:Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ČELIK | Puchar Bośnia i Hercegowina | 1/8 finału | ✈️ | Zvij
+ ezda Gradačac 🇧🇦
+DESCRIPTION:Godzina do potwierdzenia · Puchar Bośnia i Hercegowina
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zvijezda Gradačac - Čelik Zenica · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Bośnia i Hercegowina
+END:VEVENT
+END:VCALENDAR

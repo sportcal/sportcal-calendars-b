@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheriff Tiraspol · Moldovas pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHERIFF | Moldovas pokal | Ottendedelsfinale | 🏟️ | Congaz 
+ 🇲🇩
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Moldovas pokal\nStadion: Sh
+ eriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T140000Z
+DTEND:20261028T154500Z
+SUMMARY:Sheriff Tiraspol 11-0 Congaz
+DESCRIPTION:Moldovas pokal
+LOCATION:Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:SHERIFF | Moldovas pokal | Kvartfinaler | 🏟️ | Milsami Orhei 
+ 🇲🇩
+DESCRIPTION:Tidspunkt afventer bekræftelse · Moldovas pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sheriff Tiraspol - Milsami Orhei · TBD
+DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
+ . · Moldovas pokal
+LOCATION:Sheriff Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SHERIFF | Moldovas pokal | Kvartfinaler | ✈️ | Milsami Orhei 
+ 🇲🇩
+DESCRIPTION:Tidspunkt afventer bekræftelse · Moldovas pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Milsami Orhei - Sheriff Tiraspol · TBD
+DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
+ . · Moldovas pokal
+LOCATION:Orhei Stadium\, Orhei
+END:VEVENT
+END:VCALENDAR

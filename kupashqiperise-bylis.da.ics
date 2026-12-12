@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bylis · Albaniens pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-bylis-albpetrol-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:BYLIS | Albaniens pokal | 32-delsfinale | 🏟️ | Albpetrol 🇦
+ 🇱
+DESCRIPTION:Kampstart: 13:30 (Europe/Madrid) · Albaniens pokal\nStadion: A
+ dush Muçaj Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-bylis-albpetrol@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Bylis 4-1 Albpetrol
+DESCRIPTION:Albaniens pokal
+LOCATION:Adush Muçaj Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-bylis-beselidhja-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:BYLIS | Albaniens pokal | 16-delsfinale | 🏟️ | Besëlidhja 
+ 🇦🇱
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Albaniens pokal\nStadion: G
+ jirokastra Stadium\, Gjirokastër
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-bylis-beselidhja@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Bylis 2-0 Besëlidhja
+DESCRIPTION:Albaniens pokal
+LOCATION:Gjirokastra Stadium\, Gjirokastër
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-teuta-bylis-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BYLIS | Albaniens pokal | Ottendedelsfinale | ✈️ | Teuta 🇦
+ 🇱
+DESCRIPTION:Tidspunkt afventer bekræftelse · Albaniens pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-teuta-bylis@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Teuta - Bylis · TBD
+DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
+ . · Albaniens pokal
+LOCATION:Niko Dovana Stadium\, Durrës
+END:VEVENT
+END:VCALENDAR

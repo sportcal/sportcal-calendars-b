@@ -11,9 +11,10 @@ UID:premier-hist-20260822-nottingham-forest-leeds-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 1η | 🏟️ | Leeds United 
- 🇬🇧
-DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 1η | 🏟
+ ️ | Leeds United 🇬🇧
+DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united@sportcal
@@ -21,7 +22,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Nottingham Forest 0-1 Leeds United
-DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ
+DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -48,9 +50,10 @@ UID:premier-hist-20260829-liverpool-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 2η | ✈️ | Liverpool 🇬
- 🇧
-DESCRIPTION:Αποτέλεσμα: 2 – 2 · Πρέμιερ Λιγκ
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 2η | ✈
+ ️ | Liverpool 🇬🇧
+DESCRIPTION:Αποτέλεσμα: 2 – 2 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest@sportcal
@@ -58,7 +61,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Liverpool 2-2 Nottingham Forest
-DESCRIPTION:Αποτέλεσμα: 2 – 2 · Πρέμιερ Λιγκ
+DESCRIPTION:Αποτέλεσμα: 2 – 2 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -66,9 +70,10 @@ UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 3η | 🏟️ | Tottenham Hotspu
- r 🇬🇧
-DESCRIPTION:Αποτέλεσμα: 0 – 0 · Πρέμιερ Λιγκ
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 3η | 🏟
+ ️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:Αποτέλεσμα: 0 – 0 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur@sportcal
@@ -76,7 +81,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Nottingham Forest 0-0 Tottenham Hotspur
-DESCRIPTION:Αποτέλεσμα: 0 – 0 · Πρέμιερ Λιγκ
+DESCRIPTION:Αποτέλεσμα: 0 – 0 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -84,9 +90,10 @@ UID:premier-hist-20260912-aston-villa-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 4η | ✈️ | Aston Villa 🇬
- 🇧
-DESCRIPTION:Αποτέλεσμα: 1 – 2 · Πρέμιερ Λιγκ
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 4η | ✈
+ ️ | Aston Villa 🇬🇧
+DESCRIPTION:Αποτέλεσμα: 1 – 2 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-aston-villa-nottingham-forest@sportcal
@@ -94,7 +101,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Aston Villa 1-2 Nottingham Forest
-DESCRIPTION:Αποτέλεσμα: 1 – 2 · Πρέμιερ Λιγκ
+DESCRIPTION:Αποτέλεσμα: 1 – 2 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -102,9 +110,10 @@ UID:premier-hist-20260919-nottingham-forest-coventry-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 5η | 🏟️ | Coventry City 
- 🇬🇧
-DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 5η | 🏟
+ ️ | Coventry City 🇬🇧
+DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-nottingham-forest-coventry-city@sportcal
@@ -112,7 +121,8 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nottingham Forest 0-1 Coventry City
-DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ
+DESCRIPTION:Αποτέλεσμα: 0 – 1 · Πρέμιερ Λιγκ Λευ
+ κορωσία
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -120,10 +130,10 @@ UID:premier-hist-20261011-crystal-palace-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 6η | ✈️ | Crystal Palace 
- 🇬🇧
-DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Selhurst Park
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 6η | ✈
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-crystal-palace-nottingham-forest@sportcal
@@ -132,7 +142,7 @@ DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Crystal Palace 3-1 Nottingham Forest
 DESCRIPTION:Αποτέλεσμα: 3 – 1 · Στάδιο: Selhurst Park ·
-  Πρέμιερ Λιγκ
+  Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -141,9 +151,10 @@ UID:premier-hist-20261018-nottingham-forest-arsenal-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 7η | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 7η | 🏟
+ ️ | Arsenal 🇬🇧
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-nottingham-forest-arsenal@sportcal
@@ -152,7 +163,7 @@ DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Nottingham Forest 0-1 Arsenal
 DESCRIPTION:Αποτέλεσμα: 0 – 1 · Στάδιο: City Ground · 
- Πρέμιερ Λιγκ
+ Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -161,10 +172,10 @@ UID:premier-hist-20261023-ipswich-town-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 8η | ✈️ | Ipswich Town 🇬
- 🇧
-DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Portman Road
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 8η | ✈
+ ️ | Ipswich Town 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest@sportcal
@@ -173,7 +184,7 @@ DTSTART:20261023T190000Z
 DTEND:20261023T204500Z
 SUMMARY:Ipswich Town 1-1 Nottingham Forest
 DESCRIPTION:Αποτέλεσμα: 1 – 1 · Στάδιο: Portman Road · 
- Πρέμιερ Λιγκ
+ Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -182,10 +193,10 @@ UID:premier-hist-20261031-brentford-fc-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 9η | ✈️ | Brentford FC 🇬
- 🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Brentford Community Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 9η | ✈
+ ️ | Brentford FC 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Brentford Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-brentford-fc-nottingham-forest@sportcal
@@ -194,7 +205,7 @@ DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Brentford FC 2-0 Nottingham Forest
 DESCRIPTION:Αποτέλεσμα: 2 – 0 · Στάδιο: Brentford Commun
- ity Stadium · Πρέμιερ Λιγκ
+ ity Stadium · Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -203,10 +214,10 @@ UID:premier-hist-20261107-nottingham-forest-manchester-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 10η | 🏟️ | Manchester City
-  🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 10η | 🏟
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-nottingham-forest-manchester-city@sportcal
@@ -215,7 +226,7 @@ DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Nottingham Forest 3-1 Manchester City
 DESCRIPTION:Αποτέλεσμα: 3 – 1 · Στάδιο: City Ground · 
- Πρέμιερ Λιγκ
+ Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -224,10 +235,10 @@ UID:premier-hist-20261121-afc-bournemouth-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 11η | ✈️ | AFC Bournemouth 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Dean Court
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 11η | ✈
+ ️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-afc-bournemouth-nottingham-forest@sportcal
@@ -236,7 +247,7 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:AFC Bournemouth 2-0 Nottingham Forest
 DESCRIPTION:Αποτέλεσμα: 2 – 0 · Στάδιο: Dean Court · Π
- ρέμιερ Λιγκ
+ ρέμιερ Λιγκ Λευκορωσία
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -245,10 +256,10 @@ UID:premier-hist-20261128-nottingham-forest-chelsea-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 12η | 🏟️ | Chelsea 🇬
- 🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 12η | 🏟
+ ️ | Chelsea 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-nottingham-forest-chelsea@sportcal
@@ -257,7 +268,7 @@ DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Nottingham Forest 3-2 Chelsea
 DESCRIPTION:Αποτέλεσμα: 3 – 2 · Στάδιο: City Ground · 
- Πρέμιερ Λιγκ
+ Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -266,10 +277,10 @@ UID:premier-hist-20261202-hull-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 13η | ✈️ | Hull City 🇬
- 🇧
-DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: MKM Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 13η | ✈
+ ️ | Hull City 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest@sportcal
@@ -278,7 +289,7 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Hull City 1-1 Nottingham Forest
 DESCRIPTION:Αποτέλεσμα: 1 – 1 · Στάδιο: MKM Stadium · 
- Πρέμιερ Λιγκ
+ Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -288,10 +299,10 @@ UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc-dia@spo
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 14η | 🏟️ | Brighton & Hove
-  Albion FC 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 14η | 🏟
+ ️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-nottingham-forest-brighton-hove-albion-fc@sportca
@@ -301,7 +312,7 @@ DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Nottingham Forest 0-0 Brighton & Hove Albion FC
 DESCRIPTION:Αποτέλεσμα: 0 – 0 · Στάδιο: City Ground · 
- Πρέμιερ Λιγκ
+ Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -310,10 +321,10 @@ UID:premier-20261212-sunderland-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 15η | ✈️ | Sunderland 🇬
- 🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Stadium of Light
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 15η | ✈
+ ️ | Sunderland 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-sunderland-nottingham-forest@sportcal
@@ -321,7 +332,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Sunderland - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -329,10 +340,10 @@ UID:premier-20261219-nottingham-forest-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 16η | 🏟️ | Everton 🇬
- 🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 16η | 🏟
+ ️ | Everton 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-nottingham-forest-everton@sportcal
@@ -340,7 +351,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Nottingham Forest - Everton
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -348,10 +359,10 @@ UID:premier-20261227-manchester-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 17η | ✈️ | Manchester Unite
- d 🇬🇧
-DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Old Trafford
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 17η | ✈
+ ️ | Manchester United 🇬🇧
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest@sportcal
@@ -359,7 +370,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261227T163000Z
 DTEND:20261227T181500Z
 SUMMARY:Manchester United - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -367,10 +378,10 @@ UID:premier-20261230-newcastle-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 18η | ✈️ | Newcastle United
-  🇬🇧
-DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: St James' Park
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 18η | ✈
+ ️ | Newcastle United 🇬🇧
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-newcastle-united-nottingham-forest@sportcal
@@ -378,7 +389,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Newcastle United - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -386,9 +397,10 @@ UID:premier-20270102-nottingham-forest-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 19η | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 19η | 🏟
+ ️ | Fulham 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-nottingham-forest-fulham@sportcal
@@ -396,7 +408,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Nottingham Forest - Fulham
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -404,10 +416,10 @@ UID:premier-20270105-nottingham-forest-hull-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 20η | 🏟️ | Hull City 🇬
- 🇧
-DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 20η | 🏟
+ ️ | Hull City 🇬🇧
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city@sportcal
@@ -415,7 +427,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Nottingham Forest - Hull City
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -443,10 +455,10 @@ UID:premier-20270116-manchester-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 21η | ✈️ | Manchester City 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Etihad Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 21η | ✈
+ ️ | Manchester City 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-manchester-city-nottingham-forest@sportcal
@@ -454,7 +466,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Manchester City - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -462,10 +474,10 @@ UID:premier-20270123-nottingham-forest-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 22η | 🏟️ | AFC Bournemouth
-  🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 22η | 🏟
+ ️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-nottingham-forest-afc-bournemouth@sportcal
@@ -473,7 +485,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Nottingham Forest - AFC Bournemouth
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -481,9 +493,10 @@ UID:premier-20270130-chelsea-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 23η | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Stamford Bridge
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 23η | ✈
+ ️ | Chelsea 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-chelsea-nottingham-forest@sportcal
@@ -491,7 +504,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Chelsea - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
@@ -499,10 +512,10 @@ UID:premier-20270206-nottingham-forest-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 24η | 🏟️ | Brentford FC 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 24η | 🏟
+ ️ | Brentford FC 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-nottingham-forest-brentford-fc@sportcal
@@ -510,7 +523,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Nottingham Forest - Brentford FC
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -518,9 +531,10 @@ UID:premier-20270210-fulham-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 25η | ✈️ | Fulham 🇬🇧
-DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Craven Cottage
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 25η | ✈
+ ️ | Fulham 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-fulham-nottingham-forest@sportcal
@@ -528,7 +542,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Fulham - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
@@ -536,10 +550,10 @@ UID:premier-20270220-nottingham-forest-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 26η | 🏟️ | Manchester Unit
- ed 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 26η | 🏟
+ ️ | Manchester United 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united@sportcal
@@ -547,7 +561,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Nottingham Forest - Manchester United
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -555,9 +569,10 @@ UID:premier-20270227-everton-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 27η | ✈️ | Everton 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Hill Dickinson Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 27η | ✈
+ ️ | Everton 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-everton-nottingham-forest@sportcal
@@ -565,7 +580,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Everton - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -573,10 +588,10 @@ UID:premier-20270303-nottingham-forest-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 28η | 🏟️ | Newcastle Unite
- d 🇬🇧
-DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 28η | 🏟
+ ️ | Newcastle United 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-nottingham-forest-newcastle-united@sportcal
@@ -584,7 +599,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Nottingham Forest - Newcastle United
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -592,10 +607,10 @@ UID:premier-20270313-tottenham-hotspur-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 29η | ✈️ | Tottenham Hotspu
- r 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Tottenham Hotspur Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 29η | ✈
+ ️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest@sportcal
@@ -603,7 +618,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Tottenham Hotspur - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -611,10 +626,10 @@ UID:premier-20270320-nottingham-forest-aston-villa-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 30η | 🏟️ | Aston Villa 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 30η | 🏟
+ ️ | Aston Villa 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-nottingham-forest-aston-villa@sportcal
@@ -622,7 +637,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Nottingham Forest - Aston Villa
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -630,10 +645,10 @@ UID:premier-20270410-leeds-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 31η | ✈️ | Leeds United 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Elland Road
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 31η | ✈
+ ️ | Leeds United 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-leeds-united-nottingham-forest@sportcal
@@ -641,7 +656,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Leeds United - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
@@ -649,10 +664,10 @@ UID:premier-20270417-nottingham-forest-liverpool-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 32η | 🏟️ | Liverpool 🇬
- 🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 32η | 🏟
+ ️ | Liverpool 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool@sportcal
@@ -660,7 +675,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Nottingham Forest - Liverpool
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -668,10 +683,10 @@ UID:premier-20270424-nottingham-forest-sunderland-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 33η | 🏟️ | Sunderland 🇬
- 🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 33η | 🏟
+ ️ | Sunderland 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-nottingham-forest-sunderland@sportcal
@@ -679,7 +694,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Nottingham Forest - Sunderland
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -687,10 +702,10 @@ UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 34η | ✈️ | Brighton & Hove 
- Albion FC 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: American Express Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 34η | ✈
+ ️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-brighton-hove-albion-fc-nottingham-forest@sportcal
@@ -698,7 +713,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Brighton & Hove Albion FC - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -706,10 +721,10 @@ UID:premier-20270508-nottingham-forest-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 35η | 🏟️ | Crystal Palace 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 35η | 🏟
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-nottingham-forest-crystal-palace@sportcal
@@ -717,7 +732,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Nottingham Forest - Crystal Palace
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -725,9 +740,10 @@ UID:premier-20270515-arsenal-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 36η | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Emirates Stadium
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 36η | ✈
+ ️ | Arsenal 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-arsenal-nottingham-forest@sportcal
@@ -735,7 +751,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Arsenal - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -743,10 +759,10 @@ UID:premier-20270523-nottingham-forest-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 37η | 🏟️ | Ipswich Town 
- 🇬🇧
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: City Ground
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 37η | 🏟
+ ️ | Ipswich Town 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town@sportcal
@@ -754,7 +770,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Nottingham Forest - Ipswich Town
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -762,10 +778,10 @@ UID:premier-20270530-coventry-city-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:FOREST | Πρέμιερ Λιγκ | 38η | ✈️ | Coventry City 
- 🇬🇧
-DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρέμιερ Λιγκ\
- nΣτάδιο: Coventry Building Society Arena
+SUMMARY:FOREST | Πρέμιερ Λιγκ Λευκορωσία | 38η | ✈
+ ️ | Coventry City 🇬🇧
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
+ Λευκορωσία\nΣτάδιο: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-coventry-city-nottingham-forest@sportcal
@@ -773,7 +789,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Coventry City - Nottingham Forest
-DESCRIPTION:Πρέμιερ Λιγκ
+DESCRIPTION:Πρέμιερ Λιγκ Λευκορωσία
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 END:VCALENDAR

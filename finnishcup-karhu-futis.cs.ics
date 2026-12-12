@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karhu-Futis · Pohár Finsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260316-nasta-karhu-futis-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:KARHU-FUTIS | Pohár Finsko | Group 4 (Tampere\, Häme\, Pori\, Rau
+ ma) | ✈️ | Nasta 🇫🇮
+DESCRIPTION:Výkop: 18:00 (Europe/Madrid) · Pohár Finsko\nStadion: Liikun
+ takeskus TN\, Nakkila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260316-nasta-karhu-futis@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260316T170000Z
+DTEND:20260316T184500Z
+SUMMARY:Nasta 0-8 Karhu-Futis
+DESCRIPTION:Pohár Finsko
+LOCATION:Liikuntakeskus TN\, Nakkila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-ilves-4-karhu-futis-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:KARHU-FUTIS | Pohár Finsko | 2. kolo - Grup 3 | ✈️ | Ilves/4 
+ 🇫🇮
+DESCRIPTION:Výkop: 18:30 (Europe/Madrid) · Pohár Finsko\nStadion: Rantap
+ erkiö TN\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-ilves-4-karhu-futis@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T173000Z
+DTEND:20260326T191500Z
+SUMMARY:Ilves/4 2-6 Karhu-Futis
+DESCRIPTION:Pohár Finsko
+LOCATION:Rantaperkiö TN\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260412-karhu-futis-fc-leki-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:KARHU-FUTIS | Pohár Finsko | 3. kolo - Grup 2 | 🏟️ | FC LeKi 
+ 🇫🇮
+DESCRIPTION:Výkop: 17:30 (Europe/Madrid) · Pohár Finsko\nStadion: UK-Tek
+ onurmi\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260412-karhu-futis-fc-leki@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260412T153000Z
+DTEND:20260412T171500Z
+SUMMARY:Karhu-Futis 1-6 FC LeKi
+DESCRIPTION:Pohár Finsko
+LOCATION:UK-Tekonurmi\, Pori
+END:VEVENT
+END:VCALENDAR

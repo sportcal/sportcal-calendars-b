@@ -1,0 +1,640 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pyunik · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Premier League.
+X-SPORTCAL-COMBINED:armeniancup,premierleagueam
+BEGIN:VEVENT
+UID:premierleagueam-20260802-urartu-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т1 | ✈️ | 
+ Urartu 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260802-urartu-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:Urartu 2-2 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260809-pyunik-van-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т2 | 🏟️ |
+  Van 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260809-pyunik-van@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:Pyunik 3-0 Van
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260821-ararat-yerevan-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т4 | ✈️ | 
+ Ararat Yerevan 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260821-ararat-yerevan-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Ararat Yerevan 0-2 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260831-pyunik-fc-ararat-armenia-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т5 | 🏟️ |
+  FC Ararat-Armenia 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260831-pyunik-fc-ararat-armenia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Pyunik 2-1 FC Ararat-Armenia
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260904-syunik-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т6 | ✈️ | 
+ Syunik 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260904-syunik-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:Syunik 0-0 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260909-sardarapat-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т3 | ✈️ | 
+ Sardarapat 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260909-sardarapat-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Sardarapat 2-4 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260913-pyunik-shirak-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т7 | 🏟️ |
+  Shirak 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260913-pyunik-shirak@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:Pyunik 2-0 Shirak
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260919-alashkert-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т8 | ✈️ | 
+ Alashkert 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20260919-alashkert-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Alashkert 3-3 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261012-pyunik-bkma-yerevan-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т9 | 🏟️ |
+  BKMA Yerevan 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261012-pyunik-bkma-yerevan@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Pyunik 5-0 BKMA Yerevan
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т10 | ✈️ |
+  Noah 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261018-noah-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Noah 1-1 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261023-pyunik-gandzasar-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т11 | 🏟️ 
+ | Gandzasar 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261023-pyunik-gandzasar@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Pyunik 3-0 Gandzasar
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261027-pyunik-ararat-yerevan-dia@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:PYUNIK | Кубок Армения | 1/8 финала | 🏟️ | A
+ rarat Yerevan 🇦🇲
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Армени
+ я\nСтадион: Freedom Arena\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261027-pyunik-ararat-yerevan@sportcal
+DTSTAMP:20261212T025252Z
+DTSTART:20261027T150000Z
+DTEND:20261027T164500Z
+SUMMARY:Pyunik 6-2 Ararat Yerevan
+DESCRIPTION:Кубок Армения
+LOCATION:Freedom Arena\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261030-pyunik-urartu-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т12 | 🏟️ 
+ | Urartu 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261030-pyunik-urartu@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Pyunik 1-0 Urartu
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261106-van-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т13 | ✈️ |
+  Van 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261106-van-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Van 0-3 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261122-pyunik-sardarapat-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т14 | 🏟️ 
+ | Sardarapat 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261122-pyunik-sardarapat@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Pyunik 2-2 Sardarapat
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261129-pyunik-ararat-yerevan-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т15 | 🏟️ 
+ | Ararat Yerevan 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261129-pyunik-ararat-yerevan@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Pyunik 1-0 Ararat Yerevan
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261205-fc-ararat-armenia-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т16 | ✈️ |
+  FC Ararat-Armenia 🇦🇲
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261205-fc-ararat-armenia-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:FC Ararat-Armenia 0-0 Pyunik
+DESCRIPTION:Премьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261213-pyunik-syunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т17 | 🏟️ 
+ | Syunik 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20261213-pyunik-syunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Pyunik - Syunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270220-shirak-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т18 | ✈️ |
+  Shirak 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270220-shirak-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Shirak - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270227-pyunik-alashkert-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т19 | 🏟️ 
+ | Alashkert 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270227-pyunik-alashkert@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Pyunik - Alashkert · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270305-bkma-yerevan-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т20 | ✈️ |
+  BKMA Yerevan 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270305-bkma-yerevan-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:BKMA Yerevan - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т21 | 🏟️ 
+ | Noah 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270311-pyunik-noah@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Pyunik - Noah · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270319-gandzasar-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т22 | ✈️ |
+  Gandzasar 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270319-gandzasar-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Gandzasar - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270402-urartu-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т23 | ✈️ |
+  Urartu 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270402-urartu-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Urartu - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270408-pyunik-van-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т24 | 🏟️ 
+ | Van 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270408-pyunik-van@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Pyunik - Van · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270416-sardarapat-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т25 | ✈️ |
+  Sardarapat 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270416-sardarapat-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Sardarapat - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270421-ararat-yerevan-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т26 | ✈️ |
+  Ararat Yerevan 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270421-ararat-yerevan-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Ararat Yerevan - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270426-pyunik-fc-ararat-armenia-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т27 | 🏟️ 
+ | FC Ararat-Armenia 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270426-pyunik-fc-ararat-armenia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Pyunik - FC Ararat-Armenia · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270501-syunik-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т28 | ✈️ |
+  Syunik 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270501-syunik-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Syunik - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270506-pyunik-shirak-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т29 | 🏟️ 
+ | Shirak 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270506-pyunik-shirak@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Pyunik - Shirak · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270513-alashkert-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т30 | ✈️ |
+  Alashkert 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270513-alashkert-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Alashkert - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270518-pyunik-bkma-yerevan-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т31 | 🏟️ 
+ | BKMA Yerevan 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270518-pyunik-bkma-yerevan@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Pyunik - BKMA Yerevan · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т32 | ✈️ |
+  Noah 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270523-noah-pyunik@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Noah - Pyunik · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270528-pyunik-gandzasar-dia@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:PYUNIK | Премьер-лига Беларусь | Т33 | 🏟️ 
+ | Gandzasar 🇦🇲
+DESCRIPTION:Время ожидает подтверждения · Пре
+ мьер-лига Армения
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueam-20270528-pyunik-gandzasar@sportcal
+DTSTAMP:20261212T025250Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Pyunik - Gandzasar · TBD
+DESCRIPTION:Ожидает подтверждения: время нача
+ ла пока не подтверждено официально. · Пр
+ емьер-лига Армения
+END:VEVENT
+END:VCALENDAR

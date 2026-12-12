@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Ironi Kiryat Shmona · Премьер-лига
+X-WR-CALNAME:Ironi Kiryat Shmona · Премьер-лига Беларус
+ ь
 X-WR-CALDESC:Data from Wikipedia (he.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
@@ -12,8 +13,8 @@ UID:israelpremier-20260822-maccabi-petah-tikva-ironi-kiryat-shmona-dia@spor
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т1 | ✈️ | Maccabi Pe
- tah Tikva 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т1 | 
+ ✈️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -31,8 +32,8 @@ UID:israelpremier-20260829-ironi-kiryat-shmona-ironi-tiberias-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т2 | 🏟️ | Ironi Tib
- erias 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т2 | 
+ 🏟️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -51,8 +52,8 @@ UID:israelpremier-20260905-hapoel-jerusalem-ironi-kiryat-shmona-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т3 | ✈️ | Hapoel Jer
- usalem 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т3 | 
+ ✈️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Начало: 18:45 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Rehovot Stadium\, Rehovot
 END:VEVENT
@@ -70,8 +71,8 @@ UID:israelpremier-20260914-ironi-kiryat-shmona-maccabi-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т4 | 🏟️ | Maccabi H
- aifa 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т4 | 
+ 🏟️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -90,8 +91,8 @@ UID:israelpremier-20260919-hapoel-be-er-sheva-ironi-kiryat-shmona-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т5 | ✈️ | Hapoel Be'
- er Sheva 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т5 | 
+ ✈️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Начало: 19:15 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -109,8 +110,8 @@ UID:israelpremier-20261010-ironi-kiryat-shmona-hapoel-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т6 | 🏟️ | Hapoel Te
- l Aviv 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т6 | 
+ 🏟️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Начало: 18:15 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -128,8 +129,8 @@ UID:israelpremier-20261017-maccabi-netanya-ironi-kiryat-shmona-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т7 | ✈️ | Maccabi Ne
- tanya 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т7 | 
+ ✈️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Начало: 18:15 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -147,8 +148,8 @@ UID:israelpremier-20261024-ironi-kiryat-shmona-bnei-sakhnin-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т8 | 🏟️ | Bnei Sakh
- nin 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т8 | 
+ 🏟️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Начало: 17:45 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -167,8 +168,8 @@ UID:israelpremier-20261031-beitar-jerusalem-ironi-kiryat-shmona-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т9 | ✈️ | Beitar Jer
- usalem 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т9 | 
+ ✈️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -186,8 +187,8 @@ UID:israelpremier-20261107-ironi-kiryat-shmona-hapoel-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т10 | 🏟️ | Hapoel H
- aifa 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т10 | 
+ 🏟️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -206,8 +207,8 @@ UID:israelpremier-20261128-hapoel-ramat-gan-ironi-kiryat-shmona-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т11 | ✈️ | Hapoel Ra
- mat Gan 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т11 | 
+ ✈️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Rehovot Stadium\, Rehovot
 END:VEVENT
@@ -226,8 +227,8 @@ UID:israelpremier-20261201-ironi-kiryat-shmona-maccabi-tel-aviv-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т12 | 🏟️ | Maccabi 
- Tel Aviv 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т12 | 
+ 🏟️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -246,8 +247,8 @@ UID:israelpremier-20261205-hapoel-petah-tikva-ironi-kiryat-shmona-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т13 | ✈️ | Hapoel Pe
- tah Tikva 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т13 | 
+ ✈️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:Начало: 16:30 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -266,8 +267,8 @@ UID:israelpremier-20261212-ironi-kiryat-shmona-maccabi-petah-tikva-dia@spor
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т14 | 🏟️ | Maccabi 
- Petah Tikva 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т14 | 
+ 🏟️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -285,8 +286,8 @@ UID:israelpremier-20261219-ironi-tiberias-ironi-kiryat-shmona-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т15 | ✈️ | Ironi Tib
- erias 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т15 | 
+ ✈️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Barel Stadium\, Nof HaGalil
 END:VEVENT
@@ -305,8 +306,8 @@ UID:israelpremier-20261229-ironi-kiryat-shmona-hapoel-jerusalem-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т16 | 🏟️ | Hapoel J
- erusalem 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т16 | 
+ 🏟️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Miriam Stadium\, Netanya
 END:VEVENT
@@ -324,8 +325,8 @@ UID:israelpremier-20270102-maccabi-haifa-ironi-kiryat-shmona-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т17 | ✈️ | Maccabi H
- aifa 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т17 | 
+ ✈️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Израильская 
  Премьер-лига\nСтадион: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -344,8 +345,8 @@ UID:israelpremier-20270109-ironi-kiryat-shmona-hapoel-be-er-sheva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т18 | 🏟️ | Hapoel B
- e'er Sheva 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т18 | 
+ 🏟️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -364,8 +365,8 @@ UID:israelpremier-20270116-hapoel-tel-aviv-ironi-kiryat-shmona-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т19 | ✈️ | Hapoel Te
- l Aviv 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т19 | 
+ ✈️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -384,8 +385,8 @@ UID:israelpremier-20270123-ironi-kiryat-shmona-maccabi-netanya-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т20 | 🏟️ | Maccabi 
- Netanya 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т20 | 
+ 🏟️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -404,8 +405,8 @@ UID:israelpremier-20270130-bnei-sakhnin-ironi-kiryat-shmona-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т21 | ✈️ | Bnei Sakh
- nin 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т21 | 
+ ✈️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -425,8 +426,8 @@ UID:israelpremier-20270206-ironi-kiryat-shmona-beitar-jerusalem-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т22 | 🏟️ | Beitar J
- erusalem 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т22 | 
+ 🏟️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -445,8 +446,8 @@ UID:israelpremier-20270213-hapoel-haifa-ironi-kiryat-shmona-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т23 | ✈️ | Hapoel Ha
- ifa 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т23 | 
+ ✈️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -466,8 +467,8 @@ UID:israelpremier-20270220-ironi-kiryat-shmona-hapoel-ramat-gan-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т24 | 🏟️ | Hapoel R
- amat Gan 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т24 | 
+ 🏟️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -487,8 +488,8 @@ UID:israelpremier-20270227-maccabi-tel-aviv-ironi-kiryat-shmona-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т25 | ✈️ | Maccabi T
- el Aviv 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т25 | 
+ ✈️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT
@@ -508,8 +509,8 @@ UID:israelpremier-20270306-ironi-kiryat-shmona-hapoel-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:KIRYAT SHMONA | Премьер-лига | Т26 | 🏟️ | Hapoel P
- etah Tikva 🇮🇱
+SUMMARY:KIRYAT SHMONA | Премьер-лига Беларусь | Т26 | 
+ 🏟️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:Время ожидает подтверждения · Изр
  аильская Премьер-лига
 END:VEVENT

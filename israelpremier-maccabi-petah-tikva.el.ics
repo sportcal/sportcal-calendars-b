@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Maccabi Petah Tikva · Πρέμιερ Λιγκ
+X-WR-CALNAME:Maccabi Petah Tikva · Πρέμιερ Λιγκ Λευκορω
+ σία
 X-WR-CALDESC:Data from Wikipedia (he.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
@@ -12,8 +13,8 @@ UID:israelpremier-20260822-maccabi-petah-tikva-ironi-kiryat-shmona-dia@spor
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 1η | 🏟️ | Ironi 
- Kiryat Shmona 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ η | 🏟️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -31,8 +32,8 @@ UID:israelpremier-20260829-bnei-sakhnin-maccabi-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 2η | ✈️ | Bnei Sa
- khnin 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ η | ✈️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Doha Stadium\, Sakhnin
 END:VEVENT
@@ -50,8 +51,8 @@ UID:israelpremier-20260905-maccabi-petah-tikva-ironi-tiberias-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 3η | 🏟️ | Ironi 
- Tiberias 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 3
+ η | 🏟️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -70,8 +71,8 @@ UID:israelpremier-20260915-beitar-jerusalem-maccabi-petah-tikva-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 4η | ✈️ | Beitar 
- Jerusalem 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 4
+ η | ✈️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -90,8 +91,8 @@ UID:israelpremier-20260919-maccabi-petah-tikva-hapoel-jerusalem-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 5η | 🏟️ | Hapoel
-  Jerusalem 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 5
+ η | 🏟️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -109,8 +110,8 @@ UID:israelpremier-20261010-hapoel-haifa-maccabi-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 6η | ✈️ | Hapoel 
- Haifa 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 6
+ η | ✈️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -128,8 +129,8 @@ UID:israelpremier-20261017-maccabi-petah-tikva-maccabi-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 7η | 🏟️ | Maccab
- i Haifa 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 7
+ η | 🏟️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -148,8 +149,8 @@ UID:israelpremier-20261024-hapoel-ramat-gan-maccabi-petah-tikva-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 8η | ✈️ | Hapoel 
- Ramat Gan 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 8
+ η | ✈️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Rehovot Stadium\, Rehovot
 END:VEVENT
@@ -168,8 +169,8 @@ UID:israelpremier-20261101-maccabi-petah-tikva-hapoel-be-er-sheva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 9η | 🏟️ | Hapoel
-  Be'er Sheva 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 9
+ η | 🏟️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -188,8 +189,8 @@ UID:israelpremier-20261106-maccabi-tel-aviv-maccabi-petah-tikva-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 10η | ✈️ | Maccab
- i Tel Aviv 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 0η | ✈️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -207,8 +208,8 @@ UID:israelpremier-20261127-maccabi-petah-tikva-hapoel-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 11η | 🏟️ | Hapoe
- l Tel Aviv 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 1η | 🏟️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -227,8 +228,8 @@ UID:israelpremier-20261201-maccabi-petah-tikva-hapoel-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 12η | 🏟️ | Hapoe
- l Petah Tikva 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 2η | 🏟️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -246,8 +247,8 @@ UID:israelpremier-20261207-maccabi-netanya-maccabi-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 13η | ✈️ | Maccab
- i Netanya 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 3η | ✈️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Miriam Stadium\, Netanya
 END:VEVENT
@@ -266,8 +267,8 @@ UID:israelpremier-20261212-ironi-kiryat-shmona-maccabi-petah-tikva-dia@spor
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 14η | ✈️ | Ironi 
- Kiryat Shmona 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 4η | ✈️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Miriam Stadium\, Netanya
 END:VEVENT
@@ -285,8 +286,8 @@ UID:israelpremier-20261219-maccabi-petah-tikva-bnei-sakhnin-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 15η | 🏟️ | Bnei 
- Sakhnin 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 5η | 🏟️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -304,8 +305,8 @@ UID:israelpremier-20261229-ironi-tiberias-maccabi-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 16η | ✈️ | Ironi 
- Tiberias 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 6η | ✈️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: Barel Stadium\, Nof HaGalil
 END:VEVENT
@@ -324,8 +325,8 @@ UID:israelpremier-20270102-maccabi-petah-tikva-beitar-jerusalem-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 17η | 🏟️ | Beita
- r Jerusalem 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 7η | 🏟️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Πρέμιερ Λιγκ 
  Ισραήλ\nΣτάδιο: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -344,8 +345,8 @@ UID:israelpremier-20270109-hapoel-jerusalem-maccabi-petah-tikva-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 18η | ✈️ | Hapoel
-  Jerusalem 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 8η | ✈️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -364,8 +365,8 @@ UID:israelpremier-20270116-maccabi-petah-tikva-hapoel-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 19η | 🏟️ | Hapoe
- l Haifa 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 1
+ 9η | 🏟️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -384,8 +385,8 @@ UID:israelpremier-20270123-maccabi-haifa-maccabi-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 20η | ✈️ | Maccab
- i Haifa 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 0η | ✈️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -405,8 +406,8 @@ UID:israelpremier-20270130-maccabi-petah-tikva-hapoel-ramat-gan-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 21η | 🏟️ | Hapoe
- l Ramat Gan 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 1η | 🏟️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -426,8 +427,8 @@ UID:israelpremier-20270206-hapoel-be-er-sheva-maccabi-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 22η | ✈️ | Hapoel
-  Be'er Sheva 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 2η | ✈️ | Hapoel Be'er Sheva 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -447,8 +448,8 @@ UID:israelpremier-20270213-maccabi-petah-tikva-maccabi-tel-aviv-dia@sportca
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 23η | 🏟️ | Macca
- bi Tel Aviv 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 3η | 🏟️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -467,8 +468,8 @@ UID:israelpremier-20270220-hapoel-tel-aviv-maccabi-petah-tikva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 24η | ✈️ | Hapoel
-  Tel Aviv 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 4η | ✈️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -488,8 +489,8 @@ UID:israelpremier-20270227-hapoel-petah-tikva-maccabi-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 25η | ✈️ | Hapoel
-  Petah Tikva 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 5η | ✈️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT
@@ -508,8 +509,8 @@ UID:israelpremier-20270306-maccabi-petah-tikva-maccabi-netanya-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ | 26η | 🏟️ | Macca
- bi Netanya 🇮🇱
+SUMMARY:MACCABI P. TIKVA | Πρέμιερ Λιγκ Λευκορωσία | 2
+ 6η | 🏟️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
   Ισραήλ
 END:VEVENT

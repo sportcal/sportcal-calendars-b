@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FK Šumskas · Litvanya Kupası
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260411-fk-sumskas-vilniaus-viltis-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:FK ŠUMSKAS | Litvanya Kupası | Birinci tur | 🏟️ | Vilniaus V
+ iltis 🇱🇹
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Litvanya Kupası\nStadyum: V
+ FA-Hanner stadionas\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260411-fk-sumskas-vilniaus-viltis@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260411T143000Z
+DTEND:20260411T161500Z
+SUMMARY:FK Šumskas 0-5 Vilniaus Viltis
+DESCRIPTION:Litvanya Kupası
+LOCATION:VFA-Hanner stadionas\, Vilnius
+END:VEVENT
+END:VCALENDAR
