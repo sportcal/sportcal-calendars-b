@@ -1,0 +1,751 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Südtirol · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie B.
+X-SPORTCAL-COMBINED:coppa,serieb
+BEGIN:VEVENT
+UID:coppa-20260815-catanzaro-sudtirol-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:SÜDTIROL | كوبا إيطاليا | الدور الأول | ✈
+ ️ | Catanzaro 🇮🇹
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوبا إي
+ طاليا\nالملعب: Stadio Nicola Ceravolo\, Catanzaro
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260815-catanzaro-sudtirol@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260815T160000Z
+DTEND:20260815T174500Z
+SUMMARY:Catanzaro 2-2 Südtirol
+DESCRIPTION:كوبا إيطاليا
+LOCATION:Stadio Nicola Ceravolo\, Catanzaro
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260822-sudtirol-virtus-entella-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج1 | 🏟️ | Virtus Entella 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260822-sudtirol-virtus-entella@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Südtirol 1-0 Virtus Entella
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260830-benevento-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج2 | ✈️ | Benevento 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260830-benevento-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Benevento 1-1 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260905-sudtirol-catanzaro-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج3 | 🏟️ | Catanzaro 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260905-sudtirol-catanzaro@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:Südtirol 2-0 Catanzaro
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260912-sudtirol-modena-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج4 | 🏟️ | Modena 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260912-sudtirol-modena@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Südtirol 1-1 Modena
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260915-genoa-sudtirol-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:SÜDTIROL | كوبا إيطاليا | الدور الثاني | ✈
+ ️ | Genoa 🇮🇹
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوبا إي
+ طاليا\nالملعب: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260915-genoa-sudtirol@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T160000Z
+DTEND:20260915T174500Z
+SUMMARY:Genoa - Südtirol
+DESCRIPTION:كوبا إيطاليا
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260920-arezzo-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج5 | ✈️ | Arezzo 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20260920-arezzo-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Arezzo 1-4 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261010-sudtirol-ascoli-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج6 | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261010-sudtirol-ascoli@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Südtirol 0-0 Ascoli
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261018-juve-stabia-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج7 | ✈️ | Juve Stabia 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261018-juve-stabia-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Juve Stabia 3-0 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261024-sudtirol-sampdoria-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج8 | 🏟️ | Sampdoria 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261024-sudtirol-sampdoria@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Südtirol 1-1 Sampdoria
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261027-padova-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج9 | ✈️ | Padova 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261027-padova-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:Padova 2-0 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261031-sudtirol-cesena-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج10 | 🏟️ | Cesena 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261031-sudtirol-cesena@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Südtirol 1-1 Cesena
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261107-pisa-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج11 | ✈️ | Pisa 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261107-pisa-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Pisa 2-2 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261121-sudtirol-cremonese-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج12 | 🏟️ | Cremonese 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261121-sudtirol-cremonese@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Südtirol 1-0 Cremonese
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261124-palermo-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج13 | ✈️ | Palermo 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261124-palermo-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Palermo 4-1 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261129-sudtirol-mantova-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج14 | 🏟️ | Mantova 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261129-sudtirol-mantova@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Südtirol 0-2 Mantova
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261206-avellino-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج15 | ✈️ | Avellino 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261206-avellino-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Avellino 1-1 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261209-empoli-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج16 | ✈️ | Empoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261209-empoli-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Empoli 0-2 Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261213-sudtirol-hellas-verona-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج17 | 🏟️ | Hellas Verona 🇮🇹
+DESCRIPTION:ضربة البداية: 17:15 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261213-sudtirol-hellas-verona@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART:20261213T161500Z
+DTEND:20261213T180000Z
+SUMMARY:Südtirol - Hellas Verona
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261219-vicenza-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج18 | ✈️ | Vicenza 🇮🇹
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261219-vicenza-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART:20261219T140000Z
+DTEND:20261219T154500Z
+SUMMARY:Vicenza - Südtirol
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261227-sudtirol-carrarese-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج19 | 🏟️ | Carrarese 🇮🇹
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20261227-sudtirol-carrarese@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART:20261227T140000Z
+DTEND:20261227T154500Z
+SUMMARY:Südtirol - Carrarese
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270109-sudtirol-benevento-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج20 | 🏟️ | Benevento 🇮🇹
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270109-sudtirol-benevento@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART:20270109T140000Z
+DTEND:20270109T154500Z
+SUMMARY:Südtirol - Benevento
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270116-ascoli-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج21 | ✈️ | Ascoli 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270116-ascoli-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Ascoli - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270123-sudtirol-palermo-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج22 | 🏟️ | Palermo 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270123-sudtirol-palermo@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Südtirol - Palermo · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270130-virtus-entella-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج23 | ✈️ | Virtus Entella 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270130-virtus-entella-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Virtus Entella - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270206-sudtirol-avellino-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج24 | 🏟️ | Avellino 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270206-sudtirol-avellino@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Südtirol - Avellino · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270213-modena-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج25 | ✈️ | Modena 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270213-modena-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Modena - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270220-sudtirol-arezzo-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج26 | 🏟️ | Arezzo 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270220-sudtirol-arezzo@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Südtirol - Arezzo · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270227-catanzaro-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج27 | ✈️ | Catanzaro 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270227-catanzaro-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Catanzaro - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270302-sudtirol-vicenza-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج28 | 🏟️ | Vicenza 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270302-sudtirol-vicenza@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Südtirol - Vicenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270306-mantova-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج29 | ✈️ | Mantova 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270306-mantova-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Mantova - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270313-carrarese-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج30 | ✈️ | Carrarese 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270313-carrarese-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Carrarese - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270320-sudtirol-pisa-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج31 | 🏟️ | Pisa 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270320-sudtirol-pisa@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Südtirol - Pisa · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270403-cesena-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج32 | ✈️ | Cesena 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270403-cesena-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Cesena - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270410-sudtirol-empoli-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج33 | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270410-sudtirol-empoli@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Südtirol - Empoli · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270417-cremonese-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج34 | ✈️ | Cremonese 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270417-cremonese-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Cremonese - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270424-sudtirol-padova-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج35 | 🏟️ | Padova 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270424-sudtirol-padova@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Südtirol - Padova · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270501-sampdoria-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج36 | ✈️ | Sampdoria 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270501-sampdoria-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Sampdoria - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270508-sudtirol-juve-stabia-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج37 | 🏟️ | Juve Stabia 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270508-sudtirol-juve-stabia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Südtirol - Juve Stabia · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270514-hellas-verona-sudtirol-dia@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:SÜDTIROL | الدوري الإيطالي الدرجة الثاني
+ ة | ج38 | ✈️ | Hellas Verona 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثانية
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20270514-hellas-verona-sudtirol@sportcal
+DTSTAMP:20261211T233527Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Hellas Verona - Südtirol · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثان
+ ية
+END:VEVENT
+END:VCALENDAR

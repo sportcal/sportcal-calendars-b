@@ -9,147 +9,159 @@ X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga\, Taça
 X-SPORTCAL-COMBINED:primeira,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:primeira-20260808-maritimo-casa-pia-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج1 | 
  🏟️ | Casa Pia 🇵🇹
 DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260808-maritimo-casa-pia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260808T143000Z
 DTEND:20260808T161500Z
 SUMMARY:Maritimo 1-0 Casa Pia
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-fc-famalicao-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج2 | 
  ✈️ | FC Famalicão 🇵🇹
 DESCRIPTION:ضربة البداية: 21:30 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio Municipal de Fam
+ alicão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-fc-famalicao-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260816T193000Z
 DTEND:20260816T211500Z
 SUMMARY:FC Famalicão 1-2 Maritimo
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio Municipal de Famalicão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260822-maritimo-academico-viseu-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج3 | 
  🏟️ | Academico Viseu 🇵🇹
 DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260822-maritimo-academico-viseu@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260822T143000Z
 DTEND:20260822T161500Z
 SUMMARY:Maritimo 2-2 Academico Viseu
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260829-fc-arouca-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج4 | 
  ✈️ | FC Arouca 🇵🇹
 DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio Municipal de Aro
+ uca
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260829-fc-arouca-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260829T143000Z
 DTEND:20260829T161500Z
 SUMMARY:FC Arouca 2-1 Maritimo
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio Municipal de Arouca
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260905-maritimo-benfica-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج5 | 
  🏟️ | Benfica 🇵🇹
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260905-maritimo-benfica@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260905T170000Z
 DTEND:20260905T184500Z
 SUMMARY:Maritimo 0-3 Benfica
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260914-moreirense-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج6 | 
  ✈️ | Moreirense 🇵🇹
 DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio Comendador Joaqu
+ im de Almeida Freitas
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260914-moreirense-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260914T191500Z
 DTEND:20260914T210000Z
 SUMMARY:Moreirense 3-1 Maritimo
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio Comendador Joaquim de Almeida Freitas
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260919-gil-vicente-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج7 | 
  ✈️ | Gil Vicente 🇵🇹
 DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio Cidade de Barcel
+ os
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260919-gil-vicente-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20260919T143000Z
 DTEND:20260919T161500Z
 SUMMARY:Gil Vicente 1-1 Maritimo
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261010-maritimo-fc-porto-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج8 | 
  🏟️ | FC Porto 🇵🇹
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261010-maritimo-fc-porto@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20261010T170000Z
 DTEND:20261010T184500Z
 SUMMARY:Maritimo 1-2 FC Porto
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-alcochetense-maritimo-dia@sportcal
@@ -170,21 +182,23 @@ DESCRIPTION:كأس البرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261023-vitoria-guimaraes-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج9 | 
  ✈️ | Vitoria Guimaraes 🇵🇹
 DESCRIPTION:ضربة البداية: 21:45 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio D. Afonso Henriq
+ ues
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261023-vitoria-guimaraes-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20261023T194500Z
 DTEND:20261023T213000Z
 SUMMARY:Vitoria Guimaraes 5-0 Maritimo
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio D. Afonso Henriques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20261027-sporting-cp-maritimo-dia@sportcal
@@ -207,21 +221,22 @@ LOCATION:Estádio de Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261101-maritimo-santa-clara-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج10 |
   🏟️ | Santa Clara 🇵🇹
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261101-maritimo-santa-clara@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20261101T180000Z
 DTEND:20261101T194500Z
 SUMMARY:Maritimo 0-2 Santa Clara
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves-dia@sportcal
@@ -242,57 +257,60 @@ DESCRIPTION:كأس البرتغال\nMaritimo won 3–2 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261127-maritimo-cd-nacional-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج12 |
   🏟️ | CD Nacional 🇵🇹
 DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري 
- البرتغالي الممتاز
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261127-maritimo-cd-nacional@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART:20261127T201500Z
 DTEND:20261127T220000Z
 SUMMARY:Maritimo 1-2 CD Nacional
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-sporting-portugal-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261212T013114Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج13 |
   ✈️ | Sporting Portugal 🇵🇹
-DESCRIPTION:الدوري البرتغالي الممتاز
+DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري 
+ البرتغالي الممتاز\nالملعب: Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-sporting-portugal-maritimo@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261212T013114Z
+DTSTART:20261204T201500Z
+DTEND:20261204T220000Z
 SUMMARY:Sporting Portugal 3-2 Maritimo
 DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-maritimo-rio-ave-dia@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261212T013114Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج14 |
   🏟️ | Rio Ave 🇵🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- برتغالي الممتاز
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-maritimo-rio-ave@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Maritimo - Rio Ave · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري البرتغالي الممتاز
+DTSTAMP:20261212T013114Z
+DTSTART:20261212T180000Z
+DTEND:20261212T194500Z
+SUMMARY:Maritimo - Rio Ave
+DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa-dia@sportcal
@@ -315,45 +333,45 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-estrela-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج15 |
   ✈️ | Estrela 🇵🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- برتغالي الممتاز
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ البرتغالي الممتاز\nالملعب: Estádio José Gomes
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-estrela-maritimo@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Estrela - Maritimo · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري البرتغالي الممتاز
+DTSTAMP:20261212T013114Z
+DTSTART:20261220T180000Z
+DTEND:20261220T194500Z
+SUMMARY:Estrela - Maritimo
+DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio José Gomes
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-maritimo-sporting-braga-dia@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+DTSTAMP:20261212T013114Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج16 |
   🏟️ | Sporting Braga 🇵🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- برتغالي الممتاز
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ البرتغالي الممتاز\nالملعب: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-maritimo-sporting-braga@sportcal
-DTSTAMP:20261211T181606Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Maritimo - Sporting Braga · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري البرتغالي الممتاز
+DTSTAMP:20261212T013114Z
+DTSTART:20261228T180000Z
+DTEND:20261228T194500Z
+SUMMARY:Maritimo - Sporting Braga
+DESCRIPTION:الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-alverca-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج17 |
@@ -363,16 +381,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-alverca-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Alverca - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Complexo Desportivo FC Alverca
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-casa-pia-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج18 |
@@ -382,16 +401,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-casa-pia-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Casa Pia - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio Municipal de Rio Maior
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-maritimo-fc-famalicao-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج19 |
@@ -401,16 +421,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-maritimo-fc-famalicao@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Maritimo - FC Famalicão · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-academico-viseu-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج20 |
@@ -420,16 +441,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-academico-viseu-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Academico Viseu - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio Municipal do Fontelo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-maritimo-fc-arouca-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج21 |
@@ -439,16 +461,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-maritimo-fc-arouca@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Maritimo - FC Arouca · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-benfica-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج22 |
@@ -458,16 +481,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-benfica-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Benfica - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio da Luz
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-maritimo-moreirense-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج23 |
@@ -477,16 +501,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-maritimo-moreirense@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Maritimo - Moreirense · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-maritimo-gil-vicente-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج24 |
@@ -496,16 +521,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-maritimo-gil-vicente@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Maritimo - Gil Vicente · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-fc-porto-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج25 |
@@ -515,16 +541,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-fc-porto-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:FC Porto - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Dragão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-maritimo-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج26 |
@@ -534,16 +561,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-maritimo-vitoria-guimaraes@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Maritimo - Vitoria Guimaraes · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-santa-clara-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج27 |
@@ -553,16 +581,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-santa-clara-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Santa Clara - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio de São Miguel
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-maritimo-estoril-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج28 |
@@ -572,16 +601,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-maritimo-estoril@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Maritimo - Estoril · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-cd-nacional-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج29 |
@@ -591,16 +621,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-cd-nacional-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CD Nacional - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio da Madeira
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-maritimo-sporting-portugal-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج30 |
@@ -610,16 +641,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-maritimo-sporting-portugal@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Maritimo - Sporting Portugal · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-rio-ave-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج31 |
@@ -629,16 +661,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-rio-ave-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Rio Ave - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio dos Arcos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-maritimo-estrela-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج32 |
@@ -648,16 +681,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-maritimo-estrela@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Maritimo - Estrela · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-sporting-braga-maritimo-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج33 |
@@ -667,16 +701,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-sporting-braga-maritimo@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Sporting Braga - Maritimo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio Municipal de Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-maritimo-alverca-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:MARÍTIMO | الدوري البرتغالي الممتاز | ج34 |
@@ -686,11 +721,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-maritimo-alverca@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013114Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Maritimo - Alverca · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري البرتغالي الممتاز
+LOCATION:Estádio do Marítimo
 END:VEVENT
 END:VCALENDAR

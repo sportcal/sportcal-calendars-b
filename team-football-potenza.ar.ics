@@ -1,0 +1,731 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Potenza · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie C.
+X-SPORTCAL-COMBINED:coppa,seriec
+BEGIN:VEVENT
+UID:coppa-20260808-ascoli-potenza-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:POTENZA | كوبا إيطاليا | الدور التمهيدي | 
+ ✈️ | Ascoli 🇮🇹
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كوبا إي
+ طاليا\nالملعب: Stadio Cino e Lillo Del Duca\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260808-ascoli-potenza@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T183000Z
+DTEND:20260808T201500Z
+SUMMARY:Ascoli 3-1 Potenza
+DESCRIPTION:كوبا إيطاليا
+LOCATION:Stadio Cino e Lillo Del Duca\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260821-potenza-casarano-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج1 | 🏟️ | Casarano 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260821-potenza-casarano@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:Potenza 4-1 Casarano
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260829-cosenza-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج2 | ✈️ | Cosenza 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260829-cosenza-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Cosenza 1-2 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260905-potenza-monopoli-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج3 | 🏟️ | Monopoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260905-potenza-monopoli@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:Potenza 1-0 Monopoli
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260911-salernitana-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج4 | ✈️ | Salernitana 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260911-salernitana-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Salernitana 4-2 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260915-bari-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج5 | ✈️ | Bari 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260915-bari-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Bari 0-0 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260920-potenza-cavese-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج6 | 🏟️ | Cavese 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260920-potenza-cavese@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Potenza 4-2 Cavese
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260927-barletta-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج7 | ✈️ | Barletta 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20260927-barletta-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Barletta 1-4 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261004-potenza-az-picerno-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج8 | 🏟️ | AZ Picerno 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261004-potenza-az-picerno@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Potenza 4-2 AZ Picerno
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261011-foggia-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج9 | ✈️ | Foggia 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261011-foggia-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Foggia 1-3 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261017-potenza-catania-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج10 | 🏟️ | Catania 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261017-potenza-catania@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Potenza 2-1 Catania
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261023-altamura-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج11 | ✈️ | Altamura 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261023-altamura-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Altamura 2-2 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261101-potenza-crotone-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج12 | 🏟️ | Crotone 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261101-potenza-crotone@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Potenza 4-2 Crotone
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261108-savoia-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج13 | ✈️ | Savoia 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261108-savoia-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Savoia 1-3 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261115-potenza-scafatese-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج14 | 🏟️ | Scafatese 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261115-potenza-scafatese@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Potenza 4-0 Scafatese
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261122-inter-u23-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج15 | ✈️ | Inter U23 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261122-inter-u23-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Inter U23 2-1 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261129-potenza-audace-cerignola-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج16 | 🏟️ | Audace Cerignola 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261129-potenza-audace-cerignola@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Potenza 3-2 Audace Cerignola
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261205-casertana-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج17 | ✈️ | Casertana 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261205-casertana-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Casertana 1-1 Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261212-potenza-giugliano-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج18 | 🏟️ | Giugliano 🇮🇹
+DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261212-potenza-giugliano@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART:20261212T133000Z
+DTEND:20261212T151500Z
+SUMMARY:Potenza - Giugliano
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261219-sorrento-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج19 | ✈️ | Sorrento 🇮🇹
+DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20261219-sorrento-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART:20261219T133000Z
+DTEND:20261219T151500Z
+SUMMARY:Sorrento - Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270104-casarano-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج20 | ✈️ | Casarano 🇮🇹
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270104-casarano-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART:20270104T193000Z
+DTEND:20270104T211500Z
+SUMMARY:Casarano - Potenza
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270110-potenza-cosenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج21 | 🏟️ | Cosenza 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270110-potenza-cosenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Potenza - Cosenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270117-monopoli-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج22 | ✈️ | Monopoli 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270117-monopoli-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Monopoli - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270124-potenza-salernitana-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج23 | 🏟️ | Salernitana 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270124-potenza-salernitana@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Potenza - Salernitana · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270131-potenza-bari-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج24 | 🏟️ | Bari 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270131-potenza-bari@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Potenza - Bari · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270207-cavese-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج25 | ✈️ | Cavese 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270207-cavese-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cavese - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270210-potenza-barletta-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج26 | 🏟️ | Barletta 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270210-potenza-barletta@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Potenza - Barletta · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270214-az-picerno-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج27 | ✈️ | AZ Picerno 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270214-az-picerno-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:AZ Picerno - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270221-potenza-foggia-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج28 | 🏟️ | Foggia 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270221-potenza-foggia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Potenza - Foggia · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270228-catania-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج29 | ✈️ | Catania 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270228-catania-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Catania - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270303-potenza-altamura-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج30 | 🏟️ | Altamura 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270303-potenza-altamura@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Potenza - Altamura · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270307-crotone-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج31 | ✈️ | Crotone 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270307-crotone-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Crotone - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270314-potenza-savoia-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج32 | 🏟️ | Savoia 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270314-potenza-savoia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Potenza - Savoia · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270321-scafatese-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج33 | ✈️ | Scafatese 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270321-scafatese-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Scafatese - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270327-potenza-inter-u23-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج34 | 🏟️ | Inter U23 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270327-potenza-inter-u23@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Potenza - Inter U23 · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270404-audace-cerignola-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج35 | ✈️ | Audace Cerignola 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270404-audace-cerignola-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Audace Cerignola - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270411-potenza-casertana-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج36 | 🏟️ | Casertana 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270411-potenza-casertana@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Potenza - Casertana · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270418-giugliano-potenza-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج37 | ✈️ | Giugliano 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270418-giugliano-potenza@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Giugliano - Potenza · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270425-potenza-sorrento-dia@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:POTENZA | الدوري الإيطالي الدرجة الثالثة
+  | ج38 | 🏟️ | Sorrento 🇮🇹
+DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
+ إيطالي الدرجة الثالثة
+END:VEVENT
+BEGIN:VEVENT
+UID:seriec-20270425-potenza-sorrento@sportcal
+DTSTAMP:20261212T011052Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Potenza - Sorrento · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · الدوري الإيطالي الدرجة الثال
+ ثة
+END:VEVENT
+END:VCALENDAR

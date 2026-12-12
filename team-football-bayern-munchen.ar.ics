@@ -28,21 +28,22 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260828-bayern-munchen-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:BAYERN | البوندسليغا | ج1 | 🏟️ | VfB Stuttgart 
  🇩🇪
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260828-bayern-munchen-vfb-stuttgart@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20260828T183000Z
 DTEND:20260828T201500Z
 SUMMARY:Bayern München 5-1 VfB Stuttgart
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260902-vfl-osnabruck-bayern-munchen-dia@sportcal
@@ -64,21 +65,22 @@ DESCRIPTION:كأس ألمانيا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-fc-schalke-04-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:BAYERN | البوندسليغا | ج2 | ✈️ | FC Schalke 04 🇩
  🇪
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Veltins-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-fc-schalke-04-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20260905T163000Z
 DTEND:20260905T181500Z
 SUMMARY:FC Schalke 04 0-0 Bayern München
 DESCRIPTION:البوندسليغا
+LOCATION:Veltins-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-bayern-munchen-bod-glimt-dia@sportcal
@@ -100,57 +102,60 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260913-sv-elversberg-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BAYERN | البوندسليغا | ج3 | ✈️ | SV Elversberg 🇩
  🇪
 DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Waldstadion an der Kaiserlinde
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260913-sv-elversberg-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20260913T153000Z
 DTEND:20260913T171500Z
 SUMMARY:SV Elversberg 1-2 Bayern München
 DESCRIPTION:البوندسليغا
+LOCATION:Waldstadion an der Kaiserlinde
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260918-bayern-munchen-1-fc-union-berlin-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:BAYERN | البوندسليغا | ج4 | 🏟️ | 1. FC Union Berli
  n 🇩🇪
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260918-bayern-munchen-1-fc-union-berlin@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20260918T183000Z
 DTEND:20260918T201500Z
 SUMMARY:Bayern München 7-0 1. FC Union Berlin
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261010-fc-augsburg-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BAYERN | البوندسليغا | ج5 | ✈️ | FC Augsburg 🇩
  🇪
 DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: WWK Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261010-fc-augsburg-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261010T133000Z
 DTEND:20261010T151500Z
 SUMMARY:FC Augsburg 2-2 Bayern München
 DESCRIPTION:البوندسليغا
+LOCATION:WWK Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-viking-fk-bayern-munchen-dia@sportcal
@@ -172,21 +177,22 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261017-bayern-munchen-rb-leipzig-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:BAYERN | البوندسليغا | ج6 | 🏟️ | RB Leipzig 🇩
  🇪
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261017-bayern-munchen-rb-leipzig@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261017T163000Z
 DTEND:20261017T181500Z
 SUMMARY:Bayern München 6-1 RB Leipzig
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-bayern-munchen-arsenal-dia@sportcal
@@ -208,21 +214,22 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261025-sc-freiburg-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:BAYERN | البوندسليغا | ج7 | ✈️ | SC Freiburg 🇩
  🇪
 DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Europa-Park Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261025-sc-freiburg-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:SC Freiburg 1-3 Bayern München
 DESCRIPTION:البوندسليغا
+LOCATION:Europa-Park Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayern-munchen-1-fc-magdeburg-dia@sportcal
@@ -244,21 +251,22 @@ DESCRIPTION:كأس ألمانيا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-bayern-munchen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:BAYERN | البوندسليغا | ج8 | 🏟️ | Borussia Dortmund
   🇩🇪
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-bayern-munchen-borussia-dortmund@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Bayern München 2-2 Borussia Dortmund
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-atletico-madrid-bayern-munchen-dia@sportcal
@@ -280,39 +288,41 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261107-fsv-mainz-05-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BAYERN | البوندسليغا | ج9 | ✈️ | FSV Mainz 05 🇩
  🇪
 DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: MEWA Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261107-fsv-mainz-05-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261107T143000Z
 DTEND:20261107T161500Z
 SUMMARY:FSV Mainz 05 1-2 Bayern München
 DESCRIPTION:البوندسليغا
+LOCATION:MEWA Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261120-bayern-munchen-1-fc-koln-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:BAYERN | البوندسليغا | ج10 | 🏟️ | 1.FC Köln 🇩
  🇪
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261120-bayern-munchen-1-fc-koln@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261120T193000Z
 DTEND:20261120T211500Z
 SUMMARY:Bayern München 1-1 1.FC Köln
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-lille-bayern-munchen-dia@sportcal
@@ -334,21 +344,22 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261128-hamburger-sv-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BAYERN | البوندسليغا | ج11 | ✈️ | Hamburger SV 🇩
  🇪
 DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Volksparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261128-hamburger-sv-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20261128T143000Z
 DTEND:20261128T161500Z
 SUMMARY:Hamburger SV 0-0 Bayern München
 DESCRIPTION:البوندسليغا
+LOCATION:Volksparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261201-bayern-munchen-hertha-bsc-dfb-dia@sportcal
@@ -370,20 +381,22 @@ DESCRIPTION:كأس ألمانيا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayern-munchen-sc-paderborn-07-dia@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261212T013109Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:BAYERN | البوندسليغا | ج12 | 🏟️ | SC Paderborn 07 
  🇩🇪
-DESCRIPTION:البوندسليغا
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayern-munchen-sc-paderborn-07@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261212T013109Z
+DTSTART:20261204T193000Z
+DTEND:20261204T211500Z
 SUMMARY:Bayern München 1-0 SC Paderborn 07
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-bayern-munchen-sk-slavia-praha-dia@sportcal
@@ -405,99 +418,99 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-1899-hoffenheim-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261212T013109Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 SUMMARY:BAYERN | البوندسليغا | ج13 | ✈️ | 1899 Hoffenheim 
  🇩🇪
-DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
- يغا
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: PreZero Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-1899-hoffenheim-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:1899 Hoffenheim - Bayern München · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · البوندسليغا
+DTSTAMP:20261212T013109Z
+DTSTART:20261213T163000Z
+DTEND:20261213T181500Z
+SUMMARY:1899 Hoffenheim - Bayern München
+DESCRIPTION:البوندسليغا
+LOCATION:PreZero Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-bayern-munchen-werder-bremen-dia@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261212T013109Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:BAYERN | البوندسليغا | ج14 | 🏟️ | Werder Bremen 
  🇩🇪
-DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
- يغا
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-bayern-munchen-werder-bremen@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Bayern München - Werder Bremen · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · البوندسليغا
+DTSTAMP:20261212T013109Z
+DTSTART:20261218T193000Z
+DTEND:20261218T211500Z
+SUMMARY:Bayern München - Werder Bremen
+DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-monchengladbach-bayern-munchen-dia@sportca
  l
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BAYERN | البوندسليغا | ج15 | ✈️ | Borussia Mönchen
  gladbach 🇩🇪
-DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
- يغا
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-monchengladbach-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Borussia Mönchengladbach - Bayern München · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · البوندسليغا
+DTSTAMP:20261212T013109Z
+DTSTART:20270109T173000Z
+DTEND:20270109T191500Z
+SUMMARY:Borussia Mönchengladbach - Bayern München
+DESCRIPTION:البوندسليغا
+LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-bayern-munchen-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:BAYERN | البوندسليغا | ج16 | 🏟️ | Bayer Leverkusen
   🇩🇪
-DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
- يغا
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-bayern-munchen-bayer-leverkusen@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Bayern München - Bayer Leverkusen · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · البوندسليغا
+DTSTAMP:20261212T013109Z
+DTSTART:20270113T193000Z
+DTEND:20270113T211500Z
+SUMMARY:Bayern München - Bayer Leverkusen
+DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-eintracht-frankfurt-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:BAYERN | البوندسليغا | ج17 | ✈️ | Eintracht Frankfu
  rt 🇩🇪
-DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
- يغا
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: Deutsche Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-eintracht-frankfurt-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Eintracht Frankfurt - Bayern München · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · البوندسليغا
+DTSTAMP:20261212T013109Z
+DTSTART:20270116T173000Z
+DTEND:20270116T191500Z
+SUMMARY:Eintracht Frankfurt - Bayern München
+DESCRIPTION:البوندسليغا
+LOCATION:Deutsche Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-manchester-united-bayern-munchen-dia@sportcal
@@ -519,22 +532,22 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-vfb-stuttgart-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:BAYERN | البوندسليغا | ج18 | ✈️ | VfB Stuttgart 
  🇩🇪
-DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
- يغا
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · البوند
+ سليغا\nالملعب: MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-vfb-stuttgart-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:VfB Stuttgart - Bayern München · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · البوندسليغا
+DTSTAMP:20261212T013109Z
+DTSTART:20270123T143000Z
+DTEND:20270123T161500Z
+SUMMARY:VfB Stuttgart - Bayern München
+DESCRIPTION:البوندسليغا
+LOCATION:MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-bayern-munchen-real-betis-dia@sportcal
@@ -556,7 +569,7 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-bayern-munchen-fc-schalke-04-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:BAYERN | البوندسليغا | ج19 | 🏟️ | FC Schalke 04 
@@ -566,16 +579,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-bayern-munchen-fc-schalke-04@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Bayern München - FC Schalke 04 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-bayern-munchen-sv-elversberg-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BAYERN | البوندسليغا | ج20 | 🏟️ | SV Elversberg 
@@ -585,16 +599,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-bayern-munchen-sv-elversberg@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bayern München - SV Elversberg · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-1-fc-union-berlin-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:BAYERN | البوندسليغا | ج21 | ✈️ | 1. FC Union Berli
@@ -604,16 +619,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-1-fc-union-berlin-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:1. FC Union Berlin - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Stadion An der Alten Försterei
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-bayern-munchen-fc-augsburg-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BAYERN | البوندسليغا | ج22 | 🏟️ | FC Augsburg 🇩
@@ -623,16 +639,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-bayern-munchen-fc-augsburg@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Bayern München - FC Augsburg · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-rb-leipzig-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BAYERN | البوندسليغا | ج23 | ✈️ | RB Leipzig 🇩
@@ -642,16 +659,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-rb-leipzig-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:RB Leipzig - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Red Bull Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-bayern-munchen-sc-freiburg-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:BAYERN | البوندسليغا | ج24 | 🏟️ | SC Freiburg 🇩
@@ -661,16 +679,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-bayern-munchen-sc-freiburg@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Bayern München - SC Freiburg · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-borussia-dortmund-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:BAYERN | البوندسليغا | ج25 | ✈️ | Borussia Dortmund
@@ -680,16 +699,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-borussia-dortmund-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Borussia Dortmund - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-bayern-munchen-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:BAYERN | البوندسليغا | ج26 | 🏟️ | FSV Mainz 05 
@@ -699,16 +719,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-bayern-munchen-fsv-mainz-05@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Bayern München - FSV Mainz 05 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-1-fc-koln-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BAYERN | البوندسليغا | ج27 | ✈️ | 1.FC Köln 🇩
@@ -718,16 +739,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-1-fc-koln-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:1.FC Köln - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:RheinEnergieStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayern-munchen-hamburger-sv-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:BAYERN | البوندسليغا | ج28 | 🏟️ | Hamburger SV 
@@ -737,16 +759,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayern-munchen-hamburger-sv@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bayern München - Hamburger SV · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-sc-paderborn-07-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BAYERN | البوندسليغا | ج29 | ✈️ | SC Paderborn 07 
@@ -756,16 +779,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-sc-paderborn-07-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:SC Paderborn 07 - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Home Deluxe Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-bayern-munchen-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:BAYERN | البوندسليغا | ج30 | 🏟️ | 1899 Hoffenheim 
@@ -775,16 +799,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-bayern-munchen-1899-hoffenheim@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Bayern München - 1899 Hoffenheim · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-werder-bremen-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:BAYERN | البوندسليغا | ج31 | ✈️ | Werder Bremen 
@@ -794,17 +819,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-werder-bremen-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Werder Bremen - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Weserstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayern-munchen-borussia-monchengladbach-dia@sportca
  l
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:BAYERN | البوندسليغا | ج32 | 🏟️ | Borussia Mönche
@@ -814,16 +840,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayern-munchen-borussia-monchengladbach@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bayern München - Borussia Mönchengladbach · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-bayer-leverkusen-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:BAYERN | البوندسليغا | ج33 | ✈️ | Bayer Leverkusen 
@@ -833,29 +860,31 @@ DESCRIPTION:الموعد بانتظار التأكيد · البوندسل
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-bayer-leverkusen-bayern-munchen@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Bayer Leverkusen - Bayern München · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · البوندسليغا
+LOCATION:BayArena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-bayern-munchen-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:BAYERN | البوندسليغا | ج34 | 🏟️ | Eintracht Frankf
  urt 🇩🇪
 DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · البوند
- سليغا
+ سليغا\nالملعب: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-bayern-munchen-eintracht-frankfurt@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013109Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:Bayern München - Eintracht Frankfurt
 DESCRIPTION:البوندسليغا
+LOCATION:Allianz Arena
 END:VEVENT
 END:VCALENDAR

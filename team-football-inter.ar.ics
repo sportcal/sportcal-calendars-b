@@ -104,57 +104,60 @@ LOCATION:King Saud University Stadium\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260822-inter-ac-monza-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:INTER | الدوري الإيطالي | ج1 | 🏟️ | AC Monza 
  🇮🇹
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260822-inter-ac-monza@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20260822T163000Z
 DTEND:20260822T181500Z
 SUMMARY:Inter 4-1 AC Monza
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260830-cagliari-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:INTER | الدوري الإيطالي | ج2 | ✈️ | Cagliari 
  🇮🇹
 DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Unipol Domus
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260830-cagliari-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20260830T184500Z
 DTEND:20260830T203000Z
 SUMMARY:Cagliari 0-1 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Unipol Domus
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260905-inter-napoli-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:INTER | الدوري الإيطالي | ج3 | 🏟️ | Napoli 🇮
  🇹
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260905-inter-napoli@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20260905T160000Z
 DTEND:20260905T174500Z
 SUMMARY:Inter 3-2 Napoli
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-real-madrid-inter-dia@sportcal
@@ -176,57 +179,60 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260914-inter-udinese-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:INTER | الدوري الإيطالي | ج4 | 🏟️ | Udinese 
  🇮🇹
 DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260914-inter-udinese@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20260914T184500Z
 DTEND:20260914T203000Z
 SUMMARY:Inter 5-3 Udinese
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260919-as-roma-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:INTER | الدوري الإيطالي | ج5 | ✈️ | AS Roma 🇮
  🇹
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Olimpico
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20260919-as-roma-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20260919T160000Z
 DTEND:20260919T174500Z
 SUMMARY:AS Roma 2-2 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Olimpico
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261010-inter-parma-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:INTER | الدوري الإيطالي | ج6 | 🏟️ | Parma 🇮
  🇹
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261010-inter-parma@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261010T160000Z
 DTEND:20261010T174500Z
 SUMMARY:Inter 3-0 Parma
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-inter-club-brugge-kv-dia@sportcal
@@ -248,21 +254,22 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261017-bologna-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:INTER | الدوري الإيطالي | ج7 | ✈️ | Bologna 🇮
  🇹
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Renato Dall'Ara
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261017-bologna-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Bologna 1-3 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Renato Dall'Ara
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-inter-shakhtar-donetsk-dia@sportcal
@@ -284,57 +291,60 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261025-inter-fiorentina-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:INTER | الدوري الإيطالي | ج8 | 🏟️ | Fiorentina 
  🇮🇹
 DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261025-inter-fiorentina@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261025T113000Z
 DTEND:20261025T131500Z
 SUMMARY:Inter 2-1 Fiorentina
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261028-venezia-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:INTER | الدوري الإيطالي | ج9 | ✈️ | Venezia 🇮
  🇹
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Pier Luigi Penzo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261028-venezia-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261028T173000Z
 DTEND:20261028T191500Z
 SUMMARY:Venezia 0-2 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Pier Luigi Penzo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261031-ac-milan-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:INTER | الدوري الإيطالي | ج10 | ✈️ | AC Milan 
  🇮🇹
 DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: San Siro
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261031-ac-milan-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261031T194500Z
 DTEND:20261031T213000Z
 SUMMARY:AC Milan 3-1 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:San Siro
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-feyenoord-inter-dia@sportcal
@@ -356,39 +366,41 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261108-inter-como-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:INTER | الدوري الإيطالي | ج11 | 🏟️ | Como 🇮
  🇹
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261108-inter-como@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261108T170000Z
 DTEND:20261108T184500Z
 SUMMARY:Inter 2-0 Como
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261122-atalanta-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:INTER | الدوري الإيطالي | ج12 | ✈️ | Atalanta 
  🇮🇹
 DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
- الإيطالي
+ الإيطالي\nالملعب: New Balance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261122-atalanta-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART:20261122T194500Z
 DTEND:20261122T213000Z
 SUMMARY:Atalanta 4-4 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:New Balance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-inter-vfb-stuttgart-dia@sportcal
@@ -410,20 +422,22 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261129-inter-fc-genoa-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:INTER | الدوري الإيطالي | ج13 | 🏟️ | FC Genoa 
  🇮🇹
-DESCRIPTION:الدوري الإيطالي
+DESCRIPTION:الدوري الإيطالي\nالملعب: Stadio Giuseppe Me
+ azza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261129-inter-fc-genoa@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Inter 4-0 FC Genoa
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20261201-inter-milan-genoa-dia@sportcal
@@ -446,20 +460,22 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261206-frosinone-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:INTER | الدوري الإيطالي | ج14 | ✈️ | Frosinone 
  🇮🇹
-DESCRIPTION:الدوري الإيطالي
+DESCRIPTION:الدوري الإيطالي\nالملعب: Stadio Benito Stir
+ pe
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261206-frosinone-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Frosinone 4-4 Inter
 DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Benito Stirpe
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-borussia-dortmund-inter-dia@sportcal
@@ -481,41 +497,41 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261213-inter-torino-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:INTER | الدوري الإيطالي | ج15 | 🏟️ | Torino 
  🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261213-inter-torino@sportcal
-DTSTAMP:20261211T181604Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Inter - Torino · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي
+DTSTAMP:20261212T013106Z
+DTSTART:20261213T140000Z
+DTEND:20261213T154500Z
+SUMMARY:Inter - Torino
+DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261220-lecce-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261212T013106Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:INTER | الدوري الإيطالي | ج16 | ✈️ | Lecce 🇮
  🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
+ الإيطالي\nالملعب: Stadio Via del Mare-Ettore Giardiniero
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20261220-lecce-inter@sportcal
-DTSTAMP:20261211T181604Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Lecce - Inter · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي
+DTSTAMP:20261212T013106Z
+DTSTART:20261218T194500Z
+DTEND:20261218T213000Z
+SUMMARY:Lecce - Inter
+DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Via del Mare-Ettore Giardiniero
 END:VEVENT
 BEGIN:VEVENT
 UID:supercoppait-20261222-inter-lazio-dia@sportcal
@@ -538,64 +554,64 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270103-inter-us-sassuolo-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:INTER | الدوري الإيطالي | ج17 | 🏟️ | US Sassuol
  o 🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي
+DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · الدوري 
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270103-inter-us-sassuolo@sportcal
-DTSTAMP:20261211T181604Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:Inter - US Sassuolo · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي
+DTSTAMP:20261212T013106Z
+DTSTART:20270103T113000Z
+DTEND:20270103T131500Z
+SUMMARY:Inter - US Sassuolo
+DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270106-s-s-lazio-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:INTER | الدوري الإيطالي | ج18 | ✈️ | S.S. Lazio 
  🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
+ الإيطالي\nالملعب: Stadio Olimpico
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270106-s-s-lazio-inter@sportcal
-DTSTAMP:20261211T181604Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:S.S. Lazio - Inter · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي
+DTSTAMP:20261212T013106Z
+DTSTART:20270106T194500Z
+DTEND:20270106T213000Z
+SUMMARY:S.S. Lazio - Inter
+DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Olimpico
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270110-inter-juventus-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:INTER | الدوري الإيطالي | ج19 | 🏟️ | Juventus 
  🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · الدوري 
+ الإيطالي\nالملعب: Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270110-inter-juventus@sportcal
-DTSTAMP:20261211T181604Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Inter - Juventus · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي
+DTSTAMP:20261212T013106Z
+DTSTART:20270110T194500Z
+DTEND:20270110T213000Z
+SUMMARY:Inter - Juventus
+DESCRIPTION:الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270117-parma-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:INTER | الدوري الإيطالي | ج20 | ✈️ | Parma 🇮
@@ -605,12 +621,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270117-parma-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Parma - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Ennio Tardini
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-inter-liverpool-dia@sportcal
@@ -632,7 +649,7 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270124-inter-venezia-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:INTER | الدوري الإيطالي | ج21 | 🏟️ | Venezia 
@@ -642,12 +659,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270124-inter-venezia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Inter - Venezia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter-dia@sportcal
@@ -669,7 +687,7 @@ DESCRIPTION:دوري أبطال أوروبا
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270131-napoli-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:INTER | الدوري الإيطالي | ج22 | ✈️ | Napoli 🇮
@@ -679,16 +697,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270131-napoli-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Napoli - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Diego Armando Maradona
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270207-inter-cagliari-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:INTER | الدوري الإيطالي | ج23 | 🏟️ | Cagliari 
@@ -698,16 +717,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270207-inter-cagliari@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Inter - Cagliari · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270214-inter-ac-milan-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:INTER | الدوري الإيطالي | ج24 | 🏟️ | AC Milan 
@@ -717,16 +737,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270214-inter-ac-milan@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Inter - AC Milan · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270221-fiorentina-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:INTER | الدوري الإيطالي | ج25 | ✈️ | Fiorentina 
@@ -736,16 +757,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270221-fiorentina-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Fiorentina - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Artemio Franchi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270228-inter-atalanta-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:INTER | الدوري الإيطالي | ج26 | 🏟️ | Atalanta 
@@ -755,16 +777,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270228-inter-atalanta@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Inter - Atalanta · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270307-udinese-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:INTER | الدوري الإيطالي | ج27 | ✈️ | Udinese 
@@ -774,16 +797,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270307-udinese-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Udinese - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Bluenergy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270314-torino-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:INTER | الدوري الإيطالي | ج28 | ✈️ | Torino 🇮
@@ -793,16 +817,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270314-torino-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Torino - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Olimpico Grande Torino
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270321-inter-frosinone-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:INTER | الدوري الإيطالي | ج29 | 🏟️ | Frosinone 
@@ -812,16 +837,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270321-inter-frosinone@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Inter - Frosinone · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270404-fc-genoa-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:INTER | الدوري الإيطالي | ج30 | ✈️ | FC Genoa 
@@ -831,16 +857,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270404-fc-genoa-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:FC Genoa - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Luigi Ferraris
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270411-inter-as-roma-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:INTER | الدوري الإيطالي | ج31 | 🏟️ | AS Roma 
@@ -850,16 +877,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270411-inter-as-roma@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Inter - AS Roma · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270418-ac-monza-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:INTER | الدوري الإيطالي | ج32 | ✈️ | AC Monza 
@@ -869,16 +897,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270418-ac-monza-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:AC Monza - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Brianteo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270425-inter-bologna-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:INTER | الدوري الإيطالي | ج33 | 🏟️ | Bologna 
@@ -888,16 +917,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270425-inter-bologna@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Inter - Bologna · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270502-como-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:INTER | الدوري الإيطالي | ج34 | ✈️ | Como 🇮
@@ -907,16 +937,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270502-como-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Como - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Sinigaglia
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270509-inter-lecce-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:INTER | الدوري الإيطالي | ج35 | 🏟️ | Lecce 🇮
@@ -926,16 +957,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270509-inter-lecce@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Inter - Lecce · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270516-juventus-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:INTER | الدوري الإيطالي | ج36 | ✈️ | Juventus 
@@ -945,16 +977,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270516-juventus-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Juventus - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Allianz Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270523-inter-s-s-lazio-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:INTER | الدوري الإيطالي | ج37 | 🏟️ | S.S. Lazio
@@ -964,16 +997,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270523-inter-s-s-lazio@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Inter - S.S. Lazio · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Stadio Giuseppe Meazza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270530-us-sassuolo-inter-dia@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:INTER | الدوري الإيطالي | ج38 | ✈️ | US Sassuolo
@@ -983,11 +1017,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-20270530-us-sassuolo-inter@sportcal
-DTSTAMP:20261211T181604Z
+DTSTAMP:20261212T013106Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:US Sassuolo - Inter · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي
+LOCATION:Mapei Stadium – Città del Tricolore
 END:VEVENT
 END:VCALENDAR

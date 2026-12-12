@@ -8,429 +8,453 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:championship-20260815-stoke-city-swansea-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:STOKE | چمپیونشیپ | ه1 | 🏟️ | Swansea City 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260815-stoke-city-swansea-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260815T140000Z
 DTEND:20260815T154500Z
 SUMMARY:Stoke City 1-2 Swansea City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260822-southampton-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:STOKE | چمپیونشیپ | ه2 | ✈️ | Southampton 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: St Mary's Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260822-southampton-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Southampton 3-1 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:St Mary's Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260829-wolverhampton-wanderers-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:STOKE | چمپیونشیپ | ه3 | ✈️ | Wolverhampton Wanderers
   🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Molineux Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260829-wolverhampton-wanderers-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260829T113000Z
 DTEND:20260829T131500Z
 SUMMARY:Wolverhampton Wanderers 4-1 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Molineux Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260901-stoke-city-norwich-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:STOKE | چمپیونشیپ | ه4 | 🏟️ | Norwich City 🇬🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260901-stoke-city-norwich-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260901T190000Z
 DTEND:20260901T204500Z
 SUMMARY:Stoke City 1-0 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260905-stoke-city-charlton-athletic-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:STOKE | چمپیونشیپ | ه5 | 🏟️ | Charlton Athletic 🇬
  🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260905-stoke-city-charlton-athletic@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260905T113000Z
 DTEND:20260905T131500Z
 SUMMARY:Stoke City 4-0 Charlton Athletic
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260908-cardiff-city-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:STOKE | چمپیونشیپ | ه6 | ✈️ | Cardiff City 🇬🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Cardiff City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260908-cardiff-city-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
 SUMMARY:Cardiff City 1-1 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Cardiff City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260912-watford-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:STOKE | چمپیونشیپ | ه7 | ✈️ | Watford FC 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Vicarage Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260912-watford-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Watford FC 1-2 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Vicarage Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260919-stoke-city-sheffield-united-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:STOKE | چمپیونشیپ | ه8 | 🏟️ | Sheffield United 🇬
  🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260919-stoke-city-sheffield-united@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260919T113000Z
 DTEND:20260919T131500Z
 SUMMARY:Stoke City 2-1 Sheffield United
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261010-bolton-wanderers-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:STOKE | چمپیونشیپ | ه9 | ✈️ | Bolton Wanderers FC 
  🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Toughsheet Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261010-bolton-wanderers-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Bolton Wanderers FC 1-2 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Toughsheet Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261013-stoke-city-middlesbrough-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:STOKE | چمپیونشیپ | ه10 | 🏟️ | Middlesbrough 🇬
  🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261013-stoke-city-middlesbrough@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261013T190000Z
 DTEND:20261013T204500Z
 SUMMARY:Stoke City 2-3 Middlesbrough
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261017-derby-county-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:STOKE | چمپیونشیپ | ه11 | ✈️ | Derby County 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Pride Park Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261017-derby-county-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Derby County 0-1 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Pride Park Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261024-stoke-city-bristol-city-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:STOKE | چمپیونشیپ | ه12 | 🏟️ | Bristol City FC 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261024-stoke-city-bristol-city-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Stoke City 0-0 Bristol City FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261031-stoke-city-preston-north-end-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:STOKE | چمپیونشیپ | ه13 | 🏟️ | Preston North End FC 
  🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261031-stoke-city-preston-north-end-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261031T123000Z
 DTEND:20261031T141500Z
 SUMMARY:Stoke City 2-0 Preston North End FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261103-blackburn-rovers-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:STOKE | چمپیونشیپ | ه14 | ✈️ | Blackburn Rovers 🇬
  🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261103-blackburn-rovers-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261103T194500Z
 DTEND:20261103T213000Z
 SUMMARY:Blackburn Rovers 1-2 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261107-portsmouth-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:STOKE | چمپیونشیپ | ه15 | ✈️ | Portsmouth FC 🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Fratton Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261107-portsmouth-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261107T123000Z
 DTEND:20261107T141500Z
 SUMMARY:Portsmouth FC 1-2 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Fratton Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261121-stoke-city-birmingham-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:STOKE | چمپیونشیپ | ه16 | 🏟️ | Birmingham City 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261121-stoke-city-birmingham-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Stoke City 1-0 Birmingham City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261125-stoke-city-millwall-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:STOKE | چمپیونشیپ | ه17 | 🏟️ | Millwall FC 🇬🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261125-stoke-city-millwall-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261125T200000Z
 DTEND:20261125T214500Z
 SUMMARY:Stoke City 2-1 Millwall FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261128-west-ham-united-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:STOKE | چمپیونشیپ | ه18 | ✈️ | West Ham United 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: London Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261128-west-ham-united-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:West Ham United 1-0 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:London Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261205-stoke-city-queens-park-rangers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:STOKE | چمپیونشیپ | ه19 | 🏟️ | Queens Park Rangers 
  🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261205-stoke-city-queens-park-rangers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Stoke City 1-0 Queens Park Rangers
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261209-lincoln-city-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:STOKE | چمپیونشیپ | ه20 | ✈️ | Lincoln City FC 🇬
  🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Sincil Bank
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261209-lincoln-city-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261209T194500Z
 DTEND:20261209T213000Z
 SUMMARY:Lincoln City FC 2-0 Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Sincil Bank
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-stoke-city-west-bromwich-albion-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:STOKE | چمپیونشیپ | ه21 | 🏟️ | West Bromwich Albion 
  🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-stoke-city-west-bromwich-albion@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261212T123000Z
 DTEND:20261212T141500Z
 SUMMARY:Stoke City - West Bromwich Albion
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-burnley-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:STOKE | چمپیونشیپ | ه22 | ✈️ | Burnley FC 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Turf Moor
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-burnley-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Burnley FC - Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Turf Moor
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-stoke-city-wrexham-afc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:STOKE | چمپیونشیپ | ه23 | 🏟️ | Wrexham AFC 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-stoke-city-wrexham-afc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Stoke City - Wrexham AFC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-bristol-city-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:STOKE | چمپیونشیپ | ه24 | ✈️ | Bristol City FC 🇬
  🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال
+ ف‌ال\nورزشگاه: Ashton Gate
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-bristol-city-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261229T194500Z
 DTEND:20261229T213000Z
 SUMMARY:Bristol City FC - Stoke City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
+LOCATION:Ashton Gate
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-west-bromwich-albion-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:STOKE | چمپیونشیپ | ه25 | ✈️ | West Bromwich Albion 
@@ -440,16 +464,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-west-bromwich-albion-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:West Bromwich Albion - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:The Hawthorns
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-stoke-city-derby-county-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:STOKE | چمپیونشیپ | ه26 | 🏟️ | Derby County 🇬🇧
@@ -458,16 +483,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-stoke-city-derby-county@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Stoke City - Derby County · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-preston-north-end-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:STOKE | چمپیونشیپ | ه27 | ✈️ | Preston North End FC 
@@ -477,16 +503,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-preston-north-end-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Preston North End FC - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Deepdale
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-stoke-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:STOKE | چمپیونشیپ | ه28 | 🏟️ | Blackburn Rovers 🇬
@@ -496,16 +523,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-stoke-city-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Stoke City - Blackburn Rovers · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-stoke-city-portsmouth-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:STOKE | چمپیونشیپ | ه29 | 🏟️ | Portsmouth FC 🇬
@@ -515,16 +543,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-stoke-city-portsmouth-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Stoke City - Portsmouth FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-birmingham-city-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:STOKE | چمپیونشیپ | ه30 | ✈️ | Birmingham City 🇬
@@ -534,16 +563,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-birmingham-city-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Birmingham City - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:St Andrew's
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-stoke-city-watford-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:STOKE | چمپیونشیپ | ه31 | 🏟️ | Watford FC 🇬🇧
@@ -552,16 +582,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-stoke-city-watford-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Stoke City - Watford FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270217-middlesbrough-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:STOKE | چمپیونشیپ | ه32 | ✈️ | Middlesbrough 🇬🇧
@@ -570,16 +601,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270217-middlesbrough-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Middlesbrough - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Riverside Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-sheffield-united-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:STOKE | چمپیونشیپ | ه33 | ✈️ | Sheffield United 🇬
@@ -589,16 +621,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-sheffield-united-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sheffield United - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Bramall Lane
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-stoke-city-bolton-wanderers-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:STOKE | چمپیونشیپ | ه34 | 🏟️ | Bolton Wanderers FC 
@@ -608,16 +641,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-stoke-city-bolton-wanderers-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stoke City - Bolton Wanderers FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270303-stoke-city-southampton-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:STOKE | چمپیونشیپ | ه35 | 🏟️ | Southampton 🇬🇧
@@ -626,16 +660,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270303-stoke-city-southampton@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Stoke City - Southampton · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-swansea-city-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:STOKE | چمپیونشیپ | ه36 | ✈️ | Swansea City 🇬🇧
@@ -644,16 +679,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-swansea-city-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Swansea City - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Swansea.com Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-stoke-city-west-ham-united-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:STOKE | چمپیونشیپ | ه37 | 🏟️ | West Ham United 🇬
@@ -663,16 +699,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-stoke-city-west-ham-united@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Stoke City - West Ham United · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270316-queens-park-rangers-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:STOKE | چمپیونشیپ | ه38 | ✈️ | Queens Park Rangers 
@@ -682,16 +719,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270316-queens-park-rangers-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Queens Park Rangers - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Loftus Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-wrexham-afc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:STOKE | چمپیونشیپ | ه39 | ✈️ | Wrexham AFC 🇬🇧
@@ -700,16 +738,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-wrexham-afc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Wrexham AFC - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Racecourse Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-stoke-city-burnley-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:STOKE | چمپیونشیپ | ه40 | 🏟️ | Burnley FC 🇬🇧
@@ -718,16 +757,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-stoke-city-burnley-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Stoke City - Burnley FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270406-stoke-city-cardiff-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:STOKE | چمپیونشیپ | ه41 | 🏟️ | Cardiff City 🇬🇧
@@ -736,16 +776,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270406-stoke-city-cardiff-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Stoke City - Cardiff City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-charlton-athletic-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:STOKE | چمپیونشیپ | ه42 | ✈️ | Charlton Athletic 🇬
@@ -755,16 +796,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-charlton-athletic-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Charlton Athletic - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:The Valley
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-stoke-city-wolverhampton-wanderers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:STOKE | چمپیونشیپ | ه43 | 🏟️ | Wolverhampton Wandere
@@ -774,16 +816,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-stoke-city-wolverhampton-wanderers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Stoke City - Wolverhampton Wanderers · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270420-norwich-city-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:STOKE | چمپیونشیپ | ه44 | ✈️ | Norwich City 🇬🇧
@@ -792,16 +835,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270420-norwich-city-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Norwich City - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:Carrow Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-stoke-city-lincoln-city-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:STOKE | چمپیونشیپ | ه45 | 🏟️ | Lincoln City FC 🇬
@@ -811,16 +855,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-stoke-city-lincoln-city-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Stoke City - Lincoln City FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-millwall-fc-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:STOKE | چمپیونشیپ | ه46 | ✈️ | Millwall FC 🇬🇧
@@ -829,11 +874,12 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-millwall-fc-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Millwall FC - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
+LOCATION:The Den
 END:VEVENT
 END:VCALENDAR

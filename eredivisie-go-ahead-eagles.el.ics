@@ -8,356 +8,398 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:eredivisie-20260808-go-ahead-eagles-willem-ii-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GO AHEAD | Έρεντιβιζι | 1η | 🏟️ | Willem II 🇳
  🇱
-DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260808-go-ahead-eagles-willem-ii@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260808T164500Z
 DTEND:20260808T183000Z
 SUMMARY:Go Ahead Eagles 4-1 Willem II
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260816-feyenoord-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:GO AHEAD | Έρεντιβιζι | 2η | ✈️ | Feyenoord 🇳🇱
-DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Kuip
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260816-feyenoord-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260816T123000Z
 DTEND:20260816T141500Z
 SUMMARY:Feyenoord 2-2 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Kuip
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260823-go-ahead-eagles-ado-den-haag-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GO AHEAD | Έρεντιβιζι | 3η | 🏟️ | ADO Den Haag 🇳
  🇱
-DESCRIPTION:Έναρξη: 12:15 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 12:15 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260823-go-ahead-eagles-ado-den-haag@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260823T101500Z
 DTEND:20260823T120000Z
 SUMMARY:Go Ahead Eagles 3-1 ADO Den Haag
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260829-az-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:GO AHEAD | Έρεντιβιζι | 4η | ✈️ | AZ 🇳🇱
-DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: AFAS Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260829-az-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260829T164500Z
 DTEND:20260829T183000Z
 SUMMARY:AZ 5-2 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:AFAS Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260908-fc-utrecht-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:GO AHEAD | Έρεντιβιζι | 5η | ✈️ | FC Utrecht 🇳
  🇱
-DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Stadion Galgenwaard
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260908-fc-utrecht-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260908T120000Z
 DTEND:20260908T134500Z
 SUMMARY:FC Utrecht 3-3 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Stadion Galgenwaard
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260912-go-ahead-eagles-fc-groningen-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GO AHEAD | Έρεντιβιζι | 6η | 🏟️ | FC Groningen 🇳
  🇱
-DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260912-go-ahead-eagles-fc-groningen@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260912T164500Z
 DTEND:20260912T183000Z
 SUMMARY:Go Ahead Eagles 1-1 FC Groningen
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260920-n-e-c-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:GO AHEAD | Έρεντιβιζι | 7η | ✈️ | N.E.C. 🇳🇱
-DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20260920-n-e-c-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20260920T144500Z
 DTEND:20260920T163000Z
 SUMMARY:N.E.C. 1-1 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261010-go-ahead-eagles-sparta-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:GO AHEAD | Έρεντιβιζι | 8η | 🏟️ | Sparta 🇳🇱
-DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261010-go-ahead-eagles-sparta@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261010T143000Z
 DTEND:20261010T161500Z
 SUMMARY:Go Ahead Eagles 3-3 Sparta
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261018-pec-zwolle-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:GO AHEAD | Έρεντιβιζι | 9η | ✈️ | PEC Zwolle 🇳
  🇱
-DESCRIPTION:Έναρξη: 12:15 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 12:15 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: MAC³PARK stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261018-pec-zwolle-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261018T101500Z
 DTEND:20261018T120000Z
 SUMMARY:PEC Zwolle 4-1 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:MAC³PARK stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261023-go-ahead-eagles-telstar-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:GO AHEAD | Έρεντιβιζι | 10η | 🏟️ | Telstar 🇳🇱
-DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261023-go-ahead-eagles-telstar@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261023T180000Z
 DTEND:20261023T194500Z
 SUMMARY:Go Ahead Eagles 3-2 Telstar
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261031-sc-cambuur-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:GO AHEAD | Έρεντιβιζι | 11η | ✈️ | SC Cambuur 🇳
  🇱
-DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Kooi Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261031-sc-cambuur-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261031T200000Z
 DTEND:20261031T214500Z
 SUMMARY:SC Cambuur 4-0 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Kooi Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261107-excelsior-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:GO AHEAD | Έρεντιβιζι | 12η | ✈️ | Excelsior 🇳
  🇱
-DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Van Donge & De Roo Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261107-excelsior-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261107T200000Z
 DTEND:20261107T214500Z
 SUMMARY:Excelsior 0-1 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Van Donge & De Roo Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261122-go-ahead-eagles-fortuna-sittard-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GO AHEAD | Έρεντιβιζι | 13η | 🏟️ | Fortuna Sittard 
  🇳🇱
-DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261122-go-ahead-eagles-fortuna-sittard@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261122T154500Z
 DTEND:20261122T173000Z
 SUMMARY:Go Ahead Eagles 0-1 Fortuna Sittard
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261128-psv-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:GO AHEAD | Έρεντιβιζι | 14η | ✈️ | PSV 🇳🇱
-DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Philips Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261128-psv-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261128T174500Z
 DTEND:20261128T193000Z
 SUMMARY:PSV 4-0 Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Philips Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261206-go-ahead-eagles-fc-twente-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:GO AHEAD | Έρεντιβιζι | 15η | 🏟️ | FC Twente 🇳
  🇱
-DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261206-go-ahead-eagles-fc-twente@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261206T133000Z
 DTEND:20261206T151500Z
 SUMMARY:Go Ahead Eagles 3-2 FC Twente
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261212-sc-heerenveen-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:GO AHEAD | Έρεντιβιζι | 16η | ✈️ | sc Heerenveen 
  🇳🇱
-DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Abe Lenstra Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261212-sc-heerenveen-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261212T174500Z
 DTEND:20261212T193000Z
 SUMMARY:sc Heerenveen - Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Abe Lenstra Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261220-go-ahead-eagles-ajax-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:GO AHEAD | Έρεντιβιζι | 17η | 🏟️ | Ajax 🇳🇱
-DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20261220-go-ahead-eagles-ajax@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20261220T154500Z
 DTEND:20261220T173000Z
 SUMMARY:Go Ahead Eagles - Ajax
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270110-fc-groningen-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:GO AHEAD | Έρεντιβιζι | 18η | ✈️ | FC Groningen 🇳
  🇱
-DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Euroborg
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270110-fc-groningen-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20270110T154500Z
 DTEND:20270110T173000Z
 SUMMARY:FC Groningen - Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Euroborg
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270117-go-ahead-eagles-az-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:GO AHEAD | Έρεντιβιζι | 19η | 🏟️ | AZ 🇳🇱
-DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270117-go-ahead-eagles-az@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20270117T133000Z
 DTEND:20270117T151500Z
 SUMMARY:Go Ahead Eagles - AZ
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270124-go-ahead-eagles-sc-cambuur-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:GO AHEAD | Έρεντιβιζι | 20η | 🏟️ | SC Cambuur 🇳
  🇱
-DESCRIPTION:Έναρξη: 12:15 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 12:15 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270124-go-ahead-eagles-sc-cambuur@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20270124T111500Z
 DTEND:20270124T130000Z
 SUMMARY:Go Ahead Eagles - SC Cambuur
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270130-ado-den-haag-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:GO AHEAD | Έρεντιβιζι | 21η | ✈️ | ADO Den Haag 🇳
  🇱
-DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Werktalent Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270130-ado-den-haag-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20270130T174500Z
 DTEND:20270130T193000Z
 SUMMARY:ADO Den Haag - Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Werktalent Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270213-go-ahead-eagles-pec-zwolle-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GO AHEAD | Έρεντιβιζι | 22η | 🏟️ | PEC Zwolle 🇳
@@ -366,16 +408,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270213-go-ahead-eagles-pec-zwolle@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Go Ahead Eagles - PEC Zwolle · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270220-ajax-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:GO AHEAD | Έρεντιβιζι | 23η | ✈️ | Ajax 🇳🇱
@@ -383,16 +426,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270220-ajax-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ajax - Go Ahead Eagles · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:Johan Cruyff Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270227-telstar-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GO AHEAD | Έρεντιβιζι | 24η | ✈️ | Telstar 🇳🇱
@@ -400,16 +444,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270227-telstar-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Telstar - Go Ahead Eagles · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:BUKO Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270306-go-ahead-eagles-excelsior-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GO AHEAD | Έρεντιβιζι | 25η | 🏟️ | Excelsior 🇳
@@ -418,16 +463,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270306-go-ahead-eagles-excelsior@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Go Ahead Eagles - Excelsior · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270313-go-ahead-eagles-feyenoord-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GO AHEAD | Έρεντιβιζι | 26η | 🏟️ | Feyenoord 🇳
@@ -436,16 +482,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270313-go-ahead-eagles-feyenoord@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Go Ahead Eagles - Feyenoord · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270320-fc-twente-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:GO AHEAD | Έρεντιβιζι | 27η | ✈️ | FC Twente 🇳
@@ -454,16 +501,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270320-fc-twente-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FC Twente - Go Ahead Eagles · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Grolsch Veste
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270403-go-ahead-eagles-n-e-c-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GO AHEAD | Έρεντιβιζι | 28η | 🏟️ | N.E.C. 🇳🇱
@@ -471,16 +519,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270403-go-ahead-eagles-n-e-c@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Go Ahead Eagles - N.E.C. · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270410-sparta-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:GO AHEAD | Έρεντιβιζι | 29η | ✈️ | Sparta 🇳🇱
@@ -488,16 +537,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270410-sparta-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sparta - Go Ahead Eagles · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:Sparta Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270424-go-ahead-eagles-fc-utrecht-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:GO AHEAD | Έρεντιβιζι | 30η | 🏟️ | FC Utrecht 🇳
@@ -506,16 +556,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270424-go-ahead-eagles-fc-utrecht@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Go Ahead Eagles - FC Utrecht · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270501-go-ahead-eagles-psv-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GO AHEAD | Έρεντιβιζι | 31η | 🏟️ | PSV 🇳🇱
@@ -523,16 +574,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270501-go-ahead-eagles-psv@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Go Ahead Eagles - PSV · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270508-fortuna-sittard-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:GO AHEAD | Έρεντιβιζι | 32η | ✈️ | Fortuna Sittard 
@@ -541,45 +593,50 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Έρεντιβιζι
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270508-fortuna-sittard-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Fortuna Sittard - Go Ahead Eagles · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Έρεντιβιζι
+LOCATION:Fortuna Sittard Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270516-go-ahead-eagles-sc-heerenveen-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:GO AHEAD | Έρεντιβιζι | 33η | 🏟️ | sc Heerenveen 
  🇳🇱
-DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270516-go-ahead-eagles-sc-heerenveen@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20270516T123000Z
 DTEND:20270516T141500Z
 SUMMARY:Go Ahead Eagles - sc Heerenveen
 DESCRIPTION:Έρεντιβιζι
+LOCATION:De Adelaarshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270523-willem-ii-go-ahead-eagles-dia@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:GO AHEAD | Έρεντιβιζι | 34η | ✈️ | Willem II 🇳
  🇱
-DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Έρεντιβιζι\nΣ
+ τάδιο: Koning Willem II Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:eredivisie-20270523-willem-ii-go-ahead-eagles@sportcal
-DTSTAMP:20261211T181606Z
+DTSTAMP:20261212T013117Z
 DTSTART:20270523T123000Z
 DTEND:20270523T141500Z
 SUMMARY:Willem II - Go Ahead Eagles
 DESCRIPTION:Έρεντιβιζι
+LOCATION:Koning Willem II Stadion
 END:VEVENT
 END:VCALENDAR
