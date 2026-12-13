@@ -9,7 +9,7 @@ X-SPORTCAL-COMBINED:bundesliga,dfbpokal
 BEGIN:VEVENT
 UID:dfbpokal-20260823-tsv-schott-mainz-borussia-monchengladbach-dia@sportca
  l
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GLADBACH | DFB-Ποκάλ | Γύρος 1 | ✈️ | TSV Schott Main
@@ -18,7 +18,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · DFB-Ποκάλ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260823-tsv-schott-mainz-borussia-monchengladbach@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261213T080439Z
 DTSTART:20260823T133000Z
 DTEND:20260823T151500Z
 SUMMARY:TSV Schott Mainz 0-5 Borussia Mönchengladbach
@@ -26,7 +26,7 @@ DESCRIPTION:DFB-Ποκάλ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-rb-leipzig-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 1η | ✈️ | RB Leipzig 
@@ -36,7 +36,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-rb-leipzig-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20260829T133000Z
 DTEND:20260829T151500Z
 SUMMARY:RB Leipzig 3-0 Borussia Mönchengladbach
@@ -45,7 +45,7 @@ LOCATION:Red Bull Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-borussia-monchengladbach-sv-elversberg-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 2η | 🏟️ | SV Elversbe
@@ -55,7 +55,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-borussia-monchengladbach-sv-elversberg@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20260905T133000Z
 DTEND:20260905T151500Z
 SUMMARY:Borussia Mönchengladbach 3-4 SV Elversberg
@@ -64,7 +64,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-sc-freiburg-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 3η | ✈️ | SC Freiburg 
@@ -74,7 +74,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-sc-freiburg-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20260912T133000Z
 DTEND:20260912T151500Z
 SUMMARY:SC Freiburg 5-0 Borussia Mönchengladbach
@@ -83,7 +83,7 @@ LOCATION:Europa-Park Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260919-borussia-monchengladbach-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 4η | 🏟️ | FSV Mainz 0
@@ -93,7 +93,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260919-borussia-monchengladbach-fsv-mainz-05@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20260919T133000Z
 DTEND:20260919T151500Z
 SUMMARY:Borussia Mönchengladbach 3-4 FSV Mainz 05
@@ -102,7 +102,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261011-1-fc-koln-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 5η | ✈️ | 1.FC Köln 
@@ -112,7 +112,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261011-1-fc-koln-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261011T133000Z
 DTEND:20261011T151500Z
 SUMMARY:1.FC Köln 2-1 Borussia Mönchengladbach
@@ -122,7 +122,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-borussia-monchengladbach-1899-hoffenheim-dia@sportc
  al
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 6η | 🏟️ | 1899 Hoffen
@@ -132,7 +132,7 @@ DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-borussia-monchengladbach-1899-hoffenheim@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Borussia Mönchengladbach 1-2 1899 Hoffenheim
@@ -141,7 +141,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261023-vfb-stuttgart-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 7η | ✈️ | VfB Stuttgar
@@ -151,7 +151,7 @@ DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261023-vfb-stuttgart-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261023T183000Z
 DTEND:20261023T201500Z
 SUMMARY:VfB Stuttgart 2-3 Borussia Mönchengladbach
@@ -160,7 +160,7 @@ LOCATION:MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261027-borussia-monchengladbach-karlsruher-sc-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:GLADBACH | DFB-Ποκάλ | Γύρος 2 | 🏟️ | Karlsruher SC 
@@ -169,7 +169,7 @@ DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · DFB-Ποκάλ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261027-borussia-monchengladbach-karlsruher-sc@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261027T194500Z
 DTEND:20261027T213000Z
 SUMMARY:Borussia Mönchengladbach 2-0 Karlsruher SC
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-borussia-monchengladbach-sc-paderborn-07-dia@sportc
  al
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 8η | 🏟️ | SC Paderbor
@@ -188,7 +188,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-borussia-monchengladbach-sc-paderborn-07@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261031T143000Z
 DTEND:20261031T161500Z
 SUMMARY:Borussia Mönchengladbach 0-0 SC Paderborn 07
@@ -197,7 +197,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261106-hamburger-sv-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 9η | ✈️ | Hamburger SV
@@ -207,7 +207,7 @@ DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261106-hamburger-sv-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261106T193000Z
 DTEND:20261106T211500Z
 SUMMARY:Hamburger SV 3-1 Borussia Mönchengladbach
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund-dia@spor
  tcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 10η | 🏟️ | Borussia D
@@ -227,7 +227,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Borussia Mönchengladbach 0-1 Borussia Dortmund
@@ -236,7 +236,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261127-werder-bremen-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 11η | ✈️ | Werder Brem
@@ -246,7 +246,7 @@ DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261127-werder-bremen-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261127T193000Z
 DTEND:20261127T211500Z
 SUMMARY:Werder Bremen 3-3 Borussia Mönchengladbach
@@ -256,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261201-borussia-monchengladbach-sv-darmstadt-98-dfb-dia@spor
  tcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:GLADBACH | DFB-Ποκάλ | Φάση των 16 | 🏟️ | SV Darms
@@ -265,7 +265,7 @@ DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · DFB-Ποκάλ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261201-borussia-monchengladbach-sv-darmstadt-98-dfb@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261201T194500Z
 DTEND:20261201T213000Z
 SUMMARY:Borussia Mönchengladbach 1-2 SV Darmstadt 98 [DFB]
@@ -274,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayer-leverkusen-borussia-monchengladbach-dia@sport
  cal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 12η | ✈️ | Bayer Lever
@@ -284,7 +284,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayer-leverkusen-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:Bayer Leverkusen 3-1 Borussia Mönchengladbach
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-monchengladbach-eintracht-frankfurt-dia@sp
  ortcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 13η | 🏟️ | Eintracht 
@@ -305,16 +305,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-monchengladbach-eintracht-frankfurt@sportc
  al
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261212T173000Z
 DTEND:20261212T191500Z
-SUMMARY:Borussia Mönchengladbach - Eintracht Frankfurt
+SUMMARY:Borussia Mönchengladbach 2-2 Eintracht Frankfurt
 DESCRIPTION:Μπουντεσλίγκα
 LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-fc-schalke-04-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 14η | ✈️ | FC Schalke 
@@ -324,7 +324,7 @@ DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-fc-schalke-04-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261220T183000Z
 DTEND:20261220T201500Z
 SUMMARY:FC Schalke 04 - Borussia Mönchengladbach
@@ -334,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-monchengladbach-bayern-munchen-dia@sportca
  l
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 15η | 🏟️ | Bayern Mü
@@ -344,7 +344,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-monchengladbach-bayern-munchen@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20270109T173000Z
 DTEND:20270109T191500Z
 SUMMARY:Borussia Mönchengladbach - Bayern München
@@ -353,7 +353,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-fc-augsburg-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 16η | ✈️ | FC Augsburg
@@ -363,7 +363,7 @@ DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-fc-augsburg-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20270112T193000Z
 DTEND:20270112T211500Z
 SUMMARY:FC Augsburg - Borussia Mönchengladbach
@@ -373,7 +373,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-monchengladbach-1-fc-union-berlin-dia@spor
  tcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 17η | 🏟️ | 1. FC Unio
@@ -383,7 +383,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-monchengladbach-1-fc-union-berlin@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20270116T143000Z
 DTEND:20270116T161500Z
 SUMMARY:Borussia Mönchengladbach - 1. FC Union Berlin
@@ -392,7 +392,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-borussia-monchengladbach-rb-leipzig-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 18η | 🏟️ | RB Leipzig
@@ -402,7 +402,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-borussia-monchengladbach-rb-leipzig@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20270123T143000Z
 DTEND:20270123T161500Z
 SUMMARY:Borussia Mönchengladbach - RB Leipzig
@@ -411,7 +411,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-sv-elversberg-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 19η | ✈️ | SV Elversbe
@@ -421,7 +421,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-sv-elversberg-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SV Elversberg - Borussia Mönchengladbach · TBD
@@ -432,7 +432,7 @@ LOCATION:Waldstadion an der Kaiserlinde
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-borussia-monchengladbach-sc-freiburg-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 20η | 🏟️ | SC Freibur
@@ -442,7 +442,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-borussia-monchengladbach-sc-freiburg@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Borussia Mönchengladbach - SC Freiburg · TBD
@@ -453,7 +453,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-fsv-mainz-05-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 21η | ✈️ | FSV Mainz 0
@@ -463,7 +463,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-fsv-mainz-05-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:FSV Mainz 05 - Borussia Mönchengladbach · TBD
@@ -474,7 +474,7 @@ LOCATION:MEWA Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-borussia-monchengladbach-1-fc-koln-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 22η | 🏟️ | 1.FC Köln
@@ -484,7 +484,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-borussia-monchengladbach-1-fc-koln@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Borussia Mönchengladbach - 1.FC Köln · TBD
@@ -496,7 +496,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-1899-hoffenheim-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 23η | ✈️ | 1899 Hoffen
@@ -506,7 +506,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-1899-hoffenheim-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:1899 Hoffenheim - Borussia Mönchengladbach · TBD
@@ -517,7 +517,7 @@ LOCATION:PreZero Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-borussia-monchengladbach-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 24η | 🏟️ | VfB Stuttg
@@ -527,7 +527,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-borussia-monchengladbach-vfb-stuttgart@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Borussia Mönchengladbach - VfB Stuttgart · TBD
@@ -539,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-sc-paderborn-07-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 25η | ✈️ | SC Paderbor
@@ -549,7 +549,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-sc-paderborn-07-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SC Paderborn 07 - Borussia Mönchengladbach · TBD
@@ -560,7 +560,7 @@ LOCATION:Home Deluxe Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-borussia-monchengladbach-hamburger-sv-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 26η | 🏟️ | Hamburger 
@@ -570,7 +570,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-borussia-monchengladbach-hamburger-sv@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Borussia Mönchengladbach - Hamburger SV · TBD
@@ -582,7 +582,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach-dia@spor
  tcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 27η | ✈️ | Borussia Do
@@ -592,7 +592,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Borussia Dortmund - Borussia Mönchengladbach · TBD
@@ -603,7 +603,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-borussia-monchengladbach-werder-bremen-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 28η | 🏟️ | Werder Bre
@@ -613,7 +613,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-borussia-monchengladbach-werder-bremen@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Borussia Mönchengladbach - Werder Bremen · TBD
@@ -625,7 +625,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-monchengladbach-bayer-leverkusen-dia@sport
  cal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 29η | 🏟️ | Bayer Leve
@@ -635,7 +635,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-monchengladbach-bayer-leverkusen@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Borussia Mönchengladbach - Bayer Leverkusen · TBD
@@ -647,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-eintracht-frankfurt-borussia-monchengladbach-dia@sp
  ortcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 30η | ✈️ | Eintracht F
@@ -658,7 +658,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-eintracht-frankfurt-borussia-monchengladbach@sportc
  al
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Eintracht Frankfurt - Borussia Mönchengladbach · TBD
@@ -669,7 +669,7 @@ LOCATION:Deutsche Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-monchengladbach-fc-schalke-04-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 31η | 🏟️ | FC Schalke
@@ -679,7 +679,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-monchengladbach-fc-schalke-04@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Borussia Mönchengladbach - FC Schalke 04 · TBD
@@ -691,7 +691,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayern-munchen-borussia-monchengladbach-dia@sportca
  l
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 32η | ✈️ | Bayern Mün
@@ -701,7 +701,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayern-munchen-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bayern München - Borussia Mönchengladbach · TBD
@@ -712,7 +712,7 @@ LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-monchengladbach-fc-augsburg-dia@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 33η | 🏟️ | FC Augsbur
@@ -722,7 +722,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-monchengladbach-fc-augsburg@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Borussia Mönchengladbach - FC Augsburg · TBD
@@ -734,7 +734,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-1-fc-union-berlin-borussia-monchengladbach-dia@spor
  tcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:GLADBACH | Μπουντεσλίγκα | 34η | ✈️ | 1. FC Union
@@ -744,7 +744,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-1-fc-union-berlin-borussia-monchengladbach@sportcal
-DTSTAMP:20261212T013109Z
+DTSTAMP:20261213T080439Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:1. FC Union Berlin - Borussia Mönchengladbach
