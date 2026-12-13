@@ -4,156 +4,164 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Çorluspor 1947 · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trwhite,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-kastamonuspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-kastamonuspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:ÇORLUSPOR | 2. Lig | ج1 | ✈️ | Kastamonuspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Gazi Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج1 | ✈️ | Kastamonuspo
+ r 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Gazi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-kastamonuspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-kastamonuspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Kastamonuspor 0-5 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Gazi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-corluspor-1947-hatayspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-corluspor-1947-hatayspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:ÇORLUSPOR | 2. Lig | ج2 | 🏟️ | Hatayspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج2 | 🏟️ | Hatayspor 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-corluspor-1947-hatayspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-corluspor-1947-hatayspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Çorluspor 1947 0-0 Hatayspor
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-arnavutkoy-belediyespor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-arnavutkoy-belediyespor-corluspor-1947-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:ÇORLUSPOR | 2. Lig | ج3 | ✈️ | Arnavutköy Belediyespor 🇹
- 🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Bolluca
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج3 | ✈️ | Arnavutköy 
+ Belediyespor 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Bolluca
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-arnavutkoy-belediyespor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-arnavutkoy-belediyespor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Arnavutköy Belediyespor 0-2 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Bolluca
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-corluspor-1947-isparta-32-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-corluspor-1947-isparta-32-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:ÇORLUSPOR | 2. Lig | ج4 | 🏟️ | Isparta 32 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج4 | 🏟️ | Isparta 32 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-corluspor-1947-isparta-32@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-corluspor-1947-isparta-32@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Çorluspor 1947 1-3 Isparta 32
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-elaz-gspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-elaz-gspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:ÇORLUSPOR | 2. Lig | ج5 | ✈️ | Elazığspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Elazığ Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج5 | ✈️ | Elazığspor
+  🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Elazığ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-elaz-gspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-elaz-gspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Elazığspor 2-3 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Elazığ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-corluspor-1947-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-corluspor-1947-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:ÇORLUSPOR | 2. Lig | ج6 | 🏟️ | Şanlıurfaspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج6 | 🏟️ | Şanlıurfa
+ spor 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-corluspor-1947-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-corluspor-1947-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Çorluspor 1947 2-3 Şanlıurfaspor
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-erbaaspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-erbaaspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:ÇORLUSPOR | 2. Lig | ج7 | ✈️ | Erbaaspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Erbaa İlçe Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج7 | ✈️ | Erbaaspor 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Erbaa İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-erbaaspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-erbaaspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Erbaaspor 0-1 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Erbaa İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-corluspor-1947-menemen-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-corluspor-1947-menemen-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:ÇORLUSPOR | 2. Lig | ج8 | 🏟️ | Menemen 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج8 | 🏟️ | Menemen 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-corluspor-1947-menemen@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-corluspor-1947-menemen@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Çorluspor 1947 1-1 Menemen
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261029-kas-mpasa-corluspor-1947-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:ÇORLUSPOR | كأس تركيا | الدور الثالث | ✈️ |
@@ -163,7 +171,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس ترك
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261029-kas-mpasa-corluspor-1947@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Kasımpaşa 3-1 Çorluspor 1947
@@ -171,493 +179,538 @@ DESCRIPTION:كأس تركيا
 LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-somaspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-somaspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ÇORLUSPOR | 2. Lig | ج9 | ✈️ | Somaspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Nazım Yavuz Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج9 | ✈️ | Somaspor 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Nazım Yavuz Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-somaspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-somaspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Somaspor 0-2 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Nazım Yavuz Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-corluspor-1947-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-corluspor-1947-68-aksaray-belediyespor-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:ÇORLUSPOR | 2. Lig | ج10 | 🏟️ | 68 Aksaray Belediyespor 🇹
- 🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج10 | 🏟️ | 68 Aksaray
+  Belediyespor 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-corluspor-1947-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-corluspor-1947-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Çorluspor 1947 2-1 68 Aksaray Belediyespor
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-inegol-kafkasspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-inegol-kafkasspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:ÇORLUSPOR | 2. Lig | ج11 | ✈️ | İnegöl Kafkasspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : İnegöl İlçe Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج11 | ✈️ | İnegöl Ka
+ fkasspor 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-inegol-kafkasspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-inegol-kafkasspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:İnegöl Kafkasspor 0-0 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-corluspor-1947-musspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-corluspor-1947-musspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:ÇORLUSPOR | 2. Lig | ج12 | 🏟️ | Muşspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج12 | 🏟️ | Muşspor 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-corluspor-1947-musspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-corluspor-1947-musspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Çorluspor 1947 1-4 Muşspor
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-ankaraspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-ankaraspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:ÇORLUSPOR | 2. Lig | ج13 | ✈️ | Ankaraspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Sincan 15 Temmuz Milli Birlik Stadı
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج13 | ✈️ | Ankaraspor 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-ankaraspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-ankaraspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Ankaraspor 1-2 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-corluspor-1947-sebatspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-corluspor-1947-sebatspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:ÇORLUSPOR | 2. Lig | ج14 | 🏟️ | Sebatspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : General Basri Saran Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج14 | 🏟️ | Sebatspor 
+ 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-corluspor-1947-sebatspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-corluspor-1947-sebatspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Çorluspor 1947 1-3 Sebatspor
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-adana-demirspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-adana-demirspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ÇORLUSPOR | 2. Lig | ج15 | ✈️ | Adana Demirspor 🇹🇷
-DESCRIPTION:دوري الدرجة الثانية التركي\nالملعب
- : Yeni Adana Stadyumu
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج15 | ✈️ | Adana Demir
+ spor 🇹🇷
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
+ \nالملعب: Yeni Adana Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-adana-demirspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-adana-demirspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Adana Demirspor 6-4 Çorluspor 1947
-DESCRIPTION:دوري الدرجة الثانية التركي
+DESCRIPTION:دوري الدرجة الثانية التركي · Beyaz Grup
 LOCATION:Yeni Adana Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-corluspor-1947-aliaga-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-corluspor-1947-aliaga-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:ÇORLUSPOR | 2. Lig | ج16 | 🏟️ | Aliağa 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج16 | 🏟️ | Aliağa 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-corluspor-1947-aliaga@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-corluspor-1947-aliaga@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Çorluspor 1947 - Aliağa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-guzide-gebzespor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-guzide-gebzespor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:ÇORLUSPOR | 2. Lig | ج17 | ✈️ | Güzide Gebzespor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج17 | ✈️ | Güzide Geb
+ zespor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-guzide-gebzespor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-guzide-gebzespor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Güzide Gebzespor - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Gebze Alaettin Kurt Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-corluspor-1947-kastamonuspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-corluspor-1947-kastamonuspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:ÇORLUSPOR | 2. Lig | ج18 | 🏟️ | Kastamonuspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج18 | 🏟️ | Kastamonus
+ por 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-corluspor-1947-kastamonuspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-corluspor-1947-kastamonuspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Çorluspor 1947 - Kastamonuspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-hatayspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-hatayspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:ÇORLUSPOR | 2. Lig | ج19 | ✈️ | Hatayspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج19 | ✈️ | Hatayspor 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-hatayspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-hatayspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Hatayspor - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-corluspor-1947-arnavutkoy-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-corluspor-1947-arnavutkoy-belediyespor-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:ÇORLUSPOR | 2. Lig | ج20 | 🏟️ | Arnavutköy Belediyespor 
- 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج20 | 🏟️ | Arnavutkö
+ y Belediyespor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-corluspor-1947-arnavutkoy-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-corluspor-1947-arnavutkoy-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Çorluspor 1947 - Arnavutköy Belediyespor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-isparta-32-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-isparta-32-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:ÇORLUSPOR | 2. Lig | ج21 | ✈️ | Isparta 32 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج21 | ✈️ | Isparta 32 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-isparta-32-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-isparta-32-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Isparta 32 - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Isparta Atatürk Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-corluspor-1947-elaz-gspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-corluspor-1947-elaz-gspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:ÇORLUSPOR | 2. Lig | ج22 | 🏟️ | Elazığspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج22 | 🏟️ | Elazığsp
+ or 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-corluspor-1947-elaz-gspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-corluspor-1947-elaz-gspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Çorluspor 1947 - Elazığspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-sanl-urfaspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-sanl-urfaspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:ÇORLUSPOR | 2. Lig | ج23 | ✈️ | Şanlıurfaspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج23 | ✈️ | Şanlıurfa
+ spor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-sanl-urfaspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-sanl-urfaspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Şanlıurfaspor - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-corluspor-1947-erbaaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-corluspor-1947-erbaaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:ÇORLUSPOR | 2. Lig | ج24 | 🏟️ | Erbaaspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج24 | 🏟️ | Erbaaspor 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-corluspor-1947-erbaaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-corluspor-1947-erbaaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Çorluspor 1947 - Erbaaspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-menemen-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-menemen-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:ÇORLUSPOR | 2. Lig | ج25 | ✈️ | Menemen 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج25 | ✈️ | Menemen 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-menemen-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-menemen-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Menemen - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Menemen İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-corluspor-1947-somaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-corluspor-1947-somaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:ÇORLUSPOR | 2. Lig | ج26 | 🏟️ | Somaspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج26 | 🏟️ | Somaspor 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-corluspor-1947-somaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-corluspor-1947-somaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Çorluspor 1947 - Somaspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-68-aksaray-belediyespor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-68-aksaray-belediyespor-corluspor-1947-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:ÇORLUSPOR | 2. Lig | ج27 | ✈️ | 68 Aksaray Belediyespor 🇹
- 🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج27 | ✈️ | 68 Aksaray 
+ Belediyespor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-68-aksaray-belediyespor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-68-aksaray-belediyespor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:68 Aksaray Belediyespor - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-corluspor-1947-inegol-kafkasspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-corluspor-1947-inegol-kafkasspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ÇORLUSPOR | 2. Lig | ج28 | 🏟️ | İnegöl Kafkasspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج28 | 🏟️ | İnegöl K
+ afkasspor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-corluspor-1947-inegol-kafkasspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-corluspor-1947-inegol-kafkasspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Çorluspor 1947 - İnegöl Kafkasspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-musspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-musspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:ÇORLUSPOR | 2. Lig | ج29 | ✈️ | Muşspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج29 | ✈️ | Muşspor 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-musspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-musspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Muşspor - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Muş Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-corluspor-1947-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-corluspor-1947-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:ÇORLUSPOR | 2. Lig | ج30 | 🏟️ | Ankaraspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج30 | 🏟️ | Ankaraspor
+  🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-corluspor-1947-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-corluspor-1947-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Çorluspor 1947 - Ankaraspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-sebatspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-sebatspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:ÇORLUSPOR | 2. Lig | ج31 | ✈️ | Sebatspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج31 | ✈️ | Sebatspor 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-sebatspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-sebatspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sebatspor - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-corluspor-1947-adana-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-corluspor-1947-adana-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:ÇORLUSPOR | 2. Lig | ج32 | 🏟️ | Adana Demirspor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج32 | 🏟️ | Adana Demi
+ rspor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-corluspor-1947-adana-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-corluspor-1947-adana-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Çorluspor 1947 - Adana Demirspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-aliaga-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-aliaga-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:ÇORLUSPOR | 2. Lig | ج33 | ✈️ | Aliağa 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج33 | ✈️ | Aliağa 
+ 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-aliaga-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-aliaga-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Aliağa - Çorluspor 1947 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:Aliağa Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-corluspor-1947-guzide-gebzespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-corluspor-1947-guzide-gebzespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:ÇORLUSPOR | 2. Lig | ج34 | 🏟️ | Güzide Gebzespor 🇹🇷
+SUMMARY:ÇORLUSPOR | TFF 2. Lig · Beyaz Grup | ج34 | 🏟️ | Güzide Ge
+ bzespor 🇹🇷
 DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
- جة الثانية التركي
+ جة الثانية التركي · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-corluspor-1947-guzide-gebzespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-corluspor-1947-guzide-gebzespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Çorluspor 1947 - Güzide Gebzespor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · دوري الدرجة الثانية التركي
+  رسمي بعد. · دوري الدرجة الثانية التركي · 
+ Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 END:VCALENDAR
