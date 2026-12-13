@@ -1,0 +1,659 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stade Lavallois · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coupe de France\, Ligue 2.
+X-SPORTCAL-COMBINED:coupedefrance,ligue2fr
+BEGIN:VEVENT
+UID:ligue2fr-20260808-rodez-af-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LAVAL | Ligue 2 | 1η | ✈️ | Rodez AF 🇫🇷
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Paul-Lignon
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260808-rodez-af-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260808T184500Z
+DTEND:20260808T203000Z
+SUMMARY:Rodez AF 3-1 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Paul-Lignon
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260814-stade-lavallois-fc-nantes-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:LAVAL | Ligue 2 | 2η | 🏟️ | FC Nantes 🇫🇷
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260814-stade-lavallois-fc-nantes@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260814T184500Z
+DTEND:20260814T203000Z
+SUMMARY:Stade Lavallois 2-1 FC Nantes
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260822-fc-metz-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:LAVAL | Ligue 2 | 3η | ✈️ | FC Metz 🇫🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Saint-Symphorien
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260822-fc-metz-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:FC Metz 1-1 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Saint-Symphorien
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260828-stade-lavallois-grenoble-foot-38-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:LAVAL | Ligue 2 | 4η | 🏟️ | Grenoble Foot 38 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260828-stade-lavallois-grenoble-foot-38@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260828T180000Z
+DTEND:20260828T194500Z
+SUMMARY:Stade Lavallois 0-3 Grenoble Foot 38
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260904-stade-lavallois-red-star-fc-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:LAVAL | Ligue 2 | 5η | 🏟️ | Red Star FC 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260904-stade-lavallois-red-star-fc@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260904T180000Z
+DTEND:20260904T194500Z
+SUMMARY:Stade Lavallois 1-2 Red Star FC
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260911-dijon-fco-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:LAVAL | Ligue 2 | 6η | ✈️ | Dijon FCO 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Gaston Gérard
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260911-dijon-fco-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260911T180000Z
+DTEND:20260911T194500Z
+SUMMARY:Dijon FCO 3-2 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Gaston Gérard
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260918-stade-lavallois-fc-sochaux-montbeliard-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:LAVAL | Ligue 2 | 7η | 🏟️ | FC Sochaux-Montbéliard 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20260918-stade-lavallois-fc-sochaux-montbeliard@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20260918T180000Z
+DTEND:20260918T194500Z
+SUMMARY:Stade Lavallois 1-1 FC Sochaux-Montbéliard
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261009-pau-fc-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:LAVAL | Ligue 2 | 8η | ✈️ | Pau FC 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: N
+ ouste Camp
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261009-pau-fc-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261009T180000Z
+DTEND:20261009T194500Z
+SUMMARY:Pau FC 3-2 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Nouste Camp
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261016-stade-lavallois-clermont-foot-63-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:LAVAL | Ligue 2 | 9η | 🏟️ | Clermont Foot 63 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261016-stade-lavallois-clermont-foot-63@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261016T180000Z
+DTEND:20261016T194500Z
+SUMMARY:Stade Lavallois 3-3 Clermont Foot 63
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261023-as-nancy-lorraine-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:LAVAL | Ligue 2 | 10η | ✈️ | AS Nancy Lorraine 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Marcel Picot
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261023-as-nancy-lorraine-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261023T180000Z
+DTEND:20261023T194500Z
+SUMMARY:AS Nancy Lorraine 1-0 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Marcel Picot
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261030-stade-lavallois-us-boulogne-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:LAVAL | Ligue 2 | 11η | 🏟️ | US Boulogne 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261030-stade-lavallois-us-boulogne@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261030T190000Z
+DTEND:20261030T204500Z
+SUMMARY:Stade Lavallois 1-0 US Boulogne
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261107-as-saint-etienne-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:LAVAL | Ligue 2 | 12η | ✈️ | AS Saint-Étienne 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Geoffroy-Guichard
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261107-as-saint-etienne-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261107T190000Z
+DTEND:20261107T204500Z
+SUMMARY:AS Saint-Étienne 2-0 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Geoffroy-Guichard
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-ea-saint-renan-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:LAVAL | Κουπ ντε Φρανς | Γύρος 7 | ✈️ | EA Sai
+ nt Renan 🇫🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade Abbé Le Gall\, Saint-Renan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-ea-saint-renan-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:EA Saint Renan 1-2 Stade Lavallois
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Stade Abbé Le Gall\, Saint-Renan
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261121-stade-lavallois-montpellier-hsc-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:LAVAL | Ligue 2 | 13η | 🏟️ | Montpellier HSC 🇫🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261121-stade-lavallois-montpellier-hsc@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261121T130000Z
+DTEND:20261121T144500Z
+SUMMARY:Stade Lavallois 1-0 Montpellier HSC
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-lannion-fc-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:LAVAL | Κουπ ντε Φρανς | Γύρος 8 | ✈️ | Lannio
+ n FC 🇫🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade René Guillou\, Lannion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-lannion-fc-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261128T180000Z
+DTEND:20261128T194500Z
+SUMMARY:Lannion FC 1-1 Stade Lavallois
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Stade René Guillou\, Lannion
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261204-fc-annecy-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:LAVAL | Ligue 2 | 14η | ✈️ | FC Annecy 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: P
+ arc des Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261204-fc-annecy-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261204T190000Z
+DTEND:20261204T204500Z
+SUMMARY:FC Annecy 3-3 Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Parc des Sports
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261211-stade-lavallois-usl-dunkerque-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:LAVAL | Ligue 2 | 15η | 🏟️ | USL Dunkerque 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20261211-stade-lavallois-usl-dunkerque@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20261211T190000Z
+DTEND:20261211T204500Z
+SUMMARY:Stade Lavallois 2-4 USL Dunkerque
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270102-stade-de-reims-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:LAVAL | Ligue 2 | 16η | ✈️ | Stade de Reims 🇫🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Auguste Delaune
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270102-stade-de-reims-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20270102T180000Z
+DTEND:20270102T194500Z
+SUMMARY:Stade de Reims - Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Auguste Delaune
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270115-stade-lavallois-ea-guingamp-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:LAVAL | Ligue 2 | 17η | 🏟️ | EA Guingamp 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270115-stade-lavallois-ea-guingamp@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20270115T190000Z
+DTEND:20270115T204500Z
+SUMMARY:Stade Lavallois - EA Guingamp
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270122-stade-lavallois-pau-fc-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:LAVAL | Ligue 2 | 18η | 🏟️ | Pau FC 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270122-stade-lavallois-pau-fc@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20270122T190000Z
+DTEND:20270122T204500Z
+SUMMARY:Stade Lavallois - Pau FC
+DESCRIPTION:Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270129-red-star-fc-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:LAVAL | Ligue 2 | 19η | ✈️ | Red Star FC 🇫🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ligue 2\nΣτάδιο: S
+ tade Bauer
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270129-red-star-fc-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART:20270129T190000Z
+DTEND:20270129T204500Z
+SUMMARY:Red Star FC - Stade Lavallois
+DESCRIPTION:Ligue 2
+LOCATION:Stade Bauer
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270205-stade-lavallois-dijon-fco-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:LAVAL | Ligue 2 | 20η | 🏟️ | Dijon FCO 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270205-stade-lavallois-dijon-fco@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Stade Lavallois - Dijon FCO · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270212-clermont-foot-63-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:LAVAL | Ligue 2 | 21η | ✈️ | Clermont Foot 63 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270212-clermont-foot-63-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Clermont Foot 63 - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Gabriel Montpied
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270219-stade-lavallois-fc-annecy-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:LAVAL | Ligue 2 | 22η | 🏟️ | FC Annecy 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270219-stade-lavallois-fc-annecy@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Stade Lavallois - FC Annecy · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270226-montpellier-hsc-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:LAVAL | Ligue 2 | 23η | ✈️ | Montpellier HSC 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270226-montpellier-hsc-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Montpellier HSC - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade de la Mosson
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270305-us-boulogne-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:LAVAL | Ligue 2 | 24η | ✈️ | US Boulogne 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270305-us-boulogne-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:US Boulogne - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade de la Libération
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270312-stade-lavallois-stade-de-reims-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:LAVAL | Ligue 2 | 25η | 🏟️ | Stade de Reims 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270312-stade-lavallois-stade-de-reims@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Stade Lavallois - Stade de Reims · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270319-ea-guingamp-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:LAVAL | Ligue 2 | 26η | ✈️ | EA Guingamp 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270319-ea-guingamp-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:EA Guingamp - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade du Roudourou
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270402-stade-lavallois-fc-metz-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:LAVAL | Ligue 2 | 27η | 🏟️ | FC Metz 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270402-stade-lavallois-fc-metz@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Stade Lavallois - FC Metz · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270409-usl-dunkerque-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:LAVAL | Ligue 2 | 28η | ✈️ | USL Dunkerque 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270409-usl-dunkerque-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:USL Dunkerque - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Marcel-Tribut
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270416-stade-lavallois-as-saint-etienne-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:LAVAL | Ligue 2 | 29η | 🏟️ | AS Saint-Étienne 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270416-stade-lavallois-as-saint-etienne@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Stade Lavallois - AS Saint-Étienne · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270423-fc-sochaux-montbeliard-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:LAVAL | Ligue 2 | 30η | ✈️ | FC Sochaux-Montbéliard 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270423-fc-sochaux-montbeliard-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:FC Sochaux-Montbéliard - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Auguste Bonal
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270430-stade-lavallois-as-nancy-lorraine-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:LAVAL | Ligue 2 | 31η | 🏟️ | AS Nancy Lorraine 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270430-stade-lavallois-as-nancy-lorraine@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Stade Lavallois - AS Nancy Lorraine · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270507-grenoble-foot-38-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:LAVAL | Ligue 2 | 32η | ✈️ | Grenoble Foot 38 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270507-grenoble-foot-38-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Grenoble Foot 38 - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade des Alpes
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270514-fc-nantes-stade-lavallois-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:LAVAL | Ligue 2 | 33η | ✈️ | FC Nantes 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270514-fc-nantes-stade-lavallois@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:FC Nantes - Stade Lavallois · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade de la Beaujoire
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270522-stade-lavallois-rodez-af-dia@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:LAVAL | Ligue 2 | 34η | 🏟️ | Rodez AF 🇫🇷
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Ligue 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue2fr-20270522-stade-lavallois-rodez-af@sportcal
+DTSTAMP:20261213T133913Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Stade Lavallois - Rodez AF · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Ligue 2
+LOCATION:Stade Francis Le Basser
+END:VEVENT
+END:VCALENDAR
