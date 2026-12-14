@@ -7,26 +7,8 @@ X-WR-CALNAME:Rana Verona · Σουπερλέγκα
 X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:superlega-20261213-rana-verona-pallavolo-padova-dia@sportcal
-DTSTAMP:20261211T074903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:RANA VERONA | Σουπερλέγκα | 10η | 🏟️ | Pallavolo P
- adova 🇮🇹
-DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
-END:VEVENT
-BEGIN:VEVENT
-UID:superlega-20261213-rana-verona-pallavolo-padova@sportcal
-DTSTAMP:20261211T074903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Rana Verona - Pallavolo Padova · TBD
-DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
- ς δεν είναι ακόμη επίσημη. · Σουπερλέγκα
-END:VEVENT
-BEGIN:VEVENT
 UID:superlega-20261220-rana-verona-cisterna-volley-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:RANA VERONA | Σουπερλέγκα | 11η | 🏟️ | Cisterna Vo
@@ -35,7 +17,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20261220-rana-verona-cisterna-volley@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Rana Verona - Cisterna Volley · TBD
@@ -44,7 +26,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20261226-cucine-lube-civitanova-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:RANA VERONA | Σουπερλέγκα | 12η | ✈️ | Cucine Lube 
@@ -53,7 +35,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20261226-cucine-lube-civitanova-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Cucine Lube Civitanova - Rana Verona · TBD
@@ -62,7 +44,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270103-itas-trentino-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:RANA VERONA | Σουπερλέγκα | 13η | ✈️ | Itas Trentin
@@ -71,7 +53,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270103-itas-trentino-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Itas Trentino - Rana Verona · TBD
@@ -80,7 +62,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270110-rana-verona-valsa-group-modena-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:RANA VERONA | Σουπερλέγκα | 14η | 🏟️ | Valsa Group
@@ -89,7 +71,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270110-rana-verona-valsa-group-modena@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rana Verona - Valsa Group Modena · TBD
@@ -98,7 +80,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270113-tinet-prata-di-pordenone-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:RANA VERONA | Σουπερλέγκα | 15η | ✈️ | Tinet Prata 
@@ -107,7 +89,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270113-tinet-prata-di-pordenone-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Tinet Prata di Pordenone - Rana Verona · TBD
@@ -116,7 +98,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270117-rana-verona-acqua-sant-anna-cuneo-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:RANA VERONA | Σουπερλέγκα | 16η | 🏟️ | Acqua Sant'
@@ -125,7 +107,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270117-rana-verona-acqua-sant-anna-cuneo@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rana Verona - Acqua Sant'Anna Cuneo · TBD
@@ -134,7 +116,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270124-allianz-milano-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:RANA VERONA | Σουπερλέγκα | 17η | ✈️ | Allianz Mila
@@ -143,7 +125,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270124-allianz-milano-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Allianz Milano - Rana Verona · TBD
@@ -152,7 +134,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270131-rana-verona-sir-susa-scai-perugia-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:RANA VERONA | Σουπερλέγκα | 18η | 🏟️ | Sir Susa Sc
@@ -161,7 +143,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270131-rana-verona-sir-susa-scai-perugia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rana Verona - Sir Susa Scai Perugia · TBD
@@ -170,7 +152,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270214-pallavolo-padova-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:RANA VERONA | Σουπερλέγκα | 19η | ✈️ | Pallavolo Pa
@@ -179,7 +161,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270214-pallavolo-padova-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Pallavolo Padova - Rana Verona · TBD
@@ -188,7 +170,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270221-rana-verona-vero-volley-monza-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:RANA VERONA | Σουπερλέγκα | 20η | 🏟️ | Vero Volley
@@ -197,7 +179,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270221-rana-verona-vero-volley-monza@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Rana Verona - Vero Volley Monza · TBD
@@ -206,7 +188,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270224-cisterna-volley-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:RANA VERONA | Σουπερλέγκα | 21η | ✈️ | Cisterna Vol
@@ -215,7 +197,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270224-cisterna-volley-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Cisterna Volley - Rana Verona · TBD
@@ -225,7 +207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270228-rana-verona-gas-sales-bluenergy-piacenza-dia@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:RANA VERONA | Σουπερλέγκα | 22η | 🏟️ | Gas Sales B
@@ -234,7 +216,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σουπερλέγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270228-rana-verona-gas-sales-bluenergy-piacenza@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Rana Verona - Gas Sales Bluenergy Piacenza · TBD

@@ -7,25 +7,8 @@ X-WR-CALNAME:Aras Kargo · لیگ سلطان‌ها
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:sultanlar-20261213-goztepe-yuppo-aras-kargo-dia@sportcal
-DTSTAMP:20261212T074903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:ARAS KARGO | لیگ سلطان‌ها | ه13 | ✈️ | Göztepe Yu
- ppo 🇹🇷
-DESCRIPTION:شروع: 15:30 (Europe/Madrid) · لیگ سلطان‌ها
-END:VEVENT
-BEGIN:VEVENT
-UID:sultanlar-20261213-goztepe-yuppo-aras-kargo@sportcal
-DTSTAMP:20261212T074903Z
-DTSTART:20261213T143000Z
-DTEND:20261213T161500Z
-SUMMARY:Göztepe Yuppo - Aras Kargo
-DESCRIPTION:لیگ سلطان‌ها
-END:VEVENT
-BEGIN:VEVENT
 UID:sultanlar-20261222-aras-kargo-fenerbahce-medicana-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ARAS KARGO | لیگ سلطان‌ها | ه12 | 🏟️ | Fenerbahç
@@ -35,7 +18,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ سلطان‌ه
 END:VEVENT
 BEGIN:VEVENT
 UID:sultanlar-20261222-aras-kargo-fenerbahce-medicana@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Aras Kargo - Fenerbahçe Medicana · TBD

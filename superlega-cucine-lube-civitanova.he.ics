@@ -7,29 +7,9 @@ X-WR-CALNAME:Cucine Lube Civitanova · סופרלגה
 X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:superlega-20261213-sir-susa-scai-perugia-cucine-lube-civitanova-dia@spo
- rtcal
-DTSTAMP:20261211T074903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ10 | ✈️ | Sir Susa 
- Scai Perugia 🇮🇹
-DESCRIPTION:השעה ממתינה לאישור · סופרלגה
-END:VEVENT
-BEGIN:VEVENT
-UID:superlega-20261213-sir-susa-scai-perugia-cucine-lube-civitanova@sportca
- l
-DTSTAMP:20261211T074903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Sir Susa Scai Perugia - Cucine Lube Civitanova · TBD
-DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
- ה רשמית. · סופרלגה
-END:VEVENT
-BEGIN:VEVENT
 UID:superlega-20261220-vero-volley-monza-cucine-lube-civitanova-dia@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ11 | ✈️ | Vero Voll
@@ -38,7 +18,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20261220-vero-volley-monza-cucine-lube-civitanova@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Vero Volley Monza - Cucine Lube Civitanova · TBD
@@ -47,7 +27,7 @@ DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20261226-cucine-lube-civitanova-rana-verona-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ12 | 🏟️ | Rana Ver
@@ -56,7 +36,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20261226-cucine-lube-civitanova-rana-verona@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Cucine Lube Civitanova - Rana Verona · TBD
@@ -66,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270103-cucine-lube-civitanova-acqua-sant-anna-cuneo-dia@spo
  rtcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ13 | 🏟️ | Acqua Sa
@@ -76,7 +56,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270103-cucine-lube-civitanova-acqua-sant-anna-cuneo@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Cucine Lube Civitanova - Acqua Sant'Anna Cuneo · TBD
@@ -86,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270110-gas-sales-bluenergy-piacenza-cucine-lube-civitanova-
  dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ14 | ✈️ | Gas Sales
@@ -96,7 +76,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270110-gas-sales-bluenergy-piacenza-cucine-lube-civitanova@
  sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Gas Sales Bluenergy Piacenza - Cucine Lube Civitanova · TBD
@@ -106,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270113-valsa-group-modena-cucine-lube-civitanova-dia@sportc
  al
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ15 | ✈️ | Valsa Gro
@@ -115,7 +95,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270113-valsa-group-modena-cucine-lube-civitanova@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Valsa Group Modena - Cucine Lube Civitanova · TBD
@@ -125,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270117-cucine-lube-civitanova-vero-volley-monza-dia@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ16 | 🏟️ | Vero Vol
@@ -134,7 +114,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270117-cucine-lube-civitanova-vero-volley-monza@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Cucine Lube Civitanova - Vero Volley Monza · TBD
@@ -143,7 +123,7 @@ DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270124-pallavolo-padova-cucine-lube-civitanova-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ17 | ✈️ | Pallavolo
@@ -152,7 +132,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270124-pallavolo-padova-cucine-lube-civitanova@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Pallavolo Padova - Cucine Lube Civitanova · TBD
@@ -161,7 +141,7 @@ DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270131-cucine-lube-civitanova-cisterna-volley-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ18 | 🏟️ | Cisterna
@@ -170,7 +150,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270131-cucine-lube-civitanova-cisterna-volley@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Cucine Lube Civitanova - Cisterna Volley · TBD
@@ -180,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270214-tinet-prata-di-pordenone-cucine-lube-civitanova-dia@
  sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ19 | ✈️ | Tinet Pra
@@ -190,7 +170,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270214-tinet-prata-di-pordenone-cucine-lube-civitanova@spor
  tcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Tinet Prata di Pordenone - Cucine Lube Civitanova · TBD
@@ -199,7 +179,7 @@ DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270221-cucine-lube-civitanova-allianz-milano-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ20 | 🏟️ | Allianz 
@@ -208,7 +188,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270221-cucine-lube-civitanova-allianz-milano@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cucine Lube Civitanova - Allianz Milano · TBD
@@ -218,7 +198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270224-cucine-lube-civitanova-sir-susa-scai-perugia-dia@spo
  rtcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ21 | 🏟️ | Sir Susa
@@ -228,7 +208,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270224-cucine-lube-civitanova-sir-susa-scai-perugia@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Cucine Lube Civitanova - Sir Susa Scai Perugia · TBD
@@ -237,7 +217,7 @@ DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270228-itas-trentino-cucine-lube-civitanova-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CUCINE LUBE CIVITANOVA | סופרלגה | מ22 | ✈️ | Itas Tren
@@ -246,7 +226,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופרלגה
 END:VEVENT
 BEGIN:VEVENT
 UID:superlega-20270228-itas-trentino-cucine-lube-civitanova@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261214T075615Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Itas Trentino - Cucine Lube Civitanova · TBD
