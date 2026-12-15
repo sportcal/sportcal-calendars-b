@@ -8,45 +8,45 @@ X-WR-CALDESC:Totes les competicions: 2. Bundesliga\, DFB-Pokal.
 X-SPORTCAL-COMBINED:bundesliga2,dfbpokal
 BEGIN:VEVENT
 UID:bundesliga2-20260808-1-fc-magdeburg-eintracht-braunschweig-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т1 | 🏟️ | Eintr
  acht Braunschweig 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260808-1-fc-magdeburg-eintracht-braunschweig@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260808T110000Z
 DTEND:20260808T124500Z
 SUMMARY:1.FC Magdeburg 1-6 Eintracht Braunschweig
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260815-vfl-osnabruck-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т2 | ✈️ | VfL Os
  nabrück 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Stadion an der Bremer Brücke
+ сліга\nСтадіон: Stadion an der Bremer Brücke\, Osnabrück
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260815-vfl-osnabruck-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260815T110000Z
 DTEND:20260815T124500Z
 SUMMARY:VfL Osnabrück 0-3 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Stadion an der Bremer Brücke
+LOCATION:Stadion an der Bremer Brücke\, Osnabrück
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260823-bahlinger-sc-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:MAGDEBURG | ДФБ-Покал | Раунд 1 | ✈️ | Bahlinger S
@@ -56,7 +56,7 @@ DESCRIPTION:Початок: 15:30 (Europe/Madrid) · ДФБ-Покал\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260823-bahlinger-sc-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260823T133000Z
 DTEND:20260823T151500Z
 SUMMARY:Bahlinger SC 0-4 1.FC Magdeburg
@@ -65,140 +65,140 @@ LOCATION:Kaiserstuhlstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260830-1-fc-magdeburg-holstein-kiel-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т3 | 🏟️ | Holst
  ein Kiel 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260830-1-fc-magdeburg-holstein-kiel@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T113000Z
 DTEND:20260830T131500Z
 SUMMARY:1.FC Magdeburg 2-0 Holstein Kiel
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260906-hertha-bsc-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т4 | ✈️ | Hertha
   BSC 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Berlin Olympic Stadium
+ сліга\nСтадіон: Berlin Olympic Stadium\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260906-hertha-bsc-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T113000Z
 DTEND:20260906T131500Z
 SUMMARY:Hertha BSC 2-1 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Berlin Olympic Stadium
+LOCATION:Berlin Olympic Stadium\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260912-1-fc-magdeburg-fc-kaiserslautern-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т5 | 🏟️ | 1. FC
   Kaiserslautern 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260912-1-fc-magdeburg-fc-kaiserslautern@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T110000Z
 DTEND:20260912T124500Z
 SUMMARY:1.FC Magdeburg 3-0 1. FC Kaiserslautern
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260918-spvgg-greuther-furth-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т6 | ✈️ | SpVgg 
  Greuther Fürth 🇩🇪
 DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Trolli Arena
+ сліга\nСтадіон: Trolli Arena\, Fürth
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260918-spvgg-greuther-furth-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260918T163000Z
 DTEND:20260918T181500Z
 SUMMARY:SpVgg Greuther Fürth 1-1 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Trolli Arena
+LOCATION:Trolli Arena\, Fürth
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261010-1-fc-magdeburg-hannover-96-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т7 | 🏟️ | Hanno
  ver 96 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261010-1-fc-magdeburg-hannover-96@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T110000Z
 DTEND:20261010T124500Z
 SUMMARY:1.FC Magdeburg 3-0 Hannover 96
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261018-sg-dynamo-dresden-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т8 | ✈️ | SG Dyn
  amo Dresden 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Rudolf-Harbig-Stadion
+ сліга\nСтадіон: Rudolf-Harbig-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261018-sg-dynamo-dresden-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T113000Z
 DTEND:20261018T131500Z
 SUMMARY:SG Dynamo Dresden 2-0 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Rudolf-Harbig-Stadion
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261024-1-fc-magdeburg-karlsruher-sc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т9 | 🏟️ | Karls
  ruher SC 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261024-1-fc-magdeburg-karlsruher-sc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T110000Z
 DTEND:20261024T124500Z
 SUMMARY:1.FC Magdeburg 6-1 Karlsruher SC
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayern-munchen-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MAGDEBURG | ДФБ-Покал | Раунд 2 | ✈️ | Bayern Mün
@@ -208,7 +208,7 @@ DESCRIPTION:Початок: 20:45 (Europe/Madrid) · ДФБ-Покал\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayern-munchen-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
 SUMMARY:Bayern München 6-1 1.FC Magdeburg
@@ -217,477 +217,477 @@ LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261031-sv-darmstadt-98-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т10 | ✈️ | SV Da
  rmstadt 98 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Stadion am Böllenfalltor
+ сліга\nСтадіон: Stadion am Böllenfalltor\, Darmstadt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261031-sv-darmstadt-98-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261031T120000Z
 DTEND:20261031T134500Z
 SUMMARY:SV Darmstadt 98 1-1 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Stadion am Böllenfalltor
+LOCATION:Stadion am Böllenfalltor\, Darmstadt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261108-1-fc-magdeburg-fc-st-pauli-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т11 | 🏟️ | FC S
  t. Pauli 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261108-1-fc-magdeburg-fc-st-pauli@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261108T123000Z
 DTEND:20261108T141500Z
 SUMMARY:1.FC Magdeburg 4-1 FC St. Pauli
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261120-arminia-bielefeld-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т12 | ✈️ | Armin
  ia Bielefeld 🇩🇪
 DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Bielefelder Alm
+ сліга\nСтадіон: Bielefelder Alm\, Bielefeld
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261120-arminia-bielefeld-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261120T173000Z
 DTEND:20261120T191500Z
 SUMMARY:Arminia Bielefeld 1-2 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Bielefelder Alm
+LOCATION:Bielefelder Alm\, Bielefeld
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261129-1-fc-magdeburg-energie-cottbus-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т13 | 🏟️ | Ener
  gie Cottbus 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261129-1-fc-magdeburg-energie-cottbus@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261129T123000Z
 DTEND:20261129T141500Z
 SUMMARY:1.FC Magdeburg 2-1 Energie Cottbus
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261206-vfl-wolfsburg-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т14 | ✈️ | VFL W
  olfsburg 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Volkswagen Arena
+ сліга\nСтадіон: Volkswagen Arena\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261206-vfl-wolfsburg-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261206T123000Z
 DTEND:20261206T141500Z
 SUMMARY:VFL Wolfsburg 0-3 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Volkswagen Arena
+LOCATION:Volkswagen Arena\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261211-1-fc-magdeburg-fc-nurnberg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т15 | 🏟️ | 1. F
  C Nürnberg 🇩🇪
 DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261211-1-fc-magdeburg-fc-nurnberg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261211T173000Z
 DTEND:20261211T191500Z
 SUMMARY:1.FC Magdeburg 1-1 1. FC Nürnberg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261219-vfl-bochum-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т16 | ✈️ | VFL B
  ochum 🇩🇪
 DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Ruhrstadion
+ сліга\nСтадіон: Ruhrstadion\, Bochum
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261219-vfl-bochum-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261219T193000Z
 DTEND:20261219T211500Z
 SUMMARY:VFL Bochum - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Ruhrstadion
+LOCATION:Ruhrstadion\, Bochum
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270116-1-fc-magdeburg-1-fc-heidenheim-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т17 | 🏟️ | 1.FC
   Heidenheim 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270116-1-fc-magdeburg-1-fc-heidenheim@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270116T120000Z
 DTEND:20270116T134500Z
 SUMMARY:1.FC Magdeburg - 1.FC Heidenheim
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270122-eintracht-braunschweig-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т18 | ✈️ | Eintr
  acht Braunschweig 🇩🇪
 DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Eintracht-Stadion
+ сліга\nСтадіон: Eintracht-Stadion\, Brunswick
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270122-eintracht-braunschweig-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270122T173000Z
 DTEND:20270122T191500Z
 SUMMARY:Eintracht Braunschweig - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Eintracht-Stadion
+LOCATION:Eintracht-Stadion\, Brunswick
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270131-1-fc-magdeburg-vfl-osnabruck-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т19 | 🏟️ | VfL 
  Osnabrück 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270131-1-fc-magdeburg-vfl-osnabruck@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270131T123000Z
 DTEND:20270131T141500Z
 SUMMARY:1.FC Magdeburg - VfL Osnabrück
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270207-holstein-kiel-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т20 | ✈️ | Holst
  ein Kiel 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Holstein-Stadion
+ сліга\nСтадіон: Holstein-Stadion\, Kiel
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270207-holstein-kiel-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270207T123000Z
 DTEND:20270207T141500Z
 SUMMARY:Holstein Kiel - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Holstein-Stadion
+LOCATION:Holstein-Stadion\, Kiel
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270214-1-fc-magdeburg-hertha-bsc-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т21 | 🏟️ | Hert
  ha BSC 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270214-1-fc-magdeburg-hertha-bsc@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270214T123000Z
 DTEND:20270214T141500Z
 SUMMARY:1.FC Magdeburg - Hertha BSC
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270221-fc-kaiserslautern-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т22 | ✈️ | 1. FC
   Kaiserslautern 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Fritz Walter Stadium
+ сліга\nСтадіон: Fritz Walter Stadium\, Kaiserslautern
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270221-fc-kaiserslautern-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270221T123000Z
 DTEND:20270221T141500Z
 SUMMARY:1. FC Kaiserslautern - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Fritz Walter Stadium
+LOCATION:Fritz Walter Stadium\, Kaiserslautern
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270228-1-fc-magdeburg-spvgg-greuther-furth-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т23 | 🏟️ | SpVg
  g Greuther Fürth 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270228-1-fc-magdeburg-spvgg-greuther-furth@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270228T123000Z
 DTEND:20270228T141500Z
 SUMMARY:1.FC Magdeburg - SpVgg Greuther Fürth
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270303-hannover-96-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т24 | ✈️ | Hanno
  ver 96 🇩🇪
 DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Heinz-von-Heiden-Arena
+ сліга\nСтадіон: Heinz-von-Heiden-Arena\, Hannover
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270303-hannover-96-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270303T173000Z
 DTEND:20270303T191500Z
 SUMMARY:Hannover 96 - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Heinz-von-Heiden-Arena
+LOCATION:Heinz-von-Heiden-Arena\, Hannover
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270307-1-fc-magdeburg-sg-dynamo-dresden-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т25 | 🏟️ | SG D
  ynamo Dresden 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270307-1-fc-magdeburg-sg-dynamo-dresden@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270307T123000Z
 DTEND:20270307T141500Z
 SUMMARY:1.FC Magdeburg - SG Dynamo Dresden
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270314-karlsruher-sc-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т26 | ✈️ | Karls
  ruher SC 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Wildparkstadion
+ сліга\nСтадіон: Wildparkstadion\, Karlsruhe
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270314-karlsruher-sc-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270314T123000Z
 DTEND:20270314T141500Z
 SUMMARY:Karlsruher SC - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Wildparkstadion
+LOCATION:Wildparkstadion\, Karlsruhe
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270321-1-fc-magdeburg-sv-darmstadt-98-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т27 | 🏟️ | SV D
  armstadt 98 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270321-1-fc-magdeburg-sv-darmstadt-98@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270321T123000Z
 DTEND:20270321T141500Z
 SUMMARY:1.FC Magdeburg - SV Darmstadt 98
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270404-fc-st-pauli-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т28 | ✈️ | FC St
  . Pauli 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Millerntor-Stadion
+ сліга\nСтадіон: Millerntor-Stadion\, Hamburg-Mitte
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270404-fc-st-pauli-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270404T113000Z
 DTEND:20270404T131500Z
 SUMMARY:FC St. Pauli - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Millerntor-Stadion
+LOCATION:Millerntor-Stadion\, Hamburg-Mitte
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270411-1-fc-magdeburg-arminia-bielefeld-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т29 | 🏟️ | Armi
  nia Bielefeld 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270411-1-fc-magdeburg-arminia-bielefeld@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270411T113000Z
 DTEND:20270411T131500Z
 SUMMARY:1.FC Magdeburg - Arminia Bielefeld
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270418-energie-cottbus-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т30 | ✈️ | Energ
  ie Cottbus 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: LEAG Energie Stadion
+ сліга\nСтадіон: LEAG Energie Stadion\, Cottbus
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270418-energie-cottbus-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270418T113000Z
 DTEND:20270418T131500Z
 SUMMARY:Energie Cottbus - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:LEAG Energie Stadion
+LOCATION:LEAG Energie Stadion\, Cottbus
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270425-1-fc-magdeburg-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т31 | 🏟️ | VFL 
  Wolfsburg 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270425-1-fc-magdeburg-vfl-wolfsburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270425T113000Z
 DTEND:20270425T131500Z
 SUMMARY:1.FC Magdeburg - VFL Wolfsburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270509-fc-nurnberg-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т32 | ✈️ | 1. FC
   Nürnberg 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Max-Morlock-Stadion
+ сліга\nСтадіон: Max-Morlock-Stadion\, Nuremberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270509-fc-nurnberg-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270509T113000Z
 DTEND:20270509T131500Z
 SUMMARY:1. FC Nürnberg - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Max-Morlock-Stadion
+LOCATION:Max-Morlock-Stadion\, Nuremberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270516-1-fc-magdeburg-vfl-bochum-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т33 | 🏟️ | VFL 
  Bochum 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Avnet Arena
+ сліга\nСтадіон: Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270516-1-fc-magdeburg-vfl-bochum@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270516T113000Z
 DTEND:20270516T131500Z
 SUMMARY:1.FC Magdeburg - VFL Bochum
 DESCRIPTION:Друга Бундесліга
-LOCATION:Avnet Arena
+LOCATION:Avnet Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270523-1-fc-heidenheim-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:MAGDEBURG | Друга Бундесліга | Т34 | ✈️ | 1.FC 
  Heidenheim 🇩🇪
 DESCRIPTION:Початок: 15:30 (Europe/Madrid) · Друга Бунде
- сліга\nСтадіон: Voith-Arena
+ сліга\nСтадіон: Voith-Arena\, Heidenheim an der Brenz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270523-1-fc-heidenheim-1-fc-magdeburg@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270523T133000Z
 DTEND:20270523T151500Z
 SUMMARY:1.FC Heidenheim - 1.FC Magdeburg
 DESCRIPTION:Друга Бундесліга
-LOCATION:Voith-Arena
+LOCATION:Voith-Arena\, Heidenheim an der Brenz
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:norwegiancup-20260823-trysil-hamkam-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:HAMKAM | Norjan cup | Ensimmäinen kierros | ✈️ | Trysil 🇳
@@ -18,7 +18,7 @@ DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Norjan cup\nStadion: Try
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260823-trysil-hamkam@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260823T130000Z
 DTEND:20260823T144500Z
 SUMMARY:Trysil 0-5 HamKam
@@ -27,7 +27,7 @@ LOCATION:Trysil idrettsplass\, Innbygda
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-kjelsas-hamkam-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:HAMKAM | Norjan cup | Toinen kierros | ✈️ | Kjelsås 🇳🇴
@@ -36,7 +36,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Gre
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-kjelsas-hamkam@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Kjelsås 0-2 HamKam
@@ -45,7 +45,7 @@ LOCATION:Grefsen Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-rosenborg-hamkam-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HAMKAM | Norjan cup | Kolmas kierros | ✈️ | Rosenborg 🇳🇴
@@ -54,7 +54,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Ler
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-rosenborg-hamkam@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Rosenborg 1-2 HamKam
@@ -63,7 +63,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:HAMKAM | Norjan cup | Neljäs kierros | 🏟️ | Aalesund 🇳🇴
@@ -71,12 +71,12 @@ DESCRIPTION:Aika vahvistamatta · Norjan cup
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-hamkam-aalesund@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:HamKam - Aalesund · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Norjan cup
-LOCATION:Briskeby Arena\, Hamar Municipality
+LOCATION:Briskeby Arena\, Hamar
 END:VEVENT
 END:VCALENDAR

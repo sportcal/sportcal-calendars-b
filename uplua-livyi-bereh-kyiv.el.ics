@@ -9,61 +9,61 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:uplua-20260808-livyi-bereh-kyiv-kudrivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:LIVYI BEREH | UPL | 2η | 🏟️ | Kudrivka 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Livyi Bereh
+  Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260808-livyi-bereh-kyiv-kudrivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Livyi Bereh Kyiv 0-0 Kudrivka
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-kryvbas-kryvyi-rih-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:LIVYI BEREH | UPL | 3η | ✈️ | Kryvbas Kryvyi Rih 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Hirny
- k Stadium\, Kryvyi Rih
+ k Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-kryvbas-kryvyi-rih-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Kryvbas Kryvyi Rih 1-1 Livyi Bereh Kyiv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:LIVYI BEREH | UPL | 4η | 🏟️ | Karpaty Lviv 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Livyi Bereh
+  Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Livyi Bereh Kyiv 1-1 Karpaty Lviv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260904-chornomorets-odesa-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:LIVYI BEREH | UPL | 5η | ✈️ | Chornomorets Odesa 🇺🇦
@@ -72,7 +72,7 @@ DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Chorn
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260904-chornomorets-odesa-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Chornomorets Odesa 0-0 Livyi Bereh Kyiv
@@ -81,63 +81,63 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-polissya-zhytomyr-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:LIVYI BEREH | UPL | 6η | ✈️ | Polissya Zhytomyr 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Tsent
- ralnyi
+ ralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-polissya-zhytomyr-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Polissya Zhytomyr 1-0 Livyi Bereh Kyiv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260919-epitsentr-kamianets-podilskyi-livyi-bereh-kyiv-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:LIVYI BEREH | UPL | 7η | ✈️ | Epitsentr Kamianets-Podilskyi 
  🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Tonko
- cheyev Stadium
+ cheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260919-epitsentr-kamianets-podilskyi-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Epitsentr Kamianets-Podilskyi 0-2 Livyi Bereh Kyiv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Tonkocheyev Stadium
+LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261012-livyi-bereh-kyiv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:LIVYI BEREH | UPL | 8η | 🏟️ | Zorya Luhansk 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Livyi Bereh
+  Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261012-livyi-bereh-kyiv-zorya-luhansk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Livyi Bereh Kyiv 1-3 Zorya Luhansk
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261019-kharkiv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:LIVYI BEREH | UPL | 9η | ✈️ | Kharkiv 🇺🇦
@@ -146,7 +146,7 @@ DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: OSC M
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261019-kharkiv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Kharkiv 2-1 Livyi Bereh Kyiv
@@ -155,25 +155,25 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261024-livyi-bereh-kyiv-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:LIVYI BEREH | UPL | 10η | 🏟️ | LNZ Cherkasy 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Livyi Bereh
+  Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261024-livyi-bereh-kyiv-lnz-cherkasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Livyi Bereh Kyiv 0-0 LNZ Cherkasy
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-obolon-kyiv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:LIVYI BEREH | UPL | 12η | ✈️ | Obolon Kyiv 🇺🇦
@@ -182,7 +182,7 @@ DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Obolo
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-obolon-kyiv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Obolon Kyiv 1-1 Livyi Bereh Kyiv
@@ -191,97 +191,98 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261114-livyi-bereh-kyiv-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:LIVYI BEREH | UPL | 11η | 🏟️ | Bukovyna Chernivtsi 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Livyi Bereh
+  Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261114-livyi-bereh-kyiv-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Livyi Bereh Kyiv 0-3 Bukovyna Chernivtsi
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261120-shakhtar-donetsk-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:LIVYI BEREH | UPL | 13η | ✈️ | Shakhtar Donetsk 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Lviv
+  Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261120-shakhtar-donetsk-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Shakhtar Donetsk 1-1 Livyi Bereh Kyiv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261127-livyi-bereh-kyiv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:LIVYI BEREH | UPL | 14η | 🏟️ | Kolos Kovalivka 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Arena
-  Livyi Bereh
+  Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261127-livyi-bereh-kyiv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Livyi Bereh Kyiv 1-0 Kolos Kovalivka
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261207-veres-rivne-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:LIVYI BEREH | UPL | 15η | ✈️ | Veres Rivne 🇺🇦
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας\nΣτάδιο: Avanh
- ard Stadium
+ ard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261207-veres-rivne-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Veres Rivne 3-2 Livyi Bereh Kyiv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Avanhard Stadium
+LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261212-dynamo-kyiv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:LIVYI BEREH | UPL | 1η | ✈️ | Dynamo Kyiv 🇺🇦
 DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Πρέμιερ Λιγκ 
- Ουκρανίας\nΣτάδιο: Olimpiyskiy National Sports Complex
+ Ουκρανίας\nΣτάδιο: Olimpiyskiy National Sports Complex\, Ky
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261212-dynamo-kyiv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261212T110000Z
 DTEND:20261212T124500Z
 SUMMARY:Dynamo Kyiv 1-0 Livyi Bereh Kyiv
 DESCRIPTION:Πρέμιερ Λιγκ Ουκρανίας
-LOCATION:Olimpiyskiy National Sports Complex
+LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kudrivka-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LIVYI BEREH | UPL | 17η | ✈️ | Kudrivka 🇺🇦
@@ -290,7 +291,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kudrivka-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kudrivka - Livyi Bereh Kyiv · TBD
@@ -300,7 +301,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-livyi-bereh-kyiv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LIVYI BEREH | UPL | 18η | 🏟️ | Kryvbas Kryvyi Rih 🇺🇦
@@ -309,18 +310,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-livyi-bereh-kyiv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Livyi Bereh Kyiv - Kryvbas Kryvyi Rih · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LIVYI BEREH | UPL | 19η | ✈️ | Karpaty Lviv 🇺🇦
@@ -329,18 +330,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Karpaty Lviv - Livyi Bereh Kyiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Ukraina
+LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-livyi-bereh-kyiv-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LIVYI BEREH | UPL | 20η | 🏟️ | Chornomorets Odesa 🇺🇦
@@ -349,18 +350,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-livyi-bereh-kyiv-chornomorets-odesa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Livyi Bereh Kyiv - Chornomorets Odesa · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-livyi-bereh-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LIVYI BEREH | UPL | 21η | 🏟️ | Polissya Zhytomyr 🇺🇦
@@ -369,19 +370,19 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-livyi-bereh-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Livyi Bereh Kyiv - Polissya Zhytomyr · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-livyi-bereh-kyiv-epitsentr-kamianets-podilskyi-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LIVYI BEREH | UPL | 22η | 🏟️ | Epitsentr Kamianets-Podilskyi 
@@ -391,18 +392,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-livyi-bereh-kyiv-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Livyi Bereh Kyiv - Epitsentr Kamianets-Podilskyi · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-zorya-luhansk-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LIVYI BEREH | UPL | 23η | ✈️ | Zorya Luhansk 🇺🇦
@@ -411,18 +412,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-zorya-luhansk-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Zorya Luhansk - Livyi Bereh Kyiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Dynamo imeni Lobanovskoho
+LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-livyi-bereh-kyiv-kharkiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:LIVYI BEREH | UPL | 24η | 🏟️ | Kharkiv 🇺🇦
@@ -431,18 +432,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-livyi-bereh-kyiv-kharkiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Livyi Bereh Kyiv - Kharkiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-lnz-cherkasy-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:LIVYI BEREH | UPL | 25η | ✈️ | LNZ Cherkasy 🇺🇦
@@ -451,18 +452,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-lnz-cherkasy-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:LNZ Cherkasy - Livyi Bereh Kyiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Cherkasy Arena
+LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-bukovyna-chernivtsi-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:LIVYI BEREH | UPL | 26η | ✈️ | Bukovyna Chernivtsi 🇺🇦
@@ -471,18 +472,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-bukovyna-chernivtsi-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bukovyna Chernivtsi - Livyi Bereh Kyiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Bukovyna
+LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-livyi-bereh-kyiv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LIVYI BEREH | UPL | 27η | 🏟️ | Obolon Kyiv 🇺🇦
@@ -491,18 +492,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-livyi-bereh-kyiv-obolon-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Livyi Bereh Kyiv - Obolon Kyiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-livyi-bereh-kyiv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:LIVYI BEREH | UPL | 28η | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -511,18 +512,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-livyi-bereh-kyiv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Livyi Bereh Kyiv - Shakhtar Donetsk · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-kolos-kovalivka-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:LIVYI BEREH | UPL | 29η | ✈️ | Kolos Kovalivka 🇺🇦
@@ -531,18 +532,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-kolos-kovalivka-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Kolos Kovalivka - Livyi Bereh Kyiv · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Kolos
+LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-livyi-bereh-kyiv-veres-rivne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:LIVYI BEREH | UPL | 30η | 🏟️ | Veres Rivne 🇺🇦
@@ -551,13 +552,13 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρέμιερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-livyi-bereh-kyiv-veres-rivne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Livyi Bereh Kyiv - Veres Rivne · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρέμιερ Λιγκ
   Ουκρανίας
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 END:VCALENDAR

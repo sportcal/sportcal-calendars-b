@@ -9,7 +9,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:uplua-20260802-chornomorets-odesa-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:POLISSYA | لیگ اوکراین | ه1 | ✈️ | Chornomorets Odes
@@ -19,7 +19,7 @@ DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Chornomorets St
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260802-chornomorets-odesa-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Chornomorets Odesa 1-2 Polissya Zhytomyr
@@ -28,278 +28,291 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-polissya-zhytomyr-kharkiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:POLISSYA | لیگ اوکراین | ه2 | 🏟️ | Kharkiv 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-polissya-zhytomyr-kharkiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Polissya Zhytomyr 3-1 Kharkiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260817-polissya-zhytomyr-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:POLISSYA | لیگ اوکراین | ه3 | 🏟️ | Zorya Luhansk 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260817-polissya-zhytomyr-zorya-luhansk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Polissya Zhytomyr 1-2 Zorya Luhansk
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-shakhtar-donetsk-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:POLISSYA | لیگ اوکراین | ه4 | ✈️ | Shakhtar Donetsk 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-shakhtar-donetsk-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Shakhtar Donetsk 0-2 Polissya Zhytomyr
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260904-polissya-zhytomyr-kudrivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:POLISSYA | لیگ اوکراین | ه5 | 🏟️ | Kudrivka 🇺
  🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260904-polissya-zhytomyr-kudrivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Polissya Zhytomyr 5-1 Kudrivka
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-polissya-zhytomyr-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:POLISSYA | لیگ اوکراین | ه6 | 🏟️ | Livyi Bereh Kyiv
   🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-polissya-zhytomyr-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Polissya Zhytomyr 1-0 Livyi Bereh Kyiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-polissya-zhytomyr-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:POLISSYA | لیگ اوکراین | ه7 | 🏟️ | Kryvbas Kryvyi R
  ih 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-polissya-zhytomyr-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Polissya Zhytomyr 1-0 Kryvbas Kryvyi Rih
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-bukovyna-chernivtsi-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:POLISSYA | لیگ اوکراین | ه8 | ✈️ | Bukovyna Chernivt
  si 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Bukovyna
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Bukovyna\, Cher
+ nivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-bukovyna-chernivtsi-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Bukovyna Chernivtsi 2-2 Polissya Zhytomyr
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Bukovyna
+LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-polissya-zhytomyr-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:POLISSYA | لیگ اوکراین | ه9 | 🏟️ | Dynamo Kyiv 🇺
  🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-polissya-zhytomyr-dynamo-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Polissya Zhytomyr 3-1 Dynamo Kyiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-polissya-zhytomyr-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:POLISSYA | لیگ اوکراین | ه10 | 🏟️ | Obolon Kyiv 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-polissya-zhytomyr-obolon-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Polissya Zhytomyr 3-0 Obolon Kyiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-polissya-zhytomyr-veres-rivne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:POLISSYA | لیگ اوکراین | ه12 | 🏟️ | Veres Rivne 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-polissya-zhytomyr-veres-rivne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Polissya Zhytomyr 2-0 Veres Rivne
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261123-lnz-cherkasy-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:POLISSYA | لیگ اوکراین | ه13 | ✈️ | LNZ Cherkasy 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Cherkasy Arena
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Cherkasy Arena\
+ , Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261123-lnz-cherkasy-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:LNZ Cherkasy 1-1 Polissya Zhytomyr
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Cherkasy Arena
+LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:POLISSYA | لیگ اوکراین | ه14 | ✈️ | Karpaty Lviv 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Ukraina
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Karpaty Lviv 1-1 Polissya Zhytomyr
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Ukraina
+LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-polissya-zhytomyr-epitsentr-kamianets-podilskyi-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:POLISSYA | لیگ اوکراین | ه15 | 🏟️ | Epitsentr Kamia
  nets-Podilskyi 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tsentralnyi\, Z
+ hytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-polissya-zhytomyr-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Polissya Zhytomyr 6-0 Epitsentr Kamianets-Podilskyi
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kolos-kovalivka-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:POLISSYA | لیگ اوکراین | ه11 | ✈️ | Kolos Kovalivka 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Kolos
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Kolos\, Kovaliv
+ ka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kolos-kovalivka-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Kolos Kovalivka 1-2 Polissya Zhytomyr
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Kolos
+LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-polissya-zhytomyr-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:POLISSYA | لیگ اوکراین | ه16 | 🏟️ | Chornomorets Od
  esa 🇺🇦
 DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ برتر اوکرای
- ن\nورزشگاه: Tsentralnyi
+ ن\nورزشگاه: Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-polissya-zhytomyr-chornomorets-odesa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261213T110000Z
 DTEND:20261213T124500Z
 SUMMARY:Polissya Zhytomyr 2-1 Chornomorets Odesa
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kharkiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:POLISSYA | لیگ اوکراین | ه17 | ✈️ | Kharkiv 🇺🇦
@@ -308,7 +321,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kharkiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kharkiv - Polissya Zhytomyr · TBD
@@ -318,7 +331,7 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-zorya-luhansk-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:POLISSYA | لیگ اوکراین | ه18 | ✈️ | Zorya Luhansk 
@@ -328,17 +341,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-zorya-luhansk-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Zorya Luhansk - Polissya Zhytomyr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Dynamo imeni Lobanovskoho
+LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-polissya-zhytomyr-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:POLISSYA | لیگ اوکراین | ه19 | 🏟️ | Shakhtar Donets
@@ -348,17 +361,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-polissya-zhytomyr-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Polissya Zhytomyr - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kudrivka-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:POLISSYA | لیگ اوکراین | ه20 | ✈️ | Kudrivka 🇺
@@ -368,7 +381,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kudrivka-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Kudrivka - Polissya Zhytomyr · TBD
@@ -377,7 +390,7 @@ DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-livyi-bereh-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:POLISSYA | لیگ اوکراین | ه21 | ✈️ | Livyi Bereh Kyiv
@@ -387,17 +400,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-livyi-bereh-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Livyi Bereh Kyiv - Polissya Zhytomyr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kryvbas-kryvyi-rih-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:POLISSYA | لیگ اوکراین | ه22 | ✈️ | Kryvbas Kryvyi R
@@ -407,17 +420,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kryvbas-kryvyi-rih-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Kryvbas Kryvyi Rih - Polissya Zhytomyr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-polissya-zhytomyr-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:POLISSYA | لیگ اوکراین | ه23 | 🏟️ | Bukovyna Cherni
@@ -427,17 +440,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-polissya-zhytomyr-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Polissya Zhytomyr - Bukovyna Chernivtsi · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-dynamo-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:POLISSYA | لیگ اوکراین | ه24 | ✈️ | Dynamo Kyiv 🇺
@@ -447,17 +460,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-dynamo-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Dynamo Kyiv - Polissya Zhytomyr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Olimpiyskiy National Sports Complex
+LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-obolon-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:POLISSYA | لیگ اوکراین | ه25 | ✈️ | Obolon Kyiv 🇺
@@ -467,7 +480,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-obolon-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Obolon Kyiv - Polissya Zhytomyr · TBD
@@ -477,7 +490,7 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-polissya-zhytomyr-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:POLISSYA | لیگ اوکراین | ه26 | 🏟️ | Kolos Kovalivka
@@ -487,17 +500,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-polissya-zhytomyr-kolos-kovalivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Polissya Zhytomyr - Kolos Kovalivka · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-veres-rivne-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:POLISSYA | لیگ اوکراین | ه27 | ✈️ | Veres Rivne 🇺
@@ -507,17 +520,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-veres-rivne-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Veres Rivne - Polissya Zhytomyr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Avanhard Stadium
+LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-polissya-zhytomyr-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:POLISSYA | لیگ اوکراین | ه28 | 🏟️ | LNZ Cherkasy 
@@ -527,17 +540,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-polissya-zhytomyr-lnz-cherkasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Polissya Zhytomyr - LNZ Cherkasy · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:POLISSYA | لیگ اوکراین | ه29 | 🏟️ | Karpaty Lviv 
@@ -547,18 +560,18 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Polissya Zhytomyr - Karpaty Lviv · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-epitsentr-kamianets-podilskyi-polissya-zhytomyr-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:POLISSYA | لیگ اوکراین | ه30 | ✈️ | Epitsentr Kamian
@@ -568,12 +581,12 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-epitsentr-kamianets-podilskyi-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Epitsentr Kamianets-Podilskyi - Polissya Zhytomyr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tonkocheyev Stadium
+LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 END:VCALENDAR

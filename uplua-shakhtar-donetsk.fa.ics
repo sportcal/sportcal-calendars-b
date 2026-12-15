@@ -9,45 +9,46 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:uplua-20260803-shakhtar-donetsk-kudrivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه1 | 🏟️ | Kudrivka 🇺
  🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260803-shakhtar-donetsk-kudrivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:Shakhtar Donetsk 5-1 Kudrivka
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260809-epitsentr-kamianets-podilskyi-shakhtar-donetsk-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه2 | ✈️ | Epitsentr Kamiane
  ts-Podilskyi 🇺🇦
 DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Tonkocheyev Sta
- dium
+ dium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260809-epitsentr-kamianets-podilskyi-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Epitsentr Kamianets-Podilskyi 0-2 Shakhtar Donetsk
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Tonkocheyev Stadium
+LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260816-kharkiv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه3 | ✈️ | Kharkiv 🇺🇦
@@ -56,7 +57,7 @@ DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: OSC Metalist (p
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260816-kharkiv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Kharkiv 0-1 Shakhtar Donetsk
@@ -65,225 +66,235 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-shakhtar-donetsk-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه4 | 🏟️ | Polissya Zhytomy
  r 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-shakhtar-donetsk-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Shakhtar Donetsk 0-2 Polissya Zhytomyr
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه5 | ✈️ | Karpaty Lviv 🇺
  🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Ukraina
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Karpaty Lviv 1-2 Shakhtar Donetsk
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Ukraina
+LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260914-shakhtar-donetsk-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه6 | 🏟️ | Chornomorets Ode
  sa 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260914-shakhtar-donetsk-chornomorets-odesa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Shakhtar Donetsk 2-0 Chornomorets Odesa
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-shakhtar-donetsk-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه7 | 🏟️ | LNZ Cherkasy 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-shakhtar-donetsk-lnz-cherkasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Shakhtar Donetsk 3-0 LNZ Cherkasy
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261009-veres-rivne-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه8 | ✈️ | Veres Rivne 🇺
  🇦
 DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Avanhard Stadiu
- m
+ m\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261009-veres-rivne-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Veres Rivne 0-3 Shakhtar Donetsk
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Avanhard Stadium
+LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261017-shakhtar-donetsk-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه9 | 🏟️ | Kolos Kovalivka 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261017-shakhtar-donetsk-kolos-kovalivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Shakhtar Donetsk 2-1 Kolos Kovalivka
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261024-shakhtar-donetsk-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه10 | 🏟️ | Zorya Luhansk 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261024-shakhtar-donetsk-zorya-luhansk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Shakhtar Donetsk 0-0 Zorya Luhansk
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261030-shakhtar-donetsk-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه11 | 🏟️ | Obolon Kyiv 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261030-shakhtar-donetsk-obolon-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Shakhtar Donetsk 2-0 Obolon Kyiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261108-shakhtar-donetsk-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه12 | 🏟️ | Dynamo Kyiv 
  🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261108-shakhtar-donetsk-dynamo-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Shakhtar Donetsk 0-0 Dynamo Kyiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261120-shakhtar-donetsk-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه13 | 🏟️ | Livyi Bereh Kyi
  v 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261120-shakhtar-donetsk-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Shakhtar Donetsk 1-1 Livyi Bereh Kyiv
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261130-shakhtar-donetsk-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه14 | 🏟️ | Bukovyna Cherni
  vtsi 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261130-shakhtar-donetsk-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Shakhtar Donetsk 0-0 Bukovyna Chernivtsi
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261204-shakhtar-donetsk-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه15 | 🏟️ | Kryvbas Kryvyi 
  Rih 🇺🇦
-DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv
+DESCRIPTION:لیگ برتر اوکراین\nورزشگاه: Arena Lviv\, Lv
+ iv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261204-shakhtar-donetsk-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Shakhtar Donetsk 0-0 Kryvbas Kryvyi Rih
 DESCRIPTION:لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-shakhtar-donetsk-epitsentr-kamianets-podilskyi-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه17 | 🏟️ | Epitsentr Kamia
@@ -293,17 +304,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-shakhtar-donetsk-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Shakhtar Donetsk - Epitsentr Kamianets-Podilskyi · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-shakhtar-donetsk-kharkiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه18 | 🏟️ | Kharkiv 🇺
@@ -313,17 +324,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-shakhtar-donetsk-kharkiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Shakhtar Donetsk - Kharkiv · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-polissya-zhytomyr-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه19 | ✈️ | Polissya Zhytomy
@@ -333,17 +344,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-polissya-zhytomyr-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Polissya Zhytomyr - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه20 | 🏟️ | Karpaty Lviv 
@@ -353,17 +364,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Shakhtar Donetsk - Karpaty Lviv · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-chornomorets-odesa-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه21 | ✈️ | Chornomorets Ode
@@ -373,7 +384,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-chornomorets-odesa-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Chornomorets Odesa - Shakhtar Donetsk · TBD
@@ -383,7 +394,7 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-lnz-cherkasy-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه22 | ✈️ | LNZ Cherkasy 
@@ -393,17 +404,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-lnz-cherkasy-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LNZ Cherkasy - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Cherkasy Arena
+LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-shakhtar-donetsk-veres-rivne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه23 | 🏟️ | Veres Rivne 
@@ -413,17 +424,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-shakhtar-donetsk-veres-rivne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Shakhtar Donetsk - Veres Rivne · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-kolos-kovalivka-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه24 | ✈️ | Kolos Kovalivka 
@@ -433,17 +444,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-kolos-kovalivka-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Kolos Kovalivka - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Kolos
+LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-zorya-luhansk-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه25 | ✈️ | Zorya Luhansk 
@@ -453,17 +464,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-zorya-luhansk-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Zorya Luhansk - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Dynamo imeni Lobanovskoho
+LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-obolon-kyiv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه26 | ✈️ | Obolon Kyiv 🇺
@@ -473,7 +484,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-obolon-kyiv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Obolon Kyiv - Shakhtar Donetsk · TBD
@@ -483,7 +494,7 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-dynamo-kyiv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه27 | ✈️ | Dynamo Kyiv 🇺
@@ -493,17 +504,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-dynamo-kyiv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Dynamo Kyiv - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Olimpiyskiy National Sports Complex
+LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-livyi-bereh-kyiv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه28 | ✈️ | Livyi Bereh Kyiv
@@ -513,17 +524,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-livyi-bereh-kyiv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Livyi Bereh Kyiv - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-bukovyna-chernivtsi-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه29 | ✈️ | Bukovyna Cherniv
@@ -533,17 +544,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-bukovyna-chernivtsi-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Bukovyna Chernivtsi - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Bukovyna
+LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kryvbas-kryvyi-rih-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:SHAKHTAR | لیگ اوکراین | ه30 | ✈️ | Kryvbas Kryvyi R
@@ -553,12 +564,12 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ برتر اوک
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kryvbas-kryvyi-rih-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Kryvbas Kryvyi Rih - Shakhtar Donetsk · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ برتر اوکراین
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 END:VCALENDAR

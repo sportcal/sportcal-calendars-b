@@ -8,154 +8,154 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:champions-20260910-como-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т1 | ✈️ | Como 🇮
  🇹
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Stadio Giuseppe Sinigaglia
+ нів УЄФА\nСтадіон: Stadio Giuseppe Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-como-rb-leipzig@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260910T190000Z
 DTEND:20260910T204500Z
 SUMMARY:Como 4-1 RB Leipzig
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Stadio Giuseppe Sinigaglia
+LOCATION:Stadio Giuseppe Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-rb-leipzig-psv-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т2 | 🏟️ | PSV 🇳
  🇱
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Red Bull Arena
+ нів УЄФА\nСтадіон: Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-rb-leipzig-psv@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261013T190000Z
 DTEND:20261013T204500Z
 SUMMARY:RB Leipzig 1-0 PSV
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Red Bull Arena
+LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-real-madrid-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т3 | ✈️ | Real Madrid 
  🇪🇸
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Santiago Bernabéu
+ нів УЄФА\nСтадіон: Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-real-madrid-rb-leipzig@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261021T190000Z
 DTEND:20261021T204500Z
 SUMMARY:Real Madrid 4-1 RB Leipzig
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Santiago Bernabéu
+LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-rb-leipzig-manchester-city-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т4 | 🏟️ | Manchester 
  City 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Red Bull Arena
+ нів УЄФА\nСтадіон: Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-rb-leipzig-manchester-city@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261104T200000Z
 DTEND:20261104T214500Z
 SUMMARY:RB Leipzig 2-3 Manchester City
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Red Bull Arena
+LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-rb-leipzig-lens-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т5 | 🏟️ | Lens 🇫
  🇷
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Red Bull Arena
+ нів УЄФА\nСтадіон: Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-rb-leipzig-lens@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:RB Leipzig 3-1 Lens
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Red Bull Arena
+LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-manchester-united-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т6 | ✈️ | Manchester U
  nited 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Old Trafford
+ нів УЄФА\nСтадіон: Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-manchester-united-rb-leipzig@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261208T200000Z
 DTEND:20261208T214500Z
 SUMMARY:Manchester United 1-1 RB Leipzig
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-rb-leipzig-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т7 | 🏟️ | Shakhtar Do
  netsk 🇺🇦
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: Red Bull Arena
+ нів УЄФА\nСтадіон: Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-rb-leipzig-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270120T200000Z
 DTEND:20270120T214500Z
 SUMMARY:RB Leipzig - Shakhtar Donetsk
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:Red Bull Arena
+LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-feyenoord-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:LEIPZIG | Ліга чемпіонів | Т8 | ✈️ | Feyenoord 
  🇳🇱
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга чемпіо
- нів УЄФА\nСтадіон: De Kuip
+ нів УЄФА\nСтадіон: De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-feyenoord-rb-leipzig@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Feyenoord - RB Leipzig
 DESCRIPTION:Ліга чемпіонів УЄФА
-LOCATION:De Kuip
+LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 END:VCALENDAR

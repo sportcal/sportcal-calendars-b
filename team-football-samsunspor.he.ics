@@ -8,236 +8,242 @@ X-WR-CALDESC:Totes les competicions: Süper Lig\, Turkish Cup.
 X-SPORTCAL-COMBINED:superligtr,turkishcup
 BEGIN:VEVENT
 UID:superligtr-20260817-samsunspor-goztepe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:SAMSUNSPOR | סופר ליג | מ1 | 🏟️ | Göztepe 🇹🇷
 DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · סופר ליג
- \nאצטדיון: Samsun 19 Mayıs Stadium
+ \nאצטדיון: Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260817-samsunspor-goztepe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260817T183000Z
 DTEND:20260817T201500Z
 SUMMARY:Samsunspor 3-3 Göztepe
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-rizespor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:SAMSUNSPOR | סופר ליג | מ2 | ✈️ | Rizespor 🇹🇷
 DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · סופר ליג
- \nאצטדיון: Yeni Rize Şehir Stadı
+ \nאצטדיון: Yeni Rize Şehir Stadı\, Rize
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-rizespor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T160000Z
 DTEND:20260822T174500Z
 SUMMARY:Rizespor 0-2 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Yeni Rize Şehir Stadı
+LOCATION:Yeni Rize Şehir Stadı\, Rize
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-samsunspor-fenerbahce-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SAMSUNSPOR | סופר ליג | מ3 | 🏟️ | Fenerbahçe 🇹🇷
 DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · סופר ליג
- \nאצטדיון: Samsun 19 Mayıs Stadium
+ \nאצטדיון: Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-samsunspor-fenerbahce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T183000Z
 DTEND:20260830T201500Z
 SUMMARY:Samsunspor 0-2 Fenerbahçe
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-kocaelispor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SAMSUNSPOR | סופר ליג | מ4 | ✈️ | Kocaelispor 🇹🇷
 DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · סופר ליג
- \nאצטדיון: Kocaeli
+ \nאצטדיון: Kocaeli\, Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-kocaelispor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T170000Z
 DTEND:20260906T184500Z
 SUMMARY:Kocaelispor 1-0 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Kocaeli
+LOCATION:Kocaeli\, Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260912-samsunspor-corum-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:SAMSUNSPOR | סופר ליג | מ5 | 🏟️ | Çorum 🇹🇷
 DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · סופר ליג
- \nאצטדיון: Samsun 19 Mayıs Stadium
+ \nאצטדיון: Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260912-samsunspor-corum@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Samsunspor 1-5 Çorum
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-erzurumspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SAMSUNSPOR | סופר ליג | מ6 | ✈️ | Erzurumspor 🇹🇷
 DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · סופר ליג
- \nאצטדיון: Erzurum Kazım Karabekir
+ \nאצטדיון: Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-erzurumspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T140000Z
 DTEND:20260920T154500Z
 SUMMARY:Erzurumspor 1-0 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-samsunspor-trabzonspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SAMSUNSPOR | סופר ליג | מ7 | 🏟️ | Trabzonspor 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium
+DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium\, Tek
+ keköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-samsunspor-trabzonspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Samsunspor 0-3 Trabzonspor
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-kas-mpasa-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:SAMSUNSPOR | סופר ליג | מ8 | ✈️ | Kasımpaşa 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Recep Tayyip Erdoğan
+DESCRIPTION:סופר ליג\nאצטדיון: Recep Tayyip Erdoğan\, Istanb
+ ul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-kas-mpasa-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kasımpaşa 4-1 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-samsunspor-amedspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:SAMSUNSPOR | סופר ליג | מ9 | 🏟️ | Amedspor 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium
+DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium\, Tek
+ keköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-samsunspor-amedspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Samsunspor 1-2 Amedspor
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-basaksehir-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:SAMSUNSPOR | סופר ליג | מ10 | ✈️ | Başakşehir 🇹
  🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Başakşehir Fatih Terim
+DESCRIPTION:סופר ליג\nאצטדיון: Başakşehir Fatih Terim\, İs
+ tanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-basaksehir-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Başakşehir 5-2 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Başakşehir Fatih Terim
+LOCATION:Başakşehir Fatih Terim\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-samsunspor-konyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SAMSUNSPOR | סופר ליג | מ11 | 🏟️ | Konyaspor 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium
+DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium\, Tek
+ keköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-samsunspor-konyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Samsunspor 1-0 Konyaspor
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-galatasaray-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SAMSUNSPOR | סופר ליג | מ12 | ✈️ | Galatasaray 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Rams Park
+DESCRIPTION:סופר ליג\nאצטדיון: Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-galatasaray-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Galatasaray 2-1 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Rams Park
+LOCATION:Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-samsunspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:SAMSUNSPOR | סופר ליג | מ13 | 🏟️ | Gençlerbirliği 
  🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium
+DESCRIPTION:סופר ליג\nאצטדיון: Samsun 19 Mayıs Stadium\, Tek
+ keköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-samsunspor-genclerbirligi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Samsunspor 3-1 Gençlerbirliği
 DESCRIPTION:סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-eskisehir-anadolu-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:SAMSUNSPOR | גביע טורקיה | סיבוב רביעי | ✈️
@@ -247,7 +253,7 @@ DESCRIPTION:שריקת פתיחה: 12:00 (Europe/Madrid) · גביע טור
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-eskisehir-anadolu-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261202T110000Z
 DTEND:20261202T124500Z
 SUMMARY:Eskişehir Anadolu 0-3 Samsunspor
@@ -256,41 +262,41 @@ LOCATION:Osmangazi Üniversitesi\, Eskisehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-besiktas-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SAMSUNSPOR | סופר ליג | מ14 | ✈️ | Beşiktaş 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Beşiktaş Park
+DESCRIPTION:סופר ליג\nאצטדיון: Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-besiktas-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Beşiktaş 6-2 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Beşiktaş Park
+LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-alanyaspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SAMSUNSPOR | סופר ליג | מ15 | ✈️ | Alanyaspor 🇹🇷
-DESCRIPTION:סופר ליג\nאצטדיון: Alanya Oba
+DESCRIPTION:סופר ליג\nאצטדיון: Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-alanyaspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Alanyaspor 1-2 Samsunspor
 DESCRIPTION:סופר ליג
-LOCATION:Alanya Oba
+LOCATION:Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-samsunspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SAMSUNSPOR | סופר ליג | מ16 | 🏟️ | Gaziantep FK 🇹
@@ -299,17 +305,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-samsunspor-gaziantep-fk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Samsunspor - Gaziantep FK · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-sivasspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:SAMSUNSPOR | גביע טורקיה | סיבוב חמישי | ✈️
@@ -319,7 +325,7 @@ DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · גביע טור
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-sivasspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261223T120000Z
 DTEND:20261223T134500Z
 SUMMARY:Sivasspor - Samsunspor
@@ -328,7 +334,7 @@ LOCATION:BG Grup 4 Eylül\, Sivas
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-eyupspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SAMSUNSPOR | סופר ליג | מ17 | ✈️ | Eyüpspor 🇹🇷
@@ -336,17 +342,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-eyupspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Eyüpspor - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Esenyurt Necmi Kadıoğlu
+LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-goztepe-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SAMSUNSPOR | סופר ליג | מ18 | ✈️ | Göztepe 🇹🇷
@@ -354,17 +360,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-goztepe-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Göztepe - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Isonem Park Gürsel Aksel
+LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-samsunspor-rizespor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SAMSUNSPOR | סופר ליג | מ19 | 🏟️ | Rizespor 🇹🇷
@@ -372,17 +378,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-samsunspor-rizespor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Samsunspor - Rizespor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-fenerbahce-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:SAMSUNSPOR | סופר ליג | מ20 | ✈️ | Fenerbahçe 🇹🇷
@@ -390,17 +396,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-fenerbahce-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Fenerbahçe - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Chobani Stadyumu
+LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-samsunspor-kocaelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SAMSUNSPOR | סופר ליג | מ21 | 🏟️ | Kocaelispor 🇹
@@ -409,17 +415,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-samsunspor-kocaelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Samsunspor - Kocaelispor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-corum-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SAMSUNSPOR | סופר ליג | מ22 | ✈️ | Çorum 🇹🇷
@@ -427,7 +433,7 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-corum-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Çorum - Samsunspor · TBD
@@ -436,7 +442,7 @@ DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-samsunspor-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SAMSUNSPOR | סופר ליג | מ23 | 🏟️ | Erzurumspor 🇹
@@ -445,17 +451,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-samsunspor-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Samsunspor - Erzurumspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-trabzonspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SAMSUNSPOR | סופר ליג | מ24 | ✈️ | Trabzonspor 🇹🇷
@@ -463,17 +469,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-trabzonspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Trabzonspor - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Papara Park
+LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-samsunspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SAMSUNSPOR | סופר ליג | מ25 | 🏟️ | Kasımpaşa 🇹
@@ -482,17 +488,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-samsunspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Samsunspor - Kasımpaşa · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-amedspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SAMSUNSPOR | סופר ליג | מ26 | ✈️ | Amedspor 🇹🇷
@@ -500,17 +506,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-amedspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Amedspor - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Diyarbakır
+LOCATION:Diyarbakır\, Diyarbakir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-samsunspor-basaksehir-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SAMSUNSPOR | סופר ליג | מ27 | 🏟️ | Başakşehir 🇹
@@ -519,17 +525,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-samsunspor-basaksehir@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Samsunspor - Başakşehir · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-konyaspor-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SAMSUNSPOR | סופר ליג | מ28 | ✈️ | Konyaspor 🇹🇷
@@ -537,17 +543,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-konyaspor-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Konyaspor - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Medaş Konya Büyükşehir
+LOCATION:Medaş Konya Büyükşehir\, Konya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-samsunspor-galatasaray-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SAMSUNSPOR | סופר ליג | מ29 | 🏟️ | Galatasaray 🇹
@@ -556,17 +562,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-samsunspor-galatasaray@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Samsunspor - Galatasaray · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-genclerbirligi-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SAMSUNSPOR | סופר ליג | מ30 | ✈️ | Gençlerbirliği 
@@ -575,17 +581,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-genclerbirligi-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Gençlerbirliği - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Eryaman
+LOCATION:Eryaman\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-samsunspor-besiktas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SAMSUNSPOR | סופר ליג | מ31 | 🏟️ | Beşiktaş 🇹🇷
@@ -593,17 +599,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-samsunspor-besiktas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Samsunspor - Beşiktaş · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-samsunspor-alanyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SAMSUNSPOR | סופר ליג | מ32 | 🏟️ | Alanyaspor 🇹🇷
@@ -611,17 +617,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-samsunspor-alanyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Samsunspor - Alanyaspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-gaziantep-fk-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:SAMSUNSPOR | סופר ליג | מ33 | ✈️ | Gaziantep FK 🇹
@@ -630,17 +636,17 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-gaziantep-fk-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Gaziantep FK - Samsunspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Gaziantep Stadium
+LOCATION:Gaziantep Stadium\, Şehitkâmil district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-samsunspor-eyupspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:SAMSUNSPOR | סופר ליג | מ34 | 🏟️ | Eyüpspor 🇹🇷
@@ -648,12 +654,12 @@ DESCRIPTION:השעה ממתינה לאישור · סופר ליג
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-samsunspor-eyupspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Samsunspor - Eyüpspor · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · סופר ליג
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 END:VCALENDAR

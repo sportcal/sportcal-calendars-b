@@ -8,45 +8,45 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:czechfirst-20260725-viktoria-plzen-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 1η | ✈️ | Vik
  toria Plzeň 🇨🇿
 DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Doosan Arena
+ σεχίας\nΣτάδιο: Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260725-viktoria-plzen-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260725T150000Z
 DTEND:20260725T164500Z
 SUMMARY:Viktoria Plzeň 1-3 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Doosan Arena
+LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260801-slovan-liberec-fk-teplice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 2η | 🏟️ | FK
   Teplice 🇨🇿
 DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260801-slovan-liberec-fk-teplice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260801T150000Z
 DTEND:20260801T164500Z
 SUMMARY:Slovan Liberec 0-1 FK Teplice
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260807-zbrojovka-brno-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 3η | ✈️ | Zbr
@@ -56,7 +56,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260807-zbrojovka-brno-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260807T170000Z
 DTEND:20260807T184500Z
 SUMMARY:Zbrojovka Brno 0-1 Slovan Liberec
@@ -65,102 +65,102 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260816-slovan-liberec-slavia-praha-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 4η | 🏟️ | Sl
  avia Praha 🇨🇿
 DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260816-slovan-liberec-slavia-praha@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260816T180000Z
 DTEND:20260816T194500Z
 SUMMARY:Slovan Liberec 1-1 Slavia Praha
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260822-fc-fastav-zlin-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 5η | ✈️ | FC 
  Fastav Zlín 🇨🇿
 DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Letná Stadion
+ σεχίας\nΣτάδιο: Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260822-fc-fastav-zlin-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T150000Z
 DTEND:20260822T164500Z
 SUMMARY:FC Fastav Zlín 0-1 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Letná Stadion
+LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260830-slovan-liberec-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 6η | 🏟️ | Hr
  adec Králové 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260830-slovan-liberec-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T130000Z
 DTEND:20260830T144500Z
 SUMMARY:Slovan Liberec 2-0 Hradec Králové
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-fk-jablonec-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 7η | ✈️ | FK 
  Jablonec 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Chance Arena
+ σεχίας\nΣτάδιο: Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-fk-jablonec-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T130000Z
 DTEND:20260906T144500Z
 SUMMARY:FK Jablonec 1-2 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Chance Arena
+LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260912-slovan-liberec-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 8η | 🏟️ | FK
   Mladá Boleslav 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260912-slovan-liberec-fk-mlada-boleslav@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T130000Z
 DTEND:20260912T144500Z
 SUMMARY:Slovan Liberec 3-0 FK Mladá Boleslav
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260919-artis-brno-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 9η | ✈️ | Art
@@ -170,7 +170,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260919-artis-brno-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260919T130000Z
 DTEND:20260919T144500Z
 SUMMARY:Artis Brno 0-0 Slovan Liberec
@@ -179,178 +179,178 @@ LOCATION:Městský fotbalový stadion Srbská
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261011-slovan-liberec-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 10η | 🏟️ | 1
  .FC Slovácko 🇨🇿
 DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261011-slovan-liberec-1-fc-slovacko@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261011T110000Z
 DTEND:20261011T124500Z
 SUMMARY:Slovan Liberec 0-2 1.FC Slovácko
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261017-sigma-olomouc-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 11η | ✈️ | Si
  gma Olomouc 🇨🇿
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Andrův stadion
+ σεχίας\nΣτάδιο: Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261017-sigma-olomouc-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Sigma Olomouc 1-0 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Andrův stadion
+LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261024-slovan-liberec-banik-ostrava-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 12η | 🏟️ | B
  aník Ostrava 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261024-slovan-liberec-banik-ostrava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T130000Z
 DTEND:20261024T144500Z
 SUMMARY:Slovan Liberec 3-1 Baník Ostrava
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261031-fk-pardubice-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 13η | ✈️ | FK
   Pardubice 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Pod Vinicí
+ σεχίας\nΣτάδιο: Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261031-fk-pardubice-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261031T140000Z
 DTEND:20261031T154500Z
 SUMMARY:FK Pardubice 1-2 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Pod Vinicí
+LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-slovan-liberec-bohemians-1905-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 14η | 🏟️ | B
  ohemians 1905 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-slovan-liberec-bohemians-1905@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261107T140000Z
 DTEND:20261107T154500Z
 SUMMARY:Slovan Liberec 1-0 Bohemians 1905
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261122-sparta-praha-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 15η | ✈️ | Sp
  arta Praha 🇨🇿
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Letná Stadium
+ σεχίας\nΣτάδιο: Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261122-sparta-praha-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261122T170000Z
 DTEND:20261122T184500Z
 SUMMARY:Sparta Praha 1-3 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Letná Stadium
+LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261128-fk-teplice-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 16η | ✈️ | FK
   Teplice 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Na Stínadlech
+ σεχίας\nΣτάδιο: Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261128-fk-teplice-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261128T140000Z
 DTEND:20261128T154500Z
 SUMMARY:FK Teplice 2-2 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Na Stínadlech
+LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261205-slovan-liberec-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 17η | 🏟️ | Z
  brojovka Brno 🇨🇿
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Stadion u Nisy
+ σεχίας\nΣτάδιο: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261205-slovan-liberec-zbrojovka-brno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261205T140000Z
 DTEND:20261205T154500Z
 SUMMARY:Slovan Liberec 0-0 Zbrojovka Brno
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261213-slavia-praha-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 18η | ✈️ | Sl
  avia Praha 🇨🇿
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Πρώτη Λίγκα Τ
- σεχίας\nΣτάδιο: Fortuna Arena
+ σεχίας\nΣτάδιο: Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261213-slavia-praha-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261213T170000Z
 DTEND:20261213T184500Z
 SUMMARY:Slavia Praha 1-2 Slovan Liberec
 DESCRIPTION:Πρώτη Λίγκα Τσεχίας
-LOCATION:Fortuna Arena
+LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-slovan-liberec-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 19η | 🏟️ | F
@@ -360,18 +360,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-slovan-liberec-fc-fastav-zlin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Slovan Liberec - FC Fastav Zlín · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-hradec-kralove-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 20η | ✈️ | Hr
@@ -381,7 +381,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-hradec-kralove-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Hradec Králové - Slovan Liberec · TBD
@@ -392,7 +392,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-slovan-liberec-fk-jablonec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 21η | 🏟️ | F
@@ -402,18 +402,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-slovan-liberec-fk-jablonec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Slovan Liberec - FK Jablonec · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-fk-mlada-boleslav-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 22η | ✈️ | FK
@@ -423,18 +423,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-fk-mlada-boleslav-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FK Mladá Boleslav - Slovan Liberec · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Městský stadion
+LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-slovan-liberec-artis-brno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 23η | 🏟️ | A
@@ -444,18 +444,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-slovan-liberec-artis-brno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Slovan Liberec - Artis Brno · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-1-fc-slovacko-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 24η | ✈️ | 1.
@@ -465,18 +465,19 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-1-fc-slovacko-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:1.FC Slovácko - Slovan Liberec · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Městský fotbalový stadion Miroslava Valenty
+LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
+ ě
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-slovan-liberec-sigma-olomouc-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 25η | 🏟️ | S
@@ -486,18 +487,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-slovan-liberec-sigma-olomouc@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Slovan Liberec - Sigma Olomouc · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-banik-ostrava-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 26η | ✈️ | Ba
@@ -507,18 +508,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-banik-ostrava-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Baník Ostrava - Slovan Liberec · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Městský stadion
+LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-slovan-liberec-fk-pardubice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 27η | 🏟️ | F
@@ -528,18 +529,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-slovan-liberec-fk-pardubice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Slovan Liberec - FK Pardubice · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-bohemians-1905-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 28η | ✈️ | Bo
@@ -549,18 +550,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-bohemians-1905-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Bohemians 1905 - Slovan Liberec · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Ďolíček
+LOCATION:Ďolíček\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-slovan-liberec-sparta-praha-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 29η | 🏟️ | S
@@ -570,18 +571,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-slovan-liberec-sparta-praha@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Slovan Liberec - Sparta Praha · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-slovan-liberec-viktoria-plzen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:LIBEREC | Πρώτη Λίγκα Τσεχίας | 30η | 🏟️ | V
@@ -591,13 +592,13 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Πρώτη Λίγκα
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-slovan-liberec-viktoria-plzen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Slovan Liberec - Viktoria Plzeň · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Πρώτη Λίγκα 
  Τσεχίας
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 END:VCALENDAR

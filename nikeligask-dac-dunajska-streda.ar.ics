@@ -9,229 +9,230 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:nikeligask-20260726-ruzomberok-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:DAC | دوري نيكي | ج1 | ✈️ | Ružomberok 🇸🇰
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Štadión pod Čebraťom
+ السلوفاكي\nالملعب: Štadión pod Čebraťom\, Ružomberok
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260726-ruzomberok-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260726T150000Z
 DTEND:20260726T164500Z
 SUMMARY:Ružomberok 1-1 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Štadión pod Čebraťom
+LOCATION:Štadión pod Čebraťom\, Ružomberok
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260802-dac-dunajska-streda-dukla-banska-bystrica-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:DAC | دوري نيكي | ج2 | 🏟️ | Dukla Banská Bystrica 
  🇸🇰
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260802-dac-dunajska-streda-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260802T150000Z
 DTEND:20260802T164500Z
 SUMMARY:DAC Dunajská Streda 2-0 Dukla Banská Bystrica
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260816-komarno-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:DAC | دوري نيكي | ج4 | ✈️ | Komárno 🇸🇰
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Mestská športová hala Komárno
+ السلوفاكي\nالملعب: Mestská športová hala Komárno\, Kom
+ árno
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260816-komarno-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260816T170000Z
 DTEND:20260816T184500Z
 SUMMARY:Komárno 0-3 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Mestská športová hala Komárno
+LOCATION:Mestská športová hala Komárno\, Komárno
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260822-dac-dunajska-streda-podbrezova-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:DAC | دوري نيكي | ج5 | 🏟️ | Podbrezová 🇸🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260822-dac-dunajska-streda-podbrezova@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T160000Z
 DTEND:20260822T174500Z
 SUMMARY:DAC Dunajská Streda 5-0 Podbrezová
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260830-skalica-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:DAC | دوري نيكي | ج6 | ✈️ | Skalica 🇸🇰
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Mestský štadión Skalica
+ السلوفاكي\nالملعب: Mestský štadión Skalica\, Skalica
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260830-skalica-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:Skalica 1-6 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Mestský štadión Skalica
+LOCATION:Mestský štadión Skalica\, Skalica
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260905-dac-dunajska-streda-sk-slovan-bratislava-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:DAC | دوري نيكي | ج7 | 🏟️ | SK Slovan Bratislava 🇸
  🇰
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260905-dac-dunajska-streda-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260905T183000Z
 DTEND:20260905T201500Z
 SUMMARY:DAC Dunajská Streda 2-0 SK Slovan Bratislava
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260912-trencin-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:DAC | دوري نيكي | ج8 | ✈️ | Trenčín 🇸🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Štadión Sihoť
+ السلوفاكي\nالملعب: Štadión Sihoť\, Trenčín
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260912-trencin-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T160000Z
 DTEND:20260912T174500Z
 SUMMARY:Trenčín 1-4 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Štadión Sihoť
+LOCATION:Štadión Sihoť\, Trenčín
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260920-dac-dunajska-streda-spartak-trnava-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:DAC | دوري نيكي | ج9 | 🏟️ | Spartak Trnava 🇸🇰
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260920-dac-dunajska-streda-spartak-trnava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T170000Z
 DTEND:20260920T184500Z
 SUMMARY:DAC Dunajská Streda 2-2 Spartak Trnava
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261010-zemplin-michalovce-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:DAC | دوري نيكي | ج10 | ✈️ | Zemplín Michalovce 🇸
  🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Zemplin Stadium
+ السلوفاكي\nالملعب: Zemplin Stadium\, Michalovce
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261010-zemplin-michalovce-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T160000Z
 DTEND:20261010T174500Z
 SUMMARY:Zemplín Michalovce 0-3 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Zemplin Stadium
+LOCATION:Zemplin Stadium\, Michalovce
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261018-zilina-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:DAC | دوري نيكي | ج11 | ✈️ | Žilina 🇸🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Štadión pod Dubňom
+ السلوفاكي\nالملعب: Štadión pod Dubňom\, Žilina
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261018-zilina-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Žilina 2-3 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Štadión pod Dubňom
+LOCATION:Štadión pod Dubňom\, Žilina
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261024-dac-dunajska-streda-ruzomberok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:DAC | دوري نيكي | ج12 | 🏟️ | Ružomberok 🇸🇰
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261024-dac-dunajska-streda-ruzomberok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T170000Z
 DTEND:20261024T184500Z
 SUMMARY:DAC Dunajská Streda 5-0 Ružomberok
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261028-kosice-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:DAC | دوري نيكي | ج3 | ✈️ | Košice 🇸🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: Košická futbalová aréna
+ السلوفاكي\nالملعب: Košická futbalová aréna\, Košice
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261028-kosice-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Košice 0-1 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:Košická futbalová aréna
+LOCATION:Košická futbalová aréna\, Košice
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261101-dukla-banska-bystrica-dac-dunajska-streda-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:DAC | دوري نيكي | ج13 | ✈️ | Dukla Banská Bystrica 
@@ -241,7 +242,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261101-dukla-banska-bystrica-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T170000Z
 DTEND:20261101T184500Z
 SUMMARY:Dukla Banská Bystrica 0-2 DAC Dunajská Streda
@@ -250,79 +251,79 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261107-dac-dunajska-streda-kosice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:DAC | دوري نيكي | ج14 | 🏟️ | Košice 🇸🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261107-dac-dunajska-streda-kosice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261107T170000Z
 DTEND:20261107T184500Z
 SUMMARY:DAC Dunajská Streda 3-2 Košice
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261122-dac-dunajska-streda-komarno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:DAC | دوري نيكي | ج15 | 🏟️ | Komárno 🇸🇰
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261122-dac-dunajska-streda-komarno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261122T170000Z
 DTEND:20261122T184500Z
 SUMMARY:DAC Dunajská Streda 3-0 Komárno
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261128-podbrezova-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:DAC | دوري نيكي | ج16 | ✈️ | Podbrezová 🇸🇰
 DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: ZELPO Aréna
+ السلوفاكي\nالملعب: ZELPO Aréna\, Podbrezová
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261128-podbrezova-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261128T143000Z
 DTEND:20261128T161500Z
 SUMMARY:Podbrezová 1-1 DAC Dunajská Streda
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:ZELPO Aréna
+LOCATION:ZELPO Aréna\, Podbrezová
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261206-dac-dunajska-streda-skalica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:DAC | دوري نيكي | ج17 | 🏟️ | Skalica 🇸🇰
 DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · الدوري 
- السلوفاكي\nالملعب: MOL Aréna
+ السلوفاكي\nالملعب: MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261206-dac-dunajska-streda-skalica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261206T143000Z
 DTEND:20261206T161500Z
 SUMMARY:DAC Dunajská Streda 4-1 Skalica
 DESCRIPTION:الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270206-dac-dunajska-streda-trencin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:DAC | دوري نيكي | ج19 | 🏟️ | Trenčín 🇸🇰
@@ -331,17 +332,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270206-dac-dunajska-streda-trencin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:DAC Dunajská Streda - Trenčín · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270213-spartak-trnava-dac-dunajska-streda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DAC | دوري نيكي | ج20 | ✈️ | Spartak Trnava 🇸🇰
@@ -350,17 +351,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270213-spartak-trnava-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Spartak Trnava - DAC Dunajská Streda · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري السلوفاكي
-LOCATION:Štadión Antona Malatinského
+LOCATION:Štadión Antona Malatinského\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270220-dac-dunajska-streda-zemplin-michalovce-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DAC | دوري نيكي | ج21 | 🏟️ | Zemplín Michalovce 🇸
@@ -370,17 +371,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270220-dac-dunajska-streda-zemplin-michalovce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DAC Dunajská Streda - Zemplín Michalovce · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270227-dac-dunajska-streda-zilina-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DAC | دوري نيكي | ج22 | 🏟️ | Žilina 🇸🇰
@@ -389,12 +390,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270227-dac-dunajska-streda-zilina@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DAC Dunajská Streda - Žilina · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري السلوفاكي
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 END:VCALENDAR

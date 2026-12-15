@@ -8,64 +8,64 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:conference-20261015-kups-trabzonspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:KUPS | Κόνφερενς Λιγκ | 1η | 🏟️ | Trabzonspor 
  🇹🇷
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
- γκ ΟΥΕΦΑ\nΣτάδιο: Väre Areena
+ γκ ΟΥΕΦΑ\nΣτάδιο: Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-kups-trabzonspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:KuPS 2-4 Trabzonspor
 DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
-LOCATION:Väre Areena
+LOCATION:Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-borac-banja-luka-kups-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:KUPS | Κόνφερενς Λιγκ | 2η | ✈️ | Borac Banja Luk
  a 🇧🇦
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόνφερενς Λι
- γκ ΟΥΕΦΑ\nΣτάδιο: Gradski stadion Banja Luka
+ γκ ΟΥΕΦΑ\nΣτάδιο: Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-borac-banja-luka-kups@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Borac Banja Luka 2-0 KuPS
 DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
-LOCATION:Gradski stadion Banja Luka
+LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-kups-kaa-gent-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:KUPS | Κόνφερενς Λιγκ | 3η | 🏟️ | KAA Gent 🇧
  🇪
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
- γκ ΟΥΕΦΑ\nΣτάδιο: Väre Areena
+ γκ ΟΥΕΦΑ\nΣτάδιο: Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-kups-kaa-gent@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:KuPS 0-0 KAA Gent
 DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
-LOCATION:Väre Areena
+LOCATION:Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-sporting-braga-kups-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:KUPS | Κόνφερενς Λιγκ | 4η | ✈️ | Sporting Braga 
@@ -75,7 +75,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόνφερενς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-sporting-braga-kups@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Sporting Braga 4-0 KuPS
@@ -84,40 +84,40 @@ LOCATION:Estádio Municipal de Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-kups-cska-sofia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:KUPS | Κόνφερενς Λιγκ | 5η | 🏟️ | CSKA Sofia 
  🇧🇬
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
- γκ ΟΥΕΦΑ\nΣτάδιο: Väre Areena
+ γκ ΟΥΕΦΑ\nΣτάδιο: Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-kups-cska-sofia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:KuPS 0-1 CSKA Sofia
 DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
-LOCATION:Väre Areena
+LOCATION:Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-fc-nordsjealland-kups-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:KUPS | Κόνφερενς Λιγκ | 6η | ✈️ | FC Nordsjeallan
  d 🇩🇰
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόνφερενς Λι
- γκ ΟΥΕΦΑ\nΣτάδιο: Right to Dream Park
+ γκ ΟΥΕΦΑ\nΣτάδιο: Right to Dream Park\, Farum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-fc-nordsjealland-kups@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:FC Nordsjealland - KuPS
 DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
-LOCATION:Right to Dream Park
+LOCATION:Right to Dream Park\, Farum
 END:VEVENT
 END:VCALENDAR

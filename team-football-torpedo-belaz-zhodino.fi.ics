@@ -9,26 +9,27 @@ X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
 BEGIN:VEVENT
 UID:premierleagueby-20260321-torpedo-belaz-zhodino-maxline-vitebsk-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K1 | 🏟️ | Max
  line Vitebsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260321-torpedo-belaz-zhodino-maxline-vitebsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Torpedo-BelAZ Zhodino 0-1 Maxline Vitebsk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-dynamo-brest-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K2 | ✈️ | Dyna
@@ -38,7 +39,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Regional Sport Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-dynamo-brest-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Dynamo Brest 0-2 Torpedo-BelAZ Zhodino
@@ -48,235 +49,247 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-torpedo-belaz-zhodino-dinamo-minsk-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K3 | 🏟️ | Din
  amo Minsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-torpedo-belaz-zhodino-dinamo-minsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Torpedo-BelAZ Zhodino 0-1 Dinamo Minsk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260420-dnepr-mogilev-torpedo-belaz-zhodino-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K4 | ✈️ | Dnep
  r Mogilev 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium\, Mogi
+ lev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260420-dnepr-mogilev-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
 SUMMARY:Dnepr Mogilev 2-2 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Spartak Stadium
+LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260426-torpedo-belaz-zhodino-arsenal-dzerzhinsk-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K5 | 🏟️ | Ars
  enal Dzerzhinsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260426-torpedo-belaz-zhodino-arsenal-dzerzhinsk@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Torpedo-BelAZ Zhodino 3-3 Arsenal Dzerzhinsk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-gomel-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K6 | ✈️ | Gome
  l 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Central Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Central Stadium\, Gome
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-gomel-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Gomel 1-1 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Central Stadium
+LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-torpedo-belaz-zhodino-neman-grodno-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K7 | 🏟️ | Nem
  an Grodno 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-torpedo-belaz-zhodino-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Neman Grodno
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-torpedo-belaz-zhodino-vitebsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K8 | 🏟️ | Vit
  ebsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-torpedo-belaz-zhodino-vitebsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Torpedo-BelAZ Zhodino 1-1 Vitebsk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-torpedo-belaz-zhodino-minsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K9 | 🏟️ | Min
  sk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-torpedo-belaz-zhodino-minsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 Minsk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K10 | ✈️ | Naf
  tan Novopolotsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
+ sk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Naftan Novopolotsk 0-4 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260614-torpedo-belaz-zhodino-slavia-mozyr-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K11 | 🏟️ | Sl
  avia Mozyr 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260614-torpedo-belaz-zhodino-slavia-mozyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Torpedo-BelAZ Zhodino 1-1 Slavia Mozyr
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-belshina-bobruisk-torpedo-belaz-zhodino-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K12 | ✈️ | Bel
  shina Bobruisk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium\, Babr
+ uysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-belshina-bobruisk-torpedo-belaz-zhodino@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Belshina Bobruisk 0-2 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Spartak Stadium
+LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-torpedo-belaz-zhodino-bate-borisov-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K13 | 🏟️ | BA
  TE Borisov 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-torpedo-belaz-zhodino-bate-borisov@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 BATE Borisov
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260705-torpedo-belaz-zhodino-isloch-minsk-raion-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K14 | 🏟️ | Is
  loch Minsk Raion 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260705-torpedo-belaz-zhodino-isloch-minsk-raion@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Torpedo-BelAZ Zhodino 0-2 Isloch Minsk Raion
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260711-baranovichi-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K15 | ✈️ | Bar
@@ -285,7 +298,7 @@ DESCRIPTION:Valko-Venäjän Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260711-baranovichi-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:Baranovichi 1-0 Torpedo-BelAZ Zhodino
@@ -293,7 +306,7 @@ DESCRIPTION:Valko-Venäjän Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-lida-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän cup | Kahdeksannesvälierät | ✈
@@ -303,7 +316,7 @@ DESCRIPTION:Ottelun alku: 05:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-lida-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260718T030000Z
 DTEND:20260718T044500Z
 SUMMARY:Lida 0-4 Torpedo-BelAZ Zhodino
@@ -312,7 +325,7 @@ LOCATION:Start Stadium\, Lida
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-torpedo-belaz-zhodino-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän cup | Neljännesvälierät | 🏟
@@ -322,7 +335,7 @@ DESCRIPTION:Ottelun alku: 07:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-torpedo-belaz-zhodino-dnepr-mogilev@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260725T050000Z
 DTEND:20260725T064500Z
 SUMMARY:Torpedo-BelAZ Zhodino 1-2 Dnepr Mogilev
@@ -332,120 +345,126 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-torpedo-belaz-zhodino-dynamo-brest-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K17 | 🏟️ | Dy
  namo Brest 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-torpedo-belaz-zhodino-dynamo-brest@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Torpedo-BelAZ Zhodino 0-1 Dynamo Brest
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260820-dinamo-minsk-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K18 | ✈️ | Din
  amo Minsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: National Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: National Stadium\, Min
+ sk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260820-dinamo-minsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260820
 DTEND;VALUE=DATE:20260821
 SUMMARY:Dinamo Minsk 4-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:National Stadium
+LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260824-torpedo-belaz-zhodino-dnepr-mogilev-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K19 | 🏟️ | Dn
  epr Mogilev 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260824-torpedo-belaz-zhodino-dnepr-mogilev@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:Torpedo-BelAZ Zhodino 0-0 Dnepr Mogilev
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-arsenal-dzerzhinsk-torpedo-belaz-zhodino-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K20 | ✈️ | Ars
  enal Dzerzhinsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
+ ysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-arsenal-dzerzhinsk-torpedo-belaz-zhodino@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Arsenal Dzerzhinsk 2-4 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Haradski Stadium
+LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260905-torpedo-belaz-zhodino-gomel-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K21 | 🏟️ | Go
  mel 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260905-torpedo-belaz-zhodino-gomel@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Torpedo-BelAZ Zhodino 1-2 Gomel
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-neman-grodno-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K22 | ✈️ | Nem
  an Grodno 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Stadyen FK Minsk
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Stadyen FK Minsk\, Min
+ sk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-neman-grodno-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Neman Grodno 1-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260920-vitebsk-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K23 | ✈️ | Vit
@@ -454,7 +473,7 @@ DESCRIPTION:Valko-Venäjän Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260920-vitebsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Vitebsk 6-0 Torpedo-BelAZ Zhodino
@@ -462,7 +481,7 @@ DESCRIPTION:Valko-Venäjän Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-minsk-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K24 | ✈️ | Min
@@ -471,7 +490,7 @@ DESCRIPTION:Valko-Venäjän Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-minsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Minsk 0-1 Torpedo-BelAZ Zhodino
@@ -480,137 +499,141 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261015-maxline-vitebsk-torpedo-belaz-zhodino-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K16 | ✈️ | Max
  line Vitebsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Dinamo-Yuni
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261015-maxline-vitebsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:Maxline Vitebsk 2-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Dinamo-Yuni
+LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K25 | 🏟️ | Na
  ftan Novopolotsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Naftan Novopolotsk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261025-slavia-mozyr-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K26 | ✈️ | Sla
  via Mozyr 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Yunost Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261025-slavia-mozyr-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Slavia Mozyr 4-2 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Yunost Stadium
+LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-torpedo-belaz-zhodino-belshina-bobruisk-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K27 | 🏟️ | Be
  lshina Bobruisk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-torpedo-belaz-zhodino-belshina-bobruisk@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 Belshina Bobruisk
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-bate-borisov-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K28 | ✈️ | BAT
  E Borisov 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
+ ysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-bate-borisov-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BATE Borisov 1-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Haradski Stadium
+LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-isloch-minsk-raion-torpedo-belaz-zhodino-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K29 | ✈️ | Isl
  och Minsk Raion 🇧🇾
 DESCRIPTION:Valko-Venäjän Premier League\nStadion: Olympic Sports and Rec
- reation Center
+ reation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-isloch-minsk-raion-torpedo-belaz-zhodino@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Isloch Minsk Raion 4-3 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Olympic Sports and Recreation Center
+LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261129-torpedo-belaz-zhodino-baranovichi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:TORPEDO-BELAZ | Valko-Venäjän Premier League | K30 | 🏟️ | Ba
  ranovichi 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
+ zina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261129-torpedo-belaz-zhodino-baranovichi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Torpedo-BelAZ Zhodino 1-2 Baranovichi
 DESCRIPTION:Valko-Venäjän Premier League
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 END:VCALENDAR

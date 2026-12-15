@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Premier League.
 X-SPORTCAL-COMBINED:azerbaijancup,premierleagueaz
 BEGIN:VEVENT
 UID:premierleagueaz-20260816-zira-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SHAFA | Premier League Bělorusko | K1 | ✈️ | Zira 🇦🇿
@@ -17,7 +17,7 @@ DESCRIPTION:Premier League Ázerbájdžán\nStadion: Zira Olympic Sport Com
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260816-zira-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Zira 2-0 Shafa Baku
@@ -26,144 +26,148 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260822-qabala-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:SHAFA | Premier League Bělorusko | K2 | ✈️ | Qabala 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: City Stadium
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260822-qabala-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Qabala 0-1 Shafa Baku
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260829-shafa-baku-imishli-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:SHAFA | Premier League Bělorusko | K3 | 🏟️ | Imishli 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260829-shafa-baku-imishli@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Shafa Baku 0-1 Imishli
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260905-neftci-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:SHAFA | Premier League Bělorusko | K4 | ✈️ | Neftçi 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Neftçi Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260905-neftci-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Neftçi 4-1 Shafa Baku
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Neftçi Arena
+LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260914-shafa-baku-sabah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:SHAFA | Premier League Bělorusko | K5 | 🏟️ | Sabah 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260914-shafa-baku-sabah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Shafa Baku 0-3 Sabah
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260918-qarabag-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:SHAFA | Premier League Bělorusko | K6 | ✈️ | Qarabağ 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Azersun Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260918-qarabag-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Qarabağ 1-0 Shafa Baku
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Azersun Arena
+LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261011-shafa-baku-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SHAFA | Premier League Bělorusko | K7 | 🏟️ | Turan Tovuz 🇦
  🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261011-shafa-baku-turan-tovuz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Shafa Baku 0-1 Turan Tovuz
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261016-shamakhi-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SHAFA | Premier League Bělorusko | K8 | ✈️ | Shamakhi 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: ASK Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261016-shamakhi-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Shamakhi 3-2 Shafa Baku
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:ASK Arena
+LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261024-shafa-baku-kapaz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SHAFA | Premier League Bělorusko | K9 | 🏟️ | Kapaz 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261024-shafa-baku-kapaz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Shafa Baku 1-2 Kapaz
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261028-shafa-baku-agstafa-g-ncl-ri-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SHAFA | Pohár Ázerbájdžán | Druhé kolo | 🏟️ | Ağstafa G
@@ -173,7 +177,7 @@ DESCRIPTION:Výkop: 13:00 (Europe/Madrid) · Pohár Ázerbájdžán\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261028-shafa-baku-agstafa-g-ncl-ri@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Shafa Baku 9-2 Ağstafa Gəncləri
@@ -182,77 +186,79 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261102-sumgayit-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:SHAFA | Premier League Bělorusko | K10 | ✈️ | Sumgayit 🇦
  🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: City Stadium
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261102-sumgayit-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Sumgayit 1-1 Shafa Baku
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261107-shafa-baku-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:SHAFA | Premier League Bělorusko | K11 | 🏟️ | Araz-Naxçıvan
   🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261107-shafa-baku-araz-naxc-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Shafa Baku 2-2 Araz-Naxçıvan
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261121-shafa-baku-qabala-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:SHAFA | Premier League Bělorusko | K12 | 🏟️ | Qabala 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261121-shafa-baku-qabala@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Shafa Baku 0-2 Qabala
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261127-imishli-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:SHAFA | Premier League Bělorusko | K13 | ✈️ | Imishli 🇦🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: City Stadium
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261127-imishli-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Imishli 1-3 Shafa Baku
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261202-neftci-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:SHAFA | Pohár Ázerbájdžán | Last 16 | ✈️ | Neftçi 🇦
@@ -262,7 +268,7 @@ DESCRIPTION:Výkop: 13:00 (Europe/Madrid) · Pohár Ázerbájdžán\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261202-neftci-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261202T120000Z
 DTEND:20261202T134500Z
 SUMMARY:Neftçi 3-0 Shafa Baku
@@ -271,25 +277,26 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261207-shafa-baku-neftci-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:SHAFA | Premier League Bělorusko | K14 | 🏟️ | Neftçi 🇦
  🇿
-DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena
+DESCRIPTION:Premier League Ázerbájdžán\nStadion: Kapital Bank Arena\, S
+ umgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261207-shafa-baku-neftci@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Shafa Baku 0-2 Neftçi
 DESCRIPTION:Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261221-shafa-baku-qarabag-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:SHAFA | Premier League Bělorusko | K16 | 🏟️ | Qarabağ 🇦
@@ -298,17 +305,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261221-shafa-baku-qarabag@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Shafa Baku - Qarabağ · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270124-turan-tovuz-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SHAFA | Premier League Bělorusko | K17 | ✈️ | Turan Tovuz 🇦
@@ -317,17 +324,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270124-turan-tovuz-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Turan Tovuz - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-shafa-baku-shamakhi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SHAFA | Premier League Bělorusko | K18 | 🏟️ | Shamakhi 🇦
@@ -336,17 +343,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-shafa-baku-shamakhi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Shafa Baku - Shamakhi · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-kapaz-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SHAFA | Premier League Bělorusko | K19 | ✈️ | Kapaz 🇦🇿
@@ -354,17 +361,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-kapaz-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Kapaz - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-shafa-baku-sumgayit-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SHAFA | Premier League Bělorusko | K20 | 🏟️ | Sumgayit 🇦
@@ -373,17 +380,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-shafa-baku-sumgayit@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Shafa Baku - Sumgayit · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-araz-naxc-van-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SHAFA | Premier League Bělorusko | K21 | ✈️ | Araz-Naxçıvan 
@@ -392,17 +399,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-araz-naxc-van-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Araz-Naxçıvan - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-shafa-baku-zira-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SHAFA | Premier League Bělorusko | K22 | 🏟️ | Zira 🇦🇿
@@ -410,17 +417,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-shafa-baku-zira@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Shafa Baku - Zira · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-imishli-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SHAFA | Premier League Bělorusko | K23 | ✈️ | Imishli 🇦🇿
@@ -428,17 +435,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-imishli-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Imishli - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-shafa-baku-neftci-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SHAFA | Premier League Bělorusko | K24 | 🏟️ | Neftçi 🇦
@@ -447,17 +454,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-shafa-baku-neftci@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Shafa Baku - Neftçi · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-zira-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SHAFA | Premier League Bělorusko | K25 | ✈️ | Zira 🇦🇿
@@ -465,7 +472,7 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-zira-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Zira - Shafa Baku · TBD
@@ -475,7 +482,7 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-shafa-baku-shamakhi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:SHAFA | Premier League Bělorusko | K26 | 🏟️ | Shamakhi 🇦
@@ -484,17 +491,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-shafa-baku-shamakhi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Shafa Baku - Shamakhi · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-sumgayit-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:SHAFA | Premier League Bělorusko | K27 | ✈️ | Sumgayit 🇦
@@ -503,17 +510,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-sumgayit-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sumgayit - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-shafa-baku-sabah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:SHAFA | Premier League Bělorusko | K28 | 🏟️ | Sabah 🇦🇿
@@ -521,17 +528,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-shafa-baku-sabah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Shafa Baku - Sabah · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-kapaz-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SHAFA | Premier League Bělorusko | K29 | ✈️ | Kapaz 🇦🇿
@@ -539,17 +546,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-kapaz-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Kapaz - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-shafa-baku-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SHAFA | Premier League Bělorusko | K30 | 🏟️ | Araz-Naxçıvan
@@ -558,17 +565,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-shafa-baku-araz-naxc-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Shafa Baku - Araz-Naxçıvan · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-qabala-shafa-baku-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:SHAFA | Premier League Bělorusko | K31 | ✈️ | Qabala 🇦🇿
@@ -576,17 +583,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-qabala-shafa-baku@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Qabala - Shafa Baku · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:City Stadium
+LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-shafa-baku-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:SHAFA | Premier League Bělorusko | K32 | 🏟️ | Turan Tovuz 
@@ -595,17 +602,17 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-shafa-baku-turan-tovuz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Shafa Baku - Turan Tovuz · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-shafa-baku-qarabag-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:SHAFA | Premier League Bělorusko | K33 | 🏟️ | Qarabağ 🇦
@@ -614,12 +621,12 @@ DESCRIPTION:Čas čeká na potvrzení · Premier League Ázerbájdžán
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-shafa-baku-qarabag@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Shafa Baku - Qarabağ · TBD
 DESCRIPTION:Čeká na potvrzení: čas výkopu zatím není oficiální. ·
   Premier League Ázerbájdžán
-LOCATION:Kapital Bank Arena
+LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 END:VCALENDAR

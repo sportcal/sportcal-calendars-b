@@ -8,41 +8,41 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:NEMAN | Belarus Premier Ligi | H1 | 🏟️ | BATE Borisov 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Neman Grodno 0-0 BATE Borisov
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:NEMAN | Belarus Premier Ligi | H2 | 🏟️ | Vitebsk 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Neman Grodno 2-0 Vitebsk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-minsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:NEMAN | Belarus Premier Ligi | H3 | ✈️ | Minsk 🇧🇾
@@ -50,7 +50,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-minsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Minsk 0-1 Neman Grodno
@@ -58,97 +58,97 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:NEMAN | Belarus Premier Ligi | H4 | 🏟️ | Naftan Novopolotsk 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Neman Grodno 3-1 Naftan Novopolotsk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-slavia-mozyr-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:NEMAN | Belarus Premier Ligi | H5 | ✈️ | Slavia Mozyr 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Yunost Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-slavia-mozyr-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Slavia Mozyr 0-0 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Yunost Stadium
+LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-neman-grodno-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:NEMAN | Belarus Premier Ligi | H6 | 🏟️ | Belshina Bobruisk 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-neman-grodno-belshina-bobruisk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Neman Grodno 2-1 Belshina Bobruisk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-torpedo-belaz-zhodino-neman-grodno-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:NEMAN | Belarus Premier Ligi | H7 | ✈️ | Torpedo-BelAZ Zhodino 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Torpedo Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-torpedo-belaz-zhodino-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-neman-grodno-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:NEMAN | Belarus Premier Ligi | H8 | 🏟️ | Isloch Minsk Raion 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-neman-grodno-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Neman Grodno 0-1 Isloch Minsk Raion
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-baranovichi-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:NEMAN | Belarus Premier Ligi | H9 | ✈️ | Baranovichi 🇧🇾
@@ -156,7 +156,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-baranovichi-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Baranovichi 1-2 Neman Grodno
@@ -164,25 +164,25 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260530-neman-grodno-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:NEMAN | Belarus Premier Ligi | H10 | 🏟️ | Maxline Vitebsk 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260530-neman-grodno-maxline-vitebsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260531
 SUMMARY:Neman Grodno 1-2 Maxline Vitebsk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-dynamo-brest-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:NEMAN | Belarus Premier Ligi | H11 | ✈️ | Dynamo Brest 🇧🇾
@@ -190,7 +190,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-dynamo-brest-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Dynamo Brest 1-3 Neman Grodno
@@ -199,78 +199,78 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-neman-grodno-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:NEMAN | Belarus Premier Ligi | H12 | 🏟️ | Dinamo Minsk 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-neman-grodno-dinamo-minsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Neman Grodno 1-3 Dinamo Minsk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260628-dnepr-mogilev-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:NEMAN | Belarus Premier Ligi | H13 | ✈️ | Dnepr Mogilev 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Spartak Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260628-dnepr-mogilev-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Dnepr Mogilev 2-0 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Spartak Stadium
+LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-neman-grodno-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:NEMAN | Belarus Premier Ligi | H14 | 🏟️ | Arsenal Dzerzhinsk 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-neman-grodno-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Neman Grodno 0-1 Arsenal Dzerzhinsk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260711-gomel-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:NEMAN | Belarus Premier Ligi | H15 | ✈️ | Gomel 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Central Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260711-gomel-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:Gomel 1-1 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Central Stadium
+LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:NEMAN | Belarus Premier Ligi | H17 | ✈️ | Vitebsk 🇧🇾
@@ -278,7 +278,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Vitebsk 1-0 Neman Grodno
@@ -286,251 +286,251 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-neman-grodno-minsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:NEMAN | Belarus Premier Ligi | H18 | 🏟️ | Minsk 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-neman-grodno-minsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Neman Grodno 2-1 Minsk
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NEMAN | Belarus Premier Ligi | H19 | ✈️ | Naftan Novopolotsk 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Atlant Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260829-neman-grodno-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:NEMAN | Belarus Premier Ligi | H20 | 🏟️ | Slavia Mozyr 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260829-neman-grodno-slavia-mozyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Neman Grodno 1-0 Slavia Mozyr
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-belshina-bobruisk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:NEMAN | Belarus Premier Ligi | H21 | ✈️ | Belshina Bobruisk 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Spartak Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-belshina-bobruisk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Belshina Bobruisk 2-2 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Spartak Stadium
+LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-neman-grodno-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NEMAN | Belarus Premier Ligi | H22 | 🏟️ | Torpedo-BelAZ Zhodin
  o 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-neman-grodno-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Neman Grodno 1-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-isloch-minsk-raion-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:NEMAN | Belarus Premier Ligi | H23 | ✈️ | Isloch Minsk Raion 
  🇧🇾
 DESCRIPTION:Belarus Premier Ligi\nStadyum: Olympic Sports and Recreation Ce
- nter
+ nter\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-isloch-minsk-raion-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Isloch Minsk Raion 1-2 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Olympic Sports and Recreation Center
+LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-neman-grodno-baranovichi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:NEMAN | Belarus Premier Ligi | H24 | 🏟️ | Baranovichi 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-neman-grodno-baranovichi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Neman Grodno 3-0 Baranovichi
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:NEMAN | Belarus Premier Ligi | H16 | ✈️ | BATE Borisov 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Haradski Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BATE Borisov 0-2 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Haradski Stadium
+LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-maxline-vitebsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NEMAN | Belarus Premier Ligi | H25 | ✈️ | Maxline Vitebsk 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Dinamo-Yuni
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-maxline-vitebsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Maxline Vitebsk 1-0 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Dinamo-Yuni
+LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261025-neman-grodno-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:NEMAN | Belarus Premier Ligi | H26 | 🏟️ | Dynamo Brest 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261025-neman-grodno-dynamo-brest@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Neman Grodno 1-4 Dynamo Brest
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-dinamo-minsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NEMAN | Belarus Premier Ligi | H27 | ✈️ | Dinamo Minsk 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: National Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-dinamo-minsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Dinamo Minsk 0-1 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:National Stadium
+LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261108-neman-grodno-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:NEMAN | Belarus Premier Ligi | H28 | 🏟️ | Dnepr Mogilev 🇧
  🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261108-neman-grodno-dnepr-mogilev@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Neman Grodno 2-1 Dnepr Mogilev
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-arsenal-dzerzhinsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NEMAN | Belarus Premier Ligi | H29 | ✈️ | Arsenal Dzerzhinsk 
  🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Haradski Stadium
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-arsenal-dzerzhinsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Arsenal Dzerzhinsk 2-3 Neman Grodno
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Haradski Stadium
+LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261129-neman-grodno-gomel-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:NEMAN | Belarus Premier Ligi | H30 | 🏟️ | Gomel 🇧🇾
-DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk
+DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261129-neman-grodno-gomel@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Neman Grodno 2-3 Gomel
 DESCRIPTION:Belarus Premier Ligi
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 END:VCALENDAR

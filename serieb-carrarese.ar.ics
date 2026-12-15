@@ -9,7 +9,7 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:serieb-20260822-carrarese-mantova-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -19,7 +19,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260822-carrarese-mantova@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Carrarese 1-2 Mantova
@@ -28,26 +28,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260829-ascoli-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج2 | ✈️ | Ascoli 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Cino e Lillo Del Duca
+ ملعب: Stadio Cino e Lillo Del Duca\, Ascoli Piceno
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260829-ascoli-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Ascoli 1-1 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Cino e Lillo Del Duca
+LOCATION:Stadio Cino e Lillo Del Duca\, Ascoli Piceno
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260905-carrarese-empoli-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -57,7 +57,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260905-carrarese-empoli@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Carrarese 0-1 Empoli
@@ -66,26 +66,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260912-catanzaro-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج4 | ✈️ | Catanzaro 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Nicola Ceravolo
+ ملعب: Stadio Nicola Ceravolo\, Catanzaro
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260912-catanzaro-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Catanzaro 1-0 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Nicola Ceravolo
+LOCATION:Stadio Nicola Ceravolo\, Catanzaro
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260919-carrarese-benevento-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -95,7 +95,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260919-carrarese-benevento@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Carrarese 0-1 Benevento
@@ -104,7 +104,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261011-padova-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -114,7 +114,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261011-padova-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Padova 0-2 Carrarese
@@ -123,7 +123,7 @@ LOCATION:Stadio Comunale Euganeo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261017-carrarese-modena-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -133,7 +133,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261017-carrarese-modena@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Carrarese 3-2 Modena
@@ -142,26 +142,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261025-palermo-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج8 | ✈️ | Palermo 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Renzo Barbera
+ ملعب: Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261025-palermo-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Palermo 2-1 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Renzo Barbera
+LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261028-carrarese-arezzo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -171,7 +171,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261028-carrarese-arezzo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Carrarese 2-1 Arezzo
@@ -180,26 +180,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261101-hellas-verona-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج10 | ✈️ | Hellas Verona 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Marcantonio Bentegodi
+ ملعب: Stadio Marcantonio Bentegodi\, Verona
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261101-hellas-verona-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Hellas Verona 3-0 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Marcantonio Bentegodi
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261108-carrarese-sampdoria-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -209,7 +209,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261108-carrarese-sampdoria@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Carrarese 0-1 Sampdoria
@@ -218,7 +218,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261121-carrarese-virtus-entella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -228,7 +228,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261121-carrarese-virtus-entella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Carrarese 1-0 Virtus Entella
@@ -237,26 +237,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261124-vicenza-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج13 | ✈️ | Vicenza 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Romeo Menti
+ ملعب: Stadio Romeo Menti\, Vicenza
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261124-vicenza-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Vicenza 0-1 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Romeo Menti
+LOCATION:Stadio Romeo Menti\, Vicenza
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261128-carrarese-juve-stabia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -266,7 +266,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261128-carrarese-juve-stabia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Carrarese 3-1 Juve Stabia
@@ -275,26 +275,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261205-cesena-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج15 | ✈️ | Cesena 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Dino Manuzzi
+ ملعب: Stadio Dino Manuzzi\, Cesena
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261205-cesena-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Cesena 0-2 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Dino Manuzzi
+LOCATION:Stadio Dino Manuzzi\, Cesena
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261208-carrarese-pisa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -304,7 +304,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261208-carrarese-pisa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Carrarese 2-0 Pisa
@@ -313,26 +313,26 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261213-cremonese-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج17 | ✈️ | Cremonese 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
- ملعب: Stadio Druso
+ ملعب: Stadio Druso\, Bolzano
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261213-cremonese-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Cremonese 2-2 Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Druso
+LOCATION:Stadio Druso\, Bolzano
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261219-carrarese-avellino-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -343,7 +343,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261219-carrarese-avellino@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261219T140000Z
 DTEND:20261219T154500Z
 SUMMARY:Carrarese - Avellino
@@ -352,7 +352,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261227-sudtirol-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -362,7 +362,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261227-sudtirol-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261227T140000Z
 DTEND:20261227T154500Z
 SUMMARY:Südtirol - Carrarese
@@ -371,7 +371,7 @@ LOCATION:Stadio Druso
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270109-mantova-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -382,7 +382,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270109-mantova-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270109T140000Z
 DTEND:20270109T154500Z
 SUMMARY:Mantova - Carrarese
@@ -391,7 +391,7 @@ LOCATION:Stadio Danilo Martelli – Pata Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270116-carrarese-padova-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -402,7 +402,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270116-carrarese-padova@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270116T140000Z
 DTEND:20270116T154500Z
 SUMMARY:Carrarese - Padova
@@ -411,27 +411,27 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270123-modena-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
  ة | ج22 | ✈️ | Modena 🇮🇹
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
  الإيطالي الدرجة الثانية\nالملعب: Stadio Alberto
-  Braglia
+  Braglia\, Modena
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270123-modena-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270123T140000Z
 DTEND:20270123T154500Z
 SUMMARY:Modena - Carrarese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
-LOCATION:Stadio Alberto Braglia
+LOCATION:Stadio Alberto Braglia\, Modena
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270130-carrarese-vicenza-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -442,7 +442,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270130-carrarese-vicenza@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270130T140000Z
 DTEND:20270130T154500Z
 SUMMARY:Carrarese - Vicenza
@@ -451,7 +451,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270206-juve-stabia-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -461,18 +461,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270206-juve-stabia-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Juve Stabia - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Romeo Menti
+LOCATION:Stadio Romeo Menti\, Castellammare di Stabia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270213-virtus-entella-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -482,18 +482,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270213-virtus-entella-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Virtus Entella - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Comunale (Chiavari)
+LOCATION:Stadio Comunale (Chiavari)\, Chiavari
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270220-carrarese-catanzaro-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -503,7 +503,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270220-carrarese-catanzaro@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Carrarese - Catanzaro · TBD
@@ -514,7 +514,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270227-arezzo-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -524,18 +524,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270227-arezzo-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Arezzo - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Città di Arezzo
+LOCATION:Stadio Città di Arezzo\, Arezzo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270302-carrarese-palermo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -545,7 +545,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270302-carrarese-palermo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Carrarese - Palermo · TBD
@@ -556,7 +556,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270306-empoli-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -566,18 +566,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270306-empoli-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Empoli - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Carlo Castellani
+LOCATION:Stadio Carlo Castellani\, Empoli
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270313-carrarese-sudtirol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -587,7 +587,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270313-carrarese-sudtirol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Carrarese - Südtirol · TBD
@@ -598,7 +598,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270320-carrarese-cesena-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -608,7 +608,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270320-carrarese-cesena@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Carrarese - Cesena · TBD
@@ -619,7 +619,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270403-pisa-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -629,18 +629,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270403-pisa-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Pisa - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Arena Garibaldi
+LOCATION:Arena Garibaldi\, Pisa
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270410-carrarese-hellas-verona-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -650,7 +650,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270410-carrarese-hellas-verona@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Carrarese - Hellas Verona · TBD
@@ -661,7 +661,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270417-sampdoria-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -671,18 +671,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270417-sampdoria-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Sampdoria - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Luigi Ferraris
+LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270424-benevento-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -692,18 +692,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270424-benevento-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Benevento - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Ciro Vigorito
+LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270501-carrarese-ascoli-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -713,7 +713,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270501-carrarese-ascoli@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Carrarese - Ascoli · TBD
@@ -724,7 +724,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270508-avellino-carrarese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -734,18 +734,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270508-avellino-carrarese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Avellino - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
-LOCATION:Stadio Partenio-Adriano Lombardi
+LOCATION:Stadio Partenio-Adriano Lombardi\, Avellino
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270514-carrarese-cremonese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:CARRARESE | الدوري الإيطالي الدرجة الثاني
@@ -755,7 +755,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270514-carrarese-cremonese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Carrarese - Cremonese · TBD

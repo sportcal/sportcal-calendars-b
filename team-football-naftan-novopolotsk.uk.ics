@@ -8,103 +8,103 @@ X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Premier League.
 X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
 BEGIN:VEVENT
 UID:premierleagueby-20260322-naftan-novopolotsk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т1 | 🏟️ | 
  Dnepr Mogilev 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260322-naftan-novopolotsk-dnepr-mogilev@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:Naftan Novopolotsk 0-0 Dnepr Mogilev
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-arsenal-dzerzhinsk-naftan-novopolotsk-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т2 | ✈️ | A
  rsenal Dzerzhinsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Harads
- ki Stadium
+ ki Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-arsenal-dzerzhinsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Arsenal Dzerzhinsk 2-0 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Haradski Stadium
+LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-naftan-novopolotsk-gomel-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т3 | 🏟️ | 
  Gomel 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-naftan-novopolotsk-gomel@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Naftan Novopolotsk 0-2 Gomel
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т4 | ✈️ | N
  eman Grodno 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Stadye
- n FK Minsk
+ n FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Neman Grodno 3-1 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Stadyen FK Minsk
+LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т5 | 🏟️ | 
  Vitebsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Naftan Novopolotsk 1-1 Vitebsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т6 | ✈️ | M
@@ -113,7 +113,7 @@ DESCRIPTION:Прем'єр-ліга Білорусь
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Minsk 4-2 Naftan Novopolotsk
@@ -121,164 +121,164 @@ DESCRIPTION:Прем'єр-ліга Білорусь
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т7 | 🏟️ | 
  BATE Borisov 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Naftan Novopolotsk 0-0 BATE Borisov
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-naftan-novopolotsk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т8 | 🏟️ | 
  Slavia Mozyr 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-naftan-novopolotsk-slavia-mozyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Naftan Novopolotsk 0-1 Slavia Mozyr
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т9 | ✈️ | B
  elshina Bobruisk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Sparta
- k Stadium
+ k Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Belshina Bobruisk 5-1 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Spartak Stadium
+LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т10 | 🏟️ |
   Torpedo-BelAZ Zhodino 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Naftan Novopolotsk 0-4 Torpedo-BelAZ Zhodino
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-isloch-minsk-raion-naftan-novopolotsk-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т11 | ✈️ | 
  Isloch Minsk Raion 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Olympi
- c Sports and Recreation Center
+ c Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-isloch-minsk-raion-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Isloch Minsk Raion 3-1 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Olympic Sports and Recreation Center
+LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260619-naftan-novopolotsk-baranovichi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т12 | 🏟️ |
   Baranovichi 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260619-naftan-novopolotsk-baranovichi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Naftan Novopolotsk 1-0 Baranovichi
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-maxline-vitebsk-naftan-novopolotsk-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т13 | ✈️ | 
  Maxline Vitebsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Dinamo
- -Yuni
+ -Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-maxline-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Maxline Vitebsk 2-1 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Dinamo-Yuni
+LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260703-naftan-novopolotsk-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т14 | 🏟️ |
   Dynamo Brest 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260703-naftan-novopolotsk-dynamo-brest@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Naftan Novopolotsk 2-4 Dynamo Brest
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260719-orsha-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:NAFTAN | Кубок Білорусь | 1/16 фіналу | ✈️ |
@@ -288,7 +288,7 @@ DESCRIPTION:Початок: 03:30 (Europe/Madrid) · Кубок Білор
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260719-orsha-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260719T013000Z
 DTEND:20260719T031500Z
 SUMMARY:Orsha 2-2 Naftan Novopolotsk
@@ -297,84 +297,84 @@ LOCATION:City Stadium\, Orsha
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260731-dnepr-mogilev-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т16 | ✈️ | 
  Dnepr Mogilev 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Sparta
- k Stadium
+ k Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260731-dnepr-mogilev-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Dnepr Mogilev 3-3 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Spartak Stadium
+LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260807-naftan-novopolotsk-arsenal-dzerzhinsk-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т17 | 🏟️ |
   Arsenal Dzerzhinsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260807-naftan-novopolotsk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Naftan Novopolotsk 3-0 Arsenal Dzerzhinsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-gomel-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т18 | ✈️ | 
  Gomel 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Centra
- l Stadium
+ l Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-gomel-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Gomel 6-0 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Central Stadium
+LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т19 | 🏟️ |
   Neman Grodno 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т20 | ✈️ | 
@@ -383,7 +383,7 @@ DESCRIPTION:Прем'єр-ліга Білорусь
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Vitebsk 2-0 Naftan Novopolotsk
@@ -391,144 +391,144 @@ DESCRIPTION:Прем'єр-ліга Білорусь
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-dinamo-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т15 | ✈️ | 
  Dinamo Minsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Nation
- al Stadium
+ al Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-dinamo-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Dinamo Minsk 5-1 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:National Stadium
+LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т21 | 🏟️ |
   Minsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Naftan Novopolotsk 0-3 Minsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т22 | ✈️ | 
  BATE Borisov 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Harads
- ki Stadium
+ ki Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE Borisov 2-2 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Haradski Stadium
+LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-slavia-mozyr-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т23 | ✈️ | 
  Slavia Mozyr 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Yunost
-  Stadium
+  Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-slavia-mozyr-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Slavia Mozyr 0-1 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Yunost Stadium
+LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т24 | 🏟️ |
   Belshina Bobruisk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Naftan Novopolotsk 4-1 Belshina Bobruisk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т25 | ✈️ | 
  Torpedo-BelAZ Zhodino 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Torped
- o Stadium
+ o Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Naftan Novopolotsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Torpedo Stadium
+LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-naftan-novopolotsk-isloch-minsk-raion-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т26 | 🏟️ |
   Isloch Minsk Raion 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-naftan-novopolotsk-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Naftan Novopolotsk 0-6 Isloch Minsk Raion
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-baranovichi-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т27 | ✈️ | 
@@ -537,7 +537,7 @@ DESCRIPTION:Прем'єр-ліга Білорусь
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-baranovichi-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Baranovichi 3-0 Naftan Novopolotsk
@@ -546,26 +546,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-naftan-novopolotsk-maxline-vitebsk-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т28 | 🏟️ |
   Maxline Vitebsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-naftan-novopolotsk-maxline-vitebsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Naftan Novopolotsk 0-5 Maxline Vitebsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dynamo-brest-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т29 | ✈️ | 
@@ -575,7 +575,7 @@ DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dynamo-brest-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Dynamo Brest 4-1 Naftan Novopolotsk
@@ -584,21 +584,21 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-naftan-novopolotsk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NAFTAN | Прем'єр-ліга Білорусь | Т30 | 🏟️ |
   Dinamo Minsk 🇧🇾
 DESCRIPTION:Прем'єр-ліга Білорусь\nСтадіон: Atlant
-  Stadium
+  Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-naftan-novopolotsk-dinamo-minsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Naftan Novopolotsk 1-2 Dinamo Minsk
 DESCRIPTION:Прем'єр-ліга Білорусь
-LOCATION:Atlant Stadium
+LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 END:VCALENDAR

@@ -8,43 +8,43 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Premier League.
 X-SPORTCAL-COMBINED:armeniancup,premierleagueam
 BEGIN:VEVENT
 UID:premierleagueam-20260803-alashkert-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H1 | ✈️ | Alashkert 
  🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Academy Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260803-alashkert-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:Alashkert 3-0 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-ararat-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H2 | 🏟️ | Sardarapat 
  🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-ararat-yerevan-sardarapat@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Ararat Yerevan 1-2 Sardarapat
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260815-bkma-yerevan-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H3 | ✈️ | BKMA Yerevan 
@@ -54,7 +54,7 @@ DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Yerevan Football Academy Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260815-bkma-yerevan-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BKMA Yerevan 1-2 Ararat Yerevan
@@ -63,149 +63,150 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260821-ararat-yerevan-pyunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H4 | 🏟️ | Pyunik 🇦
  🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260821-ararat-yerevan-pyunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Ararat Yerevan 0-2 Pyunik
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H5 | ✈️ | Noah 🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Vahagn Tumasyan Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Vahagn Tumasyan Stadium\, Abo
+ vyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Noah 4-0 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260905-ararat-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H6 | 🏟️ | FC Ararat-Ar
  menia 🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260905-ararat-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Ararat Yerevan 0-1 FC Ararat-Armenia
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-gandzasar-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H7 | ✈️ | Gandzasar 
  🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Gandzasar Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-gandzasar-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Gandzasar 0-2 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Gandzasar Stadium
+LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260920-ararat-yerevan-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H8 | 🏟️ | Syunik 🇦
  🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260920-ararat-yerevan-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Ararat Yerevan 1-0 Syunik
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-urartu-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H9 | ✈️ | Urartu 🇦
  🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Urartu Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-urartu-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Urartu 2-2 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Urartu Stadium
+LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261017-ararat-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H10 | 🏟️ | Shirak 🇦
  🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261017-ararat-yerevan-shirak@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Ararat Yerevan 1-1 Shirak
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261023-van-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H11 | ✈️ | Van 🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: City Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261023-van-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Van 2-1 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:City Stadium
+LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261027-pyunik-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ARARAT YEREVAN | Ermenistan Kupası | Son 16 turu | ✈️ | Pyunik
@@ -215,7 +216,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Ermenistan Kupası\nStadyum:
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261027-pyunik-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261027T150000Z
 DTEND:20261027T164500Z
 SUMMARY:Pyunik 6-2 Ararat Yerevan
@@ -224,97 +225,97 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261031-ararat-yerevan-alashkert-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H12 | 🏟️ | Alashkert 
  🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261031-ararat-yerevan-alashkert@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Ararat Yerevan 0-2 Alashkert
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-sardarapat-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H13 | ✈️ | Sardarapat 
  🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Academy Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-sardarapat-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Sardarapat 1-0 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261121-ararat-yerevan-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H14 | 🏟️ | BKMA Yereva
  n 🇦🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261121-ararat-yerevan-bkma-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Ararat Yerevan 1-1 BKMA Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261129-pyunik-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H15 | ✈️ | Pyunik 🇦
  🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Freedom Arena
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261129-pyunik-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Pyunik 1-0 Ararat Yerevan
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Freedom Arena
+LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H16 | 🏟️ | Noah 🇦
  🇲
-DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium
+DESCRIPTION:Ermenistan Premier Ligi\nStadyum: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ararat Yerevan 0-2 Noah
 DESCRIPTION:Ermenistan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-ararat-yerevan-gandzasar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H18 | 🏟️ | Gandzasar 
@@ -323,17 +324,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-ararat-yerevan-gandzasar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ararat Yerevan - Gandzasar · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-syunik-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H19 | ✈️ | Syunik 🇦
@@ -342,17 +343,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-syunik-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Syunik - Ararat Yerevan · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Gandzasar Stadium
+LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-ararat-yerevan-urartu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H20 | 🏟️ | Urartu 🇦
@@ -361,17 +362,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-ararat-yerevan-urartu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Ararat Yerevan - Urartu · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-shirak-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H21 | ✈️ | Shirak 🇦
@@ -380,7 +381,7 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-shirak-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Shirak - Ararat Yerevan · TBD
@@ -390,7 +391,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-ararat-yerevan-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H22 | 🏟️ | Van 🇦
@@ -399,17 +400,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-ararat-yerevan-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Ararat Yerevan - Van · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-alashkert-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H23 | ✈️ | Alashkert 
@@ -418,17 +419,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-alashkert-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Alashkert - Ararat Yerevan · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-ararat-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H24 | 🏟️ | Sardarapat 
@@ -437,17 +438,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-ararat-yerevan-sardarapat@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Ararat Yerevan - Sardarapat · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-bkma-yerevan-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H25 | ✈️ | BKMA Yerevan
@@ -456,7 +457,7 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-bkma-yerevan-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:BKMA Yerevan - Ararat Yerevan · TBD
@@ -466,7 +467,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-ararat-yerevan-pyunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H26 | 🏟️ | Pyunik 🇦
@@ -475,17 +476,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-ararat-yerevan-pyunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Ararat Yerevan - Pyunik · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H27 | ✈️ | Noah 🇦
@@ -494,17 +495,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Noah - Ararat Yerevan · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-ararat-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H28 | 🏟️ | FC Ararat-A
@@ -513,17 +514,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-ararat-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ararat Yerevan - FC Ararat-Armenia · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-gandzasar-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H29 | ✈️ | Gandzasar 
@@ -532,17 +533,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-gandzasar-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Gandzasar - Ararat Yerevan · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Gandzasar Stadium
+LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-ararat-yerevan-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H30 | 🏟️ | Syunik 🇦
@@ -551,17 +552,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-ararat-yerevan-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Ararat Yerevan - Syunik · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-urartu-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H31 | ✈️ | Urartu 🇦
@@ -570,17 +571,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-urartu-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Urartu - Ararat Yerevan · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Urartu Stadium
+LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-ararat-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H32 | 🏟️ | Shirak 🇦
@@ -589,17 +590,17 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-ararat-yerevan-shirak@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ararat Yerevan - Shirak · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-van-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:ARARAT YEREVAN | Belarus Premier Ligi | H33 | ✈️ | Van 🇦🇲
@@ -607,12 +608,12 @@ DESCRIPTION:Saat onay bekliyor · Ermenistan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-van-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Van - Ararat Yerevan · TBD
 DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Ermeni
  stan Premier Ligi
-LOCATION:City Stadium
+LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 END:VCALENDAR

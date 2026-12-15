@@ -8,43 +8,44 @@ X-WR-CALDESC:Totes les competicions: Serbian Cup\, SuperLiga.
 X-SPORTCAL-COMBINED:serbiancup,superligars
 BEGIN:VEVENT
 UID:superligars-20260719-radnik-surdulica-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:MLADOST | سوپرلیگا | ه1 | ✈️ | Radnik Surdulica 🇷
  🇸
 DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Surdulica City S
- tadium
+ tadium\, Surdulica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260719-radnik-surdulica-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:Radnik Surdulica 1-1 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Surdulica City Stadium
+LOCATION:Surdulica City Stadium\, Surdulica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260726-mladost-lucani-novi-pazar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:MLADOST | سوپرلیگا | ه2 | 🏟️ | Novi Pazar 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260726-mladost-lucani-novi-pazar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Mladost Lučani 0-0 Novi Pazar
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260803-zeleznicar-pancevo-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:MLADOST | سوپرلیگا | ه3 | ✈️ | Železničar Pančevo 
@@ -54,7 +55,7 @@ DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Stadion SC Mlado
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260803-zeleznicar-pancevo-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:Železničar Pančevo 0-0 Mladost Lučani
@@ -63,183 +64,189 @@ LOCATION:Stadion SC Mladost
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260809-mladost-lucani-cukaricki-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:MLADOST | سوپرلیگا | ه4 | 🏟️ | Čukarički 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260809-mladost-lucani-cukaricki@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Mladost Lučani 2-2 Čukarički
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260816-zemun-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:MLADOST | سوپرلیگا | ه5 | ✈️ | Zemun 🇷🇸
 DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Stadium Dragan D
- žajić
+ žajić\, Ub
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260816-zemun-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Zemun 0-1 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Stadium Dragan Džajić
+LOCATION:Stadium Dragan Džajić\, Ub
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260823-mladost-lucani-partizan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:MLADOST | سوپرلیگا | ه6 | 🏟️ | Partizan 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260823-mladost-lucani-partizan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Mladost Lučani 3-1 Partizan
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260830-imt-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MLADOST | سوپرلیگا | ه7 | ✈️ | IMT 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Lagator Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Lagator Stadium\
+ , Loznica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260830-imt-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:IMT 2-0 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Lagator Stadium
+LOCATION:Lagator Stadium\, Loznica
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260905-mladost-lucani-radnicki-nis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:MLADOST | سوپرلیگا | ه8 | 🏟️ | Radnički Niš 🇷
  🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260905-mladost-lucani-radnicki-nis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Mladost Lučani 1-0 Radnički Niš
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260912-radnicki-1923-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:MLADOST | سوپرلیگا | ه9 | ✈️ | Radnički 1923 🇷🇸
 DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Čika Dača Stad
- ium
+ ium\, Kragujevac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260912-radnicki-1923-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Radnički 1923 5-0 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Čika Dača Stadium
+LOCATION:Čika Dača Stadium\, Kragujevac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260920-macva-sabac-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:MLADOST | سوپرلیگا | ه10 | ✈️ | Mačva Šabac 🇷🇸
 DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: FK Mačva Stadiu
- m
+ m\, Šabac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20260920-macva-sabac-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Mačva Šabac 1-2 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:FK Mačva Stadium
+LOCATION:FK Mačva Stadium\, Šabac
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261012-mladost-lucani-ofk-beograd-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:MLADOST | سوپرلیگا | ه11 | 🏟️ | OFK Beograd 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261012-mladost-lucani-ofk-beograd@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Mladost Lučani 0-0 OFK Beograd
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261018-red-star-belgrade-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MLADOST | سوپرلیگا | ه12 | ✈️ | Red Star Belgrade 🇷
  🇸
 DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Rajko Mitić Sta
- dium
+ dium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261018-red-star-belgrade-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Red Star Belgrade 5-1 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Rajko Mitić Stadium
+LOCATION:Rajko Mitić Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261024-mladost-lucani-vojvodina-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:MLADOST | سوپرلیگا | ه13 | 🏟️ | Vojvodina 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261024-mladost-lucani-vojvodina@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Mladost Lučani 1-1 Vojvodina
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261028-teleoptik-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MLADOST | جام حذفی صربستان | مرحله یک‌شان
@@ -249,7 +256,7 @@ DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام حذفی صربستا
 END:VEVENT
 BEGIN:VEVENT
 UID:serbiancup-20261028-teleoptik-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Teleoptik 1-1 Mladost Lučani
@@ -259,25 +266,26 @@ LOCATION:SC Teleoptik\, Zemun
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261102-mladost-lucani-radnik-surdulica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:MLADOST | سوپرلیگا | ه14 | 🏟️ | Radnik Surdulica 🇷
  🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261102-mladost-lucani-radnik-surdulica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Mladost Lučani 0-1 Radnik Surdulica
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261108-novi-pazar-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:MLADOST | سوپرلیگا | ه15 | ✈️ | Novi Pazar 🇷🇸
@@ -286,7 +294,7 @@ DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Novi Pazar City
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261108-novi-pazar-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Novi Pazar 2-0 Mladost Lučani
@@ -295,60 +303,62 @@ LOCATION:Novi Pazar City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261121-mladost-lucani-zeleznicar-pancevo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:MLADOST | سوپرلیگا | ه16 | 🏟️ | Železničar Pančevo
   🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261121-mladost-lucani-zeleznicar-pancevo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Mladost Lučani 0-4 Železničar Pančevo
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261128-cukaricki-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MLADOST | سوپرلیگا | ه17 | ✈️ | Čukarički 🇷🇸
 DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Čukarički Stad
- ium
+ ium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261128-cukaricki-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Čukarički 3-1 Mladost Lučani
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Čukarički Stadium
+LOCATION:Čukarički Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261206-mladost-lucani-zemun-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MLADOST | سوپرلیگا | ه18 | 🏟️ | Zemun 🇷🇸
-DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium
+DESCRIPTION:سوپرلیگ صربستان\nورزشگاه: Mladost Stadium\
+ , Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20261206-mladost-lucani-zemun@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Mladost Lučani 0-2 Zemun
 DESCRIPTION:سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270206-partizan-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:MLADOST | سوپرلیگا | ه19 | ✈️ | Partizan 🇷🇸
@@ -357,17 +367,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270206-partizan-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Partizan - Mladost Lučani · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Partizan Stadium
+LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270213-mladost-lucani-imt-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:MLADOST | سوپرلیگا | ه20 | 🏟️ | IMT 🇷🇸
@@ -376,17 +386,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270213-mladost-lucani-imt@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Mladost Lučani - IMT · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270220-radnicki-nis-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:MLADOST | سوپرلیگا | ه21 | ✈️ | Radnički Niš 🇷
@@ -396,17 +406,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270220-radnicki-nis-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Radnički Niš - Mladost Lučani · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Čair Stadium
+LOCATION:Čair Stadium\, Niš
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270227-mladost-lucani-radnicki-1923-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:MLADOST | سوپرلیگا | ه22 | 🏟️ | Radnički 1923 🇷
@@ -416,17 +426,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270227-mladost-lucani-radnicki-1923@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Mladost Lučani - Radnički 1923 · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270307-mladost-lucani-macva-sabac-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MLADOST | سوپرلیگا | ه23 | 🏟️ | Mačva Šabac 🇷
@@ -436,17 +446,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270307-mladost-lucani-macva-sabac@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Mladost Lučani - Mačva Šabac · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270313-ofk-beograd-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:MLADOST | سوپرلیگا | ه24 | ✈️ | OFK Beograd 🇷🇸
@@ -455,17 +465,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270313-ofk-beograd-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:OFK Beograd - Mladost Lučani · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Omladinski stadion
+LOCATION:Omladinski stadion\, Karaburma
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270320-mladost-lucani-red-star-belgrade-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:MLADOST | سوپرلیگا | ه25 | 🏟️ | Red Star Belgrade 
@@ -475,17 +485,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270320-mladost-lucani-red-star-belgrade@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Mladost Lučani - Red Star Belgrade · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ صربستان
-LOCATION:Mladost Stadium
+LOCATION:Mladost Stadium\, Lucanians
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270403-vojvodina-mladost-lucani-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:MLADOST | سوپرلیگا | ه26 | ✈️ | Vojvodina 🇷🇸
@@ -494,7 +504,7 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ صرب
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20270403-vojvodina-mladost-lucani@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Vojvodina - Mladost Lučani · TBD

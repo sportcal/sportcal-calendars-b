@@ -8,311 +8,327 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:superleaguegr-20260823-ofi-volos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج1 | 🏟️ 
  | Volos 🇬🇷
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260823-ofi-volos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260823T163000Z
 DTEND:20260823T181500Z
 SUMMARY:OFI 2-0 Volos
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-aris-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج2 | ✈️ |
   Aris 🇬🇷
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
  اليوناني الممتاز\nالملعب: Kleanthis Vikelidis Stadium
+ \, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260830-aris-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T163000Z
 DTEND:20260830T181500Z
 SUMMARY:Aris 2-1 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Kleanthis Vikelidis Stadium
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260906-ofi-a-e-kifisia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج3 | 🏟️ 
  | A.E. Kifisia 🇬🇷
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260906-ofi-a-e-kifisia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T163000Z
 DTEND:20260906T181500Z
 SUMMARY:OFI 2-0 A.E. Kifisia
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260912-olympiacos-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج4 | ✈️ |
   Olympiacos 🇬🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Karaiskakis Stadium
+ اليوناني الممتاز\nالملعب: Karaiskakis Stadium\, Pirae
+ us
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260912-olympiacos-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T160000Z
 DTEND:20260912T174500Z
 SUMMARY:Olympiacos 0-1 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Karaiskakis Stadium
+LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-ofi-asteras-tripolis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج5 | 🏟️ 
  | Asteras Tripolis 🇬🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20260920-ofi-asteras-tripolis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T160000Z
 DTEND:20260920T174500Z
 SUMMARY:OFI 2-2 Asteras Tripolis
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-aek-athens-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج6 | ✈️ |
   AEK Athens 🇬🇷
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Agia Sophia Stadium
+ اليوناني الممتاز\nالملعب: Agia Sophia Stadium\, Nea F
+ iladelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261010-aek-athens-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:AEK Athens 3-0 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Agia Sophia Stadium
+LOCATION:Agia Sophia Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261018-kalamata-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج7 | ✈️ |
   Kalamata 🇬🇷
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Grigoris Lamprakis Stadium
+ اليوناني الممتاز\nالملعب: Grigoris Lamprakis Stadium\
+ , Kallithea
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261018-kalamata-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Kalamata 4-3 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Grigoris Lamprakis Stadium
+LOCATION:Grigoris Lamprakis Stadium\, Kallithea
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261025-ofi-paok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج8 | 🏟️ 
  | PAOK 🇬🇷
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261025-ofi-paok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261025T180000Z
 DTEND:20261025T194500Z
 SUMMARY:OFI 2-1 PAOK
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-panetolikos-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج9 | ✈️ |
   Panetolikos 🇬🇷
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Panetolikos Stadium
+ اليوناني الممتاز\nالملعب: Panetolikos Stadium\, Agrin
+ io municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261101-panetolikos-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T160000Z
 DTEND:20261101T174500Z
 SUMMARY:Panetolikos 0-1 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Panetolikos Stadium
+LOCATION:Panetolikos Stadium\, Agrinio municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-ofi-atromitos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج10 | 🏟️
   | Atromitos 🇬🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261108-ofi-atromitos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261108T170000Z
 DTEND:20261108T184500Z
 SUMMARY:OFI 0-0 Atromitos
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261122-panathinaikos-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج11 | ✈️ 
  | Panathinaikos 🇬🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Athens Olympic Stadium
+ اليوناني الممتاز\nالملعب: Athens Olympic Stadium\, Ma
+ rousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261122-panathinaikos-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261122T170000Z
 DTEND:20261122T184500Z
 SUMMARY:Panathinaikos 2-0 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Athens Olympic Stadium
+LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261129-ofi-levadiakos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج12 | 🏟️
   | Levadiakos 🇬🇷
 DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261129-ofi-levadiakos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261129T153000Z
 DTEND:20261129T171500Z
 SUMMARY:OFI 1-0 Levadiakos
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261206-ofi-iraklis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج13 | 🏟️
   | Iraklis 🇬🇷
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261206-ofi-iraklis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261206T180000Z
 DTEND:20261206T194500Z
 SUMMARY:OFI 2-0 Iraklis
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261214-a-e-kifisia-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج14 | ✈️ 
  | A.E. Kifisia 🇬🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
  اليوناني الممتاز\nالملعب: Leoforos Alexandras Stadium
+ \, Ampelokipoi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261214-a-e-kifisia-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261214T170000Z
 DTEND:20261214T184500Z
 SUMMARY:A.E. Kifisia 2-2 OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Leoforos Alexandras Stadium
+LOCATION:Leoforos Alexandras Stadium\, Ampelokipoi
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261220-ofi-kalamata-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج15 | 🏟️
   | Kalamata 🇬🇷
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Pankritio Stadium
+ اليوناني الممتاز\nالملعب: Pankritio Stadium\, Herakli
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20261220-ofi-kalamata@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261220T173000Z
 DTEND:20261220T191500Z
 SUMMARY:OFI - Kalamata
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270109-levadiakos-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج16 | ✈️ 
  | Levadiakos 🇬🇷
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- اليوناني الممتاز\nالملعب: Levadia Municipal Stadium
+ اليوناني الممتاز\nالملعب: Levadia Municipal Stadium\,
+  Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270109-levadiakos-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
 SUMMARY:Levadiakos - OFI
 DESCRIPTION:الدوري اليوناني الممتاز
-LOCATION:Levadia Municipal Stadium
+LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-ofi-panathinaikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج17 | 🏟️
@@ -322,17 +338,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270116-ofi-panathinaikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:OFI - Panathinaikos · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-volos-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج18 | ✈️ 
@@ -342,17 +358,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270123-volos-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Volos - OFI · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Panthessaliko Stadium
+LOCATION:Panthessaliko Stadium\, Volos
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-ofi-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج19 | 🏟️
@@ -362,17 +378,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270130-ofi-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:OFI - AEK Athens · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-iraklis-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج20 | ✈️ 
@@ -382,17 +398,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270206-iraklis-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Iraklis - OFI · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Serres Municipal Stadium
+LOCATION:Serres Municipal Stadium\, Serres
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-ofi-aris-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج21 | 🏟️
@@ -402,17 +418,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270213-ofi-aris@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:OFI - Aris · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-atromitos-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج22 | ✈️ 
@@ -422,17 +438,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270220-atromitos-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Atromitos - OFI · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Peristeri Stadium
+LOCATION:Peristeri Stadium\, Peristeri
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-asteras-tripolis-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج23 | ✈️ 
@@ -442,17 +458,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270227-asteras-tripolis-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Asteras Tripolis - OFI · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Theodoros Kolokotronis Stadium
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-ofi-panetolikos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج24 | 🏟️
@@ -462,17 +478,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270306-ofi-panetolikos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:OFI - Panetolikos · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-paok-ofi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج25 | ✈️ 
@@ -482,17 +498,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270313-paok-ofi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:PAOK - OFI · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Toumba Stadium
+LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-ofi-olympiacos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:OFI | الدوري اليوناني الممتاز | ج26 | 🏟️
@@ -502,12 +518,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superleaguegr-20270320-ofi-olympiacos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:OFI - Olympiacos · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري اليوناني الممتاز
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 END:VCALENDAR

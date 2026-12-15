@@ -8,26 +8,26 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:superligtr-20260815-kas-mpasa-trabzonspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KASIMPAŞA | Суперлига | Т1 | 🏟️ | Trabzonspor 🇹
  🇷
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Суперлига\nСт
- адион: Recep Tayyip Erdoğan
+ адион: Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260815-kas-mpasa-trabzonspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260815T160000Z
 DTEND:20260815T174500Z
 SUMMARY:Kasımpaşa 1-1 Trabzonspor
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-corum-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KASIMPAŞA | Суперлига | Т2 | ✈️ | Çorum 🇹🇷
@@ -35,7 +35,7 @@ DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Суперлига
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-corum-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T160000Z
 DTEND:20260822T174500Z
 SUMMARY:Çorum 0-1 Kasımpaşa
@@ -43,242 +43,250 @@ DESCRIPTION:Суперлига
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-basaksehir-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:KASIMPAŞA | Суперлига | Т3 | ✈️ | Başakşehir 🇹
  🇷
 DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Суперлига\nСт
- адион: Başakşehir Fatih Terim
+ адион: Başakşehir Fatih Terim\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-basaksehir-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T183000Z
 DTEND:20260830T201500Z
 SUMMARY:Başakşehir 1-1 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Başakşehir Fatih Terim
+LOCATION:Başakşehir Fatih Terim\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-kas-mpasa-amedspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:KASIMPAŞA | Суперлига | Т4 | 🏟️ | Amedspor 🇹🇷
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Суперлига\nСт
- адион: Recep Tayyip Erdoğan
+ адион: Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-kas-mpasa-amedspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Kasımpaşa 2-2 Amedspor
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260913-genclerbirligi-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:KASIMPAŞA | Суперлига | Т5 | ✈️ | Gençlerbirliği 
  🇹🇷
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Суперлига\nСт
- адион: Eryaman
+ адион: Eryaman\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260913-genclerbirligi-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260913T140000Z
 DTEND:20260913T154500Z
 SUMMARY:Gençlerbirliği 1-2 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Eryaman
+LOCATION:Eryaman\, Ankara
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260918-kas-mpasa-konyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:KASIMPAŞA | Суперлига | Т6 | 🏟️ | Konyaspor 🇹
  🇷
 DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Суперлига\nСт
- адион: Recep Tayyip Erdoğan
+ адион: Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260918-kas-mpasa-konyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260918T170000Z
 DTEND:20260918T184500Z
 SUMMARY:Kasımpaşa 0-0 Konyaspor
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-galatasaray-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KASIMPAŞA | Суперлига | Т7 | ✈️ | Galatasaray 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Rams Park
+DESCRIPTION:Суперлига\nСтадион: Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-galatasaray-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Galatasaray 3-1 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Rams Park
+LOCATION:Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-kas-mpasa-samsunspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KASIMPAŞA | Суперлига | Т8 | 🏟️ | Samsunspor 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan
+DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan\, Ist
+ anbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-kas-mpasa-samsunspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kasımpaşa 4-1 Samsunspor
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-eyupspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KASIMPAŞA | Суперлига | Т9 | ✈️ | Eyüpspor 🇹🇷
-DESCRIPTION:Суперлига\nСтадион: Esenyurt Necmi Kadıoğlu
+DESCRIPTION:Суперлига\nСтадион: Esenyurt Necmi Kadıoğlu\,
+  İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-eyupspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Eyüpspor 0-1 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Esenyurt Necmi Kadıoğlu
+LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-kas-mpasa-besiktas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:KASIMPAŞA | Суперлига | Т10 | 🏟️ | Beşiktaş 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan
+DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan\, Ist
+ anbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-kas-mpasa-besiktas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Kasımpaşa 2-2 Beşiktaş
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-gaziantep-fk-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KASIMPAŞA | Суперлига | Т11 | ✈️ | Gaziantep FK 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Gaziantep Stadium
+DESCRIPTION:Суперлига\nСтадион: Gaziantep Stadium\, Şehitk
+ âmil district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-gaziantep-fk-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Gaziantep FK 0-2 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Gaziantep Stadium
+LOCATION:Gaziantep Stadium\, Şehitkâmil district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-kas-mpasa-alanyaspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:KASIMPAŞA | Суперлига | Т12 | 🏟️ | Alanyaspor 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan
+DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan\, Ist
+ anbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-kas-mpasa-alanyaspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kasımpaşa 2-1 Alanyaspor
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-rizespor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KASIMPAŞA | Суперлига | Т13 | ✈️ | Rizespor 🇹🇷
-DESCRIPTION:Суперлига\nСтадион: Yeni Rize Şehir Stadı
+DESCRIPTION:Суперлига\nСтадион: Yeni Rize Şehir Stadı\, R
+ ize
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-rizespor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Rizespor 3-2 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Yeni Rize Şehir Stadı
+LOCATION:Yeni Rize Şehir Stadı\, Rize
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-kas-mpasa-goztepe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:KASIMPAŞA | Суперлига | Т14 | 🏟️ | Göztepe 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan
+DESCRIPTION:Суперлига\nСтадион: Recep Tayyip Erdoğan\, Ist
+ anbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-kas-mpasa-goztepe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Kasımpaşa 1-1 Göztepe
 DESCRIPTION:Суперлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-erzurumspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KASIMPAŞA | Суперлига | Т15 | ✈️ | Erzurumspor 🇹
  🇷
-DESCRIPTION:Суперлига\nСтадион: Erzurum Kazım Karabekir
+DESCRIPTION:Суперлига\nСтадион: Erzurum Kazım Karabekir\, 
+ Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-erzurumspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Erzurumspor 0-1 Kasımpaşa
 DESCRIPTION:Суперлига
-LOCATION:Erzurum Kazım Karabekir
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-kas-mpasa-fenerbahce-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:KASIMPAŞA | Суперлига | Т16 | 🏟️ | Fenerbahçe 🇹
@@ -288,18 +296,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-kas-mpasa-fenerbahce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kasımpaşa - Fenerbahçe · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-kocaelispor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:KASIMPAŞA | Суперлига | Т17 | ✈️ | Kocaelispor 🇹
@@ -309,18 +317,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-kocaelispor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Kocaelispor - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Kocaeli
+LOCATION:Kocaeli\, Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-trabzonspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:KASIMPAŞA | Суперлига | Т18 | ✈️ | Trabzonspor 🇹
@@ -330,18 +338,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-trabzonspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Trabzonspor - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Papara Park
+LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-kas-mpasa-corum-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:KASIMPAŞA | Суперлига | Т19 | 🏟️ | Çorum 🇹🇷
@@ -350,18 +358,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-kas-mpasa-corum@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Kasımpaşa - Çorum · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-kas-mpasa-basaksehir-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:KASIMPAŞA | Суперлига | Т20 | 🏟️ | Başakşehir 
@@ -371,18 +379,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-kas-mpasa-basaksehir@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Kasımpaşa - Başakşehir · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-amedspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:KASIMPAŞA | Суперлига | Т21 | ✈️ | Amedspor 🇹🇷
@@ -391,18 +399,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-amedspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Amedspor - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Diyarbakır
+LOCATION:Diyarbakır\, Diyarbakir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-kas-mpasa-genclerbirligi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:KASIMPAŞA | Суперлига | Т22 | 🏟️ | Gençlerbirliği
@@ -412,18 +420,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-kas-mpasa-genclerbirligi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Kasımpaşa - Gençlerbirliği · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-konyaspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:KASIMPAŞA | Суперлига | Т23 | ✈️ | Konyaspor 🇹
@@ -433,18 +441,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-konyaspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Konyaspor - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Medaş Konya Büyükşehir
+LOCATION:Medaş Konya Büyükşehir\, Konya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-kas-mpasa-galatasaray-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:KASIMPAŞA | Суперлига | Т24 | 🏟️ | Galatasaray 🇹
@@ -454,18 +462,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-kas-mpasa-galatasaray@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Kasımpaşa - Galatasaray · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-samsunspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:KASIMPAŞA | Суперлига | Т25 | ✈️ | Samsunspor 🇹
@@ -475,18 +483,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-samsunspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Samsunspor - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Samsun 19 Mayıs Stadium
+LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-kas-mpasa-eyupspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:KASIMPAŞA | Суперлига | Т26 | 🏟️ | Eyüpspor 🇹
@@ -496,18 +504,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-kas-mpasa-eyupspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Kasımpaşa - Eyüpspor · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-besiktas-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:KASIMPAŞA | Суперлига | Т27 | ✈️ | Beşiktaş 🇹
@@ -517,18 +525,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-besiktas-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Beşiktaş - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Beşiktaş Park
+LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kas-mpasa-gaziantep-fk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:KASIMPAŞA | Суперлига | Т28 | 🏟️ | Gaziantep FK 
@@ -538,18 +546,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kas-mpasa-gaziantep-fk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Kasımpaşa - Gaziantep FK · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-alanyaspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:KASIMPAŞA | Суперлига | Т29 | ✈️ | Alanyaspor 🇹
@@ -559,18 +567,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-alanyaspor-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Alanyaspor - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Alanya Oba
+LOCATION:Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-kas-mpasa-rizespor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:KASIMPAŞA | Суперлига | Т30 | 🏟️ | Rizespor 🇹
@@ -580,18 +588,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-kas-mpasa-rizespor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Kasımpaşa - Rizespor · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-goztepe-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:KASIMPAŞA | Суперлига | Т31 | ✈️ | Göztepe 🇹🇷
@@ -600,18 +608,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-goztepe-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Göztepe - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Isonem Park Gürsel Aksel
+LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-kas-mpasa-erzurumspor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:KASIMPAŞA | Суперлига | Т32 | 🏟️ | Erzurumspor 🇹
@@ -621,18 +629,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-kas-mpasa-erzurumspor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Kasımpaşa - Erzurumspor · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-fenerbahce-kas-mpasa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:KASIMPAŞA | Суперлига | Т33 | ✈️ | Fenerbahçe 🇹
@@ -642,18 +650,18 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-fenerbahce-kas-mpasa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Fenerbahçe - Kasımpaşa · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Chobani Stadyumu
+LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-kas-mpasa-kocaelispor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:KASIMPAŞA | Суперлига | Т34 | 🏟️ | Kocaelispor 🇹
@@ -663,13 +671,13 @@ DESCRIPTION:Время ожидает подтверждения · Суп
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-kas-mpasa-kocaelispor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Kasımpaşa - Kocaelispor · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Су
  перлига
-LOCATION:Recep Tayyip Erdoğan
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 END:VCALENDAR

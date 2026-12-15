@@ -9,80 +9,80 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:nbihu-20260726-debrecen-puskas-akademia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:DEBRECEN | ان‌بی I | ه1 | 🏟️ | Puskás Akadémia 🇭
  🇺
 DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260726-debrecen-puskas-akademia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260726T160000Z
 DTEND:20260726T174500Z
 SUMMARY:Debrecen 0-2 Puskás Akadémia
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260802-ujpest-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:DEBRECEN | ان‌بی I | ه2 | ✈️ | Újpest 🇭🇺
 DESCRIPTION:شروع: 15:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Ferenc Szusza Stadium
+ رزشگاه: Ferenc Szusza Stadium\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260802-ujpest-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260802T133000Z
 DTEND:20260802T151500Z
 SUMMARY:Újpest 4-2 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Ferenc Szusza Stadium
+LOCATION:Ferenc Szusza Stadium\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260809-debrecen-nyiregyhaza-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:DEBRECEN | ان‌بی I | ه3 | 🏟️ | Nyíregyháza 🇭🇺
 DESCRIPTION:شروع: 17:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260809-debrecen-nyiregyhaza@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260809T153000Z
 DTEND:20260809T171500Z
 SUMMARY:Debrecen 1-0 Nyíregyháza
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260816-debrecen-eto-gyor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:DEBRECEN | ان‌بی I | ه4 | 🏟️ | ETO Győr 🇭🇺
 DESCRIPTION:شروع: 16:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260816-debrecen-eto-gyor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260816T143000Z
 DTEND:20260816T161500Z
 SUMMARY:Debrecen 1-1 ETO Győr
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260823-kisvarda-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:DEBRECEN | ان‌بی I | ه5 | ✈️ | Kisvárda 🇭🇺
@@ -91,7 +91,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · لیگ مجارستان\nو
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260823-kisvarda-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260823T153000Z
 DTEND:20260823T171500Z
 SUMMARY:Kisvárda 0-0 Debrecen
@@ -100,242 +100,242 @@ LOCATION:Várkerti Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260828-debrecen-mtk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:DEBRECEN | ان‌بی I | ه6 | 🏟️ | MTK 🇭🇺
 DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260828-debrecen-mtk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260828T180000Z
 DTEND:20260828T194500Z
 SUMMARY:Debrecen 2-2 MTK
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260905-paks-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:DEBRECEN | ان‌بی I | ه7 | ✈️ | Paks 🇭🇺
 DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Fehérvári úti stadion
+ رزشگاه: Fehérvári úti stadion\, Paks
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260905-paks-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260905T180000Z
 DTEND:20260905T194500Z
 SUMMARY:Paks 2-4 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Fehérvári úti stadion
+LOCATION:Fehérvári úti stadion\, Paks
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260919-debrecen-vasas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:DEBRECEN | ان‌بی I | ه8 | 🏟️ | Vasas 🇭🇺
 DESCRIPTION:شروع: 19:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260919-debrecen-vasas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260919T173000Z
 DTEND:20260919T191500Z
 SUMMARY:Debrecen 2-4 Vasas
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261010-ferencvarosi-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:DEBRECEN | ان‌بی I | ه9 | ✈️ | Ferencvarosi 🇭🇺
 DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Groupama Arena
+ رزشگاه: Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261010-ferencvarosi-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T150000Z
 DTEND:20261010T164500Z
 SUMMARY:Ferencvarosi 1-1 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Groupama Arena
+LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261018-debrecen-zalaegerszeg-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:DEBRECEN | ان‌بی I | ه10 | 🏟️ | Zalaegerszeg 🇭🇺
 DESCRIPTION:شروع: 15:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261018-debrecen-zalaegerszeg@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T133000Z
 DTEND:20261018T151500Z
 SUMMARY:Debrecen 3-0 Zalaegerszeg
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261024-kispest-honved-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:DEBRECEN | ان‌بی I | ه11 | ✈️ | Kispest-Honvéd 🇭🇺
 DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Bozsik Stadion
+ رزشگاه: Bozsik Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261024-kispest-honved-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T123000Z
 DTEND:20261024T141500Z
 SUMMARY:Kispest-Honvéd 0-2 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Bozsik Stadion
+LOCATION:Bozsik Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261101-puskas-akademia-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:DEBRECEN | ان‌بی I | ه12 | ✈️ | Puskás Akadémia 🇭
  🇺
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Pancho Arena
+ رزشگاه: Pancho Arena\, Felcsút
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261101-puskas-akademia-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T123000Z
 DTEND:20261101T141500Z
 SUMMARY:Puskás Akadémia 1-3 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Pancho Arena
+LOCATION:Pancho Arena\, Felcsút
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261108-debrecen-ujpest-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:DEBRECEN | ان‌بی I | ه13 | 🏟️ | Újpest 🇭🇺
 DESCRIPTION:شروع: 15:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261108-debrecen-ujpest@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261108T143000Z
 DTEND:20261108T161500Z
 SUMMARY:Debrecen 3-1 Újpest
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261122-nyiregyhaza-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:DEBRECEN | ان‌بی I | ه14 | ✈️ | Nyíregyháza 🇭🇺
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Városi Stadion
+ رزشگاه: Városi Stadion\, Nyíregyháza
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261122-nyiregyhaza-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261122T150000Z
 DTEND:20261122T164500Z
 SUMMARY:Nyíregyháza 2-6 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Városi Stadion
+LOCATION:Városi Stadion\, Nyíregyháza
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261127-eto-gyor-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:DEBRECEN | ان‌بی I | ه15 | ✈️ | ETO Győr 🇭🇺
 DESCRIPTION:شروع: 19:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: ETO Park
+ رزشگاه: ETO Park\, Győr
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261127-eto-gyor-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261127T183000Z
 DTEND:20261127T201500Z
 SUMMARY:ETO Győr 2-2 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:ETO Park
+LOCATION:ETO Park\, Győr
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261205-debrecen-kisvarda-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:DEBRECEN | ان‌بی I | ه16 | 🏟️ | Kisvárda 🇭🇺
 DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261205-debrecen-kisvarda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261205T133000Z
 DTEND:20261205T151500Z
 SUMMARY:Debrecen 2-0 Kisvárda
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261213-mtk-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:DEBRECEN | ان‌بی I | ه17 | ✈️ | MTK 🇭🇺
 DESCRIPTION:شروع: 15:45 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Hidegkuti Nándor Stadion
+ رزشگاه: Hidegkuti Nándor Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261213-mtk-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261213T144500Z
 DTEND:20261213T163000Z
 SUMMARY:MTK 1-2 Debrecen
 DESCRIPTION:لیگ مجارستان
-LOCATION:Hidegkuti Nándor Stadion
+LOCATION:Hidegkuti Nándor Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261219-debrecen-paks-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:DEBRECEN | ان‌بی I | ه18 | 🏟️ | Paks 🇭🇺
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ مجارستان\nو
- رزشگاه: Stadion Oláh Gábor Út
+ رزشگاه: Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261219-debrecen-paks@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Debrecen - Paks
 DESCRIPTION:لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270130-vasas-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:DEBRECEN | ان‌بی I | ه19 | ✈️ | Vasas 🇭🇺
@@ -344,17 +344,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270130-vasas-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Vasas - Debrecen · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Illovszky Rudolf Stadion
+LOCATION:Illovszky Rudolf Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270206-debrecen-ferencvarosi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:DEBRECEN | ان‌بی I | ه20 | 🏟️ | Ferencvarosi 🇭🇺
@@ -363,17 +363,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270206-debrecen-ferencvarosi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Debrecen - Ferencvarosi · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270213-zalaegerszeg-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DEBRECEN | ان‌بی I | ه21 | ✈️ | Zalaegerszeg 🇭🇺
@@ -382,17 +382,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270213-zalaegerszeg-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Zalaegerszeg - Debrecen · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:ZTE Arena
+LOCATION:ZTE Arena\, Zalaegerszeg
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270220-debrecen-kispest-honved-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DEBRECEN | ان‌بی I | ه22 | 🏟️ | Kispest-Honvéd 🇭
@@ -402,17 +402,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270220-debrecen-kispest-honved@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Debrecen - Kispest-Honvéd · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270227-debrecen-puskas-akademia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DEBRECEN | ان‌بی I | ه23 | 🏟️ | Puskás Akadémia 🇭
@@ -422,17 +422,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270227-debrecen-puskas-akademia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Debrecen - Puskás Akadémia · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270306-ujpest-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:DEBRECEN | ان‌بی I | ه24 | ✈️ | Újpest 🇭🇺
@@ -441,17 +441,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270306-ujpest-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Újpest - Debrecen · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Ferenc Szusza Stadium
+LOCATION:Ferenc Szusza Stadium\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270313-debrecen-nyiregyhaza-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:DEBRECEN | ان‌بی I | ه25 | 🏟️ | Nyíregyháza 🇭🇺
@@ -460,17 +460,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270313-debrecen-nyiregyhaza@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Debrecen - Nyíregyháza · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270320-debrecen-eto-gyor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DEBRECEN | ان‌بی I | ه26 | 🏟️ | ETO Győr 🇭🇺
@@ -479,17 +479,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270320-debrecen-eto-gyor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Debrecen - ETO Győr · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270403-kisvarda-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:DEBRECEN | ان‌بی I | ه27 | ✈️ | Kisvárda 🇭🇺
@@ -498,7 +498,7 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270403-kisvarda-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Kisvárda - Debrecen · TBD
@@ -508,7 +508,7 @@ LOCATION:Várkerti Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270410-debrecen-mtk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:DEBRECEN | ان‌بی I | ه28 | 🏟️ | MTK 🇭🇺
@@ -517,17 +517,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270410-debrecen-mtk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Debrecen - MTK · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270417-paks-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:DEBRECEN | ان‌بی I | ه29 | ✈️ | Paks 🇭🇺
@@ -536,17 +536,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270417-paks-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Paks - Debrecen · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Fehérvári úti stadion
+LOCATION:Fehérvári úti stadion\, Paks
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270424-debrecen-vasas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:DEBRECEN | ان‌بی I | ه30 | 🏟️ | Vasas 🇭🇺
@@ -555,17 +555,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270424-debrecen-vasas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Debrecen - Vasas · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270501-ferencvarosi-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:DEBRECEN | ان‌بی I | ه31 | ✈️ | Ferencvarosi 🇭🇺
@@ -574,17 +574,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270501-ferencvarosi-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ferencvarosi - Debrecen · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Groupama Arena
+LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270515-debrecen-zalaegerszeg-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:DEBRECEN | ان‌بی I | ه32 | 🏟️ | Zalaegerszeg 🇭🇺
@@ -593,17 +593,17 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270515-debrecen-zalaegerszeg@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Debrecen - Zalaegerszeg · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Stadion Oláh Gábor Út
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270522-kispest-honved-debrecen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:DEBRECEN | ان‌بی I | ه33 | ✈️ | Kispest-Honvéd 🇭🇺
@@ -612,12 +612,12 @@ DESCRIPTION:زمان در انتظار تأیید · لیگ مجارستا
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270522-kispest-honved-debrecen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Kispest-Honvéd - Debrecen · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · لیگ مجارستان
-LOCATION:Bozsik Stadion
+LOCATION:Bozsik Stadion\, Budapest
 END:VEVENT
 END:VCALENDAR

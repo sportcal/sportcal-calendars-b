@@ -8,26 +8,26 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:europa-20260917-crystal-palace-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:PALACE | الدوري الأوروبي | ج1 | 🏟️ | Lech Pozna
  ń 🇵🇱
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Selhurst Park
+ الأوروبي\nالملعب: Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-crystal-palace-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Crystal Palace 4-0 Lech Poznań
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-olympique-lyonnais-crystal-palace-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:PALACE | الدوري الأوروبي | ج2 | ✈️ | Olympique L
@@ -37,7 +37,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-olympique-lyonnais-crystal-palace@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Olympique Lyonnais 3-2 Crystal Palace
@@ -46,116 +46,116 @@ LOCATION:Groupama Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-besiktas-crystal-palace-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:PALACE | الدوري الأوروبي | ج3 | ✈️ | Beşiktaş 
  🇹🇷
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Beşiktaş Park
+ الأوروبي\nالملعب: Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-besiktas-crystal-palace@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Beşiktaş 2-2 Crystal Palace
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Beşiktaş Park
+LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-crystal-palace-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:PALACE | الدوري الأوروبي | ج4 | 🏟️ | 1899 Hoffe
  nheim 🇩🇪
 DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Selhurst Park
+ الأوروبي\nالملعب: Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-crystal-palace-1899-hoffenheim@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:Crystal Palace 1-1 1899 Hoffenheim
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-crystal-palace-real-sociedad-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:PALACE | الدوري الأوروبي | ج5 | 🏟️ | Real Socie
  dad 🇪🇸
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Selhurst Park
+ الأوروبي\nالملعب: Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-crystal-palace-real-sociedad@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Crystal Palace 2-1 Real Sociedad
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-jagiellonia-bia-ystok-crystal-palace-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:PALACE | الدوري الأوروبي | ج6 | ✈️ | Jagiellonia
   Białystok 🇵🇱
 DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Białystok City Stadium
+ الأوروبي\nالملعب: Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-jagiellonia-bia-ystok-crystal-palace@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:Jagiellonia Białystok 2-2 Crystal Palace
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Białystok City Stadium
+LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-crystal-palace-sparta-praag-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:PALACE | الدوري الأوروبي | ج7 | 🏟️ | Sparta Pra
  ag 🇨🇿
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Selhurst Park
+ الأوروبي\nالملعب: Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-crystal-palace-sparta-praag@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Crystal Palace - Sparta Praag
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-rb-salzburg-crystal-palace-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:PALACE | الدوري الأوروبي | ج8 | ✈️ | RB Salzburg
   🇦🇹
 DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري 
- الأوروبي\nالملعب: Red Bull Arena
+ الأوروبي\nالملعب: Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-rb-salzburg-crystal-palace@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:RB Salzburg - Crystal Palace
 DESCRIPTION:الدوري الأوروبي
-LOCATION:Red Bull Arena
+LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 END:VCALENDAR
