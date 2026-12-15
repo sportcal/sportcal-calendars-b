@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Pre
 X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,premierleagueam
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:NOAH | كأس السوبر أرمينيا | النهائي | 🏟
@@ -19,7 +19,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الس
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260312T150000Z
 DTEND:20260312T164500Z
 SUMMARY:Noah 1-1 FC Ararat-Armenia
@@ -29,194 +29,216 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج1 | 🏟️ |
   Syunik 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Noah 3-0 Syunik
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج2 | ✈️ | 
  Shirak 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Gyumr
+ i City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shirak 3-4 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج3 | 🏟️ |
   Alashkert 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Noah 1-0 Alashkert
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج4 | ✈️ | 
  BKMA Yerevan 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Yerev
+ an Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA Yerevan 0-1 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج5 | 🏟️ |
   Ararat Yerevan 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Noah 4-0 Ararat Yerevan
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج6 | 🏟️ |
   Gandzasar 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Noah 3-2 Gandzasar
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج7 | ✈️ | 
  Urartu 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Urart
+ u Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Urartu 0-3 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Urartu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج8 | 🏟️ |
   Van 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Noah 2-0 Van
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج9 | ✈️ | 
  Sardarapat 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Acade
+ my Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sardarapat 1-5 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج10 | 🏟️ 
  | Pyunik 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Noah 1-1 Pyunik
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج11 | ✈️ |
   FC Ararat-Armenia 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Footb
+ all Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:FC Ararat-Armenia 2-1 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:NOAH | كأس أرمينيا | دور الـ16 | 🏟️ | Syunik 
@@ -226,7 +248,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس أرم
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Noah 4-3 Syunik
@@ -235,92 +257,102 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج12 | ✈️ |
   Syunik 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Gandz
+ asar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Syunik 1-3 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج13 | 🏟️ 
  | Shirak 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Noah 1-0 Shirak
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج14 | ✈️ |
   Alashkert 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Acade
+ my Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Alashkert 0-1 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج15 | 🏟️ 
  | BKMA Yerevan 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Vahag
+ n Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Noah 4-0 BKMA Yerevan
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج16 | ✈️ |
   Ararat Yerevan 🇦🇲
-DESCRIPTION:الدوري الممتاز أرمينيا
+DESCRIPTION:الدوري الممتاز أرمينيا\nالملعب: Repub
+ lican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ararat Yerevan 0-2 Noah
 DESCRIPTION:الدوري الممتاز أرمينيا
+LOCATION:Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج18 | 🏟️ 
@@ -330,16 +362,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Noah - Urartu · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج19 | ✈️ |
@@ -349,16 +382,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Van - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج20 | 🏟️ 
@@ -368,16 +402,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Noah - Sardarapat · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج21 | ✈️ |
@@ -387,16 +422,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Pyunik - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Freedom Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج22 | 🏟️ 
@@ -406,16 +442,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Noah - FC Ararat-Armenia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج23 | 🏟️ 
@@ -425,16 +462,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Noah - Syunik · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج24 | ✈️ |
@@ -444,16 +482,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Shirak - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج25 | 🏟️ 
@@ -463,16 +502,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Noah - Alashkert · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج26 | ✈️ |
@@ -482,16 +522,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA Yerevan - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج27 | 🏟️ 
@@ -501,16 +542,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Noah - Ararat Yerevan · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج28 | 🏟️ 
@@ -520,16 +562,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Noah - Gandzasar · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج29 | ✈️ |
@@ -539,16 +582,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Urartu - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Urartu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج30 | 🏟️ 
@@ -558,16 +602,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Noah - Van · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج31 | ✈️ |
@@ -577,16 +622,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Sardarapat - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج32 | 🏟️ 
@@ -596,16 +642,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Noah - Pyunik · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:NOAH | الدوري الممتاز بيلاروس | ج33 | ✈️ |
@@ -615,11 +662,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:FC Ararat-Armenia - Noah · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الممتاز أرمينيا
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 END:VCALENDAR

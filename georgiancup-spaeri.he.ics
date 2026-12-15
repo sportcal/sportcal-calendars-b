@@ -8,24 +8,27 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260725-dinamo-tbilisi-2-spaeri-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:SPAERI | גביע גאורגיה | סיבוב שלישי | ✈️ |
   Dinamo Tbilisi-2 🇬🇪
-DESCRIPTION:גביע גאורגיה
+DESCRIPTION:גביע גאורגיה\nאצטדיון: „ლოკომო
+ ტივის“ სტადიონი\, თბილისი
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260725-dinamo-tbilisi-2-spaeri@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Dinamo Tbilisi-2 1-5 Spaeri
 DESCRIPTION:גביע גאורגיה
+LOCATION:„ლოკომოტივის“ სტადიონი\,
+  თბილისი
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-rustavi-spaeri-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:SPAERI | גביע גאורגיה | שמינית גמר | ✈️ | R
@@ -34,7 +37,7 @@ DESCRIPTION:גביע גאורגיה
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-rustavi-spaeri@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Rustavi 3-1 Spaeri

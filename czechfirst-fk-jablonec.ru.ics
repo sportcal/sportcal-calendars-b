@@ -8,313 +8,330 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:czechfirst-20260726-fk-jablonec-sigma-olomouc-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:JABLONEC | Первая лига Чехии | Т1 | 🏟️ | Sigma
   Olomouc 🇨🇿
 DESCRIPTION:Начало: 17:30 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260726-fk-jablonec-sigma-olomouc@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260726T153000Z
 DTEND:20260726T171500Z
 SUMMARY:FK Jablonec 2-1 Sigma Olomouc
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260802-fk-pardubice-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:JABLONEC | Первая лига Чехии | Т2 | ✈️ | FK Par
  dubice 🇨🇿
 DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Pod Vinicí
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260802-fk-pardubice-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260802T180000Z
 DTEND:20260802T194500Z
 SUMMARY:FK Pardubice 0-2 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Pod Vinicí
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260809-fk-jablonec-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:JABLONEC | Первая лига Чехии | Т3 | 🏟️ | 1.FC 
  Slovácko 🇨🇿
 DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260809-fk-jablonec-1-fc-slovacko@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260809T150000Z
 DTEND:20260809T164500Z
 SUMMARY:FK Jablonec 1-0 1.FC Slovácko
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260830-fk-teplice-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:JABLONEC | Первая лига Чехии | Т6 | ✈️ | FK Tep
  lice 🇨🇿
 DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Na Stínadlech
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260830-fk-teplice-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:FK Teplice 2-0 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Na Stínadlech
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260902-bohemians-1905-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:JABLONEC | Первая лига Чехии | Т4 | ✈️ | Bohemi
  ans 1905 🇨🇿
 DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Ďolíček
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260902-bohemians-1905-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
 SUMMARY:Bohemians 1905 1-1 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Ďolíček
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-fk-jablonec-slovan-liberec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:JABLONEC | Первая лига Чехии | Т7 | 🏟️ | Slova
  n Liberec 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-fk-jablonec-slovan-liberec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260906T130000Z
 DTEND:20260906T144500Z
 SUMMARY:FK Jablonec 1-2 Slovan Liberec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260909-fk-jablonec-banik-ostrava-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:JABLONEC | Первая лига Чехии | Т5 | 🏟️ | Baní
  k Ostrava 🇨🇿
 DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260909-fk-jablonec-banik-ostrava@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260909T150000Z
 DTEND:20260909T164500Z
 SUMMARY:FK Jablonec 3-0 Baník Ostrava
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260912-sparta-praha-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:JABLONEC | Первая лига Чехии | Т8 | ✈️ | Sparta
   Praha 🇨🇿
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Letná Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260912-sparta-praha-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T160000Z
 DTEND:20260912T174500Z
 SUMMARY:Sparta Praha 2-0 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Letná Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260920-fk-jablonec-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:JABLONEC | Первая лига Чехии | Т9 | 🏟️ | FC Fa
  stav Zlín 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260920-fk-jablonec-fc-fastav-zlin@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260920T130000Z
 DTEND:20260920T144500Z
 SUMMARY:FK Jablonec 1-1 FC Fastav Zlín
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-zbrojovka-brno-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:JABLONEC | Первая лига Чехии | Т10 | ✈️ | Zbroj
  ovka Brno 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-zbrojovka-brno-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261010T130000Z
 DTEND:20261010T144500Z
 SUMMARY:Zbrojovka Brno 0-1 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261018-fk-jablonec-viktoria-plzen-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:JABLONEC | Первая лига Чехии | Т11 | 🏟️ | Vikt
  oria Plzeň 🇨🇿
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261018-fk-jablonec-viktoria-plzen@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:FK Jablonec 2-3 Viktoria Plzeň
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261025-hradec-kralove-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:JABLONEC | Первая лига Чехии | Т12 | ✈️ | Hrade
  c Králové 🇨🇿
 DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261025-hradec-kralove-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261025T120000Z
 DTEND:20261025T134500Z
 SUMMARY:Hradec Králové 1-2 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261031-fk-jablonec-slavia-praha-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:JABLONEC | Первая лига Чехии | Т13 | 🏟️ | Slav
  ia Praha 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261031-fk-jablonec-slavia-praha@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261031T140000Z
 DTEND:20261031T154500Z
 SUMMARY:FK Jablonec 0-5 Slavia Praha
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261108-fk-jablonec-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:JABLONEC | Первая лига Чехии | Т14 | 🏟️ | FK M
  ladá Boleslav 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261108-fk-jablonec-fk-mlada-boleslav@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261108T140000Z
 DTEND:20261108T154500Z
 SUMMARY:FK Jablonec 0-0 FK Mladá Boleslav
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261121-artis-brno-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:JABLONEC | Первая лига Чехии | Т15 | ✈️ | Artis
   Brno 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Městský fotbalový stadion Srbská
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261121-artis-brno-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261121T140000Z
 DTEND:20261121T154500Z
 SUMMARY:Artis Brno 3-1 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Městský fotbalový stadion Srbská
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261129-fk-jablonec-fk-pardubice-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:JABLONEC | Первая лига Чехии | Т16 | 🏟️ | FK P
  ardubice 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261129-fk-jablonec-fk-pardubice@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261129T140000Z
 DTEND:20261129T154500Z
 SUMMARY:FK Jablonec 1-0 FK Pardubice
 DESCRIPTION:Первая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261205-1-fc-slovacko-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:JABLONEC | Первая лига Чехии | Т17 | ✈️ | 1.FC 
  Slovácko 🇨🇿
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первая лига Ч
- ехии
+ ехии\nСтадион: Městský fotbalový stadion Miroslava Valenty
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261205-1-fc-slovacko-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261205T140000Z
 DTEND:20261205T154500Z
 SUMMARY:1.FC Slovácko 1-2 FK Jablonec
 DESCRIPTION:Первая лига Чехии
+LOCATION:Městský fotbalový stadion Miroslava Valenty
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-banik-ostrava-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:JABLONEC | Первая лига Чехии | Т19 | ✈️ | Baní
@@ -324,17 +341,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-banik-ostrava-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Baník Ostrava - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Městský stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-fk-jablonec-fk-teplice-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:JABLONEC | Первая лига Чехии | Т20 | 🏟️ | FK T
@@ -344,17 +362,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-fk-jablonec-fk-teplice@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:FK Jablonec - FK Teplice · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-slovan-liberec-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:JABLONEC | Первая лига Чехии | Т21 | ✈️ | Slova
@@ -364,17 +383,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-slovan-liberec-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Slovan Liberec - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Stadion u Nisy
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-fk-jablonec-sparta-praha-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:JABLONEC | Первая лига Чехии | Т22 | 🏟️ | Spar
@@ -384,17 +404,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-fk-jablonec-sparta-praha@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FK Jablonec - Sparta Praha · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-fc-fastav-zlin-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:JABLONEC | Первая лига Чехии | Т23 | ✈️ | FC Fa
@@ -404,17 +425,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-fc-fastav-zlin-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:FC Fastav Zlín - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Letná Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-fk-jablonec-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:JABLONEC | Первая лига Чехии | Т24 | 🏟️ | Zbro
@@ -424,17 +446,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-fk-jablonec-zbrojovka-brno@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:FK Jablonec - Zbrojovka Brno · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-viktoria-plzen-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:JABLONEC | Первая лига Чехии | Т25 | ✈️ | Vikto
@@ -444,17 +467,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-viktoria-plzen-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Viktoria Plzeň - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Doosan Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-fk-jablonec-hradec-kralove-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:JABLONEC | Первая лига Чехии | Т26 | 🏟️ | Hrad
@@ -464,17 +488,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-fk-jablonec-hradec-kralove@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FK Jablonec - Hradec Králové · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-slavia-praha-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:JABLONEC | Первая лига Чехии | Т27 | ✈️ | Slavi
@@ -484,17 +509,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-slavia-praha-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Slavia Praha - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Fortuna Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-fk-mlada-boleslav-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:JABLONEC | Первая лига Чехии | Т28 | ✈️ | FK Ml
@@ -504,17 +530,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-fk-mlada-boleslav-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:FK Mladá Boleslav - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Městský stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-fk-jablonec-artis-brno-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:JABLONEC | Первая лига Чехии | Т29 | 🏟️ | Arti
@@ -524,17 +551,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-fk-jablonec-artis-brno@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:FK Jablonec - Artis Brno · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Chance Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-sigma-olomouc-fk-jablonec-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:JABLONEC | Первая лига Чехии | Т30 | ✈️ | Sigma
@@ -544,12 +572,13 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-sigma-olomouc-fk-jablonec@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Sigma Olomouc - FK Jablonec · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвая лига Чехии
+LOCATION:Andrův stadion
 END:VEVENT
 END:VCALENDAR

@@ -9,57 +9,61 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:THE BELVAL BELVAUX | גביע לוקסמבורג | סיבוב שנ
  י | ✈️ | Moutfort-Medingen 🇱🇺
-DESCRIPTION:גביע לוקסמבורג
+DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade de Luxembour
+ g
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
 DESCRIPTION:גביע לוקסמבורג
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
  al
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:THE BELVAL BELVAUX | גביע לוקסמבורג | 1/16 גמר | 
  🏟️ | Etzella Ettelbruck 🇱🇺
-DESCRIPTION:גביע לוקסמבורג
+DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade FC The Belva
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
 DESCRIPTION:גביע לוקסמבורג\nThe Belval Belvaux won 4–3 on pe
  nalties. After extra time.
+LOCATION:Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:THE BELVAL BELVAUX | גביע לוקסמבורג | שמינית ג
  מר | 🏟️ | Differdange 03 🇱🇺
-DESCRIPTION:השעה ממתינה לאישור · גביע לוקסמבור
- ג
+DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade FC The Belva
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:The Belval Belvaux - Differdange 03 · TBD
-DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
- ה רשמית. · גביע לוקסמבורג
+SUMMARY:The Belval Belvaux 2-7 Differdange 03
+DESCRIPTION:גביע לוקסמבורג
+LOCATION:Stade FC The Belval
 END:VEVENT
 END:VCALENDAR

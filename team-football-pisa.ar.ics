@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie B.
 X-SPORTCAL-COMBINED:coppa,serieb
 BEGIN:VEVENT
 UID:coppa-20260817-pisa-empoli-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:PISA | كوبا إيطاليا | الدور الأول | 🏟️ | 
@@ -18,7 +18,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوبا إي
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260817-pisa-empoli@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260817T160000Z
 DTEND:20260817T174500Z
 SUMMARY:Pisa 1-1 Empoli
@@ -27,75 +27,83 @@ LOCATION:Arena Garibaldi\, Pisa
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260823-pisa-padova-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج1 | 🏟️ | Padova 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260823-pisa-padova@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Pisa 0-1 Padova
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260830-pisa-catanzaro-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج2 | 🏟️ | Catanzaro 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260830-pisa-catanzaro@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Pisa 2-1 Catanzaro
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260906-juve-stabia-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج3 | ✈️ | Juve Stabia 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Romeo Menti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260906-juve-stabia-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Juve Stabia 0-3 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Romeo Menti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260911-pisa-virtus-entella-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج4 | 🏟️ | Virtus Entella 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260911-pisa-virtus-entella@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Pisa 1-4 Virtus Entella
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260915-fiorentina-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:PISA | كوبا إيطاليا | الدور الثاني | ✈️ |
@@ -105,7 +113,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوبا إي
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260915-fiorentina-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260915T190000Z
 DTEND:20260915T204500Z
 SUMMARY:Fiorentina 3-0 Pisa
@@ -114,342 +122,373 @@ LOCATION:Stadio Artemio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260920-mantova-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج5 | ✈️ | Mantova 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Danilo Martelli – Pata Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260920-mantova-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Mantova 2-2 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Danilo Martelli – Pata Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261010-vicenza-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج6 | ✈️ | Vicenza 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Romeo Menti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261010-vicenza-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Vicenza 0-3 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Romeo Menti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261017-pisa-cremonese-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج7 | 🏟️ | Cremonese 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261017-pisa-cremonese@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Pisa 3-1 Cremonese
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261025-hellas-verona-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج8 | ✈️ | Hellas Verona 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Marcantonio Bentegodi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261025-hellas-verona-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Hellas Verona 1-1 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Marcantonio Bentegodi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261028-pisa-palermo-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج9 | 🏟️ | Palermo 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261028-pisa-palermo@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Pisa 3-3 Palermo
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261101-avellino-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج10 | ✈️ | Avellino 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Partenio-Adriano Lombardi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261101-avellino-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Avellino 2-0 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Partenio-Adriano Lombardi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261107-pisa-sudtirol-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج11 | 🏟️ | Südtirol 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261107-pisa-sudtirol@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Pisa 2-2 Südtirol
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261121-empoli-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج12 | ✈️ | Empoli 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Carlo Castellani
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261121-empoli-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Empoli 0-1 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Carlo Castellani
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261125-pisa-modena-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج13 | 🏟️ | Modena 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261125-pisa-modena@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Pisa 1-1 Modena
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261129-arezzo-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج14 | ✈️ | Arezzo 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio Città di Arezzo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261129-arezzo-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Arezzo 1-0 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Città di Arezzo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261204-pisa-sampdoria-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج15 | 🏟️ | Sampdoria 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261204-pisa-sampdoria@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Pisa 2-0 Sampdoria
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261208-carrarese-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج16 | ✈️ | Carrarese 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261208-carrarese-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Carrarese 2-0 Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261212-pisa-ascoli-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج17 | 🏟️ | Ascoli 🇮🇹
-DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية\nال
+ ملعب: Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261212-pisa-ascoli@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Pisa 1-1 Ascoli
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261219-benevento-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج18 | ✈️ | Benevento 🇮🇹
 DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثانية
+ الإيطالي الدرجة الثانية\nالملعب: Stadio Ciro Vi
+ gorito
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261219-benevento-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261219T140000Z
 DTEND:20261219T154500Z
 SUMMARY:Benevento - Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Ciro Vigorito
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261227-cesena-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج19 | ✈️ | Cesena 🇮🇹
 DESCRIPTION:ضربة البداية: 17:15 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثانية
+ الإيطالي الدرجة الثانية\nالملعب: Stadio Dino Ma
+ nuzzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261227-cesena-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261227T161500Z
 DTEND:20261227T180000Z
 SUMMARY:Cesena - Pisa
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Dino Manuzzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270110-pisa-avellino-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج20 | 🏟️ | Avellino 🇮🇹
 DESCRIPTION:ضربة البداية: 17:15 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثانية
+ الإيطالي الدرجة الثانية\nالملعب: Arena Garibald
+ i
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270110-pisa-avellino@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270110T161500Z
 DTEND:20270110T180000Z
 SUMMARY:Pisa - Avellino
 DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270116-palermo-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج21 | ✈️ | Palermo 🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي الدرجة الثانية
+DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية\nالملعب: Stadio Renzo B
+ arbera
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270116-palermo-pisa@sportcal
-DTSTAMP:20261213T080439Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Palermo - Pisa · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي الدرجة الثان
- ية
+DTSTAMP:20261215T012532Z
+DTSTART:20270116T183000Z
+DTEND:20270116T201500Z
+SUMMARY:Palermo - Pisa
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Renzo Barbera
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270123-pisa-hellas-verona-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج22 | 🏟️ | Hellas Verona 🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي الدرجة الثانية
+DESCRIPTION:ضربة البداية: 17:15 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية\nالملعب: Arena Garibald
+ i
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270123-pisa-hellas-verona@sportcal
-DTSTAMP:20261213T080439Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:Pisa - Hellas Verona · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي الدرجة الثان
- ية
+DTSTAMP:20261215T012532Z
+DTSTART:20270123T161500Z
+DTEND:20270123T180000Z
+SUMMARY:Pisa - Hellas Verona
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270130-cremonese-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
  ج23 | ✈️ | Cremonese 🇮🇹
-DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
- إيطالي الدرجة الثانية
+DESCRIPTION:ضربة البداية: 17:15 (Europe/Madrid) · الدوري 
+ الإيطالي الدرجة الثانية\nالملعب: Stadio Druso
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270130-cremonese-pisa@sportcal
-DTSTAMP:20261213T080439Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Cremonese - Pisa · TBD
-DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
-  رسمي بعد. · الدوري الإيطالي الدرجة الثان
- ية
+DTSTAMP:20261215T012532Z
+DTSTART:20270130T161500Z
+DTEND:20270130T180000Z
+SUMMARY:Cremonese - Pisa
+DESCRIPTION:الدوري الإيطالي الدرجة الثانية
+LOCATION:Stadio Druso
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270206-pisa-empoli-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -459,17 +498,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270206-pisa-empoli@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Pisa - Empoli · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270213-pisa-juve-stabia-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -479,17 +519,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270213-pisa-juve-stabia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Pisa - Juve Stabia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270220-ascoli-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -499,17 +540,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270220-ascoli-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ascoli - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Cino e Lillo Del Duca
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270227-pisa-benevento-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -519,17 +561,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270227-pisa-benevento@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Pisa - Benevento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270302-modena-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -539,17 +582,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270302-modena-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Modena - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270306-pisa-vicenza-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -559,17 +603,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270306-pisa-vicenza@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Pisa - Vicenza · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270313-catanzaro-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -579,17 +624,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270313-catanzaro-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Catanzaro - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Nicola Ceravolo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270320-sudtirol-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -599,17 +645,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270320-sudtirol-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Südtirol - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Druso
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270403-pisa-carrarese-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -619,17 +666,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270403-pisa-carrarese@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Pisa - Carrarese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270410-virtus-entella-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -639,17 +687,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270410-virtus-entella-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Virtus Entella - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Comunale (Chiavari)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270417-pisa-cesena-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -659,17 +708,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270417-pisa-cesena@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Pisa - Cesena · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270424-pisa-arezzo-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -679,17 +729,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270424-pisa-arezzo@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Pisa - Arezzo · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270501-padova-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -699,17 +750,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270501-padova-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Padova - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Comunale Euganeo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270508-pisa-mantova-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -719,17 +771,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270508-pisa-mantova@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Pisa - Mantova · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Arena Garibaldi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270514-sampdoria-pisa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:PISA | الدوري الإيطالي الدرجة الثانية | 
@@ -739,12 +792,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270514-sampdoria-pisa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Sampdoria - Pisa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثان
  ية
+LOCATION:Stadio Luigi Ferraris
 END:VEVENT
 END:VCALENDAR

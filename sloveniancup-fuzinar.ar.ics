@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:sloveniancup-20261024-fuzinar-carda-martjanci-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:FUŽINAR | كأس سلوفينيا | دور الـ32 | 🏟️ | Č
  arda Martjanci 🇸🇮
-DESCRIPTION:كأس سلوفينيا
+DESCRIPTION:كأس سلوفينيا\nالملعب: Ravne City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261024-fuzinar-carda-martjanci@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Fužinar 5-1 Čarda Martjanci
 DESCRIPTION:كأس سلوفينيا
+LOCATION:Ravne City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261125-tabor-sezana-fuzinar-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:FUŽINAR | كأس سلوفينيا | دور الـ16 | ✈️ | Tab
  or Sežana 🇸🇮
-DESCRIPTION:كأس سلوفينيا
+DESCRIPTION:كأس سلوفينيا\nالملعب: Rajko Štolfa Stadium\, 
+ Sežana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261125-tabor-sezana-fuzinar@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Tabor Sežana 6-1 Fužinar
 DESCRIPTION:كأس سلوفينيا
+LOCATION:Rajko Štolfa Stadium\, Sežana
 END:VEVENT
 END:VCALENDAR

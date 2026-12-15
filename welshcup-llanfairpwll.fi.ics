@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-glantraeth-llanfairpwll-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LLANFAIRPWLL | Walesn cup | Ensimmäinen karsintakierros | ✈️ |
   Glantraeth 🇬🇧
-DESCRIPTION:Walesn cup
+DESCRIPTION:Walesn cup\nStadion: Trefdraeth\, Bodorgan (63 seats)
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-glantraeth-llanfairpwll@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Glantraeth 1-8 Llanfairpwll
 DESCRIPTION:Walesn cup
+LOCATION:Trefdraeth\, Bodorgan (63 seats)
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llanfairpwll-gaerwen-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LLANFAIRPWLL | Walesn cup | Toinen karsintakierros | 🏟️ | Gaer
  wen 🇬🇧
-DESCRIPTION:Walesn cup
+DESCRIPTION:Walesn cup\nStadion: Maes Eilian (Eilian's Field)Llanfairpwllgw
+ yngyll
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llanfairpwll-gaerwen@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Llanfairpwll 3-3 Gaerwen
 DESCRIPTION:Walesn cup\nJatkoajan jälkeen.
+LOCATION:Maes Eilian (Eilian's Field)Llanfairpwllgwyngyll
 END:VEVENT
 END:VCALENDAR

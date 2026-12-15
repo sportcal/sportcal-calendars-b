@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-ballynahinch-olympic-tullyvallen-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BALLYNAHINCH OLYMPIC | Northern Irelands pokal | Første runde | 
  🏟️ | Tullyvallen 🇬🇧
-DESCRIPTION:Northern Irelands pokal
+DESCRIPTION:Northern Irelands pokal\nStadion: Kilmore Playing Fields\, [[Ki
+ lmore
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-ballynahinch-olympic-tullyvallen@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Ballynahinch Olympic 5-1 Tullyvallen
 DESCRIPTION:Northern Irelands pokal
+LOCATION:Kilmore Playing Fields\, [[Kilmore
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-kilmore-recreation-ballynahinch-olympic-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:BALLYNAHINCH OLYMPIC | Northern Irelands pokal | Anden runde | ✈
  ️ | Kilmore Recreation 🇬🇧
-DESCRIPTION:Northern Irelands pokal
+DESCRIPTION:Northern Irelands pokal\nStadion: Robert Adams Park\, Crossgar
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-kilmore-recreation-ballynahinch-olympic@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Kilmore Recreation 3-0 Ballynahinch Olympic
 DESCRIPTION:Northern Irelands pokal
+LOCATION:Robert Adams Park\, Crossgar
 END:VEVENT
 END:VCALENDAR

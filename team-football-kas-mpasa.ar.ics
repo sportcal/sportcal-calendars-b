@@ -8,25 +8,26 @@ X-WR-CALDESC:Totes les competicions: Süper Lig\, Turkish Cup.
 X-SPORTCAL-COMBINED:superligtr,turkishcup
 BEGIN:VEVENT
 UID:superligtr-20260815-kas-mpasa-trabzonspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج1 | 🏟
  ️ | Trabzonspor 🇹🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260815-kas-mpasa-trabzonspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T160000Z
 DTEND:20260815T174500Z
 SUMMARY:Kasımpaşa 1-1 Trabzonspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-corum-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج2 | ✈
@@ -36,7 +37,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-corum-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T160000Z
 DTEND:20260822T174500Z
 SUMMARY:Çorum 0-1 Kasımpaşa
@@ -44,130 +45,140 @@ DESCRIPTION:الدوري التركي الممتاز
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-basaksehir-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج3 | ✈
  ️ | Başakşehir 🇹🇷
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-basaksehir-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260830T183000Z
 DTEND:20260830T201500Z
 SUMMARY:Başakşehir 1-1 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-kas-mpasa-amedspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج4 | 🏟
  ️ | Amedspor 🇹🇷
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-kas-mpasa-amedspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Kasımpaşa 2-2 Amedspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260913-genclerbirligi-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج5 | ✈
  ️ | Gençlerbirliği 🇹🇷
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260913-genclerbirligi-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260913T140000Z
 DTEND:20260913T154500Z
 SUMMARY:Gençlerbirliği 1-2 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260918-kas-mpasa-konyaspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج6 | 🏟
  ️ | Konyaspor 🇹🇷
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260918-kas-mpasa-konyaspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260918T170000Z
 DTEND:20260918T184500Z
 SUMMARY:Kasımpaşa 0-0 Konyaspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-galatasaray-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج7 | ✈
  ️ | Galatasaray 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Rams Pa
+ rk
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-galatasaray-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Galatasaray 3-1 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Rams Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-kas-mpasa-samsunspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج8 | 🏟
  ️ | Samsunspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Recep T
+ ayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-kas-mpasa-samsunspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kasımpaşa 4-1 Samsunspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-eyupspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج9 | ✈
  ️ | Eyüpspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Esenyur
+ t Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-eyupspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Eyüpspor 0-1 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261029-kas-mpasa-corluspor-1947-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:KASIMPAŞA | كأس تركيا | الدور الثالث | 🏟️ 
@@ -177,7 +188,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس ترك
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261029-kas-mpasa-corluspor-1947@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Kasımpaşa 3-1 Çorluspor 1947
@@ -186,75 +197,83 @@ LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-kas-mpasa-besiktas-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج10 | 🏟
  ️ | Beşiktaş 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Recep T
+ ayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-kas-mpasa-besiktas@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Kasımpaşa 2-2 Beşiktaş
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-gaziantep-fk-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج11 | ✈
  ️ | Gaziantep FK 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Gaziant
+ ep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-gaziantep-fk-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Gaziantep FK 0-2 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-kas-mpasa-alanyaspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج12 | 🏟
  ️ | Alanyaspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Recep T
+ ayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-kas-mpasa-alanyaspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kasımpaşa 2-1 Alanyaspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-rizespor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج13 | ✈
  ️ | Rizespor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Yeni Ri
+ ze Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-rizespor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Rizespor 3-2 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Yeni Rize Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-bitlis-1916-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:KASIMPAŞA | كأس تركيا | الدور الرابع | ✈️ |
@@ -264,7 +283,7 @@ DESCRIPTION:ضربة البداية: 11:00 (Europe/Madrid) · كأس ترك
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-bitlis-1916-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261203T100000Z
 DTEND:20261203T114500Z
 SUMMARY:Bitlis 1916 0-3 Kasımpaşa
@@ -273,41 +292,45 @@ LOCATION:Eren\, Bitlis
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-kas-mpasa-goztepe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج14 | 🏟
  ️ | Göztepe 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Recep T
+ ayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-kas-mpasa-goztepe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Kasımpaşa 1-1 Göztepe
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-erzurumspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج15 | ✈
  ️ | Erzurumspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Erzurum
+  Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-erzurumspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Erzurumspor 0-1 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-kas-mpasa-fenerbahce-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج16 | 🏟
@@ -317,16 +340,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-kas-mpasa-fenerbahce@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kasımpaşa - Fenerbahçe · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:KASIMPAŞA | كأس تركيا | الدور الخامس | 🏟️ 
@@ -336,7 +360,7 @@ DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · كأس ترك
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261222T133000Z
 DTEND:20261222T151500Z
 SUMMARY:Kasımpaşa - Malatya Yeşilyurtspor
@@ -345,7 +369,7 @@ LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-kocaelispor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج17 | ✈
@@ -355,16 +379,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-kocaelispor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Kocaelispor - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-trabzonspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج18 | ✈
@@ -374,16 +399,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-trabzonspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Trabzonspor - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-kas-mpasa-corum-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج19 | 🏟
@@ -393,16 +419,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-kas-mpasa-corum@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Kasımpaşa - Çorum · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-kas-mpasa-basaksehir-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج20 | 🏟
@@ -412,16 +439,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-kas-mpasa-basaksehir@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Kasımpaşa - Başakşehir · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-amedspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج21 | ✈
@@ -431,16 +459,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-amedspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Amedspor - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-kas-mpasa-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج22 | 🏟
@@ -450,16 +479,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-kas-mpasa-genclerbirligi@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Kasımpaşa - Gençlerbirliği · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-konyaspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج23 | ✈
@@ -469,16 +499,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-konyaspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Konyaspor - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-kas-mpasa-galatasaray-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج24 | 🏟
@@ -488,16 +519,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-kas-mpasa-galatasaray@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Kasımpaşa - Galatasaray · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-samsunspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج25 | ✈
@@ -507,16 +539,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-samsunspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Samsunspor - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-kas-mpasa-eyupspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج26 | 🏟
@@ -526,16 +559,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-kas-mpasa-eyupspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Kasımpaşa - Eyüpspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-besiktas-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج27 | ✈
@@ -545,16 +579,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-besiktas-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Beşiktaş - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kas-mpasa-gaziantep-fk-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج28 | 🏟
@@ -564,16 +599,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kas-mpasa-gaziantep-fk@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Kasımpaşa - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-alanyaspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج29 | ✈
@@ -583,16 +619,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-alanyaspor-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Alanyaspor - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-kas-mpasa-rizespor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج30 | 🏟
@@ -602,16 +639,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-kas-mpasa-rizespor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Kasımpaşa - Rizespor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-goztepe-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج31 | ✈
@@ -621,16 +659,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-goztepe-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Göztepe - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-kas-mpasa-erzurumspor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج32 | 🏟
@@ -640,16 +679,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-kas-mpasa-erzurumspor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Kasımpaşa - Erzurumspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-fenerbahce-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج33 | ✈
@@ -659,16 +699,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-fenerbahce-kas-mpasa@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Fenerbahçe - Kasımpaşa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-kas-mpasa-kocaelispor-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:KASIMPAŞA | الدوري التركي الممتاز | ج34 | 🏟
@@ -678,11 +719,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-kas-mpasa-kocaelispor@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Kasımpaşa - Kocaelispor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 END:VCALENDAR

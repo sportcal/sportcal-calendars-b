@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Irish Cup\, NI League Cup.
 X-SPORTCAL-COMBINED:irishcup,nileaguecup
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:LOUGHGALL | גביע Northern Ireland | סיבוב ראשון | ✈
@@ -18,7 +18,7 @@ DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · גביע Northe
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Institute 0-3 Loughgall
@@ -26,25 +26,26 @@ DESCRIPTION:גביע Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LOUGHGALL | גביע Northern Ireland | שמינית גמר | 🏟
  ️ | Queen's University 🇬🇧
 DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · גביע Northe
- rn Ireland
+ rn Ireland\nאצטדיון: Lakeview Park
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-loughgall-queen-s-university@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Loughgall 0-2 Queen's University
 DESCRIPTION:גביע Northern Ireland
+LOCATION:Lakeview Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-loughgall-strabane-athletic-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LOUGHGALL | גביע Northern Ireland | סיבוב שישי | 🏟
@@ -53,11 +54,12 @@ DESCRIPTION:השעה ממתינה לאישור · גביע Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-loughgall-strabane-athletic@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Loughgall - Strabane Athletic · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · גביע Northern Ireland
+LOCATION:Lakeview Park
 END:VEVENT
 END:VCALENDAR

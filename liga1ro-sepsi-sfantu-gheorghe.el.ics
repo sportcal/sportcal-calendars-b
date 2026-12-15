@@ -9,339 +9,358 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:liga1ro-20260720-rapid-bucuresti-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:SEPSI | Λίγκα I | 1η | ✈️ | Rapid București 🇷🇴
 DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Rapid-Giulești
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260720-rapid-bucuresti-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260720T183000Z
 DTEND:20260720T201500Z
 SUMMARY:Rapid București 1-0 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Rapid-Giulești
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260726-sepsi-sfantu-gheorghe-universitatea-cluj-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SEPSI | Λίγκα I | 2η | 🏟️ | Universitatea Cluj 🇷🇴
 DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260726-sepsi-sfantu-gheorghe-universitatea-cluj@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260726T143000Z
 DTEND:20260726T161500Z
 SUMMARY:Sepsi Sfântu Gheorghe 1-0 Universitatea Cluj
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260802-corvinul-hunedoara-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:SEPSI | Λίγκα I | 3η | ✈️ | Corvinul Hunedoara 🇷🇴
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Petre Libardi
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260802-corvinul-hunedoara-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260802T153000Z
 DTEND:20260802T171500Z
 SUMMARY:Corvinul Hunedoara 1-1 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Petre Libardi
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260810-sepsi-sfantu-gheorghe-fcsb-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:SEPSI | Λίγκα I | 4η | 🏟️ | FCSB 🇷🇴
 DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260810-sepsi-sfantu-gheorghe-fcsb@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260810T183000Z
 DTEND:20260810T201500Z
 SUMMARY:Sepsi Sfântu Gheorghe 0-0 FCSB
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260815-csikszereda-miercurea-ciuc-sepsi-sfantu-gheorghe-dia@s
  portcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:SEPSI | Λίγκα I | 5η | ✈️ | Csíkszereda Miercurea Ciuc 
  🇷🇴
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260815-csikszereda-miercurea-ciuc-sepsi-sfantu-gheorghe@sport
  cal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T153000Z
 DTEND:20260815T171500Z
 SUMMARY:Csíkszereda Miercurea Ciuc 0-0 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260823-sepsi-sfantu-gheorghe-farul-constanta-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:SEPSI | Λίγκα I | 6η | 🏟️ | Farul Constanța 🇷🇴
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260823-sepsi-sfantu-gheorghe-farul-constanta@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260823T130000Z
 DTEND:20260823T144500Z
 SUMMARY:Sepsi Sfântu Gheorghe 1-1 Farul Constanța
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260829-arges-pitesti-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:SEPSI | Λίγκα I | 7η | ✈️ | Argeș Pitești 🇷🇴
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Orășenesc
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260829-arges-pitesti-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260829T153000Z
 DTEND:20260829T171500Z
 SUMMARY:Argeș Pitești 0-1 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Orășenesc
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260905-botosani-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:SEPSI | Λίγκα I | 8η | ✈️ | Botoșani 🇷🇴
 DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260905-botosani-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260905T120000Z
 DTEND:20260905T134500Z
 SUMMARY:Botoșani 5-0 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260912-sepsi-sfantu-gheorghe-cfr-cluj-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:SEPSI | Λίγκα I | 9η | 🏟️ | CFR Cluj 🇷🇴
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260912-sepsi-sfantu-gheorghe-cfr-cluj@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T153000Z
 DTEND:20260912T171500Z
 SUMMARY:Sepsi Sfântu Gheorghe 3-1 CFR Cluj
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260918-uta-arad-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:SEPSI | Λίγκα I | 10η | ✈️ | UTA Arad 🇷🇴
 DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Francisc von Neuman
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260918-uta-arad-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260918T150000Z
 DTEND:20260918T164500Z
 SUMMARY:UTA Arad 1-0 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Francisc von Neuman
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261009-sepsi-sfantu-gheorghe-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:SEPSI | Λίγκα I | 11η | 🏟️ | Dinamo București 🇷🇴
 DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261009-sepsi-sfantu-gheorghe-dinamo-bucuresti@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261009T180000Z
 DTEND:20261009T194500Z
 SUMMARY:Sepsi Sfântu Gheorghe 0-2 Dinamo București
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261017-petrolul-ploiesti-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SEPSI | Λίγκα I | 12η | ✈️ | Petrolul Ploiești 🇷🇴
 DESCRIPTION:Έναρξη: 16:15 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Ilie Oană
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261017-petrolul-ploiesti-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261017T141500Z
 DTEND:20261017T160000Z
 SUMMARY:Petrolul Ploiești 1-1 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Ilie Oană
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261026-sepsi-sfantu-gheorghe-cs-universitatea-craiova-dia@spo
  rtcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:SEPSI | Λίγκα I | 13η | 🏟️ | CS Universitatea Craiova 
  🇷🇴
 DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261026-sepsi-sfantu-gheorghe-cs-universitatea-craiova@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261026T180000Z
 DTEND:20261026T194500Z
 SUMMARY:Sepsi Sfântu Gheorghe 0-5 CS Universitatea Craiova
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261101-otelul-galati-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:SEPSI | Λίγκα I | 14η | ✈️ | Oțelul Galați 🇷🇴
 DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Stadionul Oțelul
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261101-otelul-galati-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261101T130000Z
 DTEND:20261101T144500Z
 SUMMARY:Oțelul Galați 1-1 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Stadionul Oțelul
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261108-sepsi-sfantu-gheorghe-voluntari-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SEPSI | Λίγκα I | 15η | 🏟️ | Voluntari 🇷🇴
 DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261108-sepsi-sfantu-gheorghe-voluntari@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261108T140000Z
 DTEND:20261108T154500Z
 SUMMARY:Sepsi Sfântu Gheorghe 2-1 Voluntari
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261123-sepsi-sfantu-gheorghe-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:SEPSI | Λίγκα I | 16η | 🏟️ | Rapid București 🇷🇴
 DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261123-sepsi-sfantu-gheorghe-rapid-bucuresti@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261123T180000Z
 DTEND:20261123T194500Z
 SUMMARY:Sepsi Sfântu Gheorghe 1-3 Rapid București
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261127-universitatea-cluj-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:SEPSI | Λίγκα I | 17η | ✈️ | Universitatea Cluj 🇷🇴
 DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Cluj Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261127-universitatea-cluj-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261127T153000Z
 DTEND:20261127T171500Z
 SUMMARY:Universitatea Cluj 0-1 Sepsi Sfântu Gheorghe
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Cluj Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261207-sepsi-sfantu-gheorghe-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:SEPSI | Λίγκα I | 18η | 🏟️ | Corvinul Hunedoara 🇷🇴
 DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261207-sepsi-sfantu-gheorghe-corvinul-hunedoara@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261207T150000Z
 DTEND:20261207T164500Z
 SUMMARY:Sepsi Sfântu Gheorghe 0-2 Corvinul Hunedoara
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261219-sepsi-sfantu-gheorghe-csikszereda-miercurea-ciuc-dia@s
  portcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SEPSI | Λίγκα I | 20η | 🏟️ | Csíkszereda Miercurea Ciuc
   🇷🇴
 DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Ρουμανική Λί
- γκα I
+ γκα I\nΣτάδιο: Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261219-sepsi-sfantu-gheorghe-csikszereda-miercurea-ciuc@sport
  cal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261219T113000Z
 DTEND:20261219T131500Z
 SUMMARY:Sepsi Sfântu Gheorghe - Csíkszereda Miercurea Ciuc
 DESCRIPTION:Ρουμανική Λίγκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270116-farul-constanta-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:SEPSI | Λίγκα I | 21η | ✈️ | Farul Constanța 🇷🇴
@@ -350,17 +369,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270116-farul-constanta-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Farul Constanța - Sepsi Sfântu Gheorghe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Stadionul Farul
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270122-sepsi-sfantu-gheorghe-arges-pitesti-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:SEPSI | Λίγκα I | 22η | 🏟️ | Argeș Pitești 🇷🇴
@@ -369,17 +389,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270122-sepsi-sfantu-gheorghe-arges-pitesti@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Sepsi Sfântu Gheorghe - Argeș Pitești · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270130-sepsi-sfantu-gheorghe-botosani-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SEPSI | Λίγκα I | 23η | 🏟️ | Botoșani 🇷🇴
@@ -388,17 +409,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270130-sepsi-sfantu-gheorghe-botosani@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Sepsi Sfântu Gheorghe - Botoșani · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270206-cfr-cluj-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SEPSI | Λίγκα I | 24η | ✈️ | CFR Cluj 🇷🇴
@@ -407,17 +429,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270206-cfr-cluj-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CFR Cluj - Sepsi Sfântu Gheorghe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Dr. Constantin Rădulescu
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270210-sepsi-sfantu-gheorghe-uta-arad-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:SEPSI | Λίγκα I | 25η | 🏟️ | UTA Arad 🇷🇴
@@ -426,17 +449,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270210-sepsi-sfantu-gheorghe-uta-arad@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Sepsi Sfântu Gheorghe - UTA Arad · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270213-dinamo-bucuresti-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SEPSI | Λίγκα I | 26η | ✈️ | Dinamo București 🇷🇴
@@ -445,17 +469,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270213-dinamo-bucuresti-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Dinamo București - Sepsi Sfântu Gheorghe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Stadionul Dinamo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270220-sepsi-sfantu-gheorghe-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SEPSI | Λίγκα I | 27η | 🏟️ | Petrolul Ploiești 🇷🇴
@@ -464,18 +489,19 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270220-sepsi-sfantu-gheorghe-petrolul-ploiesti@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sepsi Sfântu Gheorghe - Petrolul Ploiești · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270227-cs-universitatea-craiova-sepsi-sfantu-gheorghe-dia@spo
  rtcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SEPSI | Λίγκα I | 28η | ✈️ | CS Universitatea Craiova 
@@ -486,17 +512,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270227-cs-universitatea-craiova-sepsi-sfantu-gheorghe@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CS Universitatea Craiova - Sepsi Sfântu Gheorghe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Ion Oblemenco
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270306-sepsi-sfantu-gheorghe-otelul-galati-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SEPSI | Λίγκα I | 29η | 🏟️ | Oțelul Galați 🇷🇴
@@ -505,17 +532,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270306-sepsi-sfantu-gheorghe-otelul-galati@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Sepsi Sfântu Gheorghe - Oțelul Galați · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Sepsi Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270313-voluntari-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SEPSI | Λίγκα I | 30η | ✈️ | Voluntari 🇷🇴
@@ -524,12 +552,13 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Ρουμανική Λί
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270313-voluntari-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Voluntari - Sepsi Sfântu Gheorghe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Ρουμανική Λί
  γκα I
+LOCATION:Anghel Iordănescu
 END:VEVENT
 END:VCALENDAR

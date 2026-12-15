@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261014-aris-limassol-ethnikos-achnas-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:ARIS LIMASSOL | جام حذفی قبرس | دور اول | 🏟️ 
  | Ethnikos Achnas 🇨🇾
-DESCRIPTION:جام حذفی قبرس
+DESCRIPTION:جام حذفی قبرس\nورزشگاه: GSO Stadium\, Limasso
+ l Municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261014-aris-limassol-ethnikos-achnas@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Aris Limassol 4-0 Ethnikos Achnas
 DESCRIPTION:جام حذفی قبرس
+LOCATION:GSO Stadium\, Limassol Municipality
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-apoel-aris-limassol-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ARIS LIMASSOL | جام حذفی قبرس | دور دوم | ✈️ |
@@ -35,11 +37,12 @@ DESCRIPTION:زمان در انتظار تأیید · جام حذفی قبر
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-apoel-aris-limassol@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:APOEL - Aris Limassol · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · جام حذفی قبرس
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 END:VCALENDAR

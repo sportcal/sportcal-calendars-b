@@ -8,224 +8,236 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:seriecc-20260821-bari-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:CAVESE | Serie C · Girone C | ج1 | ✈️ | Bari 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: San Nicola
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260821-bari-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Bari 3-0 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:San Nicola
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260828-cavese-audace-cerignola-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:CAVESE | Serie C · Girone C | ج2 | 🏟️ | Audace Cerignola 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260828-cavese-audace-cerignola@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Cavese 3-1 Audace Cerignola
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260906-salernitana-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CAVESE | Serie C · Girone C | ج3 | ✈️ | Salernitana 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Arechi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260906-salernitana-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Salernitana 1-1 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Arechi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260912-cosenza-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:CAVESE | Serie C · Girone C | ج4 | ✈️ | Cosenza 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio San Vito
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260912-cosenza-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Cosenza 0-0 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio San Vito
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260915-cavese-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:CAVESE | Serie C · Girone C | ج5 | 🏟️ | Sorrento 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260915-cavese-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Cavese 2-3 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260920-potenza-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CAVESE | Serie C · Girone C | ج6 | ✈️ | Potenza 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Alfredo Viviani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260920-potenza-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Potenza 4-2 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Alfredo Viviani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260926-cavese-savoia-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CAVESE | Serie C · Girone C | ج7 | 🏟️ | Savoia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260926-cavese-savoia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Cavese 4-2 Savoia
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261003-cavese-casertana-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CAVESE | Serie C · Girone C | ج8 | 🏟️ | Casertana 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261003-cavese-casertana@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Cavese 2-0 Casertana
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261012-barletta-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:CAVESE | Serie C · Girone C | ج9 | ✈️ | Barletta 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Cosimo Puttilli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261012-barletta-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Barletta 1-1 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Cosimo Puttilli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261018-cavese-casarano-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:CAVESE | Serie C · Girone C | ج10 | 🏟️ | Casarano 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261018-cavese-casarano@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Cavese 5-2 Casarano
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261025-foggia-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:CAVESE | Serie C · Girone C | ج11 | ✈️ | Foggia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Pino Zaccheria
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261025-foggia-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Foggia 1-0 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Pino Zaccheria
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261031-cavese-az-picerno-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:CAVESE | Serie C · Girone C | ج12 | 🏟️ | AZ Picerno 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261031-cavese-az-picerno@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Cavese 1-2 AZ Picerno
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261109-altamura-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:CAVESE | Serie C · Girone C | ج13 | ✈️ | Altamura 🇮🇹
@@ -234,7 +246,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261109-altamura-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Altamura 2-2 Cavese
@@ -243,133 +255,142 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261115-cavese-crotone-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:CAVESE | Serie C · Girone C | ج14 | 🏟️ | Crotone 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261115-cavese-crotone@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Cavese 1-0 Crotone
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261122-monopoli-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:CAVESE | Serie C · Girone C | ج15 | ✈️ | Monopoli 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Vito Simone Veneziani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261122-monopoli-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Monopoli 1-0 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Vito Simone Veneziani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261127-cavese-scafatese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:CAVESE | Serie C · Girone C | ج16 | 🏟️ | Scafatese 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261127-cavese-scafatese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Cavese 3-3 Scafatese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261206-catania-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:CAVESE | Serie C · Girone C | ج17 | ✈️ | Catania 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Angelo Massimino
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261206-catania-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Catania 0-0 Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Angelo Massimino
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261212-cavese-inter-u23-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:CAVESE | Serie C · Girone C | ج18 | 🏟️ | Inter U23 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261212-cavese-inter-u23@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Cavese 1-1 Inter U23
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261220-giugliano-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:CAVESE | Serie C · Girone C | ج19 | ✈️ | Giugliano 🇮🇹
 DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone C
+ الإيطالي الدرجة الثالثة · Girone C\nالملعب: Al
+ berto De Cristofaro
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261220-giugliano-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T163000Z
 DTEND:20261220T181500Z
 SUMMARY:Giugliano - Cavese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Alberto De Cristofaro
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270103-cavese-bari-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CAVESE | Serie C · Girone C | ج20 | 🏟️ | Bari 🇮🇹
 DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone C
+ الإيطالي الدرجة الثالثة · Girone C\nالملعب: St
+ adio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270103-cavese-bari@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270103T113000Z
 DTEND:20270103T131500Z
 SUMMARY:Cavese - Bari
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270110-audace-cerignola-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CAVESE | Serie C · Girone C | ج21 | ✈️ | Audace Cerignola 
@@ -379,17 +400,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270110-audace-cerignola-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Audace Cerignola - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Domenico Monterisi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270117-cavese-salernitana-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CAVESE | Serie C · Girone C | ج22 | 🏟️ | Salernitana 🇮
@@ -399,17 +421,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270117-cavese-salernitana@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Cavese - Salernitana · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270124-cavese-cosenza-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CAVESE | Serie C · Girone C | ج23 | 🏟️ | Cosenza 🇮🇹
@@ -418,17 +441,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270124-cavese-cosenza@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Cavese - Cosenza · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270131-sorrento-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CAVESE | Serie C · Girone C | ج24 | ✈️ | Sorrento 🇮🇹
@@ -437,17 +461,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270131-sorrento-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Sorrento - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270207-cavese-potenza-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:CAVESE | Serie C · Girone C | ج25 | 🏟️ | Potenza 🇮🇹
@@ -456,17 +481,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270207-cavese-potenza@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Cavese - Potenza · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270210-savoia-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CAVESE | Serie C · Girone C | ج26 | ✈️ | Savoia 🇮🇹
@@ -475,17 +501,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270210-savoia-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Savoia - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Alfredo Giraud
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270214-casertana-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CAVESE | Serie C · Girone C | ج27 | ✈️ | Casertana 🇮🇹
@@ -494,17 +521,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270214-casertana-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Casertana - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Alberto Pinto
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270221-cavese-barletta-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CAVESE | Serie C · Girone C | ج28 | 🏟️ | Barletta 🇮🇹
@@ -513,17 +541,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270221-cavese-barletta@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cavese - Barletta · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270228-casarano-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CAVESE | Serie C · Girone C | ج29 | ✈️ | Casarano 🇮🇹
@@ -532,17 +561,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270228-casarano-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Casarano - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Giuseppe Capozza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270303-cavese-foggia-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CAVESE | Serie C · Girone C | ج30 | 🏟️ | Foggia 🇮🇹
@@ -551,17 +581,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270303-cavese-foggia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Cavese - Foggia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270307-az-picerno-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:CAVESE | Serie C · Girone C | ج31 | ✈️ | AZ Picerno 🇮🇹
@@ -570,17 +601,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270307-az-picerno-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:AZ Picerno - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Alfredo Viviani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270314-cavese-altamura-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CAVESE | Serie C · Girone C | ج32 | 🏟️ | Altamura 🇮🇹
@@ -589,17 +621,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270314-cavese-altamura@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Cavese - Altamura · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270321-crotone-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CAVESE | Serie C · Girone C | ج33 | ✈️ | Crotone 🇮🇹
@@ -608,17 +641,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270321-crotone-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Crotone - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Ezio Scida
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270327-cavese-monopoli-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:CAVESE | Serie C · Girone C | ج34 | 🏟️ | Monopoli 🇮🇹
@@ -627,17 +661,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270327-cavese-monopoli@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Cavese - Monopoli · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270404-scafatese-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:CAVESE | Serie C · Girone C | ج35 | ✈️ | Scafatese 🇮🇹
@@ -646,17 +681,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270404-scafatese-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Scafatese - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:28 settembre 1943-Giovanni Vitiello
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270411-cavese-catania-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CAVESE | Serie C · Girone C | ج36 | 🏟️ | Catania 🇮🇹
@@ -665,17 +701,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270411-cavese-catania@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cavese - Catania · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270418-inter-u23-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:CAVESE | Serie C · Girone C | ج37 | ✈️ | Inter U23 🇮🇹
@@ -684,17 +721,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270418-inter-u23-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Inter U23 - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Brianteo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270425-cavese-giugliano-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CAVESE | Serie C · Girone C | ج38 | 🏟️ | Giugliano 🇮🇹
@@ -703,12 +741,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270425-cavese-giugliano@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Cavese - Giugliano · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 END:VCALENDAR

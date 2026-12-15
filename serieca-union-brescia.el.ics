@@ -8,58 +8,62 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:serieca-20260821-union-brescia-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 1η | 🏟️ | Carpi 🇮
  🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260821-union-brescia-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Union Brescia 3-1 Carpi
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260830-pergolettese-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 2η | ✈️ | Pergolettese 
  🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Giuseppe Voltin
+ i
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260830-pergolettese-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Pergolettese 0-1 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Giuseppe Voltini
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-union-brescia-desenzano-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 3η | 🏟️ | Desenzano 
  🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-union-brescia-desenzano@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Union Brescia 1-0 Desenzano
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-trento-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 4η | ✈️ | Trento 🇮
@@ -68,7 +72,7 @@ DESCRIPTION:Σέριε Γ · Girone A
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-trento-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Trento 0-0 Union Brescia
@@ -76,280 +80,298 @@ DESCRIPTION:Σέριε Γ · Girone A
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-union-brescia-treviso-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 5η | 🏟️ | Treviso 🇮
  🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-union-brescia-treviso@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Union Brescia 2-2 Treviso
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-alcione-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 6η | ✈️ | Alcione 🇮
  🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Ferruccio (Seregno)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-alcione-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alcione 0-4 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Ferruccio (Seregno)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260927-union-brescia-dolomiti-bellunesi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 7η | 🏟️ | Dolomiti Bell
  unesi 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260927-union-brescia-dolomiti-bellunesi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Union Brescia 1-1 Dolomiti Bellunesi
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261004-lecco-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 8η | ✈️ | Lecco 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261004-lecco-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Lecco 2-2 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261009-union-brescia-pro-vercelli-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 9η | 🏟️ | Pro Vercelli 
  🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261009-union-brescia-pro-vercelli@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Union Brescia 2-0 Pro Vercelli
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261019-giana-erminio-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 10η | ✈️ | Giana Erminio
   🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio comunale Città
+  di Gorgonzola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261019-giana-erminio-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Giana Erminio 2-1 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio comunale Città di Gorgonzola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-union-brescia-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 11η | 🏟️ | Cittadella 
  🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-union-brescia-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Union Brescia 2-1 Cittadella
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-folgore-caratese-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 12η | ✈️ | Folgore Carat
  ese 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: XXV Aprile
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-folgore-caratese-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Folgore Caratese 0-4 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:XXV Aprile
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261106-union-brescia-arzignano-valchiampo-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 13η | 🏟️ | Arzignano Va
  lchiampo 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261106-union-brescia-arzignano-valchiampo@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Union Brescia 3-2 Arzignano Valchiampo
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261114-albinoleffe-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 14η | ✈️ | AlbinoLeffe 
  🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Atleti Azzurri 
+ d'Italia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261114-albinoleffe-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:AlbinoLeffe 1-2 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Atleti Azzurri d'Italia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261122-union-brescia-renate-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 15η | 🏟️ | Renate 🇮
  🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261122-union-brescia-renate@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Union Brescia 2-1 Renate
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261128-ospitaletto-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 16η | ✈️ | Ospitaletto 
  🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261128-ospitaletto-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Ospitaletto 0-0 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261206-union-brescia-juventus-next-gen-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 17η | 🏟️ | Juventus Nex
  t Gen 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261206-union-brescia-juventus-next-gen@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Union Brescia 2-0 Juventus Next Gen
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-novara-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 18η | ✈️ | Novara 🇮
  🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-novara-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Novara 1-1 Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-union-brescia-lumezzane-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 19η | 🏟️ | Lumezzane 
  🇮🇹
 DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Σέριε Γ · Girone 
- A
+ A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-union-brescia-lumezzane@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T133000Z
 DTEND:20261220T151500Z
 SUMMARY:Union Brescia - Lumezzane
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-carpi-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 20η | ✈️ | Carpi 🇮
  🇹
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Σέριε Γ · Girone 
- A
+ A\nΣτάδιο: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-carpi-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Carpi - Union Brescia
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-union-brescia-pergolettese-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 21η | 🏟️ | Pergolettese
@@ -359,17 +381,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-union-brescia-pergolettese@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Union Brescia - Pergolettese · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-desenzano-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 22η | ✈️ | Desenzano 
@@ -379,17 +402,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-desenzano-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Desenzano - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Tre Stelle-Francesco Ghizzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-union-brescia-trento-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 23η | 🏟️ | Trento 🇮
@@ -399,17 +423,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-union-brescia-trento@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Union Brescia - Trento · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-treviso-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 24η | ✈️ | Treviso 🇮
@@ -419,17 +444,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-treviso-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Treviso - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Omobono Tenni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-union-brescia-alcione-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 25η | 🏟️ | Alcione 🇮
@@ -439,17 +465,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-union-brescia-alcione@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Union Brescia - Alcione · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-dolomiti-bellunesi-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 26η | ✈️ | Dolomiti Bell
@@ -459,17 +486,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-dolomiti-bellunesi-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Dolomiti Bellunesi - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-union-brescia-lecco-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 27η | 🏟️ | Lecco 🇮
@@ -479,17 +507,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-union-brescia-lecco@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Union Brescia - Lecco · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-pro-vercelli-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 28η | ✈️ | Pro Vercelli 
@@ -499,17 +528,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-pro-vercelli-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Pro Vercelli - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-union-brescia-giana-erminio-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 29η | 🏟️ | Giana Ermini
@@ -519,17 +549,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-union-brescia-giana-erminio@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Union Brescia - Giana Erminio · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-cittadella-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 30η | ✈️ | Cittadella 
@@ -539,17 +570,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-cittadella-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Cittadella - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-union-brescia-folgore-caratese-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 31η | 🏟️ | Folgore Cara
@@ -559,17 +591,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-union-brescia-folgore-caratese@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Union Brescia - Folgore Caratese · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-arzignano-valchiampo-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 32η | ✈️ | Arzignano Val
@@ -579,17 +612,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-arzignano-valchiampo-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Arzignano Valchiampo - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Tommaso Dal Molin
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-union-brescia-albinoleffe-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 33η | 🏟️ | AlbinoLeffe 
@@ -599,17 +633,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-union-brescia-albinoleffe@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Union Brescia - AlbinoLeffe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-renate-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 34η | ✈️ | Renate 🇮
@@ -619,7 +654,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-renate-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Renate - Union Brescia · TBD
@@ -629,7 +664,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-union-brescia-ospitaletto-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 35η | 🏟️ | Ospitaletto 
@@ -639,17 +674,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-union-brescia-ospitaletto@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Union Brescia - Ospitaletto · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-juventus-next-gen-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 36η | ✈️ | Juventus Next
@@ -659,17 +695,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-juventus-next-gen-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Juventus Next Gen - Union Brescia · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Giuseppe Moccagatta
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-union-brescia-novara-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 37η | 🏟️ | Novara 🇮
@@ -679,17 +716,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-union-brescia-novara@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Union Brescia - Novara · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-lumezzane-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:UNION BRESCIA | Serie C · Girone A | 38η | ✈️ | Lumezzane 
@@ -699,7 +737,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-lumezzane-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Lumezzane - Union Brescia · TBD

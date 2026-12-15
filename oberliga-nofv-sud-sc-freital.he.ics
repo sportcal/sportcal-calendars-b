@@ -8,116 +8,125 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20261219-sc-freital-dynamo-dresden-ii-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SC FREITAL | אוברליגה דרום | מ16 | 🏟️ | Dynamo Dr
  esden II 🇩🇪
 DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20261219-sc-freital-dynamo-dresden-ii@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261219T120000Z
 DTEND:20261219T134500Z
 SUMMARY:SC Freital - Dynamo Dresden II
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270214-1-fc-frankfurt-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SC FREITAL | אוברליגה דרום | מ17 | ✈️ | 1.FC Frank
  furt 🇩🇪
 DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion der Freundschaft
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270214-1-fc-frankfurt-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270214T123000Z
 DTEND:20270214T141500Z
 SUMMARY:1.FC Frankfurt - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion der Freundschaft
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270221-fc-eilenburg-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SC FREITAL | אוברליגה דרום | מ18 | ✈️ | FC Eilenbu
  rg 🇩🇪
 DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Ilburg-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270221-fc-eilenburg-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270221T123000Z
 DTEND:20270221T141500Z
 SUMMARY:FC Eilenburg - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Ilburg-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270228-sc-freital-fc-einheit-rudolstadt-dia@sportca
  l
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SC FREITAL | אוברליגה דרום | מ19 | 🏟️ | FC Einhei
  t Rudolstadt 🇩🇪
 DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270228-sc-freital-fc-einheit-rudolstadt@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270228T123000Z
 DTEND:20270228T141500Z
 SUMMARY:SC Freital - FC Einheit Rudolstadt
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270307-vfb-auerbach-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SC FREITAL | אוברליגה דרום | מ20 | ✈️ | VfB Auerba
  ch 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: VfB Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270307-vfb-auerbach-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270307T130000Z
 DTEND:20270307T144500Z
 SUMMARY:VfB Auerbach - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:VfB Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270314-sc-freital-einheit-wernigerode-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SC FREITAL | אוברליגה דרום | מ21 | 🏟️ | Einheit W
  ernigerode 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270314-sc-freital-einheit-wernigerode@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270314T130000Z
 DTEND:20270314T144500Z
 SUMMARY:SC Freital - Einheit Wernigerode
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270321-vfb-empor-glauchau-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SC FREITAL | אוברליגה דרום | מ22 | ✈️ | VfB Empor 
@@ -127,7 +136,7 @@ DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270321-vfb-empor-glauchau-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270321T130000Z
 DTEND:20270321T144500Z
 SUMMARY:VfB Empor Glauchau - SC Freital
@@ -135,146 +144,158 @@ DESCRIPTION:אוברליגה דרום (NOFV)
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270404-sc-freital-vfb-1921-krieschow-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SC FREITAL | אוברליגה דרום | מ23 | 🏟️ | VfB 1921 
  Krieschow 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270404-sc-freital-vfb-1921-krieschow@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270404T120000Z
 DTEND:20270404T134500Z
 SUMMARY:SC Freital - VfB 1921 Krieschow
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270411-ssc-wei-enfels-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SC FREITAL | אוברליגה דרום | מ24 | ✈️ | SSC Weiße
  nfels 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270411-ssc-wei-enfels-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270411T120000Z
 DTEND:20270411T134500Z
 SUMMARY:SSC Weißenfels - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270418-sc-freital-union-sandersdorf-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SC FREITAL | אוברליגה דרום | מ25 | 🏟️ | Union San
  dersdorf 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270418-sc-freital-union-sandersdorf@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270418T120000Z
 DTEND:20270418T134500Z
 SUMMARY:SC Freital - Union Sandersdorf
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270425-zfc-meuselwitz-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SC FREITAL | אוברליגה דרום | מ26 | ✈️ | ZFC Meusel
  witz 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Bluechip-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270425-zfc-meuselwitz-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270425T120000Z
 DTEND:20270425T134500Z
 SUMMARY:ZFC Meuselwitz - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Bluechip-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270502-sc-freital-germania-halberstadt-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SC FREITAL | אוברליגה דרום | מ27 | 🏟️ | Germania 
  Halberstadt 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270502-sc-freital-germania-halberstadt@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270502T120000Z
 DTEND:20270502T134500Z
 SUMMARY:SC Freital - Germania Halberstadt
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270509-vfl-halle-96-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SC FREITAL | אוברליגה דרום | מ28 | ✈️ | VfL Halle 
  96 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Zoo
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270509-vfl-halle-96-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270509T120000Z
 DTEND:20270509T134500Z
 SUMMARY:VfL Halle 96 - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Zoo
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270516-sc-freital-vfc-plauen-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:SC FREITAL | אוברליגה דרום | מ29 | 🏟️ | VFC Plaue
  n 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion am Burgwartsberg40 Sitzplätze
+  + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270516-sc-freital-vfc-plauen@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270516T120000Z
 DTEND:20270516T134500Z
 SUMMARY:SC Freital - VFC Plauen
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion am Burgwartsberg40 Sitzplätze + div. Stehplätze
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270522-fsv-budissa-bautzen-sc-freital-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:SC FREITAL | אוברליגה דרום | מ30 | ✈️ | FSV Budiss
  a Bautzen 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · אוברליג
- ה דרום (NOFV)
+ ה דרום (NOFV)\nאצטדיון: Stadion Müllerwiese
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270522-fsv-budissa-bautzen-sc-freital@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270522T120000Z
 DTEND:20270522T134500Z
 SUMMARY:FSV Budissa Bautzen - SC Freital
 DESCRIPTION:אוברליגה דרום (NOFV)
+LOCATION:Stadion Müllerwiese
 END:VEVENT
 END:VCALENDAR

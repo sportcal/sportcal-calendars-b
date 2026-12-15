@@ -8,72 +8,80 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:superligaxk-20260815-vushtrria-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H1 | ✈️ | Vushtrria 🇽🇰
-DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Stadiumi Ferki Aliu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260815-vushtrria-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T143000Z
 DTEND:20260815T161500Z
 SUMMARY:Vushtrria 1-6 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Stadiumi Ferki Aliu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260821-malisheva-drenica-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H2 | 🏟️ | Drenica 🇽🇰
-DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260821-malisheva-drenica@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260821T143000Z
 DTEND:20260821T161500Z
 SUMMARY:Malisheva 1-1 Drenica
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260829-feronikeli-74-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H3 | ✈️ | Feronikeli 74 🇽
  🇰
-DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Rexhep Rexhepi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260829-feronikeli-74-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260829T143000Z
 DTEND:20260829T161500Z
 SUMMARY:Feronikeli 74 0-3 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Rexhep Rexhepi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260906-malisheva-gjilani-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H4 | 🏟️ | Gjilani 🇽🇰
-DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260906-malisheva-gjilani@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Malisheva 3-1 Gjilani
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260910-dukagjini-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H5 | ✈️ | Dukagjini 🇽🇰
@@ -81,7 +89,7 @@ DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Kosova Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260910-dukagjini-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260910T170000Z
 DTEND:20260910T184500Z
 SUMMARY:Dukagjini 2-0 Malisheva
@@ -89,181 +97,203 @@ DESCRIPTION:Kosova Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260914-llapi-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H6 | ✈️ | Llapi 🇽🇰
-DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Stadiumi Zahir Pajaziti
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260914-llapi-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260914T140000Z
 DTEND:20260914T154500Z
 SUMMARY:Llapi 0-4 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Stadiumi Zahir Pajaziti
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260919-malisheva-ballkani-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H7 | 🏟️ | Ballkani 🇽🇰
-DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20260919-malisheva-ballkani@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260919T140000Z
 DTEND:20260919T154500Z
 SUMMARY:Malisheva 2-1 Ballkani
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261009-drita-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H8 | ✈️ | Drita 🇽🇰
-DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261009-drita-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261009T160000Z
 DTEND:20261009T174500Z
 SUMMARY:Drita 0-1 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261015-malisheva-prishtina-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H9 | 🏟️ | Prishtina 🇽🇰
-DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261015-malisheva-prishtina@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261015T120000Z
 DTEND:20261015T134500Z
 SUMMARY:Malisheva 1-1 Prishtina
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261018-malisheva-vushtrria-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H10 | 🏟️ | Vushtrria 🇽
  🇰
-DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261018-malisheva-vushtrria@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261018T120000Z
 DTEND:20261018T134500Z
 SUMMARY:Malisheva 2-1 Vushtrria
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261024-drenica-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H11 | ✈️ | Drenica 🇽🇰
-DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Stadiumi Bajram Aliu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261024-drenica-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261024T160000Z
 DTEND:20261024T174500Z
 SUMMARY:Drenica 0-2 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Stadiumi Bajram Aliu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261101-malisheva-feronikeli-74-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H12 | 🏟️ | Feronikeli 74 
  🇽🇰
-DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261101-malisheva-feronikeli-74@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261101T120000Z
 DTEND:20261101T134500Z
 SUMMARY:Malisheva 0-0 Feronikeli 74
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261107-gjilani-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H13 | ✈️ | Gjilani 🇽🇰
-DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Stadiumi i qytetit
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261107-gjilani-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Gjilani 3-2 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Stadiumi i qytetit
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261121-malisheva-dukagjini-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H14 | 🏟️ | Dukagjini 🇽
  🇰
-DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261121-malisheva-dukagjini@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261121T120000Z
 DTEND:20261121T134500Z
 SUMMARY:Malisheva 2-1 Dukagjini
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261127-malisheva-llapi-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H15 | 🏟️ | Llapi 🇽🇰
-DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261127-malisheva-llapi@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261127T120000Z
 DTEND:20261127T134500Z
 SUMMARY:Malisheva 2-3 Llapi
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Liman Gegaj Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261206-ballkani-malisheva-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:MALISHEVA | Kosova Premier Ligi | H16 | ✈️ | Ballkani 🇽🇰
-DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Kosova Premier Ligi\nStadyum
+ : Stadiumi i qytetit
 END:VEVENT
 BEGIN:VEVENT
 UID:superligaxk-20261206-ballkani-malisheva@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261206T120000Z
 DTEND:20261206T134500Z
 SUMMARY:Ballkani 1-1 Malisheva
 DESCRIPTION:Kosova Premier Ligi
+LOCATION:Stadiumi i qytetit
 END:VEVENT
 END:VCALENDAR

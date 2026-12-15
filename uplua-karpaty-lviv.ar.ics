@@ -9,280 +9,311 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:KARPATY | الدوري الأوكراني | ج1 | ✈️ | Kryvbas 
  Kryvyi Rih 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: H
+ irnyk Stadium\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Kryvbas Kryvyi Rih 1-4 Karpaty Lviv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Hirnyk Stadium\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-karpaty-lviv-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:KARPATY | الدوري الأوكراني | ج2 | 🏟️ | LNZ Che
  rkasy 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-karpaty-lviv-lnz-cherkasy@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Karpaty Lviv 3-0 LNZ Cherkasy
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-karpaty-lviv-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KARPATY | الدوري الأوكراني | ج3 | 🏟️ | Bukovyn
  a Chernivtsi 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-karpaty-lviv-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Karpaty Lviv 3-0 Bukovyna Chernivtsi
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:KARPATY | الدوري الأوكراني | ج4 | ✈️ | Livyi Be
  reh Kyiv 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: A
+ rena Livyi Bereh
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Livyi Bereh Kyiv 1-1 Karpaty Lviv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Arena Livyi Bereh
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KARPATY | الدوري الأوكراني | ج5 | 🏟️ | Shakhta
  r Donetsk 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Karpaty Lviv 1-2 Shakhtar Donetsk
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:KARPATY | الدوري الأوكراني | ج6 | ✈️ | Kolos Ko
  valivka 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: K
+ olos
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Kolos Kovalivka 0-2 Karpaty Lviv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Kolos
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-karpaty-lviv-veres-rivne-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KARPATY | الدوري الأوكراني | ج7 | 🏟️ | Veres R
  ivne 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-karpaty-lviv-veres-rivne@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Karpaty Lviv 1-1 Veres Rivne
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-dynamo-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KARPATY | الدوري الأوكراني | ج8 | ✈️ | Dynamo K
  yiv 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: O
+ limpiyskiy National Sports Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-dynamo-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Dynamo Kyiv 1-0 Karpaty Lviv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Olimpiyskiy National Sports Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-karpaty-lviv-epitsentr-kamianets-podilskyi-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KARPATY | الدوري الأوكراني | ج9 | 🏟️ | Epitsen
  tr Kamianets-Podilskyi 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-karpaty-lviv-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Karpaty Lviv 2-2 Epitsentr Kamianets-Podilskyi
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-chornomorets-odesa-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KARPATY | الدوري الأوكراني | ج10 | ✈️ | Chornom
  orets Odesa 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: C
+ hornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-chornomorets-odesa-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Chornomorets Odesa 0-0 Karpaty Lviv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-karpaty-lviv-kudrivka-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:KARPATY | الدوري الأوكراني | ج11 | 🏟️ | Kudriv
  ka 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-karpaty-lviv-kudrivka@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Karpaty Lviv 5-0 Kudrivka
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:KARPATY | الدوري الأوكراني | ج13 | 🏟️ | Zorya 
  Luhansk 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Karpaty Lviv 1-0 Zorya Luhansk
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KARPATY | الدوري الأوكراني | ج14 | 🏟️ | Poliss
  ya Zhytomyr 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Karpaty Lviv 1-1 Polissya Zhytomyr
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:KARPATY | الدوري الأوكراني | ج15 | 🏟️ | Obolon
   Kyiv 🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: U
+ kraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Karpaty Lviv 1-0 Obolon Kyiv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kharkiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:KARPATY | الدوري الأوكراني | ج12 | ✈️ | Kharkiv
   🇺🇦
-DESCRIPTION:الدوري الأوكراني الممتاز
+DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: O
+ SC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kharkiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Kharkiv 1-2 Karpaty Lviv
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:KARPATY | الدوري الأوكراني | ج16 | 🏟️ | Kryvba
  s Kryvyi Rih 🇺🇦
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · الدوري 
- الأوكراني الممتاز
+ الأوكراني الممتاز\nالملعب: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261214T160000Z
 DTEND:20261214T174500Z
-SUMMARY:Karpaty Lviv - Kryvbas Kryvyi Rih
+SUMMARY:Karpaty Lviv 2-2 Kryvbas Kryvyi Rih
 DESCRIPTION:الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-lnz-cherkasy-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:KARPATY | الدوري الأوكراني | ج17 | ✈️ | LNZ Che
@@ -292,16 +323,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-lnz-cherkasy-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LNZ Cherkasy - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Cherkasy Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-bukovyna-chernivtsi-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:KARPATY | الدوري الأوكراني | ج18 | ✈️ | Bukovyn
@@ -311,16 +343,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-bukovyna-chernivtsi-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Bukovyna Chernivtsi - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Bukovyna
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:KARPATY | الدوري الأوكراني | ج19 | 🏟️ | Livyi 
@@ -330,16 +363,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Karpaty Lviv - Livyi Bereh Kyiv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KARPATY | الدوري الأوكراني | ج20 | ✈️ | Shakhta
@@ -349,16 +383,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Shakhtar Donetsk - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Arena Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:KARPATY | الدوري الأوكراني | ج21 | 🏟️ | Kolos 
@@ -368,16 +403,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Karpaty Lviv - Kolos Kovalivka · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-veres-rivne-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:KARPATY | الدوري الأوكراني | ج22 | ✈️ | Veres R
@@ -387,16 +423,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-veres-rivne-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Veres Rivne - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Avanhard Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-karpaty-lviv-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:KARPATY | الدوري الأوكراني | ج23 | 🏟️ | Dynamo
@@ -406,16 +443,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-karpaty-lviv-dynamo-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Karpaty Lviv - Dynamo Kyiv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-epitsentr-kamianets-podilskyi-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KARPATY | الدوري الأوكراني | ج24 | ✈️ | Epitsen
@@ -425,16 +463,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-epitsentr-kamianets-podilskyi-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Epitsentr Kamianets-Podilskyi - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Tonkocheyev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-karpaty-lviv-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:KARPATY | الدوري الأوكراني | ج25 | 🏟️ | Chorno
@@ -444,16 +483,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-karpaty-lviv-chornomorets-odesa@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Karpaty Lviv - Chornomorets Odesa · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-kudrivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:KARPATY | الدوري الأوكراني | ج26 | ✈️ | Kudrivk
@@ -463,7 +503,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-kudrivka-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Kudrivka - Karpaty Lviv · TBD
@@ -472,7 +512,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-karpaty-lviv-kharkiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:KARPATY | الدوري الأوكراني | ج27 | 🏟️ | Kharki
@@ -482,16 +522,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-karpaty-lviv-kharkiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Karpaty Lviv - Kharkiv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:KARPATY | الدوري الأوكراني | ج28 | ✈️ | Zorya L
@@ -501,16 +542,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Zorya Luhansk - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:KARPATY | الدوري الأوكراني | ج29 | ✈️ | Polissy
@@ -520,16 +562,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Polissya Zhytomyr - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Tsentralnyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:KARPATY | الدوري الأوكراني | ج30 | ✈️ | Obolon 
@@ -539,11 +582,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Obolon Kyiv - Karpaty Lviv · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الأوكراني الممتاز
+LOCATION:Obolon Arena
 END:VEVENT
 END:VCALENDAR

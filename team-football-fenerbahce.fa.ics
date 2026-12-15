@@ -9,249 +9,270 @@ X-WR-CALDESC:Totes les competicions: Champions\, Süper Lig\, Turkish Cup\,
 X-SPORTCAL-COMBINED:champions,superligtr,turkishcup,turkishsupercup
 BEGIN:VEVENT
 UID:superligtr-20260815-genclerbirligi-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه1 | ✈️ | Gençlerbi
  rliği 🇹🇷
-DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260815-genclerbirligi-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T183000Z
 DTEND:20260815T201500Z
 SUMMARY:Gençlerbirliği 2-1 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-fenerbahce-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه2 | 🏟️ | Konyaspor
   🇹🇷
-DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-fenerbahce-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T183000Z
 DTEND:20260822T201500Z
 SUMMARY:Fenerbahçe 4-2 Konyaspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-samsunspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه3 | ✈️ | Samsunspor
   🇹🇷
-DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-samsunspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260830T183000Z
 DTEND:20260830T201500Z
 SUMMARY:Samsunspor 0-2 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260905-fenerbahce-besiktas-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه4 | 🏟️ | Beşikta
  ş 🇹🇷
-DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260905-fenerbahce-besiktas@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260905T170000Z
 DTEND:20260905T184500Z
 SUMMARY:Fenerbahçe 1-2 Beşiktaş
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-fenerbahce-as-roma-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه1 | 🏟️ | 
  AS Roma 🇮🇹
 DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-fenerbahce-as-roma@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260910T164500Z
 DTEND:20260910T183000Z
 SUMMARY:Fenerbahçe 1-1 AS Roma
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260914-gaziantep-fk-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه5 | ✈️ | Gaziantep 
  FK 🇹🇷
-DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260914-gaziantep-fk-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260914T170000Z
 DTEND:20260914T184500Z
 SUMMARY:Gaziantep FK 0-0 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-fenerbahce-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه6 | 🏟️ | Eyüpspor
   🇹🇷
-DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-fenerbahce-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260920T140000Z
 DTEND:20260920T154500Z
 SUMMARY:Fenerbahçe 8-0 Eyüpspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-rizespor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه7 | ✈️ | Rizespor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Yeni Rize Şehir Sta
+ dı
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-rizespor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Rizespor 0-3 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Yeni Rize Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-aston-villa-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه2 | ✈️ | A
  ston Villa 🇬🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-aston-villa-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261014T190000Z
 DTEND:20261014T204500Z
 SUMMARY:Aston Villa 6-0 Fenerbahçe
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-fenerbahce-alanyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه8 | 🏟️ | Alanyaspo
  r 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-fenerbahce-alanyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Fenerbahçe 3-0 Alanyaspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-fenerbahce-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه3 | 🏟️ | 
  SK Slavia Praha 🇨🇿
 DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-fenerbahce-sk-slavia-praha@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T164500Z
 DTEND:20261020T183000Z
 SUMMARY:Fenerbahçe 2-2 SK Slavia Praha
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-galatasaray-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه9 | ✈️ | Galatasara
  y 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Rams Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-galatasaray-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Galatasaray 2-1 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Rams Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-fenerbahce-goztepe-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه10 | 🏟️ | Göztepe
   🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-fenerbahce-goztepe@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Fenerbahçe 1-2 Göztepe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-fenerbahce-liverpool-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه4 | 🏟️ | 
  Liverpool 🇬🇧
 DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-fenerbahce-liverpool@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261104T174500Z
 DTEND:20261104T193000Z
 SUMMARY:Fenerbahçe 3-2 Liverpool
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-corum-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه11 | ✈️ | Çorum 
@@ -260,7 +281,7 @@ DESCRIPTION:سوپرلیگ ترکیه
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-corum-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Çorum 0-5 Fenerbahçe
@@ -268,111 +289,118 @@ DESCRIPTION:سوپرلیگ ترکیه
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-kocaelispor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه12 | ✈️ | Kocaelisp
  or 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-kocaelispor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kocaelispor 2-2 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-shakhtar-donetsk-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه5 | ✈️ | S
  hakhtar Donetsk 🇺🇦
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Stadion Miejski im. Henryka Reymana
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-shakhtar-donetsk-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261125T200000Z
 DTEND:20261125T214500Z
 SUMMARY:Shakhtar Donetsk 0-1 Fenerbahçe
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadion Miejski im. Henryka Reymana
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-fenerbahce-erzurumspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه13 | 🏟️ | Erzurums
  por 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-fenerbahce-erzurumspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Fenerbahçe 3-0 Erzurumspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-basaksehir-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه14 | ✈️ | Başakşe
  hir 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Başakşehir Fatih T
+ erim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-basaksehir-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Başakşehir 2-2 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-lask-linz-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه6 | ✈️ | L
  ASK Linz 🇦🇹
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Linzer Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-lask-linz-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
 SUMMARY:LASK Linz 2-2 Fenerbahçe
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Linzer Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-fenerbahce-trabzonspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه15 | 🏟️ | Trabzons
  por 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-fenerbahce-trabzonspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Fenerbahçe 3-1 Trabzonspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-kas-mpasa-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه16 | ✈️ | Kasımpa
@@ -382,16 +410,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-kas-mpasa-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kasımpaşa - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-fenerbahce-erzincanspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:FENERBAHÇE | جام حذفی ترکیه | دور پنجم | 🏟
@@ -401,7 +430,7 @@ DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی ترکیه\n
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-fenerbahce-erzincanspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261222T173000Z
 DTEND:20261222T191500Z
 SUMMARY:Fenerbahçe - Erzincanspor
@@ -410,7 +439,7 @@ LOCATION:Chobani\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishsupercup-20270105-fenerbahce-trabzonspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:FENERBAHÇE | سوپرجام ترکیه | نیمه‌نهایی | 
@@ -420,7 +449,7 @@ DESCRIPTION:شروع: 18:30 (Europe/Madrid) · سوپرجام ترکیه\n
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishsupercup-20270105-fenerbahce-trabzonspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270105T173000Z
 DTEND:20270105T191500Z
 SUMMARY:Fenerbahçe - Trabzonspor
@@ -429,7 +458,7 @@ LOCATION:Gürsel Aksel Stadium\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-fenerbahce-amedspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه17 | 🏟️ | Amedspor
@@ -439,34 +468,36 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-fenerbahce-amedspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Fenerbahçe - Amedspor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-fenerbahce-villarreal-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه7 | 🏟️ | 
  Villarreal 🇪🇸
 DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-fenerbahce-villarreal@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270120T174500Z
 DTEND:20270120T193000Z
 SUMMARY:Fenerbahçe - Villarreal
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-fenerbahce-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه18 | 🏟️ | Gençler
@@ -476,34 +507,36 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-fenerbahce-genclerbirligi@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Fenerbahçe - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-atletico-madrid-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:FENERBAHÇE | لیگ قهرمانان اروپا | ه8 | ✈️ | A
  tlético de Madrid 🇪🇸
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
- وپا
+ وپا\nورزشگاه: Riyadh Air Metropolitano
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-atletico-madrid-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Atlético de Madrid - Fenerbahçe
 DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Riyadh Air Metropolitano
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-konyaspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه19 | ✈️ | Konyaspor
@@ -513,16 +546,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-konyaspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Konyaspor - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-fenerbahce-samsunspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه20 | 🏟️ | Samsunsp
@@ -532,16 +566,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-fenerbahce-samsunspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Fenerbahçe - Samsunspor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-besiktas-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه21 | ✈️ | Beşikta
@@ -551,16 +586,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-besiktas-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Beşiktaş - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-fenerbahce-gaziantep-fk-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه22 | 🏟️ | Gaziante
@@ -570,16 +606,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-fenerbahce-gaziantep-fk@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Fenerbahçe - Gaziantep FK · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-eyupspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه23 | ✈️ | Eyüpspor
@@ -589,16 +626,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-eyupspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Eyüpspor - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-fenerbahce-rizespor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه24 | 🏟️ | Rizespor
@@ -608,16 +646,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-fenerbahce-rizespor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Fenerbahçe - Rizespor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-alanyaspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه25 | ✈️ | Alanyaspo
@@ -627,16 +666,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-alanyaspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Alanyaspor - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-fenerbahce-galatasaray-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه26 | 🏟️ | Galatasa
@@ -646,16 +686,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-fenerbahce-galatasaray@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Fenerbahçe - Galatasaray · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-goztepe-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه27 | ✈️ | Göztepe 
@@ -665,16 +706,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-goztepe-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Göztepe - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-fenerbahce-corum-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه28 | 🏟️ | Çorum 
@@ -684,16 +726,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-fenerbahce-corum@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Fenerbahçe - Çorum · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-fenerbahce-kocaelispor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه29 | 🏟️ | Kocaelis
@@ -703,16 +746,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-fenerbahce-kocaelispor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Fenerbahçe - Kocaelispor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-erzurumspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه30 | ✈️ | Erzurumsp
@@ -722,16 +766,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-erzurumspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Erzurumspor - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-fenerbahce-basaksehir-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه31 | 🏟️ | Başakş
@@ -741,16 +786,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-fenerbahce-basaksehir@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Fenerbahçe - Başakşehir · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-trabzonspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه32 | ✈️ | Trabzonsp
@@ -760,16 +806,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-trabzonspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Trabzonspor - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-fenerbahce-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه33 | 🏟️ | Kasımpa
@@ -779,16 +826,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-fenerbahce-kas-mpasa@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Fenerbahçe - Kasımpaşa · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-amedspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:FENERBAHÇE | سوپرلیگ ترکیه | ه34 | ✈️ | Amedspor 
@@ -798,11 +846,12 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-amedspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Amedspor - Fenerbahçe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Diyarbakır
 END:VEVENT
 END:VCALENDAR

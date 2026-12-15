@@ -8,55 +8,58 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:WILTZ 71 | גביע לוקסמבורג | סיבוב שני | ✈️
   | Sandweiler 🇱🇺
-DESCRIPTION:גביע לוקסמבורג
+DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade Norbert Hüb
+ sch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
 DESCRIPTION:גביע לוקסמבורג
+LOCATION:Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WILTZ 71 | גביע לוקסמבורג | 1/16 גמר | ✈️ | Pro
  grès Niederkorn 🇱🇺
-DESCRIPTION:גביע לוקסמבורג
+DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade Jos Haupert\
+ , Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
 DESCRIPTION:גביע לוקסמבורג
+LOCATION:Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:WILTZ 71 | גביע לוקסמבורג | שמינית גמר | ✈
  ️ | Mondorf-les-Bains 🇱🇺
-DESCRIPTION:השעה ממתינה לאישור · גביע לוקסמבור
- ג
+DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade John Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Mondorf-les-Bains - Wiltz 71 · TBD
-DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
- ה רשמית. · גביע לוקסמבורג
+SUMMARY:Mondorf-les-Bains 4-3 Wiltz 71
+DESCRIPTION:גביע לוקסמבורג\nלאחר הארכה.
+LOCATION:Stade John Grün
 END:VEVENT
 END:VCALENDAR

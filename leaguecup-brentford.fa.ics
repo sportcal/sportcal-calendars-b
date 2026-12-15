@@ -3,63 +3,63 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Brentford · جام لیگ
+X-WR-CALNAME:Brentford FC · جام لیگ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:leaguecup-20260825-birmingham-city-brentford-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
-SUMMARY:BRENTFORD | جام لیگ | دور دوم - بخش جنوبی | ✈
- ️ | Birmingham City 🇬🇧
+SUMMARY:BRENTFORD FC | جام لیگ | دور دوم - بخش جنوبی | 
+ ✈️ | Birmingham City 🇬🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام لیگ\nورزشگا
  ه: St Andrew's\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-birmingham-city-brentford@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260825T190000Z
 DTEND:20260825T204500Z
-SUMMARY:Birmingham City 1-6 Brentford
+SUMMARY:Birmingham City 1-6 Brentford FC
 DESCRIPTION:جام لیگ
 LOCATION:St Andrew's\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-reading-brentford-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
-SUMMARY:BRENTFORD | جام لیگ | دور سوم | ✈️ | Reading 🇬
- 🇧
+SUMMARY:BRENTFORD FC | جام لیگ | دور سوم | ✈️ | Reading 
+ 🇬🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام لیگ\nورزشگا
  ه: Madejski Stadium\, Reading
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-reading-brentford@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260915T190000Z
 DTEND:20260915T204500Z
-SUMMARY:Reading 1-2 Brentford
+SUMMARY:Reading 1-2 Brentford FC
 DESCRIPTION:جام لیگ
 LOCATION:Madejski Stadium\, Reading
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-sunderland-brentford-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:BRENTFORD | جام لیگ | دور چهارم | ✈️ | Sunderland
-  🇬🇧
+SUMMARY:BRENTFORD FC | جام لیگ | دور چهارم | ✈️ | Sunderl
+ and 🇬🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام لیگ\nورزشگا
  ه: Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-sunderland-brentford@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
-SUMMARY:Sunderland 3-2 Brentford
+SUMMARY:Sunderland 3-2 Brentford FC
 DESCRIPTION:جام لیگ
 LOCATION:Stadium of Light\, Sunderland
 END:VEVENT

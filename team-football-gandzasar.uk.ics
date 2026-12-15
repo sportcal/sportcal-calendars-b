@@ -8,194 +8,216 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Premier League.
 X-SPORTCAL-COMBINED:armeniancup,premierleagueam
 BEGIN:VEVENT
 UID:premierleagueam-20260801-gandzasar-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т1 | 🏟️
   | FC Ararat-Armenia 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260801-gandzasar-fc-ararat-armenia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Gandzasar 3-4 FC Ararat-Armenia
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260808-gandzasar-syunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т2 | 🏟️
   | Syunik 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260808-gandzasar-syunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Gandzasar 3-1 Syunik
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260814-gandzasar-shirak-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т3 | 🏟️
   | Shirak 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260814-gandzasar-shirak@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:Gandzasar 0-1 Shirak
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260821-alashkert-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т4 | ✈️ 
  | Alashkert 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Academ
+ y Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260821-alashkert-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Alashkert 3-0 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-gandzasar-bkma-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т5 | 🏟️
   | BKMA Yerevan 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-gandzasar-bkma-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Gandzasar 0-3 BKMA Yerevan
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т6 | ✈️ 
  | Noah 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Vahagn
+  Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Noah 3-2 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-gandzasar-ararat-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т7 | 🏟️
   | Ararat Yerevan 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-gandzasar-ararat-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Gandzasar 0-2 Ararat Yerevan
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-gandzasar-urartu-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т8 | 🏟️
   | Urartu 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-gandzasar-urartu@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Gandzasar 0-3 Urartu
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261010-van-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т9 | ✈️ 
  | Van 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: City S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261010-van-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Van 2-0 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261016-gandzasar-sardarapat-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т10 | 🏟
  ️ | Sardarapat 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261016-gandzasar-sardarapat@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Gandzasar 1-2 Sardarapat
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261023-pyunik-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т11 | ✈️
   | Pyunik 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Freedo
+ m Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261023-pyunik-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Pyunik 3-0 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Freedom Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261026-van-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:GANDZASAR | Кубок Вірменія | 1/8 фіналу | ✈️
@@ -205,7 +227,7 @@ DESCRIPTION:Початок: 12:00 (Europe/Madrid) · Кубок Вірме
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261026-van-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261026T110000Z
 DTEND:20261026T124500Z
 SUMMARY:Van 2-1 Gandzasar
@@ -214,92 +236,102 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-fc-ararat-armenia-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т12 | ✈️
   | FC Ararat-Armenia 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Footba
+ ll Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-fc-ararat-armenia-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:FC Ararat-Armenia 3-0 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261108-syunik-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т13 | ✈️
   | Syunik 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261108-syunik-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Syunik 2-1 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261120-shirak-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т14 | ✈️
   | Shirak 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gyumri
+  City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261120-shirak-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Shirak 3-0 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261130-gandzasar-alashkert-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т15 | 🏟
  ️ | Alashkert 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Gandza
+ sar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261130-gandzasar-alashkert@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Gandzasar 0-6 Alashkert
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261204-bkma-yerevan-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т16 | ✈️
   | BKMA Yerevan 🇦🇲
-DESCRIPTION:Прем'єр-ліга Вірменія
+DESCRIPTION:Прем'єр-ліга Вірменія\nСтадіон: Yereva
+ n Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261204-bkma-yerevan-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:BKMA Yerevan 0-0 Gandzasar
 DESCRIPTION:Прем'єр-ліга Вірменія
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-ararat-yerevan-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т18 | ✈️
@@ -309,17 +341,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-ararat-yerevan-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ararat Yerevan - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-urartu-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т19 | ✈️
@@ -329,17 +362,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-urartu-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Urartu - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Urartu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-gandzasar-van-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т20 | 🏟
@@ -349,17 +383,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-gandzasar-van@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gandzasar - Van · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-sardarapat-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т21 | ✈️
@@ -369,17 +404,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-sardarapat-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Sardarapat - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-gandzasar-pyunik-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т22 | 🏟
@@ -389,17 +425,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-gandzasar-pyunik@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Gandzasar - Pyunik · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-gandzasar-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т23 | 🏟
@@ -409,17 +446,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-gandzasar-fc-ararat-armenia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Gandzasar - FC Ararat-Armenia · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-syunik-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т24 | ✈️
@@ -429,17 +467,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-syunik-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Syunik - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-gandzasar-shirak-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т25 | 🏟
@@ -449,17 +488,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-gandzasar-shirak@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Gandzasar - Shirak · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-alashkert-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т26 | ✈️
@@ -469,17 +509,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-alashkert-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Alashkert - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-gandzasar-bkma-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т27 | 🏟
@@ -489,17 +530,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-gandzasar-bkma-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Gandzasar - BKMA Yerevan · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т28 | ✈️
@@ -509,17 +551,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Noah - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-gandzasar-ararat-yerevan-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т29 | 🏟
@@ -529,17 +572,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-gandzasar-ararat-yerevan@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Gandzasar - Ararat Yerevan · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-gandzasar-urartu-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т30 | 🏟
@@ -549,17 +593,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-gandzasar-urartu@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Gandzasar - Urartu · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-van-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т31 | ✈️
@@ -569,17 +614,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-van-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Van - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-gandzasar-sardarapat-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т32 | 🏟
@@ -589,17 +635,18 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-gandzasar-sardarapat@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Gandzasar - Sardarapat · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-pyunik-gandzasar-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:GANDZASAR | Прем'єр-ліга Білорусь | Т33 | ✈️
@@ -609,12 +656,13 @@ DESCRIPTION:Час очікує підтвердження · Прем'єр
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-pyunik-gandzasar@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Pyunik - Gandzasar · TBD
 DESCRIPTION:Очікує підтвердження: час початку 
  ще не підтверджено офіційно. · Прем'єр-лі
  га Вірменія
+LOCATION:Freedom Arena
 END:VEVENT
 END:VCALENDAR

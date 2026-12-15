@@ -8,53 +8,59 @@ X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:liechtensteincup-20260826-fc-triesen-fc-vaduz-ii-dia@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:FC VADUZ II | Кубок Ліхтенштейн | Перший по
  передній раунд | ✈️ | FC Triesen 🇱🇮
-DESCRIPTION:Кубок Ліхтенштейн
+DESCRIPTION:Кубок Ліхтенштейн\nСтадіон: Blumenau Sta
+ dium\, Triesen
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20260826-fc-triesen-fc-vaduz-ii@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:FC Triesen 0-8 FC Vaduz II
 DESCRIPTION:Кубок Ліхтенштейн
+LOCATION:Blumenau Stadium\, Triesen
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20260909-fc-vaduz-ii-fc-triesenberg-dia@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:FC VADUZ II | Кубок Ліхтенштейн | Другий по
  передній раунд | 🏟️ | FC Triesenberg 🇱🇮
-DESCRIPTION:Кубок Ліхтенштейн
+DESCRIPTION:Кубок Ліхтенштейн\nСтадіон: Rheinpark St
+ adionVaduz\, Liechtenstein
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20260909-fc-vaduz-ii-fc-triesenberg@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:FC Vaduz II 3-0 FC Triesenberg
 DESCRIPTION:Кубок Ліхтенштейн
+LOCATION:Rheinpark StadionVaduz\, Liechtenstein
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers-dia@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FC VADUZ II | Кубок Ліхтенштейн | Чвертьфі
  нали | 🏟️ | FC Balzers 🇱🇮
-DESCRIPTION:Кубок Ліхтенштейн
+DESCRIPTION:Кубок Ліхтенштейн\nСтадіон: Rheinpark St
+ adionVaduz\, Liechtenstein
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FC Vaduz II 2-3 FC Balzers
 DESCRIPTION:Кубок Ліхтенштейн
+LOCATION:Rheinpark StadionVaduz\, Liechtenstein
 END:VEVENT
 END:VCALENDAR

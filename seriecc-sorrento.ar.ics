@@ -8,372 +8,394 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:seriecc-20260824-salernitana-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:SORRENTO | Serie C · Girone C | ج1 | ✈️ | Salernitana 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Arechi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260824-salernitana-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:Salernitana 1-2 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Arechi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260829-sorrento-crotone-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:SORRENTO | Serie C · Girone C | ج2 | 🏟️ | Crotone 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260829-sorrento-crotone@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Sorrento 1-0 Crotone
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260905-giugliano-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:SORRENTO | Serie C · Girone C | ج3 | ✈️ | Giugliano 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Alberto De Cristofaro
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260905-giugliano-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Giugliano 0-2 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Alberto De Cristofaro
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260912-sorrento-az-picerno-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:SORRENTO | Serie C · Girone C | ج4 | 🏟️ | AZ Picerno 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260912-sorrento-az-picerno@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Sorrento 1-0 AZ Picerno
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260915-cavese-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:SORRENTO | Serie C · Girone C | ج5 | ✈️ | Cavese 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260915-cavese-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:Cavese 2-3 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Simonetta Lamberti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260919-sorrento-bari-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:SORRENTO | Serie C · Girone C | ج6 | 🏟️ | Bari 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260919-sorrento-bari@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Sorrento 1-2 Bari
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260927-foggia-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:SORRENTO | Serie C · Girone C | ج7 | ✈️ | Foggia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Pino Zaccheria
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20260927-foggia-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Foggia 2-0 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Pino Zaccheria
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261003-sorrento-casarano-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:SORRENTO | Serie C · Girone C | ج8 | 🏟️ | Casarano 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261003-sorrento-casarano@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Sorrento 2-0 Casarano
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261011-scafatese-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SORRENTO | Serie C · Girone C | ج9 | ✈️ | Scafatese 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: 28 settembre 1943-Giovanni Vitiello
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261011-scafatese-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Scafatese 3-2 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:28 settembre 1943-Giovanni Vitiello
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261018-sorrento-casertana-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:SORRENTO | Serie C · Girone C | ج10 | 🏟️ | Casertana 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261018-sorrento-casertana@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Sorrento 0-0 Casertana
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261024-inter-u23-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SORRENTO | Serie C · Girone C | ج11 | ✈️ | Inter U23 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Brianteo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261024-inter-u23-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Inter U23 1-1 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Brianteo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261031-sorrento-altamura-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:SORRENTO | Serie C · Girone C | ج12 | 🏟️ | Altamura 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261031-sorrento-altamura@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Sorrento 1-2 Altamura
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261108-catania-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SORRENTO | Serie C · Girone C | ج13 | ✈️ | Catania 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Angelo Massimino
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261108-catania-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Catania 2-0 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Angelo Massimino
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261116-sorrento-monopoli-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:SORRENTO | Serie C · Girone C | ج14 | 🏟️ | Monopoli 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261116-sorrento-monopoli@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:Sorrento 2-1 Monopoli
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261121-savoia-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:SORRENTO | Serie C · Girone C | ج15 | ✈️ | Savoia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Stadio Alfredo Giraud
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261121-savoia-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Savoia 2-1 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Stadio Alfredo Giraud
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261128-sorrento-cosenza-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SORRENTO | Serie C · Girone C | ج16 | 🏟️ | Cosenza 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261128-sorrento-cosenza@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Sorrento 2-2 Cosenza
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261204-audace-cerignola-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:SORRENTO | Serie C · Girone C | ج17 | ✈️ | Audace Cerignola 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone C
+ rone C\nالملعب: Domenico Monterisi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261204-audace-cerignola-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Audace Cerignola 3-2 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Domenico Monterisi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261214-barletta-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:SORRENTO | Serie C · Girone C | ج18 | ✈️ | Barletta 🇮🇹
-DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone C
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone C\nالملعب: Cosimo Puttilli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261214-barletta-sorrento@sportcal
-DTSTAMP:20261213T164635Z
-DTSTART:20261214T193000Z
-DTEND:20261214T211500Z
-SUMMARY:Barletta - Sorrento
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Barletta 0-0 Sorrento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Cosimo Puttilli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261219-sorrento-potenza-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SORRENTO | Serie C · Girone C | ج19 | 🏟️ | Potenza 🇮🇹
 DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone C
+ الإيطالي الدرجة الثالثة · Girone C\nالملعب: Do
+ nato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20261219-sorrento-potenza@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261219T133000Z
 DTEND:20261219T151500Z
 SUMMARY:Sorrento - Potenza
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270102-sorrento-salernitana-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:SORRENTO | Serie C · Girone C | ج20 | 🏟️ | Salernitana 🇮
  🇹
 DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone C
+ الإيطالي الدرجة الثالثة · Girone C\nالملعب: Do
+ nato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270102-sorrento-salernitana@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270102T133000Z
 DTEND:20270102T151500Z
 SUMMARY:Sorrento - Salernitana
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270110-crotone-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SORRENTO | Serie C · Girone C | ج21 | ✈️ | Crotone 🇮🇹
@@ -382,17 +404,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270110-crotone-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Crotone - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Ezio Scida
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270117-sorrento-giugliano-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SORRENTO | Serie C · Girone C | ج22 | 🏟️ | Giugliano 🇮
@@ -402,17 +425,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270117-sorrento-giugliano@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Sorrento - Giugliano · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270124-az-picerno-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SORRENTO | Serie C · Girone C | ج23 | ✈️ | AZ Picerno 🇮
@@ -422,17 +446,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270124-az-picerno-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:AZ Picerno - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Alfredo Viviani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270131-sorrento-cavese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SORRENTO | Serie C · Girone C | ج24 | 🏟️ | Cavese 🇮🇹
@@ -441,17 +466,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270131-sorrento-cavese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Sorrento - Cavese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270207-bari-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:SORRENTO | Serie C · Girone C | ج25 | ✈️ | Bari 🇮🇹
@@ -460,17 +486,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270207-bari-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Bari - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:San Nicola
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270210-sorrento-foggia-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:SORRENTO | Serie C · Girone C | ج26 | 🏟️ | Foggia 🇮🇹
@@ -479,17 +506,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270210-sorrento-foggia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Sorrento - Foggia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270214-casarano-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SORRENTO | Serie C · Girone C | ج27 | ✈️ | Casarano 🇮🇹
@@ -498,17 +526,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270214-casarano-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Casarano - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Giuseppe Capozza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270221-sorrento-scafatese-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SORRENTO | Serie C · Girone C | ج28 | 🏟️ | Scafatese 🇮
@@ -518,17 +547,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270221-sorrento-scafatese@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Sorrento - Scafatese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270228-casertana-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SORRENTO | Serie C · Girone C | ج29 | ✈️ | Casertana 🇮🇹
@@ -537,17 +567,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270228-casertana-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Casertana - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio Alberto Pinto
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270303-sorrento-inter-u23-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:SORRENTO | Serie C · Girone C | ج30 | 🏟️ | Inter U23 🇮
@@ -557,17 +588,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270303-sorrento-inter-u23@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Sorrento - Inter U23 · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270307-altamura-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SORRENTO | Serie C · Girone C | ج31 | ✈️ | Altamura 🇮🇹
@@ -576,7 +608,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270307-altamura-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Altamura - Sorrento · TBD
@@ -586,7 +618,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270314-sorrento-catania-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SORRENTO | Serie C · Girone C | ج32 | 🏟️ | Catania 🇮🇹
@@ -595,17 +627,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270314-sorrento-catania@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Sorrento - Catania · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270321-monopoli-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SORRENTO | Serie C · Girone C | ج33 | ✈️ | Monopoli 🇮🇹
@@ -614,17 +647,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270321-monopoli-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Monopoli - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Vito Simone Veneziani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270327-sorrento-savoia-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:SORRENTO | Serie C · Girone C | ج34 | 🏟️ | Savoia 🇮🇹
@@ -633,17 +667,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270327-sorrento-savoia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Sorrento - Savoia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270404-cosenza-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SORRENTO | Serie C · Girone C | ج35 | ✈️ | Cosenza 🇮🇹
@@ -652,17 +687,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270404-cosenza-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Cosenza - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Stadio San Vito
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270411-sorrento-audace-cerignola-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SORRENTO | Serie C · Girone C | ج36 | 🏟️ | Audace Cerignola 
@@ -672,17 +708,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270411-sorrento-audace-cerignola@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Sorrento - Audace Cerignola · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270418-sorrento-barletta-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SORRENTO | Serie C · Girone C | ج37 | 🏟️ | Barletta 🇮🇹
@@ -691,17 +728,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270418-sorrento-barletta@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Sorrento - Barletta · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270425-potenza-sorrento-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SORRENTO | Serie C · Girone C | ج38 | ✈️ | Potenza 🇮🇹
@@ -710,12 +748,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecc-20270425-potenza-sorrento@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Potenza - Sorrento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone C
+LOCATION:Alfredo Viviani
 END:VEVENT
 END:VCALENDAR

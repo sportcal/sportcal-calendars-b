@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-lamelas-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:VITÓRIA | جام حذفی پرتغال | دور سوم | ✈️ | 
@@ -17,7 +17,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-lamelas-vitoria-guimaraes@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Lamelas 0-1 Vitoria Guimaraes
@@ -25,19 +25,21 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-vitoria-guimaraes-sporting-braga-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:VITÓRIA | جام حذفی پرتغال | دور چهارم | 🏟
  ️ | Sporting Braga 🇵🇹
-DESCRIPTION:جام حذفی پرتغال
+DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Estádio D. Afons
+ o Henriques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-vitoria-guimaraes-sporting-braga@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Vitoria Guimaraes 0-2 Sporting Braga
 DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio D. Afonso Henriques
 END:VEVENT
 END:VCALENDAR

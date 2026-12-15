@@ -8,24 +8,25 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:SPORTING | كأس البرتغال | الدور الرابع | 🏟
  ️ | União da Serra 🇵🇹
-DESCRIPTION:كأس البرتغال
+DESCRIPTION:كأس البرتغال\nالملعب: Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Sporting Portugal 4-0 União da Serra
 DESCRIPTION:كأس البرتغال
+LOCATION:Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-sporting-portugal-atletico-cp-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:SPORTING | كأس البرتغال | الدور الخامس | 🏟
@@ -35,11 +36,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · كأس البرت
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-sporting-portugal-atletico-cp@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Sporting Portugal - Atlético CP · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · كأس البرتغال
+LOCATION:Estádio José Alvalade
 END:VEVENT
 END:VCALENDAR

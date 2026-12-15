@@ -8,25 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261021-aek-larnaca-akritas-chlorakas-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:AEK LARNACA | Кубок Кипра | Первый раунд | 
  🏟️ | Akritas Chlorakas 🇨🇾
-DESCRIPTION:Кубок Кипра
+DESCRIPTION:Кубок Кипра\nСтадион: GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261021-aek-larnaca-akritas-chlorakas@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:AEK Larnaca 3-2 Akritas Chlorakas
 DESCRIPTION:Кубок Кипра\nПосле дополнительног
  о времени.
+LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:AEK LARNACA | Кубок Кипра | Второй раунд | 
@@ -36,12 +37,13 @@ DESCRIPTION:Время ожидает подтверждения · Куб
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Ку
  бок Кипра
+LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 END:VCALENDAR

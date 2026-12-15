@@ -8,249 +8,262 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20261219-ssc-wei-enfels-1-fc-frankfurt-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т16 | 🏟️ | 1.FC F
  rankfurt 🇩🇪
 DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20261219-ssc-wei-enfels-1-fc-frankfurt@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261219T120000Z
 DTEND:20261219T134500Z
 SUMMARY:SSC Weißenfels - 1.FC Frankfurt
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270214-union-sandersdorf-ssc-wei-enfels-dia@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т17 | ✈️ | Union S
  andersdorf 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Sport- und FreizeitzentrumSandersdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270214-union-sandersdorf-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270214T123000Z
 DTEND:20270214T141500Z
 SUMMARY:Union Sandersdorf - SSC Weißenfels
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Sport- und FreizeitzentrumSandersdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270221-ssc-wei-enfels-zfc-meuselwitz-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т18 | 🏟️ | ZFC Me
  uselwitz 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270221-ssc-wei-enfels-zfc-meuselwitz@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270221T123000Z
 DTEND:20270221T141500Z
 SUMMARY:SSC Weißenfels - ZFC Meuselwitz
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270228-germania-halberstadt-ssc-wei-enfels-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т19 | ✈️ | Germani
  a Halberstadt 🇩🇪
 DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Friedensstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270228-germania-halberstadt-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270228T123000Z
 DTEND:20270228T141500Z
 SUMMARY:Germania Halberstadt - SSC Weißenfels
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Friedensstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270307-ssc-wei-enfels-vfl-halle-96-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т20 | 🏟️ | VfL Ha
  lle 96 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270307-ssc-wei-enfels-vfl-halle-96@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270307T130000Z
 DTEND:20270307T144500Z
 SUMMARY:SSC Weißenfels - VfL Halle 96
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270314-vfc-plauen-ssc-wei-enfels-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т21 | ✈️ | VFC Pla
  uen 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Vogtlandstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270314-vfc-plauen-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270314T130000Z
 DTEND:20270314T144500Z
 SUMMARY:VFC Plauen - SSC Weißenfels
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Vogtlandstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270321-ssc-wei-enfels-fsv-budissa-bautzen-dia@sport
  cal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т22 | 🏟️ | FSV Bu
  dissa Bautzen 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270321-ssc-wei-enfels-fsv-budissa-bautzen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270321T130000Z
 DTEND:20270321T144500Z
 SUMMARY:SSC Weißenfels - FSV Budissa Bautzen
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270404-dynamo-dresden-ii-ssc-wei-enfels-dia@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т23 | ✈️ | Dynamo 
  Dresden II 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Rudolf-Harbig-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270404-dynamo-dresden-ii-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270404T120000Z
 DTEND:20270404T134500Z
 SUMMARY:Dynamo Dresden II - SSC Weißenfels
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Rudolf-Harbig-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270411-ssc-wei-enfels-sc-freital-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т24 | 🏟️ | SC Fre
  ital 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270411-ssc-wei-enfels-sc-freital@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270411T120000Z
 DTEND:20270411T134500Z
 SUMMARY:SSC Weißenfels - SC Freital
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270418-fc-eilenburg-ssc-wei-enfels-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т25 | ✈️ | FC Eile
  nburg 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Ilburg-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270418-fc-eilenburg-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270418T120000Z
 DTEND:20270418T134500Z
 SUMMARY:FC Eilenburg - SSC Weißenfels
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Ilburg-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270425-ssc-wei-enfels-fc-einheit-rudolstadt-dia@spo
  rtcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т26 | 🏟️ | FC Ein
  heit Rudolstadt 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270425-ssc-wei-enfels-fc-einheit-rudolstadt@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270425T120000Z
 DTEND:20270425T134500Z
 SUMMARY:SSC Weißenfels - FC Einheit Rudolstadt
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270502-vfb-auerbach-ssc-wei-enfels-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т27 | ✈️ | VfB Aue
  rbach 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: VfB Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270502-vfb-auerbach-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270502T120000Z
 DTEND:20270502T134500Z
 SUMMARY:VfB Auerbach - SSC Weißenfels
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:VfB Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270509-ssc-wei-enfels-einheit-wernigerode-dia@sport
  cal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т28 | 🏟️ | Einhei
  t Wernigerode 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270509-ssc-wei-enfels-einheit-wernigerode@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270509T120000Z
 DTEND:20270509T134500Z
 SUMMARY:SSC Weißenfels - Einheit Wernigerode
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270516-vfb-empor-glauchau-ssc-wei-enfels-dia@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т29 | ✈️ | VfB Emp
@@ -260,7 +273,7 @@ DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270516-vfb-empor-glauchau-ssc-wei-enfels@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270516T120000Z
 DTEND:20270516T134500Z
 SUMMARY:VfB Empor Glauchau - SSC Weißenfels
@@ -269,20 +282,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270522-ssc-wei-enfels-vfb-1921-krieschow-dia@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:SSC WEISSENFELS | Оберліга Зюд | Т30 | 🏟️ | VfB 19
  21 Krieschow 🇩🇪
 DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Оберліга Зю
- д (NOFV)
+ д (NOFV)\nСтадіон: Stadtstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:oberliga-nofv-sud-20270522-ssc-wei-enfels-vfb-1921-krieschow@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270522T120000Z
 DTEND:20270522T134500Z
 SUMMARY:SSC Weißenfels - VfB 1921 Krieschow
 DESCRIPTION:Оберліга Зюд (NOFV)
+LOCATION:Stadtstadion
 END:VEVENT
 END:VCALENDAR

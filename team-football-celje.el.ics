@@ -9,128 +9,135 @@ X-WR-CALDESC:Totes les competicions: Europa League\, PrvaLiga\, Slovenian C
 X-SPORTCAL-COMBINED:europa,prvaligasi,sloveniancup
 BEGIN:VEVENT
 UID:prvaligasi-20260717-celje-mura-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:CELJE | ΠρβαΛίγκα | 1η | 🏟️ | Mura 🇸🇮
 DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260717-celje-mura@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260717T181500Z
 DTEND:20260717T200000Z
 SUMMARY:Celje 2-2 Mura
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260801-celje-maribor-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:CELJE | ΠρβαΛίγκα | 3η | 🏟️ | Maribor 🇸🇮
 DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260801-celje-maribor@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260801T181500Z
 DTEND:20260801T200000Z
 SUMMARY:Celje 1-1 Maribor
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260808-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:CELJE | ΠρβαΛίγκα | 4η | 🏟️ | Olimpija Ljubljana 
  🇸🇮
 DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260808-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260808T181500Z
 DTEND:20260808T200000Z
 SUMMARY:Celje 1-0 Olimpija Ljubljana
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260815-nafta-1903-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:CELJE | ΠρβαΛίγκα | 5η | ✈️ | Nafta 1903 🇸🇮
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260815-nafta-1903-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T160000Z
 DTEND:20260815T174500Z
 SUMMARY:Nafta 1903 1-3 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260830-brinje-grosuplje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:CELJE | ΠρβαΛίγκα | 7η | ✈️ | Brinje Grosuplje 🇸
  🇮
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260830-brinje-grosuplje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260830T160000Z
 DTEND:20260830T174500Z
 SUMMARY:Brinje Grosuplje 4-1 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260902-aluminij-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:CELJE | ΠρβαΛίγκα | 2η | ✈️ | Aluminij 🇸🇮
 DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260902-aluminij-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
 SUMMARY:Aluminij 0-2 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260906-celje-koper-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CELJE | ΠρβαΛίγκα | 8η | 🏟️ | Koper 🇸🇮
 DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260906-celje-koper@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260906T181500Z
 DTEND:20260906T200000Z
 SUMMARY:Celje 0-1 Koper
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260909-rudar-velenje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:CELJE | Κύπελλο Σλοβενίας | Δεύτερος γύρ
@@ -140,7 +147,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κύπελλο Σλοβ
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260909-rudar-velenje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260909T163000Z
 DTEND:20260909T181500Z
 SUMMARY:Rudar Velenje 0-3 Celje
@@ -149,7 +156,7 @@ LOCATION:Mestni stadion Ob jezeru\, Velenje
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260912-bravo-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:CELJE | ΠρβαΛίγκα | 9η | ✈️ | Bravo 🇸🇮
@@ -158,7 +165,7 @@ DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260912-bravo-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T181500Z
 DTEND:20260912T200000Z
 SUMMARY:Bravo 2-1 Celje
@@ -166,25 +173,26 @@ DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-bayer-leverkusen-celje-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 1η | ✈️ | Bayer Leverkusen
   🇩🇪
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: BayArena
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-bayer-leverkusen-celje@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:Bayer Leverkusen 2-0 Celje
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:BayArena
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260920-mura-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CELJE | ΠρβαΛίγκα | 10η | ✈️ | Mura 🇸🇮
@@ -193,7 +201,7 @@ DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260920-mura-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260920T153000Z
 DTEND:20260920T171500Z
 SUMMARY:Mura 0-0 Celje
@@ -201,321 +209,341 @@ DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261010-celje-aluminij-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CELJE | ΠρβαΛίγκα | 11η | 🏟️ | Aluminij 🇸🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261010-celje-aluminij@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261010T153000Z
 DTEND:20261010T171500Z
 SUMMARY:Celje 1-0 Aluminij
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-celje-omonia-nicosia-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 2η | 🏟️ | Omonia Nicosia 
  🇨🇾
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-celje-omonia-nicosia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Celje 0-3 Omonia Nicosia
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261018-maribor-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:CELJE | ΠρβαΛίγκα | 12η | ✈️ | Maribor 🇸🇮
 DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261018-maribor-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Maribor 0-0 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-celje-rb-salzburg-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 3η | 🏟️ | RB Salzburg 
  🇦🇹
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-celje-rb-salzburg@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Celje 2-2 RB Salzburg
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261025-korotan-prevalje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:CELJE | Κύπελλο Σλοβενίας | Φάση των 32 | 
  ✈️ | Korotan Prevalje 🇸🇮
-DESCRIPTION:Κύπελλο Σλοβενίας
+DESCRIPTION:Κύπελλο Σλοβενίας\nΣτάδιο: Športni park 
+ Ugasle peči\, Prevalje
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261025-korotan-prevalje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Korotan Prevalje 0-2 Celje
 DESCRIPTION:Κύπελλο Σλοβενίας
+LOCATION:Športni park Ugasle peči\, Prevalje
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261028-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:CELJE | ΠρβαΛίγκα | 13η | ✈️ | Olimpija Ljubljana 
  🇸🇮
 DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261028-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T183000Z
 DTEND:20261028T201500Z
 SUMMARY:Olimpija Ljubljana 1-1 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261101-celje-nafta-1903-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CELJE | ΠρβαΛίγκα | 14η | 🏟️ | Nafta 1903 🇸🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261101-celje-nafta-1903@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261101T163000Z
 DTEND:20261101T181500Z
 SUMMARY:Celje 4-0 Nafta 1903
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-sk-sturm-graz-celje-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 4η | ✈️ | SK Sturm Graz 
  🇦🇹
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-sk-sturm-graz-celje@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:SK Sturm Graz 2-3 Celje
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261108-radomlje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CELJE | ΠρβαΛίγκα | 15η | ✈️ | Radomlje 🇸🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261108-radomlje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261108T163000Z
 DTEND:20261108T181500Z
 SUMMARY:Radomlje 1-2 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261119-beltinci-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:CELJE | Κύπελλο Σλοβενίας | Φάση των 16 | 
  ✈️ | Beltinci 🇸🇮
-DESCRIPTION:Κύπελλο Σλοβενίας
+DESCRIPTION:Κύπελλο Σλοβενίας\nΣτάδιο: Športni park 
+ Beltinci\, Beltinci |
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261119-beltinci-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Beltinci 1-3 Celje
 DESCRIPTION:Κύπελλο Σλοβενίας
+LOCATION:Športni park Beltinci\, Beltinci |
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261122-celje-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:CELJE | ΠρβαΛίγκα | 16η | 🏟️ | Brinje Grosuplje 🇸
  🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261122-celje-brinje-grosuplje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261122T163000Z
 DTEND:20261122T181500Z
 SUMMARY:Celje 2-0 Brinje Grosuplje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-ferencvarosi-celje-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 5η | ✈️ | Ferencvarosi 
  🇭🇺
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Groupama Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-ferencvarosi-celje@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Ferencvarosi 0-0 Celje
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Groupama Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261129-koper-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:CELJE | ΠρβαΛίγκα | 17η | ✈️ | Koper 🇸🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261129-koper-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261129T163000Z
 DTEND:20261129T181500Z
 SUMMARY:Koper 1-1 Celje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261203-celje-radomlje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:CELJE | ΠρβαΛίγκα | 6η | 🏟️ | Radomlje 🇸🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261203-celje-radomlje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261203T163000Z
 DTEND:20261203T181500Z
 SUMMARY:Celje 5-1 Radomlje
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261206-celje-bravo-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:CELJE | ΠρβαΛίγκα | 18η | 🏟️ | Bravo 🇸🇮
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · ΠρβαΛίγκα Σλ
- οβενίας
+ οβενίας\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261206-celje-bravo@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Celje 2-1 Bravo
 DESCRIPTION:ΠρβαΛίγκα Σλοβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-celje-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 6η | 🏟️ | Olympiakos Pira
  eus 🇬🇷
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-celje-olympiakos-piraeus@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:Celje 1-1 Olympiakos Piraeus
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-fc-ararat-armenia-celje-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 7η | ✈️ | FC Ararat-Armeni
  a 🇦🇲
 DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-fc-ararat-armenia-celje@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:FC Ararat-Armenia - Celje
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-celje-n-e-c-dia@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:CELJE | Γιουρόπα Λιγκ | 8η | 🏟️ | N.E.C. 🇳🇱
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-celje-n-e-c@sportcal
-DTSTAMP:20261212T083725Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Celje - N.E.C.
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270130-celje-mura-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CELJE | ΠρβαΛίγκα | 19η | 🏟️ | Mura 🇸🇮
@@ -524,17 +552,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270130-celje-mura@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Celje - Mura · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270206-aluminij-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CELJE | ΠρβαΛίγκα | 20η | ✈️ | Aluminij 🇸🇮
@@ -543,17 +572,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270206-aluminij-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Aluminij - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270210-celje-maribor-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CELJE | ΠρβαΛίγκα | 21η | 🏟️ | Maribor 🇸🇮
@@ -562,17 +592,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270210-celje-maribor@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Celje - Maribor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270213-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CELJE | ΠρβαΛίγκα | 22η | 🏟️ | Olimpija Ljubljana 
@@ -582,17 +613,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270213-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Celje - Olimpija Ljubljana · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270220-nafta-1903-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CELJE | ΠρβαΛίγκα | 23η | ✈️ | Nafta 1903 🇸🇮
@@ -601,17 +633,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270220-nafta-1903-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nafta 1903 - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270227-celje-radomlje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CELJE | ΠρβαΛίγκα | 24η | 🏟️ | Radomlje 🇸🇮
@@ -620,17 +653,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270227-celje-radomlje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Celje - Radomlje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20270303-radomlje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CELJE | Κύπελλο Σλοβενίας | Προημιτελικ
@@ -640,17 +674,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Σλοβ
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20270303-radomlje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Radomlje - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Κύπελλο Σλοβ
  ενίας
+LOCATION:Športni park Domžale\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270306-brinje-grosuplje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CELJE | ΠρβαΛίγκα | 25η | ✈️ | Brinje Grosuplje 🇸
@@ -660,17 +695,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270306-brinje-grosuplje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Brinje Grosuplje - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270313-celje-koper-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:CELJE | ΠρβαΛίγκα | 26η | 🏟️ | Koper 🇸🇮
@@ -679,17 +715,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270313-celje-koper@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Celje - Koper · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270320-bravo-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:CELJE | ΠρβαΛίγκα | 27η | ✈️ | Bravo 🇸🇮
@@ -698,7 +735,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270320-bravo-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Bravo - Celje · TBD
@@ -708,7 +745,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270403-mura-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:CELJE | ΠρβαΛίγκα | 28η | ✈️ | Mura 🇸🇮
@@ -717,7 +754,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270403-mura-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Mura - Celje · TBD
@@ -727,7 +764,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270410-celje-aluminij-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:CELJE | ΠρβαΛίγκα | 29η | 🏟️ | Aluminij 🇸🇮
@@ -736,17 +773,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270410-celje-aluminij@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Celje - Aluminij · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270414-maribor-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:CELJE | ΠρβαΛίγκα | 30η | ✈️ | Maribor 🇸🇮
@@ -755,17 +793,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270414-maribor-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Maribor - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270417-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CELJE | ΠρβαΛίγκα | 31η | ✈️ | Olimpija Ljubljana 
@@ -775,17 +814,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270417-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Olimpija Ljubljana - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270424-celje-nafta-1903-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:CELJE | ΠρβαΛίγκα | 32η | 🏟️ | Nafta 1903 🇸🇮
@@ -794,17 +834,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270424-celje-nafta-1903@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Celje - Nafta 1903 · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270501-radomlje-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:CELJE | ΠρβαΛίγκα | 33η | ✈️ | Radomlje 🇸🇮
@@ -813,17 +854,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270501-radomlje-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Radomlje - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270508-celje-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:CELJE | ΠρβαΛίγκα | 34η | 🏟️ | Brinje Grosuplje 🇸
@@ -833,17 +875,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270508-celje-brinje-grosuplje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Celje - Brinje Grosuplje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270515-koper-celje-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:CELJE | ΠρβαΛίγκα | 35η | ✈️ | Koper 🇸🇮
@@ -852,17 +895,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270515-koper-celje@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Koper - Celje · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270522-celje-bravo-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:CELJE | ΠρβαΛίγκα | 36η | 🏟️ | Bravo 🇸🇮
@@ -871,12 +915,13 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · ΠρβαΛίγκα Σλ
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270522-celje-bravo@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Celje - Bravo · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · ΠρβαΛίγκα Σλ
  οβενίας
+LOCATION:Stadion Z'dežele
 END:VEVENT
 END:VCALENDAR

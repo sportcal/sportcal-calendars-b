@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-salgueiros-sousense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SOUSENSE | Кубок Португалії | Перший раун
  д | ✈️ | Salgueiros 🇵🇹
-DESCRIPTION:Кубок Португалії
+DESCRIPTION:Кубок Португалії\nСтадіон: Complexo Despo
+ rtivo de Campanhã
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-salgueiros-sousense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Salgueiros 2-1 Sousense
 DESCRIPTION:Кубок Португалії
+LOCATION:Complexo Desportivo de Campanhã
 END:VEVENT
 END:VCALENDAR

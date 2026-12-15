@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-caerwys-mountain-rangers-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:MOUNTAIN RANGERS | Walesn cup | Ensimmäinen karsintakierros | ✈
@@ -17,7 +17,7 @@ DESCRIPTION:Walesn cup
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-caerwys-mountain-rangers@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Caerwys 1-1 Mountain Rangers
@@ -25,19 +25,21 @@ DESCRIPTION:Walesn cup\nMountain Rangers won 3–2 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260821-menai-bridge-tigers-mountain-rangers-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:MOUNTAIN RANGERS | Walesn cup | Toinen karsintakierros | ✈️ | M
  enai Bridge Tigers 🇬🇧
-DESCRIPTION:Walesn cup
+DESCRIPTION:Walesn cup\nStadion: Treborth Playing Fields\, Bangor Universit
+ y|
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260821-menai-bridge-tigers-mountain-rangers@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Menai Bridge Tigers 6-1 Mountain Rangers
 DESCRIPTION:Walesn cup
+LOCATION:Treborth Playing Fields\, Bangor University|
 END:VEVENT
 END:VCALENDAR

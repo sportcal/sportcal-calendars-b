@@ -8,26 +8,27 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:serieca-20260822-cittadella-pergolettese-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CITTADELLA | Serie C · Girone A | ج1 | 🏟️ | Pergolettese 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260822-cittadella-pergolettese@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Cittadella 2-0 Pergolettese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260831-renate-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:CITTADELLA | Serie C · Girone A | ج2 | ✈️ | Renate 🇮🇹
@@ -36,7 +37,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260831-renate-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Renate 0-1 Cittadella
@@ -45,232 +46,244 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-cittadella-lumezzane-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CITTADELLA | Serie C · Girone A | ج3 | 🏟️ | Lumezzane 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-cittadella-lumezzane@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Cittadella 2-1 Lumezzane
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-carpi-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CITTADELLA | Serie C · Girone A | ج4 | ✈️ | Carpi 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-carpi-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Carpi 1-2 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-cittadella-juventus-next-gen-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:CITTADELLA | Serie C · Girone A | ج5 | 🏟️ | Juventus Next Ge
  n 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-cittadella-juventus-next-gen@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Cittadella 2-0 Juventus Next Gen
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-ospitaletto-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CITTADELLA | Serie C · Girone A | ج6 | ✈️ | Ospitaletto 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-ospitaletto-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Ospitaletto 0-1 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260926-cittadella-lecco-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CITTADELLA | Serie C · Girone A | ج7 | 🏟️ | Lecco 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260926-cittadella-lecco@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Cittadella 3-0 Lecco
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261003-cittadella-albinoleffe-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CITTADELLA | Serie C · Girone A | ج8 | 🏟️ | AlbinoLeffe 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261003-cittadella-albinoleffe@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Cittadella 1-2 AlbinoLeffe
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261010-novara-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CITTADELLA | Serie C · Girone A | ج9 | ✈️ | Novara 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261010-novara-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Novara 0-2 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261019-cittadella-arzignano-valchiampo-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:CITTADELLA | Serie C · Girone A | ج10 | 🏟️ | Arzignano Valch
  iampo 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261019-cittadella-arzignano-valchiampo@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Cittadella 1-0 Arzignano Valchiampo
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-union-brescia-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CITTADELLA | Serie C · Girone A | ج11 | ✈️ | Union Brescia 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-union-brescia-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Union Brescia 2-1 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-cittadella-treviso-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CITTADELLA | Serie C · Girone A | ج12 | 🏟️ | Treviso 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-cittadella-treviso@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Cittadella 1-0 Treviso
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261108-giana-erminio-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CITTADELLA | Serie C · Girone A | ج13 | ✈️ | Giana Erminio 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio comunale Città di Gorgonzola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261108-giana-erminio-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Giana Erminio 0-0 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio comunale Città di Gorgonzola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261115-cittadella-folgore-caratese-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:CITTADELLA | Serie C · Girone A | ج14 | 🏟️ | Folgore Carates
  e 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261115-cittadella-folgore-caratese@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Cittadella 2-2 Folgore Caratese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261120-trento-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:CITTADELLA | Serie C · Girone A | ج15 | ✈️ | Trento 🇮🇹
@@ -279,7 +292,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261120-trento-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Trento 1-0 Cittadella
@@ -288,102 +301,109 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261129-cittadella-pro-vercelli-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:CITTADELLA | Serie C · Girone A | ج16 | 🏟️ | Pro Vercelli 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261129-cittadella-pro-vercelli@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Cittadella 0-0 Pro Vercelli
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261205-dolomiti-bellunesi-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CITTADELLA | Serie C · Girone A | ج17 | ✈️ | Dolomiti Bellune
  si 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261205-dolomiti-bellunesi-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Dolomiti Bellunesi 2-2 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-cittadella-alcione-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CITTADELLA | Serie C · Girone A | ج18 | 🏟️ | Alcione 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-cittadella-alcione@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Cittadella 1-0 Alcione
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-desenzano-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:CITTADELLA | Serie C · Girone A | ج19 | ✈️ | Desenzano 🇮
  🇹
 DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone A
+ الإيطالي الدرجة الثالثة · Girone A\nالملعب: Tr
+ e Stelle-Francesco Ghizzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-desenzano-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T113000Z
 DTEND:20261220T131500Z
 SUMMARY:Desenzano - Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Tre Stelle-Francesco Ghizzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-pergolettese-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CITTADELLA | Serie C · Girone A | ج20 | ✈️ | Pergolettese 
  🇮🇹
 DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone A
+ الإيطالي الدرجة الثالثة · Girone A\nالملعب: St
+ adio Giuseppe Voltini
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-pergolettese-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Pergolettese - Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Giuseppe Voltini
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-cittadella-renate-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CITTADELLA | Serie C · Girone A | ج21 | 🏟️ | Renate 🇮🇹
@@ -392,17 +412,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-cittadella-renate@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Cittadella - Renate · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-lumezzane-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CITTADELLA | Serie C · Girone A | ج22 | ✈️ | Lumezzane 🇮
@@ -412,7 +433,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-lumezzane-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Lumezzane - Cittadella · TBD
@@ -422,7 +443,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-cittadella-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CITTADELLA | Serie C · Girone A | ج23 | 🏟️ | Carpi 🇮🇹
@@ -431,17 +452,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-cittadella-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Cittadella - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-juventus-next-gen-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CITTADELLA | Serie C · Girone A | ج24 | ✈️ | Juventus Next Ge
@@ -451,17 +473,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-juventus-next-gen-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Juventus Next Gen - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Giuseppe Moccagatta
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-cittadella-ospitaletto-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:CITTADELLA | Serie C · Girone A | ج25 | 🏟️ | Ospitaletto 
@@ -471,17 +494,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-cittadella-ospitaletto@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Cittadella - Ospitaletto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-lecco-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CITTADELLA | Serie C · Girone A | ج26 | ✈️ | Lecco 🇮🇹
@@ -490,17 +514,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-lecco-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Lecco - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-albinoleffe-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CITTADELLA | Serie C · Girone A | ج27 | ✈️ | AlbinoLeffe 🇮
@@ -510,17 +535,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-albinoleffe-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:AlbinoLeffe - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Atleti Azzurri d'Italia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-cittadella-novara-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CITTADELLA | Serie C · Girone A | ج28 | 🏟️ | Novara 🇮🇹
@@ -529,17 +555,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-cittadella-novara@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cittadella - Novara · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-arzignano-valchiampo-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CITTADELLA | Serie C · Girone A | ج29 | ✈️ | Arzignano Valchi
@@ -549,17 +576,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-arzignano-valchiampo-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Arzignano Valchiampo - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Tommaso Dal Molin
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-cittadella-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CITTADELLA | Serie C · Girone A | ج30 | 🏟️ | Union Brescia 
@@ -569,17 +597,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-cittadella-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Cittadella - Union Brescia · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-treviso-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:CITTADELLA | Serie C · Girone A | ج31 | ✈️ | Treviso 🇮🇹
@@ -588,17 +617,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-treviso-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Treviso - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Omobono Tenni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-cittadella-giana-erminio-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CITTADELLA | Serie C · Girone A | ج32 | 🏟️ | Giana Erminio 
@@ -608,17 +638,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-cittadella-giana-erminio@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Cittadella - Giana Erminio · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-folgore-caratese-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CITTADELLA | Serie C · Girone A | ج33 | ✈️ | Folgore Caratese
@@ -628,17 +659,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-folgore-caratese-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Folgore Caratese - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:XXV Aprile
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-cittadella-trento-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:CITTADELLA | Serie C · Girone A | ج34 | 🏟️ | Trento 🇮🇹
@@ -647,17 +679,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-cittadella-trento@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Cittadella - Trento · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-pro-vercelli-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:CITTADELLA | Serie C · Girone A | ج35 | ✈️ | Pro Vercelli 
@@ -667,17 +700,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-pro-vercelli-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Pro Vercelli - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-cittadella-dolomiti-bellunesi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CITTADELLA | Serie C · Girone A | ج36 | 🏟️ | Dolomiti Bellun
@@ -687,17 +721,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-cittadella-dolomiti-bellunesi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cittadella - Dolomiti Bellunesi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-alcione-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:CITTADELLA | Serie C · Girone A | ج37 | ✈️ | Alcione 🇮🇹
@@ -706,17 +741,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-alcione-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Alcione - Cittadella · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Ferruccio (Seregno)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-cittadella-desenzano-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CITTADELLA | Serie C · Girone A | ج38 | 🏟️ | Desenzano 🇮
@@ -726,12 +762,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-cittadella-desenzano@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Cittadella - Desenzano · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 END:VCALENDAR

@@ -8,251 +8,291 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:superligtr-20260815-gaziantep-fk-alanyaspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج1 | 🏟
  ️ | Alanyaspor 🇹🇷
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260815-gaziantep-fk-alanyaspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T183000Z
 DTEND:20260815T201500Z
 SUMMARY:Gaziantep FK 1-1 Alanyaspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260823-eyupspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج2 | ✈️
   | Eyüpspor 🇹🇷
 DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260823-eyupspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260823T160000Z
 DTEND:20260823T174500Z
 SUMMARY:Eyüpspor 0-1 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260829-gaziantep-fk-rizespor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج3 | 🏟
  ️ | Rizespor 🇹🇷
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260829-gaziantep-fk-rizespor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260829T183000Z
 DTEND:20260829T201500Z
 SUMMARY:Gaziantep FK 1-2 Rizespor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260907-goztepe-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج4 | ✈️
   | Göztepe 🇹🇷
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260907-goztepe-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260907T140000Z
 DTEND:20260907T154500Z
 SUMMARY:Göztepe 2-4 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260914-gaziantep-fk-fenerbahce-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج5 | 🏟
  ️ | Fenerbahçe 🇹🇷
 DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260914-gaziantep-fk-fenerbahce@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260914T170000Z
 DTEND:20260914T184500Z
 SUMMARY:Gaziantep FK 0-0 Fenerbahçe
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260919-kocaelispor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج6 | ✈️
   | Kocaelispor 🇹🇷
 DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · الدوري 
- التركي الممتاز
+ التركي الممتاز\nالملعب: Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260919-kocaelispor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260919T140000Z
 DTEND:20260919T154500Z
 SUMMARY:Kocaelispor 2-0 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-gaziantep-fk-corum-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج7 | 🏟
  ️ | Çorum 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Gaziant
+ ep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-gaziantep-fk-corum@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Gaziantep FK 0-3 Çorum
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-basaksehir-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج8 | ✈️
   | Başakşehir 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Başak
+ şehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-basaksehir-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Başakşehir 2-1 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-gaziantep-fk-erzurumspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج9 | 🏟
  ️ | Erzurumspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Gaziant
+ ep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-gaziantep-fk-erzurumspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Gaziantep FK 1-3 Erzurumspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-trabzonspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج10 | ✈
  ️ | Trabzonspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Papara 
+ Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-trabzonspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Trabzonspor 2-0 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-gaziantep-fk-kas-mpasa-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج11 | 🏟
  ️ | Kasımpaşa 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Gaziant
+ ep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-gaziantep-fk-kas-mpasa@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Gaziantep FK 0-2 Kasımpaşa
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-genclerbirligi-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج12 | ✈
  ️ | Gençlerbirliği 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-genclerbirligi-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gençlerbirliği 1-0 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-gaziantep-fk-amedspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج13 | 🏟
  ️ | Amedspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Gaziant
+ ep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-gaziantep-fk-amedspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Gaziantep FK 1-2 Amedspor
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-konyaspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج14 | ✈
  ️ | Konyaspor 🇹🇷
-DESCRIPTION:الدوري التركي الممتاز
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Medaş 
+ Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-konyaspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Konyaspor 2-0 Gaziantep FK
 DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Medaş Konya Büyükşehir
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261213-gaziantep-fk-besiktas-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج15 | 🏟
+ ️ | Beşiktaş 🇹🇷
+DESCRIPTION:الدوري التركي الممتاز\nالملعب: Gaziant
+ ep Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261213-gaziantep-fk-besiktas@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Gaziantep FK 1-3 Beşiktaş
+DESCRIPTION:الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-samsunspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج16 | ✈
@@ -262,16 +302,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-samsunspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Samsunspor - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-gaziantep-fk-galatasaray-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج17 | 🏟
@@ -281,16 +322,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-gaziantep-fk-galatasaray@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Gaziantep FK - Galatasaray · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-alanyaspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج18 | ✈
@@ -300,16 +342,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-alanyaspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Alanyaspor - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-gaziantep-fk-eyupspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج19 | 🏟
@@ -319,16 +362,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-gaziantep-fk-eyupspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gaziantep FK - Eyüpspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-rizespor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج20 | ✈
@@ -338,16 +382,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-rizespor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Rizespor - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Yeni Rize Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-gaziantep-fk-goztepe-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج21 | 🏟
@@ -357,16 +402,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-gaziantep-fk-goztepe@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Gaziantep FK - Göztepe · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-fenerbahce-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج22 | ✈
@@ -376,16 +422,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-fenerbahce-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Fenerbahçe - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-gaziantep-fk-kocaelispor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج23 | 🏟
@@ -395,16 +442,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-gaziantep-fk-kocaelispor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Gaziantep FK - Kocaelispor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-corum-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج24 | ✈
@@ -414,7 +462,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-corum-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Çorum - Gaziantep FK · TBD
@@ -423,7 +471,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-gaziantep-fk-basaksehir-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج25 | 🏟
@@ -433,16 +481,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-gaziantep-fk-basaksehir@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Gaziantep FK - Başakşehir · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-erzurumspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج26 | ✈
@@ -452,16 +501,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-erzurumspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Erzurumspor - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-gaziantep-fk-trabzonspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج27 | 🏟
@@ -471,16 +521,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-gaziantep-fk-trabzonspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Gaziantep FK - Trabzonspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kas-mpasa-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج28 | ✈
@@ -490,16 +541,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kas-mpasa-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Kasımpaşa - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-gaziantep-fk-genclerbirligi-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج29 | 🏟
@@ -509,16 +561,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-gaziantep-fk-genclerbirligi@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Gaziantep FK - Gençlerbirliği · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-amedspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج30 | ✈
@@ -528,16 +581,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-amedspor-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Amedspor - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-gaziantep-fk-konyaspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج31 | 🏟
@@ -547,16 +601,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-gaziantep-fk-konyaspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Gaziantep FK - Konyaspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-besiktas-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج32 | ✈
@@ -566,16 +621,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-besiktas-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Beşiktaş - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-gaziantep-fk-samsunspor-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج33 | 🏟
@@ -585,16 +641,17 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-gaziantep-fk-samsunspor@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Gaziantep FK - Samsunspor · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-galatasaray-gaziantep-fk-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:GAZIANTEP | الدوري التركي الممتاز | ج34 | ✈
@@ -604,11 +661,12 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-galatasaray-gaziantep-fk@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Galatasaray - Gaziantep FK · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري التركي الممتاز
+LOCATION:Rams Park
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-ehlerange-sporting-bertrange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SPORTING BERTRANGE | Lüksemburg Kupası | Birinci tur | ✈️ | E
@@ -17,7 +17,7 @@ DESCRIPTION:Lüksemburg Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-ehlerange-sporting-bertrange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Ehlerange 1-3 Sporting Bertrange
@@ -25,54 +25,56 @@ DESCRIPTION:Lüksemburg Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sporting-bertrange-marisca-mersch-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SPORTING BERTRANGE | Lüksemburg Kupası | Ikinci tur | 🏟️ | M
  arisca Mersch 🇱🇺
-DESCRIPTION:Lüksemburg Kupası
+DESCRIPTION:Lüksemburg Kupası\nStadyum: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sporting-bertrange-marisca-mersch@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sporting Bertrange 3-2 Marisca Mersch
 DESCRIPTION:Lüksemburg Kupası
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SPORTING BERTRANGE | Lüksemburg Kupası | Son 32 turu | 🏟️ | 
  Hostert 🇱🇺
-DESCRIPTION:Lüksemburg Kupası
+DESCRIPTION:Lüksemburg Kupası\nStadyum: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Sporting Bertrange 3-2 Hostert
 DESCRIPTION:Lüksemburg Kupası
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-minerva-lintgen-sporting-bertrange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SPORTING BERTRANGE | Lüksemburg Kupası | Son 16 turu | ✈️ | M
  inerva Lintgen 🇱🇺
-DESCRIPTION:Saat onay bekliyor · Lüksemburg Kupası
+DESCRIPTION:Lüksemburg Kupası\nStadyum: Stade Jean Donnersbach
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-minerva-lintgen-sporting-bertrange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Minerva Lintgen - Sporting Bertrange · TBD
-DESCRIPTION:Onay bekleniyor: başlama saati henüz resmî değil. · Lükse
- mburg Kupası
+SUMMARY:Minerva Lintgen 5-0 Sporting Bertrange
+DESCRIPTION:Lüksemburg Kupası
+LOCATION:Stade Jean Donnersbach
 END:VEVENT
 END:VCALENDAR

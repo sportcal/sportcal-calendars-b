@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-ehlerange-sporting-bertrange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SPORTING BERTRANGE | Кубок Люксембург | Первый
@@ -17,7 +17,7 @@ DESCRIPTION:Кубок Люксембург
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-ehlerange-sporting-bertrange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Ehlerange 1-3 Sporting Bertrange
@@ -25,56 +25,59 @@ DESCRIPTION:Кубок Люксембург
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sporting-bertrange-marisca-mersch-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SPORTING BERTRANGE | Кубок Люксембург | Второй
   раунд | 🏟️ | Marisca Mersch 🇱🇺
-DESCRIPTION:Кубок Люксембург
+DESCRIPTION:Кубок Люксембург\nСтадион: Stade de Luxem
+ bourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sporting-bertrange-marisca-mersch@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sporting Bertrange 3-2 Marisca Mersch
 DESCRIPTION:Кубок Люксембург
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SPORTING BERTRANGE | Кубок Люксембург | 1/16 фин
  ала | 🏟️ | Hostert 🇱🇺
-DESCRIPTION:Кубок Люксембург
+DESCRIPTION:Кубок Люксембург\nСтадион: Stade de Luxem
+ bourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Sporting Bertrange 3-2 Hostert
 DESCRIPTION:Кубок Люксембург
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-minerva-lintgen-sporting-bertrange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SPORTING BERTRANGE | Кубок Люксембург | 1/8 фина
  ла | ✈️ | Minerva Lintgen 🇱🇺
-DESCRIPTION:Время ожидает подтверждения · Куб
- ок Люксембург
+DESCRIPTION:Кубок Люксембург\nСтадион: Stade Jean Don
+ nersbach
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-minerva-lintgen-sporting-bertrange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Minerva Lintgen - Sporting Bertrange · TBD
-DESCRIPTION:Ожидает подтверждения: время нача
- ла пока не подтверждено официально. · Ку
- бок Люксембург
+SUMMARY:Minerva Lintgen 5-0 Sporting Bertrange
+DESCRIPTION:Кубок Люксембург
+LOCATION:Stade Jean Donnersbach
 END:VEVENT
 END:VCALENDAR

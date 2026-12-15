@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-bryansburn-rangers-killymoon-rangers-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:KILLYMOON RANGERS | Кубок Northern Ireland | Перший ра
  унд | ✈️ | Bryansburn Rangers 🇬🇧
-DESCRIPTION:Кубок Northern Ireland
+DESCRIPTION:Кубок Northern Ireland\nСтадіон: Ballywooley Park\,
+  [[Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-bryansburn-rangers-killymoon-rangers@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Bryansburn Rangers 1-3 Killymoon Rangers
 DESCRIPTION:Кубок Northern Ireland
+LOCATION:Ballywooley Park\, [[Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:KILLYMOON RANGERS | Кубок Northern Ireland | Другий ра
  унд | 🏟️ | Islandmagee 🇬🇧
-DESCRIPTION:Кубок Northern Ireland
+DESCRIPTION:Кубок Northern Ireland\nСтадіон: Mid Ulster Sports 
+ Arena\, Cookstown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killymoon Rangers 1-8 Islandmagee
 DESCRIPTION:Кубок Northern Ireland
+LOCATION:Mid Ulster Sports Arena\, Cookstown
 END:VEVENT
 END:VCALENDAR

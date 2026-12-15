@@ -8,20 +8,22 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-tondela-alverca-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ALVERCA | Κύπελλο Πορτογαλίας | Τρίτος γύ
  ρος | ✈️ | Tondela 🇵🇹
-DESCRIPTION:Κύπελλο Πορτογαλίας
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio J
+ oão Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-tondela-alverca@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Tondela 2-0 Alverca
 DESCRIPTION:Κύπελλο Πορτογαλίας\nΜετά την παρά
  ταση.
+LOCATION:Estádio João Cardoso
 END:VEVENT
 END:VCALENDAR

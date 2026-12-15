@@ -8,25 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260726-wit-georgia-samgurali-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SAMGURALI | كأس جورجيا | الدور الثالث | ✈️ 
  | WIT Georgia 🇬🇪
-DESCRIPTION:كأس جورجيا
+DESCRIPTION:كأس جورجيا\nالملعب: Mtskheta Park\, Mtskheta
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-wit-georgia-samgurali@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:WIT Georgia 2-2 Samgurali
 DESCRIPTION:كأس جورجيا\nSamgurali won 7–6 on penalties. After ex
  tra time.
+LOCATION:Mtskheta Park\, Mtskheta
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-samgurali-meshakhte-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:SAMGURALI | كأس جورجيا | دور الـ16 | 🏟️ | Mesha
@@ -35,7 +36,7 @@ DESCRIPTION:كأس جورجيا
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-samgurali-meshakhte@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Samgurali 1-0 Meshakhte
@@ -43,19 +44,21 @@ DESCRIPTION:كأس جورجيا\nبعد الوقت الإضافي.
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260826-dila-gori-samgurali-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:SAMGURALI | كأس جورجيا | ربع النهائي | ✈️ | 
  Dila Gori 🇬🇪
-DESCRIPTION:كأس جورجيا
+DESCRIPTION:كأس جورجيا\nالملعب: Tengiz Burjanadze Stadium\, 
+ Gori
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260826-dila-gori-samgurali@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Dila Gori 2-1 Samgurali
 DESCRIPTION:كأس جورجيا\nبعد الوقت الإضافي.
+LOCATION:Tengiz Burjanadze Stadium\, Gori
 END:VEVENT
 END:VCALENDAR

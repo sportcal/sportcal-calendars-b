@@ -8,54 +8,57 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-jeunesse-useldange-differdange-03-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:DIFFERDANGE | Luxembourgs pokal | Anden runde | ✈️ | Jeunesse U
  seldange 🇱🇺
-DESCRIPTION:Luxembourgs pokal
+DESCRIPTION:Luxembourgs pokal\nStadion: Stade Josy Barthel\, Luxembourg Cit
+ y
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-jeunesse-useldange-differdange-03@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Jeunesse Useldange 1-5 Differdange 03
 DESCRIPTION:Luxembourgs pokal
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-atert-bissen-differdange-03-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:DIFFERDANGE | Luxembourgs pokal | 16-delsfinale | ✈️ | Atert Bi
  ssen 🇱🇺
-DESCRIPTION:Luxembourgs pokal
+DESCRIPTION:Luxembourgs pokal\nStadion: Stade Klengbousbierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-atert-bissen-differdange-03@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Atert Bissen 1-3 Differdange 03
 DESCRIPTION:Luxembourgs pokal
+LOCATION:Stade Klengbousbierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:DIFFERDANGE | Luxembourgs pokal | Ottendedelsfinale | ✈️ | The 
  Belval Belvaux 🇱🇺
-DESCRIPTION:Tidspunkt afventer bekræftelse · Luxembourgs pokal
+DESCRIPTION:Luxembourgs pokal\nStadion: Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:The Belval Belvaux - Differdange 03 · TBD
-DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
- . · Luxembourgs pokal
+SUMMARY:The Belval Belvaux 2-7 Differdange 03
+DESCRIPTION:Luxembourgs pokal
+LOCATION:Stade FC The Belval
 END:VEVENT
 END:VCALENDAR

@@ -8,127 +8,141 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueby-20260322-belshina-bobruisk-dynamo-brest-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ1 | 🏟️ | Dyna
  mo Brest 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260322-belshina-bobruisk-dynamo-brest@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:Belshina Bobruisk 1-0 Dynamo Brest
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-dinamo-minsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ2 | ✈️ | Dinam
  o Minsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: National Sta
+ dium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-dinamo-minsk-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Dinamo Minsk 2-0 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:National Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-belshina-bobruisk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ3 | 🏟️ | Dnep
  r Mogilev 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-belshina-bobruisk-dnepr-mogilev@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Belshina Bobruisk 1-2 Dnepr Mogilev
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260420-arsenal-dzerzhinsk-belshina-bobruisk-dia@sport
  cal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ4 | ✈️ | Arsen
  al Dzerzhinsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Haradski Sta
+ dium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260420-arsenal-dzerzhinsk-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260420
 DTEND;VALUE=DATE:20260421
 SUMMARY:Arsenal Dzerzhinsk 2-0 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260426-belshina-bobruisk-gomel-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ5 | 🏟️ | Gome
  l 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260426-belshina-bobruisk-gomel@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Belshina Bobruisk 0-2 Gomel
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-neman-grodno-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ6 | ✈️ | Neman
   Grodno 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Stadyen FK M
+ insk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260502-neman-grodno-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:Neman Grodno 2-1 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Stadyen FK Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-belshina-bobruisk-vitebsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ7 | 🏟️ | Vite
  bsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-belshina-bobruisk-vitebsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Belshina Bobruisk 1-0 Vitebsk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-minsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ8 | ✈️ | Minsk
@@ -137,7 +151,7 @@ DESCRIPTION:ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-minsk-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Minsk 5-1 Belshina Bobruisk
@@ -146,215 +160,238 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk-dia@sport
  cal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ9 | 🏟️ | Naft
  an Novopolotsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Belshina Bobruisk 5-1 Naftan Novopolotsk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-slavia-mozyr-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ10 | ✈️ | Slav
  ia Mozyr 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Yunost Stadi
+ um
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-slavia-mozyr-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:Slavia Mozyr 2-1 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Yunost Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-belshina-bobruisk-bate-borisov-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ11 | 🏟️ | BAT
  E Borisov 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-belshina-bobruisk-bate-borisov@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Belshina Bobruisk 1-1 BATE Borisov
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-belshina-bobruisk-torpedo-belaz-zhodino-dia@sp
  ortcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ12 | 🏟️ | Tor
  pedo-BelAZ Zhodino 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-belshina-bobruisk-torpedo-belaz-zhodino@sportc
  al
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Belshina Bobruisk 0-2 Torpedo-BelAZ Zhodino
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260628-isloch-minsk-raion-belshina-bobruisk-dia@sport
  cal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ13 | ✈️ | Islo
  ch Minsk Raion 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Olympic Spor
+ ts and Recreation Center
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260628-isloch-minsk-raion-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Isloch Minsk Raion 4-0 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Olympic Sports and Recreation Center
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260705-belshina-bobruisk-baranovichi-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ14 | 🏟️ | Bar
  anovichi 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260705-belshina-bobruisk-baranovichi@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Belshina Bobruisk 1-1 Baranovichi
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260802-dynamo-brest-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ16 | ✈️ | Dyna
  mo Brest 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Regional Spo
+ rt Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260802-dynamo-brest-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Dynamo Brest 4-0 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260814-dnepr-mogilev-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ18 | ✈️ | Dnep
  r Mogilev 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260814-dnepr-mogilev-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:Dnepr Mogilev 1-1 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-belshina-bobruisk-arsenal-dzerzhinsk-dia@sport
  cal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ19 | 🏟️ | Ars
  enal Dzerzhinsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-belshina-bobruisk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Belshina Bobruisk 2-0 Arsenal Dzerzhinsk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-gomel-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ20 | ✈️ | Gome
  l 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Central Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-gomel-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Gomel 1-0 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-maxline-vitebsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ15 | ✈️ | Maxl
  ine Vitebsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Dinamo-Yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-maxline-vitebsk-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Maxline Vitebsk 1-1 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Dinamo-Yuni
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-belshina-bobruisk-neman-grodno-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ21 | 🏟️ | Nem
  an Grodno 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-belshina-bobruisk-neman-grodno@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Belshina Bobruisk 2-2 Neman Grodno
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-vitebsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ22 | ✈️ | Vite
@@ -363,7 +400,7 @@ DESCRIPTION:ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-vitebsk-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Vitebsk 1-1 Belshina Bobruisk
@@ -371,130 +408,144 @@ DESCRIPTION:ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260918-belshina-bobruisk-minsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ23 | 🏟️ | Min
  sk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260918-belshina-bobruisk-minsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Belshina Bobruisk 2-0 Minsk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk-dia@sport
  cal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ24 | ✈️ | Naft
  an Novopolotsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Atlant Stadi
+ um
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Naftan Novopolotsk 4-1 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Atlant Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-belshina-bobruisk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ25 | 🏟️ | Sla
  via Mozyr 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-belshina-bobruisk-slavia-mozyr@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Belshina Bobruisk 2-4 Slavia Mozyr
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-bate-borisov-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ26 | ✈️ | BATE
   Borisov 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Haradski Sta
+ dium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-bate-borisov-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BATE Borisov 0-1 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Haradski Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261028-belshina-bobruisk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ17 | 🏟️ | Din
  amo Minsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261028-belshina-bobruisk-dinamo-minsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Belshina Bobruisk 2-3 Dinamo Minsk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-torpedo-belaz-zhodino-belshina-bobruisk-dia@sp
  ortcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ27 | ✈️ | Torp
  edo-BelAZ Zhodino 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Torpedo Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-torpedo-belaz-zhodino-belshina-bobruisk@sportc
  al
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 Belshina Bobruisk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Torpedo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-belshina-bobruisk-isloch-minsk-raion-dia@sport
  cal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ28 | 🏟️ | Isl
  och Minsk Raion 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-belshina-bobruisk-isloch-minsk-raion@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Belshina Bobruisk 2-3 Isloch Minsk Raion
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-baranovichi-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ29 | ✈️ | Bara
@@ -503,7 +554,7 @@ DESCRIPTION:ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-baranovichi-belshina-bobruisk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Baranovichi 0-1 Belshina Bobruisk
@@ -511,19 +562,21 @@ DESCRIPTION:ליגת העל של בלארוס
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-belshina-bobruisk-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BELSHINA | ליגת העל של בלארוס | מ30 | 🏟️ | Max
  line Vitebsk 🇧🇾
-DESCRIPTION:ליגת העל של בלארוס
+DESCRIPTION:ליגת העל של בלארוס\nאצטדיון: Spartak Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-belshina-bobruisk-maxline-vitebsk@sportcal
-DTSTAMP:20261212T025259Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Belshina Bobruisk 0-2 Maxline Vitebsk
 DESCRIPTION:ליגת העל של בלארוס
+LOCATION:Spartak Stadium
 END:VEVENT
 END:VCALENDAR

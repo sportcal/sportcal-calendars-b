@@ -8,254 +8,269 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:del2-20260918-eispiraten-crimmitschau-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج1 | ✈️ | Eispiraten Cri
  mmitschau 🇩🇪
 DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: Eisstadion im Sahnpark(cap: 5
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260918-eispiraten-crimmitschau-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260918T173000Z
 DTEND:20260918T191500Z
 SUMMARY:Eispiraten Crimmitschau 1-4 Düsseldorfer EG
 DESCRIPTION:دي إي إل 2
+LOCATION:Eisstadion im Sahnpark(cap: 5
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260920-ev-landshut-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج2 | ✈️ | EV Landshut 
  🇩🇪
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: VR-Bank Landshut Arena(capacity: 4448 [after stadium r
+ enovation])
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260920-ev-landshut-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260920T150000Z
 DTEND:20260920T164500Z
 SUMMARY:EV Landshut 5-6 Düsseldorfer EG
 DESCRIPTION:دي إي إل 2\nDüsseldorfer EG won the shootout.
+LOCATION:VR-Bank Landshut Arena(capacity: 4448 [after stadium renovation])
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260925-ravensburg-towerstars-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج3 | ✈️ | Ravensburg Tow
  erstars 🇩🇪
 DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: Eissporthalle Ravensburg
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260925-ravensburg-towerstars-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260925T180000Z
 DTEND:20260925T194500Z
 SUMMARY:Ravensburg Towerstars 1-2 Düsseldorfer EG
 DESCRIPTION:دي إي إل 2
+LOCATION:Eissporthalle Ravensburg
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260927-dusseldorfer-eg-ecdc-memmingen-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج4 | 🏟️ | ECDC Memminge
  n 🇩🇪
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20260927-dusseldorfer-eg-ecdc-memmingen@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260927T150000Z
 DTEND:20260927T164500Z
 SUMMARY:Düsseldorfer EG 2-0 ECDC Memmingen
 DESCRIPTION:دي إي إل 2
+LOCATION:PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261002-starbulls-rosenheim-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج5 | ✈️ | Starbulls Rose
  nheim 🇩🇪
 DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: SPIE Arena(capacity: 4
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261002-starbulls-rosenheim-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261002T173000Z
 DTEND:20261002T191500Z
 SUMMARY:Starbulls Rosenheim 1-3 Düsseldorfer EG
 DESCRIPTION:دي إي إل 2
+LOCATION:SPIE Arena(capacity: 4
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261004-dusseldorfer-eg-blue-devils-weiden-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج6 | 🏟️ | Blue Devils W
  eiden 🇩🇪
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261004-dusseldorfer-eg-blue-devils-weiden@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261004T150000Z
 DTEND:20261004T164500Z
 SUMMARY:Düsseldorfer EG 5-1 Blue Devils Weiden
 DESCRIPTION:دي إي إل 2
+LOCATION:PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261009-lausitzer-fuchse-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج7 | ✈️ | Lausitzer Füc
  hse 🇩🇪
 DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: Eisstadion Weißwasser
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261009-lausitzer-fuchse-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261009T173000Z
 DTEND:20261009T191500Z
 SUMMARY:Lausitzer Füchse 3-4 Düsseldorfer EG
 DESCRIPTION:دي إي إل 2\nDüsseldorfer EG won the shootout.
+LOCATION:Eisstadion Weißwasser
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261011-dusseldorfer-eg-dresdner-eislowen-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج8 | 🏟️ | Dresdner Eisl
  öwen 🇩🇪
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261011-dusseldorfer-eg-dresdner-eislowen@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261011T150000Z
 DTEND:20261011T164500Z
 SUMMARY:Düsseldorfer EG 6-1 Dresdner Eislöwen
 DESCRIPTION:دي إي إل 2
+LOCATION:PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261016-dusseldorfer-eg-ehc-freiburg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج9 | 🏟️ | EHC Freiburg 
  🇩🇪
 DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261016-dusseldorfer-eg-ehc-freiburg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261016T173000Z
 DTEND:20261016T191500Z
 SUMMARY:Düsseldorfer EG 5-3 EHC Freiburg
 DESCRIPTION:دي إي إل 2
+LOCATION:PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261218-blue-devils-weiden-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج26 | ✈️ | Blue Devils W
  eiden 🇩🇪
 DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: Hans-Schröpf-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261218-blue-devils-weiden-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261218T190000Z
 DTEND:20261218T204500Z
 SUMMARY:Blue Devils Weiden - Düsseldorfer EG
 DESCRIPTION:دي إي إل 2
+LOCATION:Hans-Schröpf-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261220-starbulls-rosenheim-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج27 | ✈️ | Starbulls Ros
  enheim 🇩🇪
 DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: SPIE Arena(capacity: 4
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261220-starbulls-rosenheim-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T160000Z
 DTEND:20261220T174500Z
 SUMMARY:Starbulls Rosenheim - Düsseldorfer EG
 DESCRIPTION:دي إي إل 2
+LOCATION:SPIE Arena(capacity: 4
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261223-dusseldorfer-eg-ecdc-memmingen-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج28 | 🏟️ | ECDC Memming
  en 🇩🇪
 DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261223-dusseldorfer-eg-ecdc-memmingen@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261223T183000Z
 DTEND:20261223T201500Z
 SUMMARY:Düsseldorfer EG - ECDC Memmingen
 DESCRIPTION:دي إي إل 2
+LOCATION:PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261226-ravensburg-towerstars-dusseldorfer-eg-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج29 | ✈️ | Ravensburg To
  werstars 🇩🇪
 DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: Eissporthalle Ravensburg
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261226-ravensburg-towerstars-dusseldorfer-eg@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261226T173000Z
 DTEND:20261226T191500Z
 SUMMARY:Ravensburg Towerstars - Düsseldorfer EG
 DESCRIPTION:دي إي إل 2
+LOCATION:Eissporthalle Ravensburg
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261228-dusseldorfer-eg-ev-landshut-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:DÜSSELDORFER EG | دي إي إل 2 | ج30 | 🏟️ | EV Landshut 
  🇩🇪
 DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · دي إي إ
- ل 2
+ ل 2\nالملعب: PSD Bank Dome
 END:VEVENT
 BEGIN:VEVENT
 UID:del2-20261228-dusseldorfer-eg-ev-landshut@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261228T183000Z
 DTEND:20261228T201500Z
 SUMMARY:Düsseldorfer EG - EV Landshut
 DESCRIPTION:دي إي إل 2
+LOCATION:PSD Bank Dome
 END:VEVENT
 END:VCALENDAR

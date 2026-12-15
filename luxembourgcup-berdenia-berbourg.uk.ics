@@ -9,57 +9,60 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alliance-aischdall-berdenia-berbourg-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:BERDENIA BERBOURG | Кубок Люксембург | Другий 
  раунд | ✈️ | Alliance Äischdall 🇱🇺
-DESCRIPTION:Кубок Люксембург
+DESCRIPTION:Кубок Люксембург\nСтадіон: Stade Koeriche
+ rberg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alliance-aischdall-berdenia-berbourg@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alliance Äischdall 0-7 Berdenia Berbourg
 DESCRIPTION:Кубок Люксембург
+LOCATION:Stade Koericherberg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-berdenia-berbourg-jeunesse-esch-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:BERDENIA BERBOURG | Кубок Люксембург | 1/16 фіна
  лу | 🏟️ | Jeunesse Esch 🇱🇺
-DESCRIPTION:Кубок Люксембург
+DESCRIPTION:Кубок Люксембург\nСтадіон: Stade Josy Bar
+ thel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-berdenia-berbourg-jeunesse-esch@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Berdenia Berbourg 3-3 Jeunesse Esch
 DESCRIPTION:Кубок Люксембург\nBerdenia Berbourg won 4–3 on
   penalties. After extra time.
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union-dia@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:BERDENIA BERBOURG | Кубок Люксембург | 1/8 фіна
  лу | 🏟️ | Racing Union 🇱🇺
-DESCRIPTION:Час очікує підтвердження · Кубок Л
- юксембург
+DESCRIPTION:Кубок Люксембург\nСтадіон: Stade Josy Bar
+ thel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Berdenia Berbourg - Racing Union · TBD
-DESCRIPTION:Очікує підтвердження: час початку 
- ще не підтверджено офіційно. · Кубок Люк
- сембург
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Berdenia Berbourg 1-6 Racing Union
+DESCRIPTION:Кубок Люксембург
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 END:VCALENDAR

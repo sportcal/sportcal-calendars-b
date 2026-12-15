@@ -8,52 +8,55 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260425-mertskhali-machakhela-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:MERTSKHALI | Puchar Gruzja | Runda wstępna | 🏟️ | Machakhela 
  🇬🇪
-DESCRIPTION:Puchar Gruzja
+DESCRIPTION:Puchar Gruzja\nStadion: Central stadium Ozurgeti\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260425-mertskhali-machakhela@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Mertskhali 2-1 Machakhela
 DESCRIPTION:Puchar Gruzja
+LOCATION:Central stadium Ozurgeti\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260524-odishi-2-mertskhali-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:MERTSKHALI | Puchar Gruzja | Pierwsza runda | ✈️ | Odishi-2 
  🇬🇪
-DESCRIPTION:Puchar Gruzja
+DESCRIPTION:Puchar Gruzja\nStadion: Mikheil Meskhi Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260524-odishi-2-mertskhali@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Odishi-2 1-5 Mertskhali
 DESCRIPTION:Puchar Gruzja\nPo dogrywce.
+LOCATION:Mikheil Meskhi Stadium\, Tbilisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260626-mertskhali-gori-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:MERTSKHALI | Puchar Gruzja | Druga runda | 🏟️ | Gori 🇬🇪
-DESCRIPTION:Puchar Gruzja
+DESCRIPTION:Puchar Gruzja\nStadion: Central stadium Ozurgeti\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260626-mertskhali-gori@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Mertskhali 1-3 Gori
 DESCRIPTION:Puchar Gruzja
+LOCATION:Central stadium Ozurgeti\, Georgia
 END:VEVENT
 END:VCALENDAR

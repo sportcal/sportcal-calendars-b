@@ -8,41 +8,43 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20261016-cambrian-united-trethomas-bluebirds-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:CAMBRIAN | Walesn cup | Toinen kierros | 🏟️ | Trethomas Bluebi
  rds 🇬🇧
-DESCRIPTION:Walesn cup
+DESCRIPTION:Walesn cup\nStadion: The M&P 3G Stadium\, Clydach Vale
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-cambrian-united-trethomas-bluebirds@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Cambrian United 5-0 Trethomas Bluebirds
 DESCRIPTION:Walesn cup
+LOCATION:The M&P 3G Stadium\, Clydach Vale
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261115-cambrian-united-bangor-city-1876-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:CAMBRIAN | Walesn cup | Kolmas kierros | 🏟️ | Bangor City 1876
   🇬🇧
-DESCRIPTION:Walesn cup
+DESCRIPTION:Walesn cup\nStadion: The M&P 3G Stadium\, Clydach Vale
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261115-cambrian-united-bangor-city-1876@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Cambrian United 1-0 Bangor City 1876
 DESCRIPTION:Walesn cup
+LOCATION:The M&P 3G Stadium\, Clydach Vale
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CAMBRIAN | Walesn cup | Neljäs kierros | ✈️ | Caernarfon Town 
@@ -51,11 +53,12 @@ DESCRIPTION:Aika vahvistamatta · Walesn cup
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Caernarfon Town - Cambrian United · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Walesn cup
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 END:VCALENDAR

@@ -8,262 +8,285 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:superligtr-20260815-genclerbirligi-fenerbahce-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه1 | 🏟️ | Fenerbahçe 
  🇹🇷
-DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260815-genclerbirligi-fenerbahce@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T183000Z
 DTEND:20260815T201500Z
 SUMMARY:Gençlerbirliği 2-1 Fenerbahçe
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260823-goztepe-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه2 | ✈️ | Göztepe 🇹
  🇷
-DESCRIPTION:شروع: 17:30 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260823-goztepe-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260823T153000Z
 DTEND:20260823T171500Z
 SUMMARY:Göztepe 0-1 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260828-genclerbirligi-erzurumspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه3 | 🏟️ | Erzurumspor 
  🇹🇷
-DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260828-genclerbirligi-erzurumspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260828T183000Z
 DTEND:20260828T201500Z
 SUMMARY:Gençlerbirliği 1-1 Erzurumspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-trabzonspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه4 | ✈️ | Trabzonspor 
  🇹🇷
-DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-trabzonspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260906T170000Z
 DTEND:20260906T184500Z
 SUMMARY:Trabzonspor 5-0 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260913-genclerbirligi-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه5 | 🏟️ | Kasımpaşa 
  🇹🇷
-DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260913-genclerbirligi-kas-mpasa@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260913T140000Z
 DTEND:20260913T154500Z
 SUMMARY:Gençlerbirliği 1-2 Kasımpaşa
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260919-basaksehir-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه6 | ✈️ | Başakşehir 
  🇹🇷
-DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · سوپرلیگ ترکیه\n
+ ورزشگاه: Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260919-basaksehir-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260919T170000Z
 DTEND:20260919T184500Z
 SUMMARY:Başakşehir 4-0 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-genclerbirligi-amedspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه7 | 🏟️ | Amedspor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-genclerbirligi-amedspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Gençlerbirliği 2-2 Amedspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-genclerbirligi-galatasaray-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه8 | 🏟️ | Galatasaray 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-genclerbirligi-galatasaray@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Gençlerbirliği 0-1 Galatasaray
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-konyaspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه9 | ✈️ | Konyaspor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Medaş Konya Büyük
+ şehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-konyaspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Konyaspor 2-0 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-genclerbirligi-alanyaspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه10 | 🏟️ | Alanyaspor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-genclerbirligi-alanyaspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Gençlerbirliği 5-0 Alanyaspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-besiktas-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه11 | ✈️ | Beşiktaş 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-besiktas-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Beşiktaş 3-0 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-genclerbirligi-gaziantep-fk-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه12 | 🏟️ | Gaziantep F
  K 🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-genclerbirligi-gaziantep-fk@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gençlerbirliği 1-0 Gaziantep FK
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-samsunspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه13 | ✈️ | Samsunspor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Samsun 19 Mayıs Sta
+ dium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-samsunspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Samsunspor 3-1 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-genclerbirligi-eyupspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه14 | 🏟️ | Eyüpspor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-genclerbirligi-eyupspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Gençlerbirliği 0-0 Eyüpspor
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-kocaelispor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه15 | ✈️ | Kocaelispor 
  🇹🇷
-DESCRIPTION:سوپرلیگ ترکیه
+DESCRIPTION:سوپرلیگ ترکیه\nورزشگاه: Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-kocaelispor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Kocaelispor 2-1 Gençlerbirliği
 DESCRIPTION:سوپرلیگ ترکیه
+LOCATION:Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-genclerbirligi-corum-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه16 | 🏟️ | Çorum 🇹
@@ -273,16 +296,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-genclerbirligi-corum@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Gençlerbirliği - Çorum · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-rizespor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه17 | ✈️ | Rizespor 
@@ -292,16 +316,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-rizespor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rizespor - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Yeni Rize Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-fenerbahce-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه18 | ✈️ | Fenerbahçe 
@@ -311,16 +336,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-fenerbahce-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Fenerbahçe - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-genclerbirligi-goztepe-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه19 | 🏟️ | Göztepe 
@@ -330,16 +356,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-genclerbirligi-goztepe@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gençlerbirliği - Göztepe · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-erzurumspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه20 | ✈️ | Erzurumspor 
@@ -349,16 +376,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-erzurumspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Erzurumspor - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-genclerbirligi-trabzonspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه21 | 🏟️ | Trabzonspor
@@ -368,16 +396,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-genclerbirligi-trabzonspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Gençlerbirliği - Trabzonspor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-kas-mpasa-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه22 | ✈️ | Kasımpaşa 
@@ -387,16 +416,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-kas-mpasa-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Kasımpaşa - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-genclerbirligi-basaksehir-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه23 | 🏟️ | Başakşehi
@@ -406,16 +436,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-genclerbirligi-basaksehir@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Gençlerbirliği - Başakşehir · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-amedspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه24 | ✈️ | Amedspor 
@@ -425,16 +456,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-amedspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Amedspor - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-galatasaray-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه25 | ✈️ | Galatasaray 
@@ -444,16 +476,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-galatasaray-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Galatasaray - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Rams Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-genclerbirligi-konyaspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه26 | 🏟️ | Konyaspor 
@@ -463,16 +496,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-genclerbirligi-konyaspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Gençlerbirliği - Konyaspor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-alanyaspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه27 | ✈️ | Alanyaspor 
@@ -482,16 +516,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-alanyaspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Alanyaspor - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-genclerbirligi-besiktas-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه28 | 🏟️ | Beşiktaş 
@@ -501,16 +536,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-genclerbirligi-besiktas@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Gençlerbirliği - Beşiktaş · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-gaziantep-fk-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه29 | ✈️ | Gaziantep FK
@@ -520,16 +556,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-gaziantep-fk-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Gaziantep FK - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-genclerbirligi-samsunspor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه30 | 🏟️ | Samsunspor 
@@ -539,16 +576,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-genclerbirligi-samsunspor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Gençlerbirliği - Samsunspor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-eyupspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه31 | ✈️ | Eyüpspor 
@@ -558,16 +596,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-eyupspor-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Eyüpspor - Gençlerbirliği · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-genclerbirligi-kocaelispor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه32 | 🏟️ | Kocaelispor
@@ -577,16 +616,17 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-genclerbirligi-kocaelispor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Gençlerbirliği - Kocaelispor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-corum-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه33 | ✈️ | Çorum 🇹
@@ -596,7 +636,7 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-corum-genclerbirligi@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Çorum - Gençlerbirliği · TBD
@@ -605,7 +645,7 @@ DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-genclerbirligi-rizespor-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:GENÇLER | سوپرلیگ ترکیه | ه34 | 🏟️ | Rizespor 
@@ -615,11 +655,12 @@ DESCRIPTION:زمان در انتظار تأیید · سوپرلیگ ترک
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-genclerbirligi-rizespor@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Gençlerbirliği - Rizespor · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · سوپرلیگ ترکیه
+LOCATION:Eryaman
 END:VEVENT
 END:VCALENDAR

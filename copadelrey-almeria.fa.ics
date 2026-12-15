@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:copadelrey-20261027-castellonense-almeria-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ALMERÍA | کوپا دل ری | دور اول - Grup 3 | ✈️ | C
@@ -18,7 +18,7 @@ DESCRIPTION:شروع: 19:45 (Europe/Madrid) · کوپا دل ری\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-castellonense-almeria@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T184500Z
 DTEND:20261027T203000Z
 SUMMARY:Castellonense 1-2 Almería
@@ -27,20 +27,20 @@ LOCATION:Antonio Escuriet\, Castelló
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261202-almeria-granada-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ALMERÍA | کوپا دل ری | دور دوم - Grup 2 | 🏟️ | 
- Granada 🇪🇸
+ Granada CF 🇪🇸
 DESCRIPTION:شروع: 20:00 (Europe/Madrid) · کوپا دل ری\nورزش
  گاه: UD Almería Stadium\, Almería
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261202-almeria-granada@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261202T190000Z
 DTEND:20261202T204500Z
-SUMMARY:Almería 0-2 Granada
+SUMMARY:Almería 0-2 Granada CF
 DESCRIPTION:کوپا دل ری
 LOCATION:UD Almería Stadium\, Almería
 END:VEVENT

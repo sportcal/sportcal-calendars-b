@@ -8,75 +8,83 @@ X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Premier League.
 X-SPORTCAL-COMBINED:kazcup,premierleaguekz
 BEGIN:VEVENT
 UID:premierleaguekz-20260307-ordabasy-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т1 | 🏟️ 
  | Irtysh Pavlodar 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260307-ordabasy-irtysh-pavlodar@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:Ordabasy 2-2 Irtysh Pavlodar
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-zhenis-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т2 | ✈️ |
   Zhenis 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Asta
+ na Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-zhenis-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Zhenis 0-2 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-ordabasy-kaisar-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т3 | 🏟️ 
  | Kaisar 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-ordabasy-kaisar@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Ordabasy 2-0 Kaisar
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-ordabasy-atyrau-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т4 | 🏟️ 
  | Atyrau 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-ordabasy-atyrau@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Ordabasy 1-1 Atyrau
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-akademiya-ontustik-ordabasy-dia@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:ORDABASY | Кубок Казахстан | Перший раунд 
@@ -86,7 +94,7 @@ DESCRIPTION:Початок: 12:00 (Europe/Madrid) · Кубок Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-akademiya-ontustik-ordabasy@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260408T100000Z
 DTEND:20260408T114500Z
 SUMMARY:Akademiya Ontustik 2-4 Ordabasy
@@ -95,41 +103,45 @@ LOCATION:Namys Stadium\, Shymkent
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-astana-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т5 | ✈️ |
   Astana 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Asta
+ na Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-astana-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Astana 1-1 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260418-ordabasy-okzhetpes-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т6 | 🏟️ 
  | Okzhetpes 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260418-ordabasy-okzhetpes@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Ordabasy 2-1 Okzhetpes
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-kyzylzhar-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т7 | ✈️ |
@@ -138,7 +150,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260425-kyzylzhar-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Kyzylzhar 1-2 Ordabasy
@@ -146,7 +158,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260430-ordabasy-caspiy-dia@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:ORDABASY | Кубок Казахстан | Другий раунд 
@@ -156,7 +168,7 @@ DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260430-ordabasy-caspiy@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260430T150000Z
 DTEND:20260430T164500Z
 SUMMARY:Ordabasy 3-0 Caspiy
@@ -165,41 +177,45 @@ LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-ordabasy-aktobe-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т8 | 🏟️ 
  | Aktobe 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-ordabasy-aktobe@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Ordabasy 2-0 Aktobe
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260510-altai-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т9 | ✈️ |
   Altai 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Khan
+  Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260510-altai-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Altai 0-0 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-ordabasy-zhetysu-dia@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:ORDABASY | Кубок Казахстан | Чвертьфінали
@@ -209,7 +225,7 @@ DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-ordabasy-zhetysu@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260513T150000Z
 DTEND:20260513T164500Z
 SUMMARY:Ordabasy 1-0 Zhetysu
@@ -218,24 +234,26 @@ LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-ordabasy-zhetysu-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т10 | 🏟️
   | Zhetysu 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-ordabasy-zhetysu@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Ordabasy 2-1 Zhetysu
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-tobol-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т11 | ✈️ 
@@ -244,7 +262,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-tobol-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Tobol 0-3 Ordabasy
@@ -252,24 +270,26 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-ordabasy-kairat-almaty-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т12 | 🏟️
   | Kairat Almaty 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-ordabasy-kairat-almaty@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:Ordabasy 2-1 Kairat Almaty
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-yelimay-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т13 | ✈️ 
@@ -278,7 +298,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-yelimay-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Yelimay 1-3 Ordabasy
@@ -286,24 +306,26 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260620-ordabasy-kaspiy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т14 | 🏟️
   | Kaspiy 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260620-ordabasy-kaspiy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Ordabasy 2-0 Kaspiy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-ulytau-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т15 | ✈️ 
@@ -312,7 +334,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-ulytau-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Ulytau 0-1 Ordabasy
@@ -320,24 +342,26 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-ordabasy-ulytau-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т16 | 🏟️
   | Ulytau 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-ordabasy-ulytau@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Ordabasy 1-0 Ulytau
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260711-kaspiy-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т17 | ✈️ 
@@ -346,7 +370,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260711-kaspiy-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:Kaspiy 3-2 Ordabasy
@@ -354,7 +378,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260715-ordabasy-altai-dia@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260715
 DTEND;VALUE=DATE:20260716
 SUMMARY:ORDABASY | Кубок Казахстан | Півфінали | 
@@ -364,7 +388,7 @@ DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260715-ordabasy-altai@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260715T150000Z
 DTEND:20260715T164500Z
 SUMMARY:Ordabasy 3-1 Altai
@@ -373,58 +397,64 @@ LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260719-ordabasy-yelimay-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т18 | 🏟️
   | Yelimay 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260719-ordabasy-yelimay@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:Ordabasy 3-1 Yelimay
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-kairat-almaty-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т19 | ✈️ 
  | Kairat Almaty 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Alma
+ ty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-kairat-almaty-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Kairat Almaty 2-1 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260802-ordabasy-tobol-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т20 | 🏟️
   | Tobol 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260802-ordabasy-tobol@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Ordabasy 2-0 Tobol
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260808-zhetysu-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т21 | ✈️ 
@@ -433,7 +463,7 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260808-zhetysu-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Zhetysu 0-4 Ordabasy
@@ -441,24 +471,26 @@ DESCRIPTION:Прем'єр-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260815-ordabasy-altai-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т22 | 🏟️
   | Altai 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260815-ordabasy-altai@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Ordabasy 3-1 Altai
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260819-altai-ordabasy-dia@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:ORDABASY | Кубок Казахстан | Півфінали | ✈
@@ -468,7 +500,7 @@ DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260819-altai-ordabasy@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260819T130000Z
 DTEND:20260819T144500Z
 SUMMARY:Altai 1-2 Ordabasy
@@ -477,143 +509,159 @@ LOCATION:Vostok Stadium\, Oskemen
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260829-ordabasy-kyzylzhar-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т24 | 🏟️
   | Kyzylzhar 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260829-ordabasy-kyzylzhar@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Ordabasy 3-0 Kyzylzhar
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-okzhetpes-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т25 | ✈️ 
  | Okzhetpes 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Okzh
+ etpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-okzhetpes-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Okzhetpes 2-1 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-ordabasy-astana-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т26 | 🏟️
   | Astana 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-ordabasy-astana@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Ordabasy 1-0 Astana
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-atyrau-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т27 | ✈️ 
  | Atyrau 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Muna
+ ishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-atyrau-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Atyrau 0-3 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261011-kaisar-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т28 | ✈️ 
  | Kaisar 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Gani
+  Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261011-kaisar-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Kaisar 1-4 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-aktobe-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т23 | ✈️ 
  | Aktobe 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Cent
+ ral Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-aktobe-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Aktobe 1-3 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261024-ordabasy-zhenis-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т29 | 🏟️
   | Zhenis 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Kazh
+ ymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261024-ordabasy-zhenis@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ordabasy 1-1 Zhenis
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-irtysh-pavlodar-ordabasy-dia@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ORDABASY | Прем'єр-ліга Білорусь | Т30 | ✈️ 
  | Irtysh Pavlodar 🇰🇿
-DESCRIPTION:Прем'єр-ліга Казахстан
+DESCRIPTION:Прем'єр-ліга Казахстан\nСтадіон: Cent
+ ral Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-irtysh-pavlodar-ordabasy@sportcal
-DTSTAMP:20261212T025239Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Irtysh Pavlodar 2-0 Ordabasy
 DESCRIPTION:Прем'єр-ліга Казахстан
+LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20261107-ordabasy-kaisar-dia@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ORDABASY | Кубок Казахстан | Фінал | 🏟️ | K
@@ -623,7 +671,7 @@ DESCRIPTION:Початок: 12:00 (Europe/Madrid) · Кубок Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20261107-ordabasy-kaisar@sportcal
-DTSTAMP:20261212T025240Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261107T110000Z
 DTEND:20261107T124500Z
 SUMMARY:Ordabasy 4-1 Kaisar

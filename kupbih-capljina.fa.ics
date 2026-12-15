@@ -8,7 +8,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:kupbih-20261028-slavija-sarajevo-capljina-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ČAPLJINA | جام بوسنی و هرزگوین | مرحله یک
@@ -18,7 +18,7 @@ DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام بوسنی و هرز
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261028-slavija-sarajevo-capljina@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Slavija Sarajevo 0-1 Čapljina
@@ -27,7 +27,7 @@ LOCATION:Gradski stadion Slavija\, Istočno Sarajevo
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-capljina-bosna-visoko-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ČAPLJINA | جام بوسنی و هرزگوین | مرحله یک
@@ -37,11 +37,12 @@ DESCRIPTION:زمان در انتظار تأیید · جام بوسنی و
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-capljina-bosna-visoko@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Čapljina - Bosna Visoko · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · جام بوسنی و هرزگوین
+LOCATION:Bjelave
 END:VEVENT
 END:VCALENDAR

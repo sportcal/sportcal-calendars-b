@@ -8,279 +8,297 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueam-20260731-van-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K1 | ✈️ | Van 
  🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260731-van-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Van 1-4 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-ararat-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K2 | ✈️ | Ararat 
  Yerevan 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-ararat-yerevan-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Ararat Yerevan 1-2 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-fc-ararat-armenia-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K4 | ✈️ | FC Arar
  at-Armenia 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Football Academy Stadium (Yer
+ evan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-fc-ararat-armenia-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:FC Ararat-Armenia 1-1 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260831-sardarapat-syunik-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K5 | 🏟️ | Syunik
   🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260831-sardarapat-syunik@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Sardarapat 3-1 Syunik
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-shirak-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K6 | ✈️ | Shirak 
  🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-shirak-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Shirak 2-0 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260909-sardarapat-pyunik-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K3 | 🏟️ | Pyunik
   🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260909-sardarapat-pyunik@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:Sardarapat 2-4 Pyunik
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260913-sardarapat-alashkert-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K7 | 🏟️ | Alashk
  ert 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260913-sardarapat-alashkert@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Sardarapat 1-1 Alashkert
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260919-bkma-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K8 | ✈️ | BKMA Ye
  revan 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Yerevan Football Academy Stad
+ ium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260919-bkma-yerevan-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BKMA Yerevan 1-1 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K9 | 🏟️ | Noah 
  🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sardarapat 1-5 Noah
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261016-gandzasar-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K10 | ✈️ | Gandza
  sar 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261016-gandzasar-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Gandzasar 1-2 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261022-sardarapat-urartu-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K11 | 🏟️ | Urart
  u 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261022-sardarapat-urartu@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:Sardarapat 0-0 Urartu
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261030-sardarapat-van-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K12 | 🏟️ | Van 
  🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261030-sardarapat-van@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Sardarapat 2-2 Van
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-sardarapat-ararat-yerevan-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K13 | 🏟️ | Arara
  t Yerevan 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-sardarapat-ararat-yerevan@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Sardarapat 1-0 Ararat Yerevan
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-pyunik-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K14 | ✈️ | Pyunik
   🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Freedom Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-pyunik-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Pyunik 2-2 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Freedom Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261130-sardarapat-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K15 | 🏟️ | FC Ar
  arat-Armenia 🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261130-sardarapat-fc-ararat-armenia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Sardarapat 0-4 FC Ararat-Armenia
 DESCRIPTION:Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261204-syunik-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K16 | ✈️ | Syunik
   🇦🇲
-DESCRIPTION:Armenian Premier League
+DESCRIPTION:Armenian Premier League\nStadion: Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261204-syunik-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Syunik 1-1 Sardarapat
 DESCRIPTION:Armenian Premier League
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-alashkert-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K18 | ✈️ | Alashk
@@ -289,16 +307,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-alashkert-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Alashkert - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-sardarapat-bkma-yerevan-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K19 | 🏟️ | BKMA 
@@ -307,16 +326,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-sardarapat-bkma-yerevan@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Sardarapat - BKMA Yerevan · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K20 | ✈️ | Noah 
@@ -325,16 +345,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Noah - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Vahagn Tumasyan Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-sardarapat-gandzasar-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K21 | 🏟️ | Gandz
@@ -343,16 +364,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-sardarapat-gandzasar@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Sardarapat - Gandzasar · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-urartu-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K22 | ✈️ | Urartu
@@ -361,16 +383,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-urartu-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Urartu - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Urartu Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-van-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K23 | ✈️ | Van 
@@ -379,16 +402,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-van-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Van - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-ararat-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K24 | ✈️ | Ararat
@@ -397,16 +421,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-ararat-yerevan-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Ararat Yerevan - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-sardarapat-pyunik-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K25 | 🏟️ | Pyuni
@@ -415,16 +440,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-sardarapat-pyunik@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Sardarapat - Pyunik · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-fc-ararat-armenia-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K26 | ✈️ | FC Ara
@@ -433,16 +459,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-fc-ararat-armenia-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:FC Ararat-Armenia - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Football Academy Stadium (Yerevan)
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-sardarapat-syunik-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K27 | 🏟️ | Syuni
@@ -451,16 +478,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-sardarapat-syunik@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Sardarapat - Syunik · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-shirak-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K28 | ✈️ | Shirak
@@ -469,16 +497,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-shirak-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Shirak - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-sardarapat-alashkert-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K29 | 🏟️ | Alash
@@ -487,16 +516,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-sardarapat-alashkert@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Sardarapat - Alashkert · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-bkma-yerevan-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K30 | ✈️ | BKMA Y
@@ -505,16 +535,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-bkma-yerevan-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:BKMA Yerevan - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K31 | 🏟️ | Noah 
@@ -523,16 +554,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Sardarapat - Noah · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-gandzasar-sardarapat-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K32 | ✈️ | Gandza
@@ -541,16 +573,17 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-gandzasar-sardarapat@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Gandzasar - Sardarapat · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Gandzasar Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-sardarapat-urartu-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:SARDARAPAT | Valko-Venäjän Premier League | K33 | 🏟️ | Urart
@@ -559,11 +592,12 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-sardarapat-urartu@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Sardarapat - Urartu · TBD
 DESCRIPTION:Vahvistusta odotetaan: aloitusaika ei ole vielä virallinen. ·
   Armenian Premier League
+LOCATION:Academy Stadium
 END:VEVENT
 END:VCALENDAR

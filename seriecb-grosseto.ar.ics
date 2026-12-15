@@ -8,280 +8,295 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:seriecb-20260823-grosseto-spezia-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GROSSETO | Serie C · Girone B | ج1 | 🏟️ | Spezia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260823-grosseto-spezia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Grosseto 1-1 Spezia
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260829-ostiamare-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:GROSSETO | Serie C · Girone B | ج2 | ✈️ | Ostiamare 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Pasquale Giannattasio
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260829-ostiamare-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Ostiamare 1-2 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Pasquale Giannattasio
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260906-grosseto-torres-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:GROSSETO | Serie C · Girone B | ج3 | 🏟️ | Torres 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260906-grosseto-torres@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Grosseto 2-0 Torres
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260912-pianese-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GROSSETO | Serie C · Girone B | ج4 | ✈️ | Pianese 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Comunale
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260912-pianese-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Pianese 0-0 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Comunale
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260916-grosseto-campobasso-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:GROSSETO | Serie C · Girone B | ج5 | 🏟️ | Campobasso 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260916-grosseto-campobasso@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:Grosseto 2-2 Campobasso
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260920-grosseto-perugia-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:GROSSETO | Serie C · Girone B | ج6 | 🏟️ | Perugia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260920-grosseto-perugia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Grosseto 2-0 Perugia
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260926-pineto-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:GROSSETO | Serie C · Girone B | ج7 | ✈️ | Pineto 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Pavone-Mariani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260926-pineto-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Pineto 0-4 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Pavone-Mariani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261003-grosseto-sambenedettese-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:GROSSETO | Serie C · Girone B | ج8 | 🏟️ | Sambenedettese 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261003-grosseto-sambenedettese@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Grosseto 1-3 Sambenedettese
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261010-vis-pesaro-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:GROSSETO | Serie C · Girone B | ج9 | ✈️ | Vis Pesaro 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Tonino Benelli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261010-vis-pesaro-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Vis Pesaro 2-3 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Tonino Benelli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261016-livorno-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:GROSSETO | Serie C · Girone B | ج10 | ✈️ | Livorno 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Armando Picchi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261016-livorno-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Livorno 4-4 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Armando Picchi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261025-grosseto-reggiana-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:GROSSETO | Serie C · Girone B | ج11 | 🏟️ | Reggiana 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261025-grosseto-reggiana@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Grosseto 2-0 Reggiana
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261031-vado-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:GROSSETO | Serie C · Girone B | ج12 | ✈️ | Vado 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Ferruccio Chittolina
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261031-vado-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Vado 2-2 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Ferruccio Chittolina
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261108-grosseto-pescara-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GROSSETO | Serie C · Girone B | ج13 | 🏟️ | Pescara 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261108-grosseto-pescara@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Grosseto 1-3 Pescara
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261114-gubbio-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:GROSSETO | Serie C · Girone B | ج14 | ✈️ | Gubbio 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Pietro Barbetti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261114-gubbio-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Gubbio 3-2 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Pietro Barbetti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261123-grosseto-guidonia-montecelio-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:GROSSETO | Serie C · Girone B | ج15 | 🏟️ | Guidonia Montecel
  io 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261123-grosseto-guidonia-montecelio@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Grosseto 1-2 Guidonia Montecelio
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261130-latina-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:GROSSETO | Serie C · Girone B | ج16 | ✈️ | Latina 🇮🇹
@@ -290,7 +305,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261130-latina-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Latina 4-1 Grosseto
@@ -299,80 +314,86 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261206-grosseto-atalanta-u23-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:GROSSETO | Serie C · Girone B | ج17 | 🏟️ | Atalanta U23 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261206-grosseto-atalanta-u23@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Grosseto 0-0 Atalanta U23
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261213-ravenna-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:GROSSETO | Serie C · Girone B | ج18 | ✈️ | Ravenna 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Bruno Benelli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261213-ravenna-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Ravenna 5-0 Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Bruno Benelli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261218-grosseto-forli-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:GROSSETO | Serie C · Girone B | ج19 | 🏟️ | Forlì 🇮🇹
 DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone B
+ الإيطالي الدرجة الثالثة · Girone B\nالملعب: St
+ adio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261218-grosseto-forli@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261218T193000Z
 DTEND:20261218T211500Z
 SUMMARY:Grosseto - Forlì
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270102-spezia-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:GROSSETO | Serie C · Girone B | ج20 | ✈️ | Spezia 🇮🇹
 DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone B
+ الإيطالي الدرجة الثالثة · Girone B\nالملعب: Al
+ berto Picco
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270102-spezia-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270102T133000Z
 DTEND:20270102T151500Z
 SUMMARY:Spezia - Grosseto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Alberto Picco
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270110-grosseto-ostiamare-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:GROSSETO | Serie C · Girone B | ج21 | 🏟️ | Ostiamare 🇮
@@ -382,17 +403,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270110-grosseto-ostiamare@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Grosseto - Ostiamare · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270117-torres-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:GROSSETO | Serie C · Girone B | ج22 | ✈️ | Torres 🇮🇹
@@ -401,17 +423,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270117-torres-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Torres - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Vanni Sanna
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270124-grosseto-pianese-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:GROSSETO | Serie C · Girone B | ج23 | 🏟️ | Pianese 🇮🇹
@@ -420,17 +443,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270124-grosseto-pianese@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Grosseto - Pianese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270131-campobasso-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:GROSSETO | Serie C · Girone B | ج24 | ✈️ | Campobasso 🇮
@@ -440,17 +464,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270131-campobasso-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Campobasso - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270207-perugia-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:GROSSETO | Serie C · Girone B | ج25 | ✈️ | Perugia 🇮🇹
@@ -459,17 +484,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270207-perugia-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Perugia - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Renato Curi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270210-grosseto-pineto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:GROSSETO | Serie C · Girone B | ج26 | 🏟️ | Pineto 🇮🇹
@@ -478,17 +504,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270210-grosseto-pineto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Grosseto - Pineto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270214-sambenedettese-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:GROSSETO | Serie C · Girone B | ج27 | ✈️ | Sambenedettese 
@@ -498,17 +525,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270214-sambenedettese-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Sambenedettese - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Riviera delle Palme
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270221-grosseto-vis-pesaro-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:GROSSETO | Serie C · Girone B | ج28 | 🏟️ | Vis Pesaro 🇮
@@ -518,17 +546,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270221-grosseto-vis-pesaro@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Grosseto - Vis Pesaro · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270228-grosseto-livorno-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:GROSSETO | Serie C · Girone B | ج29 | 🏟️ | Livorno 🇮🇹
@@ -537,17 +566,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270228-grosseto-livorno@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Grosseto - Livorno · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270303-reggiana-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:GROSSETO | Serie C · Girone B | ج30 | ✈️ | Reggiana 🇮🇹
@@ -556,17 +586,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270303-reggiana-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Reggiana - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Mapei Stadium - Città del Tricolore
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270307-grosseto-vado-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:GROSSETO | Serie C · Girone B | ج31 | 🏟️ | Vado 🇮🇹
@@ -575,17 +606,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270307-grosseto-vado@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Grosseto - Vado · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270314-pescara-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:GROSSETO | Serie C · Girone B | ج32 | ✈️ | Pescara 🇮🇹
@@ -594,17 +626,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270314-pescara-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Pescara - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Adriatico
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270321-grosseto-gubbio-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:GROSSETO | Serie C · Girone B | ج33 | 🏟️ | Gubbio 🇮🇹
@@ -613,17 +646,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270321-grosseto-gubbio@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Grosseto - Gubbio · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270327-guidonia-montecelio-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:GROSSETO | Serie C · Girone B | ج34 | ✈️ | Guidonia Monteceli
@@ -633,17 +667,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270327-guidonia-montecelio-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Guidonia Montecelio - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Città dell'Aria
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270404-grosseto-latina-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:GROSSETO | Serie C · Girone B | ج35 | 🏟️ | Latina 🇮🇹
@@ -652,17 +687,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270404-grosseto-latina@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Grosseto - Latina · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270411-atalanta-u23-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:GROSSETO | Serie C · Girone B | ج36 | ✈️ | Atalanta U23 🇮
@@ -672,17 +708,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270411-atalanta-u23-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Atalanta U23 - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Comunale (Caravaggio)
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270418-grosseto-ravenna-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:GROSSETO | Serie C · Girone B | ج37 | 🏟️ | Ravenna 🇮🇹
@@ -691,17 +728,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270418-grosseto-ravenna@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Grosseto - Ravenna · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270425-forli-grosseto-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:GROSSETO | Serie C · Girone B | ج38 | ✈️ | Forlì 🇮🇹
@@ -710,12 +748,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270425-forli-grosseto@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Forlì - Grosseto · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone B
+LOCATION:Tullo Morgagni
 END:VEVENT
 END:VCALENDAR

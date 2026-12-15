@@ -8,41 +8,45 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:GIL VICENTE | גביע פורטוגל | סיבוב שלישי | ✈
  ️ | União de Santarém 🇵🇹
-DESCRIPTION:גביע פורטוגל
+DESCRIPTION:גביע פורטוגל\nאצטדיון: Campo Chã das Padeira
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:União de Santarém 2-3 Gil Vicente
 DESCRIPTION:גביע פורטוגל\nלאחר הארכה.
+LOCATION:Campo Chã das Padeiras
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GIL VICENTE | גביע פורטוגל | סיבוב רביעי | 
  🏟️ | Olhanense 🇵🇹
-DESCRIPTION:גביע פורטוגל
+DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio Cidade de Bar
+ celos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gil Vicente 3-1 Olhanense
 DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:GIL VICENTE | גביע פורטוגל | סיבוב חמישי | 
@@ -51,11 +55,12 @@ DESCRIPTION:השעה ממתינה לאישור · גביע פורטוגל
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Gil Vicente - Sporting Braga · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · גביע פורטוגל
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 END:VCALENDAR

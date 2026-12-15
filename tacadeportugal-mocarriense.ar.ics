@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-fazendense-mocarriense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MOÇARRIENSE | كأس البرتغال | الدور الأول | 
  ✈️ | Fazendense 🇵🇹
-DESCRIPTION:كأس البرتغال
+DESCRIPTION:كأس البرتغال\nالملعب: Estadio Dr. Jose Sousa G
+ omes\, Fazendas de Almeirim|
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-fazendense-mocarriense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Fazendense 1-0 Moçarriense
 DESCRIPTION:كأس البرتغال
+LOCATION:Estadio Dr. Jose Sousa Gomes\, Fazendas de Almeirim|
 END:VEVENT
 END:VCALENDAR

@@ -8,36 +8,39 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-bryansburn-rangers-killymoon-rangers-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:KILLYMOON RANGERS | Northern Ireland Kupası | Birinci tur | ✈️
   | Bryansburn Rangers 🇬🇧
-DESCRIPTION:Northern Ireland Kupası
+DESCRIPTION:Northern Ireland Kupası\nStadyum: Ballywooley Park\, [[Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-bryansburn-rangers-killymoon-rangers@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Bryansburn Rangers 1-3 Killymoon Rangers
 DESCRIPTION:Northern Ireland Kupası
+LOCATION:Ballywooley Park\, [[Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:KILLYMOON RANGERS | Northern Ireland Kupası | Ikinci tur | 🏟️
   | Islandmagee 🇬🇧
-DESCRIPTION:Northern Ireland Kupası
+DESCRIPTION:Northern Ireland Kupası\nStadyum: Mid Ulster Sports Arena\, Co
+ okstown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killymoon Rangers 1-8 Islandmagee
 DESCRIPTION:Northern Ireland Kupası
+LOCATION:Mid Ulster Sports Arena\, Cookstown
 END:VEVENT
 END:VCALENDAR

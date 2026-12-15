@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-castrense-louletano-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LOULETANO | Κύπελλο Πορτογαλίας | Πρώτος γ
  ύρος | ✈️ | Castrense 🇵🇹
-DESCRIPTION:Κύπελλο Πορτογαλίας
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: [[Estádio
+  Municipal 25 de Abril\, Castro Verde]]
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-castrense-louletano@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Castrense 0-1 Louletano
 DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:[[Estádio Municipal 25 de Abril\, Castro Verde]]
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-serpa-louletano-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LOULETANO | Κύπελλο Πορτογαλίας | Δεύτερο
@@ -34,7 +36,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-serpa-louletano@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Serpa 1-2 Louletano
@@ -43,19 +45,21 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nΜετά την παρά
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-louletano-rio-ave-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LOULETANO | Κύπελλο Πορτογαλίας | Τρίτος γ
  ύρος | 🏟️ | Rio Ave 🇵🇹
-DESCRIPTION:Κύπελλο Πορτογαλίας
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio A
+ lgarve\, Faro
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-louletano-rio-ave@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Louletano 0-1 Rio Ave
 DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Algarve\, Faro
 END:VEVENT
 END:VCALENDAR

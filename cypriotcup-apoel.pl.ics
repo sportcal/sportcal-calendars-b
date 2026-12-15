@@ -8,24 +8,25 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:cypriotcup-20261028-apoel-chalkanoras-idaliou-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:APOEL | Puchar Cypru | Pierwsza runda | 🏟️ | Chalkanoras Idali
  ou 🇨🇾
-DESCRIPTION:Puchar Cypru
+DESCRIPTION:Puchar Cypru\nStadion: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261028-apoel-chalkanoras-idaliou@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:APOEL 5-2 Chalkanoras Idaliou
 DESCRIPTION:Puchar Cypru
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-apoel-aris-limassol-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:APOEL | Puchar Cypru | Druga runda | 🏟️ | Aris Limassol 🇨
@@ -34,11 +35,12 @@ DESCRIPTION:Godzina do potwierdzenia · Puchar Cypru
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-apoel-aris-limassol@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:APOEL - Aris Limassol · TBD
 DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
  e oficjalna. · Puchar Cypru
+LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 END:VCALENDAR

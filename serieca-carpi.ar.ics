@@ -8,373 +8,395 @@ X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:serieca-20260821-union-brescia-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:CARPI | Serie C · Girone A | ج1 | ✈️ | Union Brescia 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260821-union-brescia-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Union Brescia 3-1 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260830-carpi-juventus-next-gen-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:CARPI | Serie C · Girone A | ج2 | 🏟️ | Juventus Next Gen 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260830-carpi-juventus-next-gen@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Carpi 3-3 Juventus Next Gen
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-albinoleffe-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CARPI | Serie C · Girone A | ج3 | ✈️ | AlbinoLeffe 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Atleti Azzurri d'Italia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-albinoleffe-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:AlbinoLeffe 0-1 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Atleti Azzurri d'Italia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-carpi-cittadella-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CARPI | Serie C · Girone A | ج4 | 🏟️ | Cittadella 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-carpi-cittadella@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Carpi 1-2 Cittadella
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-carpi-ospitaletto-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:CARPI | Serie C · Girone A | ج5 | 🏟️ | Ospitaletto 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-carpi-ospitaletto@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Carpi 2-2 Ospitaletto
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-novara-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CARPI | Serie C · Girone A | ج6 | ✈️ | Novara 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-novara-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Novara 2-2 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260927-carpi-arzignano-valchiampo-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:CARPI | Serie C · Girone A | ج7 | 🏟️ | Arzignano Valchiampo 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260927-carpi-arzignano-valchiampo@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Carpi 0-3 Arzignano Valchiampo
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261003-pro-vercelli-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CARPI | Serie C · Girone A | ج8 | ✈️ | Pro Vercelli 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261003-pro-vercelli-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Pro Vercelli 2-0 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261010-pergolettese-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CARPI | Serie C · Girone A | ج9 | ✈️ | Pergolettese 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Giuseppe Voltini
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261010-pergolettese-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Pergolettese 2-1 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Giuseppe Voltini
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261017-carpi-lumezzane-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CARPI | Serie C · Girone A | ج10 | 🏟️ | Lumezzane 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261017-carpi-lumezzane@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Carpi 3-1 Lumezzane
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-alcione-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CARPI | Serie C · Girone A | ج11 | ✈️ | Alcione 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Ferruccio (Seregno)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-alcione-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Alcione 1-2 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Ferruccio (Seregno)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-carpi-renate-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CARPI | Serie C · Girone A | ج12 | 🏟️ | Renate 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-carpi-renate@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Carpi 0-5 Renate
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261108-folgore-caratese-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CARPI | Serie C · Girone A | ج13 | ✈️ | Folgore Caratese 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: XXV Aprile
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261108-folgore-caratese-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Folgore Caratese 0-0 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:XXV Aprile
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261114-carpi-giana-erminio-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:CARPI | Serie C · Girone A | ج14 | 🏟️ | Giana Erminio 🇮
  🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261114-carpi-giana-erminio@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Carpi 1-1 Giana Erminio
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261122-dolomiti-bellunesi-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:CARPI | Serie C · Girone A | ج15 | ✈️ | Dolomiti Bellunesi 
  🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261122-dolomiti-bellunesi-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Dolomiti Bellunesi 1-1 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261128-carpi-lecco-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CARPI | Serie C · Girone A | ج16 | 🏟️ | Lecco 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261128-carpi-lecco@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Carpi 0-0 Lecco
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261205-desenzano-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CARPI | Serie C · Girone A | ج17 | ✈️ | Desenzano 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Tre Stelle-Francesco Ghizzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261205-desenzano-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Desenzano 0-0 Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Tre Stelle-Francesco Ghizzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-carpi-trento-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CARPI | Serie C · Girone A | ج18 | 🏟️ | Trento 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone A
+ rone A\nالملعب: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-carpi-trento@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Carpi 1-3 Trento
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-treviso-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:CARPI | Serie C · Girone A | ج19 | ✈️ | Treviso 🇮🇹
 DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone A
+ الإيطالي الدرجة الثالثة · Girone A\nالملعب: St
+ adio Omobono Tenni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-treviso-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T163000Z
 DTEND:20261220T181500Z
 SUMMARY:Treviso - Carpi
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Omobono Tenni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-carpi-union-brescia-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CARPI | Serie C · Girone A | ج20 | 🏟️ | Union Brescia 🇮
  🇹
 DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري 
- الإيطالي الدرجة الثالثة · Girone A
+ الإيطالي الدرجة الثالثة · Girone A\nالملعب: St
+ adio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-carpi-union-brescia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Carpi - Union Brescia
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-juventus-next-gen-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CARPI | Serie C · Girone A | ج21 | ✈️ | Juventus Next Gen 
@@ -384,17 +406,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-juventus-next-gen-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Juventus Next Gen - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Giuseppe Moccagatta
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-carpi-albinoleffe-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CARPI | Serie C · Girone A | ج22 | 🏟️ | AlbinoLeffe 🇮🇹
@@ -403,17 +426,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-carpi-albinoleffe@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Carpi - AlbinoLeffe · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-cittadella-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CARPI | Serie C · Girone A | ج23 | ✈️ | Cittadella 🇮🇹
@@ -422,17 +446,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-cittadella-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Cittadella - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-ospitaletto-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CARPI | Serie C · Girone A | ج24 | ✈️ | Ospitaletto 🇮🇹
@@ -441,17 +466,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-ospitaletto-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Ospitaletto - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-carpi-novara-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:CARPI | Serie C · Girone A | ج25 | 🏟️ | Novara 🇮🇹
@@ -460,17 +486,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-carpi-novara@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Carpi - Novara · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-arzignano-valchiampo-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CARPI | Serie C · Girone A | ج26 | ✈️ | Arzignano Valchiampo 
@@ -480,17 +507,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-arzignano-valchiampo-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Arzignano Valchiampo - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Tommaso Dal Molin
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-carpi-pro-vercelli-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CARPI | Serie C · Girone A | ج27 | 🏟️ | Pro Vercelli 🇮
@@ -500,17 +528,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-carpi-pro-vercelli@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Carpi - Pro Vercelli · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-carpi-pergolettese-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CARPI | Serie C · Girone A | ج28 | 🏟️ | Pergolettese 🇮
@@ -520,17 +549,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-carpi-pergolettese@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Carpi - Pergolettese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-lumezzane-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CARPI | Serie C · Girone A | ج29 | ✈️ | Lumezzane 🇮🇹
@@ -539,7 +569,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-lumezzane-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Lumezzane - Carpi · TBD
@@ -549,7 +579,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-carpi-alcione-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CARPI | Serie C · Girone A | ج30 | 🏟️ | Alcione 🇮🇹
@@ -558,17 +588,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-carpi-alcione@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Carpi - Alcione · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-renate-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:CARPI | Serie C · Girone A | ج31 | ✈️ | Renate 🇮🇹
@@ -577,7 +608,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-renate-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Renate - Carpi · TBD
@@ -587,7 +618,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-carpi-folgore-caratese-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CARPI | Serie C · Girone A | ج32 | 🏟️ | Folgore Caratese 
@@ -597,17 +628,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-carpi-folgore-caratese@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Carpi - Folgore Caratese · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-giana-erminio-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CARPI | Serie C · Girone A | ج33 | ✈️ | Giana Erminio 🇮
@@ -617,17 +649,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-giana-erminio-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Giana Erminio - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio comunale Città di Gorgonzola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-carpi-dolomiti-bellunesi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:CARPI | Serie C · Girone A | ج34 | 🏟️ | Dolomiti Bellunesi 
@@ -637,17 +670,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-carpi-dolomiti-bellunesi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Carpi - Dolomiti Bellunesi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-lecco-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:CARPI | Serie C · Girone A | ج35 | ✈️ | Lecco 🇮🇹
@@ -656,17 +690,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-lecco-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Lecco - Carpi · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-carpi-desenzano-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CARPI | Serie C · Girone A | ج36 | 🏟️ | Desenzano 🇮🇹
@@ -675,17 +710,18 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-carpi-desenzano@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Carpi - Desenzano · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-trento-carpi-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:CARPI | Serie C · Girone A | ج37 | ✈️ | Trento 🇮🇹
@@ -694,7 +730,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-trento-carpi@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Trento - Carpi · TBD
@@ -704,7 +740,7 @@ DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-carpi-treviso-dia@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CARPI | Serie C · Girone A | ج38 | 🏟️ | Treviso 🇮🇹
@@ -713,12 +749,13 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-carpi-treviso@sportcal
-DTSTAMP:20261213T184610Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Carpi - Treviso · TBD
 DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
   رسمي بعد. · الدوري الإيطالي الدرجة الثال
  ثة · Girone A
+LOCATION:Stadio Alberto Braglia
 END:VEVENT
 END:VCALENDAR

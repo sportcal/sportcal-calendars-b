@@ -8,58 +8,64 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:superligtr-20260816-besiktas-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 1η | ✈️ | Beşiktaş 🇹
  🇷
-DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260816-besiktas-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260816T183000Z
 DTEND:20260816T201500Z
 SUMMARY:Beşiktaş 1-0 Eyüpspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260823-eyupspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 2η | 🏟️ | Gaziantep FK 
  🇹🇷
-DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260823-eyupspor-gaziantep-fk@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260823T160000Z
 DTEND:20260823T174500Z
 SUMMARY:Eyüpspor 0-1 Gaziantep FK
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-eyupspor-alanyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 3η | 🏟️ | Alanyaspor 🇹
  🇷
-DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260830-eyupspor-alanyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260830T160000Z
 DTEND:20260830T174500Z
 SUMMARY:Eyüpspor 2-1 Alanyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-corum-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 4η | ✈️ | Çorum 🇹🇷
@@ -67,7 +73,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260906-corum-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Çorum 3-0 Eyüpspor
@@ -75,194 +81,207 @@ DESCRIPTION:Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260912-eyupspor-rizespor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 5η | 🏟️ | Rizespor 🇹
  🇷
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260912-eyupspor-rizespor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Eyüpspor 0-2 Rizespor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-fenerbahce-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 6η | ✈️ | Fenerbahçe 🇹
  🇷
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260920-fenerbahce-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260920T140000Z
 DTEND:20260920T154500Z
 SUMMARY:Fenerbahçe 8-0 Eyüpspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-eyupspor-goztepe-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 7η | 🏟️ | Göztepe 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-eyupspor-goztepe@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Eyüpspor 0-4 Göztepe
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-erzurumspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 8η | ✈️ | Erzurumspor 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-erzurumspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Erzurumspor 2-0 Eyüpspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-eyupspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 9η | 🏟️ | Kasımpaşa 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-eyupspor-kas-mpasa@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Eyüpspor 0-1 Kasımpaşa
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-amedspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 10η | ✈️ | Amedspor 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-amedspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Amedspor 5-1 Eyüpspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-eyupspor-kocaelispor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 11η | 🏟️ | Kocaelispor 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-eyupspor-kocaelispor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Eyüpspor 0-2 Kocaelispor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-trabzonspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 12η | ✈️ | Trabzonspor 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-trabzonspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Trabzonspor 1-0 Eyüpspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-eyupspor-basaksehir-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 13η | 🏟️ | Başakşehir 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-eyupspor-basaksehir@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Eyüpspor 1-5 Başakşehir
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-genclerbirligi-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 14η | ✈️ | Gençlerbirliğ
  i 🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-genclerbirligi-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Gençlerbirliği 0-0 Eyüpspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-eyupspor-galatasaray-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 15η | 🏟️ | Galatasaray 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-eyupspor-galatasaray@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Eyüpspor 0-4 Galatasaray
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-konyaspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 16η | ✈️ | Konyaspor 🇹
@@ -271,16 +290,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-konyaspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Konyaspor - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-eyupspor-samsunspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 17η | 🏟️ | Samsunspor 
@@ -289,16 +309,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-eyupspor-samsunspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Eyüpspor - Samsunspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-eyupspor-besiktas-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 18η | 🏟️ | Beşiktaş 
@@ -307,16 +328,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-eyupspor-besiktas@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Eyüpspor - Beşiktaş · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-gaziantep-fk-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 19η | ✈️ | Gaziantep FK 
@@ -325,16 +347,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-gaziantep-fk-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gaziantep FK - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-alanyaspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 20η | ✈️ | Alanyaspor 🇹
@@ -343,16 +366,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-alanyaspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Alanyaspor - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-eyupspor-corum-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 21η | 🏟️ | Çorum 🇹
@@ -361,16 +385,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-eyupspor-corum@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Eyüpspor - Çorum · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-rizespor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 22η | ✈️ | Rizespor 🇹
@@ -379,16 +404,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-rizespor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Rizespor - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Yeni Rize Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-eyupspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 23η | 🏟️ | Fenerbahçe 
@@ -397,16 +423,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-eyupspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Eyüpspor - Fenerbahçe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-goztepe-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 24η | ✈️ | Göztepe 🇹
@@ -415,16 +442,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-goztepe-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Göztepe - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-eyupspor-erzurumspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 25η | 🏟️ | Erzurumspor 
@@ -433,16 +461,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-eyupspor-erzurumspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Eyüpspor - Erzurumspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-kas-mpasa-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 26η | ✈️ | Kasımpaşa 
@@ -451,16 +480,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-kas-mpasa-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Kasımpaşa - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-eyupspor-amedspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 27η | 🏟️ | Amedspor 🇹
@@ -469,16 +499,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-eyupspor-amedspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Eyüpspor - Amedspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kocaelispor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 28η | ✈️ | Kocaelispor 
@@ -487,16 +518,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-kocaelispor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Kocaelispor - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-eyupspor-trabzonspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 29η | 🏟️ | Trabzonspor 
@@ -505,16 +537,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-eyupspor-trabzonspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Eyüpspor - Trabzonspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-basaksehir-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 30η | ✈️ | Başakşehir 
@@ -523,16 +556,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-basaksehir-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Başakşehir - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-eyupspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 31η | 🏟️ | Gençlerbirli
@@ -541,16 +575,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-eyupspor-genclerbirligi@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Eyüpspor - Gençlerbirliği · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-galatasaray-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 32η | ✈️ | Galatasaray 
@@ -559,16 +594,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-galatasaray-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Galatasaray - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Rams Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-eyupspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 33η | 🏟️ | Konyaspor 🇹
@@ -577,16 +613,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-eyupspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Eyüpspor - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-samsunspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:EYÜPSPOR | Σούπερ Λιγκ | 34η | ✈️ | Samsunspor 🇹
@@ -595,11 +632,12 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-samsunspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Samsunspor - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Samsun 19 Mayıs Stadium
 END:VEVENT
 END:VCALENDAR

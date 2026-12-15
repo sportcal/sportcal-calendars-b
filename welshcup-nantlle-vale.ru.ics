@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-nantlle-vale-corwen-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:NANTLLE VALE | Кубок Wales | Первый квалификац
@@ -18,46 +18,50 @@ DESCRIPTION:Время ожидает подтверждения · Куб
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-nantlle-vale-corwen@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Nantlle Vale - Corwen · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Ку
  бок Wales
+LOCATION:Maes Dulyn\, Penygroes
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-bethesda-athletic-nantlle-vale-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NANTLLE VALE | Кубок Wales | Второй квалификац
  ионный раунд | ✈️ | Bethesda Athletic 🇬🇧
-DESCRIPTION:Кубок Wales
+DESCRIPTION:Кубок Wales\nСтадион: Parc Meurig[[Bethesda\, Gwyne
+ dd|Bethesda]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-bethesda-athletic-nantlle-vale@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Bethesda Athletic 1-6 Nantlle Vale
 DESCRIPTION:Кубок Wales
+LOCATION:Parc Meurig[[Bethesda\, Gwynedd|Bethesda]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-nantlle-vale-penycae-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:NANTLLE VALE | Кубок Wales | Первый раунд | 🏟️
   | Penycae 🇬🇧
-DESCRIPTION:Кубок Wales
+DESCRIPTION:Кубок Wales\nСтадион: Maes Dulyn\, Penygroes
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260919-nantlle-vale-penycae@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nantlle Vale 3-6 Penycae
 DESCRIPTION:Кубок Wales
+LOCATION:Maes Dulyn\, Penygroes
 END:VEVENT
 END:VCALENDAR

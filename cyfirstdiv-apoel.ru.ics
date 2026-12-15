@@ -9,372 +9,406 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:cyfirstdiv-20260829-aek-larnaca-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:APOEL | Первый дивизион | Т1 | ✈️ | AEK Larnaca 
  🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSZ S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260829-aek-larnaca-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:AEK Larnaca 3-1 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSZ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260906-apoel-ael-limassol-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:APOEL | Первый дивизион | Т2 | 🏟️ | AEL Limasso
  l 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260906-apoel-ael-limassol@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:APOEL 6-0 AEL Limassol
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-anorthosis-famagusta-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:APOEL | Первый дивизион | Т3 | ✈️ | Anorthosis F
  amagusta 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSE S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-anorthosis-famagusta-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Anorthosis Famagusta 2-1 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSE Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-apollon-limassol-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:APOEL | Первый дивизион | Т4 | ✈️ | Apollon Lima
  ssol 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSO S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-apollon-limassol-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Apollon Limassol 2-2 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSO Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261010-apoel-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:APOEL | Первый дивизион | Т5 | 🏟️ | Nea Salamis
   Famagusta 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261010-apoel-nea-salamis-famagusta@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:APOEL 2-1 Nea Salamis Famagusta
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-pafos-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:APOEL | Первый дивизион | Т6 | ✈️ | Pafos 🇨
  🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: Steli
+ os Kyriakides Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-pafos-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Pafos 0-0 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:Stelios Kyriakides Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-apoel-omonia-29m-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:APOEL | Первый дивизион | Т7 | 🏟️ | Omonia 29M 
  🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-apoel-omonia-29m@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:APOEL 4-1 Omonia 29M
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-omonia-aradippou-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:APOEL | Первый дивизион | Т8 | ✈️ | Omonia Aradi
  ppou 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: Aradi
+ ppou Municipal Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-omonia-aradippou-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Omonia Aradippou 1-2 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:Aradippou Municipal Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-apoel-aris-limassol-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:APOEL | Первый дивизион | Т9 | 🏟️ | Aris Limass
  ol 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-apoel-aris-limassol@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:APOEL 3-1 Aris Limassol
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-nicosia-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:APOEL | Первый дивизион | Т10 | ✈️ | Omonia Nico
  sia 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-nicosia-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Omonia Nicosia 1-1 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261128-apoel-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:APOEL | Первый дивизион | Т11 | 🏟️ | Krasava EN
  Y Ypsonas 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261128-apoel-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:APOEL 1-0 Krasava ENY Ypsonas
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-karmiotissa-pano-polemidia-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:APOEL | Первый дивизион | Т12 | ✈️ | Karmiotissa
   Pano Polemidia 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: Ammoc
+ hostos Epistrofi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-karmiotissa-pano-polemidia-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Karmiotissa Pano Polemidia 0-3 APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:Ammochostos Epistrofi Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261205-apoel-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:APOEL | Первый дивизион | Т13 | 🏟️ | Olympiakos
   Nicosia 🇨🇾
-DESCRIPTION:Первый дивизион Кипра
+DESCRIPTION:Первый дивизион Кипра\nСтадион: GSP S
+ tadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261205-apoel-olympiakos-nicosia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:APOEL 1-0 Olympiakos Nicosia
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261212-apoel-aek-larnaca-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:APOEL | Первый дивизион | Т14 | 🏟️ | AEK Larnac
  a 🇨🇾
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261212-apoel-aek-larnaca@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261212T170000Z
 DTEND:20261212T184500Z
 SUMMARY:APOEL 1-0 AEK Larnaca
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-ael-limassol-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:APOEL | Первый дивизион | Т15 | ✈️ | AEL Limasso
  l 🇨🇾
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSO Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-ael-limassol-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T170000Z
 DTEND:20261220T184500Z
 SUMMARY:AEL Limassol - APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSO Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-apoel-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:APOEL | Первый дивизион | Т16 | 🏟️ | Anorthosis
   Famagusta 🇨🇾
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-apoel-anorthosis-famagusta@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:APOEL - Anorthosis Famagusta
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270109-apoel-apollon-limassol-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:APOEL | Первый дивизион | Т17 | 🏟️ | Apollon Li
  massol 🇨🇾
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270109-apoel-apollon-limassol@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270109T170000Z
 DTEND:20270109T184500Z
 SUMMARY:APOEL - Apollon Limassol
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270113-nea-salamis-famagusta-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:APOEL | Первый дивизион | Т18 | ✈️ | Nea Salamis
   Famagusta 🇨🇾
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSE Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270113-nea-salamis-famagusta-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270113T170000Z
 DTEND:20270113T184500Z
 SUMMARY:Nea Salamis Famagusta - APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSE Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-apoel-pafos-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:APOEL | Первый дивизион | Т19 | 🏟️ | Pafos 🇨
  🇾
 DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-apoel-pafos@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270117T170000Z
 DTEND:20270117T184500Z
 SUMMARY:APOEL - Pafos
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-29m-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:APOEL | Первый дивизион | Т20 | ✈️ | Omonia 29M 
  🇨🇾
 DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-29m-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270124T150000Z
 DTEND:20270124T164500Z
 SUMMARY:Omonia 29M - APOEL
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-apoel-omonia-aradippou-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:APOEL | Первый дивизион | Т21 | 🏟️ | Omonia Ara
  dippou 🇨🇾
 DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Первый дивиз
- ион Кипра
+ ион Кипра\nСтадион: GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-apoel-omonia-aradippou@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270131T140000Z
 DTEND:20270131T154500Z
 SUMMARY:APOEL - Omonia Aradippou
 DESCRIPTION:Первый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-aris-limassol-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:APOEL | Первый дивизион | Т22 | ✈️ | Aris Limass
@@ -384,17 +418,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-aris-limassol-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Aris Limassol - APOEL · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвый дивизион Кипра
+LOCATION:GSO Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-apoel-omonia-nicosia-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:APOEL | Первый дивизион | Т23 | 🏟️ | Omonia Nic
@@ -404,17 +439,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-apoel-omonia-nicosia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:APOEL - Omonia Nicosia · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-krasava-eny-ypsonas-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:APOEL | Первый дивизион | Т24 | ✈️ | Krasava ENY
@@ -424,17 +460,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-krasava-eny-ypsonas-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Krasava ENY Ypsonas - APOEL · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвый дивизион Кипра
+LOCATION:Stelios Chari Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-apoel-karmiotissa-pano-polemidia-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:APOEL | Первый дивизион | Т25 | 🏟️ | Karmiotiss
@@ -444,17 +481,18 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-apoel-karmiotissa-pano-polemidia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:APOEL - Karmiotissa Pano Polemidia · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-olympiakos-nicosia-apoel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:APOEL | Первый дивизион | Т26 | ✈️ | Olympiakos 
@@ -464,12 +502,13 @@ DESCRIPTION:Время ожидает подтверждения · Пер
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-olympiakos-nicosia-apoel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Olympiakos Nicosia - APOEL · TBD
 DESCRIPTION:Ожидает подтверждения: время нача
  ла пока не подтверждено официально. · Пе
  рвый дивизион Кипра
+LOCATION:GSP Stadium
 END:VEVENT
 END:VCALENDAR

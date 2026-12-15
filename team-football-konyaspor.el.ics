@@ -9,228 +9,247 @@ X-WR-CALDESC:Totes les competicions: Süper Lig\, Turkish Cup\, Turkish Sup
 X-SPORTCAL-COMBINED:superligtr,turkishcup,turkishsupercup
 BEGIN:VEVENT
 UID:superligtr-20260815-konyaspor-rizespor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 1η | 🏟️ | Rizespor 🇹
  🇷
-DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260815-konyaspor-rizespor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260815T160000Z
 DTEND:20260815T174500Z
 SUMMARY:Konyaspor 0-1 Rizespor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-fenerbahce-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 2η | ✈️ | Fenerbahçe 🇹
  🇷
-DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260822-fenerbahce-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T183000Z
 DTEND:20260822T201500Z
 SUMMARY:Fenerbahçe 4-2 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Chobani Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260829-konyaspor-kocaelispor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 3η | 🏟️ | Kocaelispor 
  🇹🇷
-DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260829-konyaspor-kocaelispor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260829T160000Z
 DTEND:20260829T174500Z
 SUMMARY:Konyaspor 1-2 Kocaelispor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260905-erzurumspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 4η | ✈️ | Erzurumspor 🇹
  🇷
-DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260905-erzurumspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260905T140000Z
 DTEND:20260905T154500Z
 SUMMARY:Erzurumspor 1-0 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Erzurum Kazım Karabekir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260912-konyaspor-trabzonspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 5η | 🏟️ | Trabzonspor 
  🇹🇷
-DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260912-konyaspor-trabzonspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T170000Z
 DTEND:20260912T184500Z
 SUMMARY:Konyaspor 1-0 Trabzonspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260918-kas-mpasa-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 6η | ✈️ | Kasımpaşa 🇹
  🇷
-DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σούπερ Λιγκ
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Σούπερ Λιγκ\n
+ Στάδιο: Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20260918-kas-mpasa-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260918T170000Z
 DTEND:20260918T184500Z
 SUMMARY:Kasımpaşa 0-0 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Recep Tayyip Erdoğan
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-konyaspor-basaksehir-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 7η | 🏟️ | Başakşehir 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261011-konyaspor-basaksehir@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Konyaspor 0-0 Başakşehir
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-amedspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 8η | ✈️ | Amedspor 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261018-amedspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Amedspor 1-0 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Diyarbakır
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-konyaspor-genclerbirligi-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 9η | 🏟️ | Gençlerbirliğ
  i 🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261025-konyaspor-genclerbirligi@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Konyaspor 2-0 Gençlerbirliği
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-konyaspor-galatasaray-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 10η | 🏟️ | Galatasaray 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261101-konyaspor-galatasaray@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Konyaspor 0-4 Galatasaray
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-samsunspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 11η | ✈️ | Samsunspor 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261108-samsunspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Samsunspor 1-0 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Samsun 19 Mayıs Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-konyaspor-besiktas-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 12η | 🏟️ | Beşiktaş 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261122-konyaspor-besiktas@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Konyaspor 2-4 Beşiktaş
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-alanyaspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 13η | ✈️ | Alanyaspor 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261129-alanyaspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Alanyaspor 1-2 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Alanya Oba
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-karabuk-idman-yurdu-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:KONYASPOR | Κύπελλο Τουρκίας | Τέταρτος γύ
@@ -240,7 +259,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κύπελλο Τουρ
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-karabuk-idman-yurdu-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261201T173000Z
 DTEND:20261201T191500Z
 SUMMARY:Karabük İdman Yurdu 0-2 Konyaspor
@@ -249,41 +268,43 @@ LOCATION:Dr. Necmettin Şeyhoğlu\, Karabuk
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-konyaspor-gaziantep-fk-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 14η | 🏟️ | Gaziantep FK 
  🇹🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261206-konyaspor-gaziantep-fk@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Konyaspor 2-0 Gaziantep FK
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-goztepe-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 15η | ✈️ | Göztepe 🇹
  🇷
-DESCRIPTION:Σούπερ Λιγκ
+DESCRIPTION:Σούπερ Λιγκ\nΣτάδιο: Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261213-goztepe-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Göztepe 3-1 Konyaspor
 DESCRIPTION:Σούπερ Λιγκ
+LOCATION:Isonem Park Gürsel Aksel
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-konyaspor-eyupspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 16η | 🏟️ | Eyüpspor 🇹
@@ -292,16 +313,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20261220-konyaspor-eyupspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Konyaspor - Eyüpspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-konyaspor-umraniyespor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:KONYASPOR | Κύπελλο Τουρκίας | Πέμπτος γύρ
@@ -311,7 +333,7 @@ DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Κύπελλο Τουρ
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-konyaspor-umraniyespor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261222T113000Z
 DTEND:20261222T131500Z
 SUMMARY:Konyaspor - Ümraniyespor
@@ -320,7 +342,7 @@ LOCATION:Medaş Konya Büyükşehir\, Konya
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishsupercup-20270104-galatasaray-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:KONYASPOR | Σούπερ Καπ Τουρκίας | Ημιτελικ
@@ -330,7 +352,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Σούπερ Καπ Το
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishsupercup-20270104-galatasaray-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270104T173000Z
 DTEND:20270104T191500Z
 SUMMARY:Galatasaray - Konyaspor
@@ -339,7 +361,7 @@ LOCATION:New Adana Stadium\, Adana
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-corum-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 17η | ✈️ | Çorum 🇹🇷
@@ -347,7 +369,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270117-corum-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Çorum - Konyaspor · TBD
@@ -356,7 +378,7 @@ DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-rizespor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 18η | ✈️ | Rizespor 🇹
@@ -365,16 +387,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270124-rizespor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Rizespor - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Yeni Rize Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-konyaspor-fenerbahce-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 19η | 🏟️ | Fenerbahçe 
@@ -383,16 +406,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270131-konyaspor-fenerbahce@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Konyaspor - Fenerbahçe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-kocaelispor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 20η | ✈️ | Kocaelispor 
@@ -401,16 +425,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270207-kocaelispor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Kocaelispor - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Kocaeli
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-konyaspor-erzurumspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 21η | 🏟️ | Erzurumspor 
@@ -419,16 +444,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270214-konyaspor-erzurumspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Konyaspor - Erzurumspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-trabzonspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 22η | ✈️ | Trabzonspor 
@@ -437,16 +463,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270221-trabzonspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Trabzonspor - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Papara Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-konyaspor-kas-mpasa-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 23η | 🏟️ | Kasımpaşa 
@@ -455,16 +482,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270228-konyaspor-kas-mpasa@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Konyaspor - Kasımpaşa · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-basaksehir-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 24η | ✈️ | Başakşehir 
@@ -473,16 +501,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270307-basaksehir-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Başakşehir - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Başakşehir Fatih Terim
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-konyaspor-amedspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 25η | 🏟️ | Amedspor 🇹
@@ -491,16 +520,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270314-konyaspor-amedspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Konyaspor - Amedspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-genclerbirligi-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 26η | ✈️ | Gençlerbirliğ
@@ -509,16 +539,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270321-genclerbirligi-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Gençlerbirliği - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Eryaman
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-galatasaray-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 27η | ✈️ | Galatasaray 
@@ -527,16 +558,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270404-galatasaray-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Galatasaray - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Rams Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-konyaspor-samsunspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 28η | 🏟️ | Samsunspor 
@@ -545,16 +577,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270411-konyaspor-samsunspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Konyaspor - Samsunspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-besiktas-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 29η | ✈️ | Beşiktaş 🇹
@@ -563,16 +596,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270418-besiktas-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Beşiktaş - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Beşiktaş Park
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-konyaspor-alanyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 30η | 🏟️ | Alanyaspor 
@@ -581,16 +615,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270425-konyaspor-alanyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Konyaspor - Alanyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-gaziantep-fk-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 31η | ✈️ | Gaziantep FK 
@@ -599,16 +634,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270502-gaziantep-fk-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Gaziantep FK - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Gaziantep Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-konyaspor-goztepe-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 32η | 🏟️ | Göztepe 🇹
@@ -617,16 +653,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270509-konyaspor-goztepe@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Konyaspor - Göztepe · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-eyupspor-konyaspor-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 33η | ✈️ | Eyüpspor 🇹
@@ -635,16 +672,17 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270516-eyupspor-konyaspor@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Eyüpspor - Konyaspor · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Esenyurt Necmi Kadıoğlu
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-konyaspor-corum-dia@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:KONYASPOR | Σούπερ Λιγκ | 34η | 🏟️ | Çorum 🇹
@@ -653,11 +691,12 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σούπερ Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20270523-konyaspor-corum@sportcal
-DTSTAMP:20261213T210446Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Konyaspor - Çorum · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σούπερ Λιγκ
+LOCATION:Medaş Konya Büyükşehir
 END:VEVENT
 END:VCALENDAR

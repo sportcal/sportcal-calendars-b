@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Washington Commanders · ان‌اف‌ال
 BEGIN:VEVENT
 UID:nfl-20261220-washington-commanders-atlanta-falcons-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:WASHINGTON COMMANDERS | ان‌اف‌ال | ه15 | 🏟️ | Atlan
@@ -16,7 +16,7 @@ DESCRIPTION:شروع: 19:00 (Europe/Madrid) · ان‌اف‌ال\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261220-washington-commanders-atlanta-falcons@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261220T180000Z
 DTEND:20261220T194500Z
 SUMMARY:Washington Commanders - Atlanta Falcons
@@ -25,26 +25,26 @@ LOCATION:Northwest Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261227-minnesota-vikings-washington-commanders-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:WASHINGTON COMMANDERS | ان‌اف‌ال | ه16 | ✈️ | Minnes
  ota Vikings 🇺🇸
-DESCRIPTION:زمان در انتظار تأیید · ان‌اف‌ال
+DESCRIPTION:شروع: 02:00 (Europe/Madrid) · ان‌اف‌ال\nورزش
+ گاه: U.S. Bank Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20261227-minnesota-vikings-washington-commanders@sportcal
-DTSTAMP:20261214T075615Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Minnesota Vikings - Washington Commanders · TBD
-DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
- ی نیست. · ان‌اف‌ال
+DTSTAMP:20261215T012532Z
+DTSTART:20261227T010000Z
+DTEND:20261227T024500Z
+SUMMARY:Minnesota Vikings - Washington Commanders
+DESCRIPTION:ان‌اف‌ال
 LOCATION:U.S. Bank Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270103-jacksonville-jaguars-washington-commanders-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:WASHINGTON COMMANDERS | ان‌اف‌ال | ه17 | ✈️ | Jackso
@@ -53,7 +53,7 @@ DESCRIPTION:زمان در انتظار تأیید · ان‌اف‌ال
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270103-jacksonville-jaguars-washington-commanders@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Jacksonville Jaguars - Washington Commanders · TBD
@@ -63,7 +63,7 @@ LOCATION:EverBank Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270110-washington-commanders-dallas-cowboys-dia@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:WASHINGTON COMMANDERS | ان‌اف‌ال | ه18 | 🏟️ | Dalla
@@ -72,7 +72,7 @@ DESCRIPTION:زمان در انتظار تأیید · ان‌اف‌ال
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-20270110-washington-commanders-dallas-cowboys@sportcal
-DTSTAMP:20261214T075615Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Washington Commanders - Dallas Cowboys · TBD
