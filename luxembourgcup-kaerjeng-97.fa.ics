@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-syra-mensdorf-kaerjeng-97-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KÄERJENG 97 | جام لوکزامبورگ | دور دوم | ✈️
@@ -17,7 +17,7 @@ DESCRIPTION:جام لوکزامبورگ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-syra-mensdorf-kaerjeng-97@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Syra Mensdorf 1-9 Käerjeng 97
@@ -25,26 +25,25 @@ DESCRIPTION:جام لوکزامبورگ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-victoria-rosport-kaerjeng-97-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KÄERJENG 97 | جام لوکزامبورگ | مرحله یک‌شا
  نزدهم نهایی | ✈️ | Victoria Rosport 🇱🇺
-DESCRIPTION:جام لوکزامبورگ\nورزشگاه: VictoriArena\, Ros
- port
+DESCRIPTION:جام لوکزامبورگ\nورزشگاه: VictoriArena
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-victoria-rosport-kaerjeng-97@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Victoria Rosport 1-3 Käerjeng 97
 DESCRIPTION:جام لوکزامبورگ
-LOCATION:VictoriArena\, Rosport
+LOCATION:VictoriArena
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondercange-kaerjeng-97-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KÄERJENG 97 | جام لوکزامبورگ | مرحله یک‌هش
@@ -53,7 +52,7 @@ DESCRIPTION:جام لوکزامبورگ\nورزشگاه: Stade Communal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondercange-kaerjeng-97@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Mondercange 3-1 Käerjeng 97

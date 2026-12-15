@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:BENFICA | גביע פורטוגל | סיבוב רביעי | ✈️ 
@@ -18,7 +18,7 @@ DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio Manuel Marque
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Torreense 1-3 Benfica
@@ -27,7 +27,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:BENFICA | גביע פורטוגל | סיבוב חמישי | 🏟️
@@ -36,12 +36,12 @@ DESCRIPTION:השעה ממתינה לאישור · גביע פורטוגל
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Benfica - Tondela · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · גביע פורטוגל
-LOCATION:Estádio da Luz\, Lisbon
+LOCATION:Estádio da Luz
 END:VEVENT
 END:VCALENDAR

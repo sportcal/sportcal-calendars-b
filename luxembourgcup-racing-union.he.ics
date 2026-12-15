@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-hosingen-racing-union-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:RACING UNION | גביע לוקסמבורג | סיבוב שני | 
@@ -17,7 +17,7 @@ DESCRIPTION:גביע לוקסמבורג
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-hosingen-racing-union@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Hosingen 0-6 Racing Union
@@ -25,40 +25,39 @@ DESCRIPTION:גביע לוקסמבורג
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-us-rumelange-racing-union-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:RACING UNION | גביע לוקסמבורג | 1/16 גמר | ✈️ |
   US Rumelange 🇱🇺
 DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade Municipal\, 
- Rumelange\, Rumelange
+ Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-us-rumelange-racing-union@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:US Rumelange 2-3 Racing Union
 DESCRIPTION:גביע לוקסמבורג
-LOCATION:Stade Municipal\, Rumelange\, Rumelange
+LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261212-berdenia-berbourg-racing-union-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:RACING UNION | גביע לוקסמבורג | שמינית גמר | 
  ✈️ | Berdenia Berbourg 🇱🇺
 DESCRIPTION:גביע לוקסמבורג\nאצטדיון: Stade Josy Barthel
- \, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261212-berdenia-berbourg-racing-union@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Berdenia Berbourg 1-6 Racing Union
 DESCRIPTION:גביע לוקסמבורג
-LOCATION:Stade Josy Barthel\, Luxembourg City
+LOCATION:Stade Josy Barthel
 END:VEVENT
 END:VCALENDAR

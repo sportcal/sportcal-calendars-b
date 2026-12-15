@@ -8,39 +8,38 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-colmarberg-sandweiler-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SANDWEILER | Luxembourgs pokal | Første runde | ✈️ | Colmarber
  g 🇱🇺
-DESCRIPTION:Luxembourgs pokal\nStadion: Stade Josy Barthel\, Luxembourg Cit
- y
+DESCRIPTION:Luxembourgs pokal\nStadion: Stade Josy Barthel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-colmarberg-sandweiler@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Colmarberg 0-4 Sandweiler
 DESCRIPTION:Luxembourgs pokal
-LOCATION:Stade Josy Barthel\, Luxembourg City
+LOCATION:Stade Josy Barthel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SANDWEILER | Luxembourgs pokal | Anden runde | 🏟️ | Wiltz 71 
  🇱🇺
-DESCRIPTION:Luxembourgs pokal\nStadion: Stade Norbert Hübsch\, Sandweiler
+DESCRIPTION:Luxembourgs pokal\nStadion: Stade Norbert Hübsch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
 DESCRIPTION:Luxembourgs pokal
-LOCATION:Stade Norbert Hübsch\, Sandweiler
+LOCATION:Stade Norbert Hübsch
 END:VEVENT
 END:VCALENDAR

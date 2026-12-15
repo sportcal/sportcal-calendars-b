@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:BENFICA | جام حذفی پرتغال | دور چهارم | ✈️
@@ -18,7 +18,7 @@ DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Estádio Manuel M
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Torreense 1-3 Benfica
@@ -27,7 +27,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:BENFICA | جام حذفی پرتغال | دور پنجم | 🏟️ 
@@ -37,12 +37,12 @@ DESCRIPTION:زمان در انتظار تأیید · جام حذفی پرت
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Benfica - Tondela · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · جام حذفی پرتغال
-LOCATION:Estádio da Luz\, Lisbon
+LOCATION:Estádio da Luz
 END:VEVENT
 END:VCALENDAR

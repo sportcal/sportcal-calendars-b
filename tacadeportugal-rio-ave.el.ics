@@ -8,26 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-louletano-rio-ave-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:RIO AVE | Κύπελλο Πορτογαλίας | Τρίτος γύ
  ρος | ✈️ | Louletano 🇵🇹
 DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio A
- lgarve\, Faro
+ lgarve
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-louletano-rio-ave@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Louletano 0-1 Rio Ave
 DESCRIPTION:Κύπελλο Πορτογαλίας
-LOCATION:Estádio Algarve\, Faro
+LOCATION:Estádio Algarve
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-vianense-rio-ave-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:RIO AVE | Κύπελλο Πορτογαλίας | Τέταρτος 
@@ -37,7 +37,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio D
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-vianense-rio-ave@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Vianense 1-0 Rio Ave
