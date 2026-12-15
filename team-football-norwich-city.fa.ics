@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Championship\, FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:championship,facup,leaguecup
 BEGIN:VEVENT
 UID:leaguecup-20260808-norwich-city-milton-keynes-dons-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:NORWICH | جام لیگ | دور اول - بخش جنوبی | 🏟
@@ -18,7 +18,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام لیگ\nورزشگا
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-norwich-city-milton-keynes-dons@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Norwich City 4-1 Milton Keynes Dons
@@ -27,44 +27,44 @@ LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260815-norwich-city-west-bromwich-albion-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:NORWICH | چمپیونشیپ | ه1 | 🏟️ | West Bromwich Albion
   🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260815-norwich-city-west-bromwich-albion@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260815T140000Z
 DTEND:20260815T154500Z
 SUMMARY:Norwich City 1-2 West Bromwich Albion
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260822-millwall-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NORWICH | چمپیونشیپ | ه2 | ✈️ | Millwall FC 🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: The Den
+ ف‌ال\nورزشگاه: The Den\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260822-millwall-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260822T113000Z
 DTEND:20260822T131500Z
 SUMMARY:Millwall FC 3-0 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:The Den
+LOCATION:The Den\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-cardiff-city-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:NORWICH | جام لیگ | دور دوم - بخش جنوبی | ✈
@@ -74,7 +74,7 @@ DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام لیگ\nورزشگا
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-cardiff-city-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260825T180000Z
 DTEND:20260825T194500Z
 SUMMARY:Cardiff City 1-2 Norwich City
@@ -83,100 +83,100 @@ LOCATION:Cardiff City Stadium\, Cardiff
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260829-norwich-city-burnley-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:NORWICH | چمپیونشیپ | ه3 | 🏟️ | Burnley FC 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260829-norwich-city-burnley-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260829T140000Z
 DTEND:20260829T154500Z
 SUMMARY:Norwich City 4-1 Burnley FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260901-stoke-city-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:NORWICH | چمپیونشیپ | ه4 | ✈️ | Stoke City 🇬🇧
 DESCRIPTION:شروع: 21:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: bet365 Stadium
+ ف‌ال\nورزشگاه: bet365 Stadium\, Stoke-on-Trent
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260901-stoke-city-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260901T190000Z
 DTEND:20260901T204500Z
 SUMMARY:Stoke City 1-0 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:bet365 Stadium
+LOCATION:bet365 Stadium\, Stoke-on-Trent
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260905-sheffield-united-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:NORWICH | چمپیونشیپ | ه5 | ✈️ | Sheffield United 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Bramall Lane
+ ف‌ال\nورزشگاه: Bramall Lane\, Sheffield
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260905-sheffield-united-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260905T140000Z
 DTEND:20260905T154500Z
 SUMMARY:Sheffield United 1-3 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Bramall Lane
+LOCATION:Bramall Lane\, Sheffield
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260909-norwich-city-birmingham-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:NORWICH | چمپیونشیپ | ه6 | 🏟️ | Birmingham City 🇬
  🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260909-norwich-city-birmingham-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260909T184500Z
 DTEND:20260909T203000Z
 SUMMARY:Norwich City 2-1 Birmingham City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260912-middlesbrough-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NORWICH | چمپیونشیپ | ه7 | ✈️ | Middlesbrough 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Riverside Stadium
+ ف‌ال\nورزشگاه: Riverside Stadium\, Middlesbrough
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260912-middlesbrough-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Middlesbrough 4-3 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Riverside Stadium
+LOCATION:Riverside Stadium\, Middlesbrough
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260917-manchester-city-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:NORWICH | جام لیگ | دور سوم | ✈️ | Manchester City 
@@ -186,7 +186,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام لیگ\nورزشگا
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260917-manchester-city-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260917T183000Z
 DTEND:20260917T201500Z
 SUMMARY:Manchester City 5-0 Norwich City
@@ -195,328 +195,328 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260920-norwich-city-bolton-wanderers-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:NORWICH | چمپیونشیپ | ه8 | 🏟️ | Bolton Wanderers FC 
  🇬🇧
 DESCRIPTION:شروع: 14:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260920-norwich-city-bolton-wanderers-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260920T123000Z
 DTEND:20260920T141500Z
 SUMMARY:Norwich City 3-4 Bolton Wanderers FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261010-swansea-city-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:NORWICH | چمپیونشیپ | ه9 | ✈️ | Swansea City 🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Swansea.com Stadium
+ ف‌ال\nورزشگاه: Swansea.com Stadium\, Swansea
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261010-swansea-city-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261010T113000Z
 DTEND:20261010T131500Z
 SUMMARY:Swansea City 2-1 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Swansea.com Stadium
+LOCATION:Swansea.com Stadium\, Swansea
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261014-norwich-city-southampton-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:NORWICH | چمپیونشیپ | ه10 | 🏟️ | Southampton 🇬
  🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261014-norwich-city-southampton@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261014T184500Z
 DTEND:20261014T203000Z
 SUMMARY:Norwich City 0-1 Southampton
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261017-norwich-city-portsmouth-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:NORWICH | چمپیونشیپ | ه11 | 🏟️ | Portsmouth FC 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261017-norwich-city-portsmouth-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Norwich City 0-1 Portsmouth FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261024-charlton-athletic-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:NORWICH | چمپیونشیپ | ه12 | ✈️ | Charlton Athletic 
  🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: The Valley
+ ف‌ال\nورزشگاه: The Valley\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261024-charlton-athletic-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261024T113000Z
 DTEND:20261024T131500Z
 SUMMARY:Charlton Athletic 1-3 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:The Valley
+LOCATION:The Valley\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261031-norwich-city-watford-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:NORWICH | چمپیونشیپ | ه13 | 🏟️ | Watford FC 🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261031-norwich-city-watford-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261031T123000Z
 DTEND:20261031T141500Z
 SUMMARY:Norwich City 3-2 Watford FC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261103-derby-county-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:NORWICH | چمپیونشیپ | ه14 | ✈️ | Derby County 🇬
  🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Pride Park Stadium
+ ف‌ال\nورزشگاه: Pride Park Stadium\, Derby
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261103-derby-county-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261103T194500Z
 DTEND:20261103T213000Z
 SUMMARY:Derby County 0-4 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Pride Park Stadium
+LOCATION:Pride Park Stadium\, Derby
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261107-bristol-city-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NORWICH | چمپیونشیپ | ه15 | ✈️ | Bristol City FC 🇬
  🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Ashton Gate
+ ف‌ال\nورزشگاه: Ashton Gate\, Bristol
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261107-bristol-city-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261107T123000Z
 DTEND:20261107T141500Z
 SUMMARY:Bristol City FC 0-5 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Ashton Gate
+LOCATION:Ashton Gate\, Bristol
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261121-norwich-city-cardiff-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:NORWICH | چمپیونشیپ | ه16 | 🏟️ | Cardiff City 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261121-norwich-city-cardiff-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Norwich City 2-1 Cardiff City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261124-norwich-city-queens-park-rangers-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:NORWICH | چمپیونشیپ | ه17 | 🏟️ | Queens Park Rangers
   🇬🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261124-norwich-city-queens-park-rangers@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Norwich City 1-1 Queens Park Rangers
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261128-preston-north-end-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NORWICH | چمپیونشیپ | ه18 | ✈️ | Preston North End FC
   🇬🇧
 DESCRIPTION:شروع: 13:30 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Deepdale
+ ف‌ال\nورزشگاه: Deepdale\, Preston
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261128-preston-north-end-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261128T123000Z
 DTEND:20261128T141500Z
 SUMMARY:Preston North End FC 1-1 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Deepdale
+LOCATION:Deepdale\, Preston
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261205-norwich-city-wrexham-afc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:NORWICH | چمپیونشیپ | ه19 | 🏟️ | Wrexham AFC 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261205-norwich-city-wrexham-afc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Norwich City 1-1 Wrexham AFC
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261208-blackburn-rovers-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:NORWICH | چمپیونشیپ | ه20 | ✈️ | Blackburn Rovers 
  🇬🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Ewood Park
+ ف‌ال\nورزشگاه: Ewood Park\, Blackburn
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261208-blackburn-rovers-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261208T194500Z
 DTEND:20261208T213000Z
 SUMMARY:Blackburn Rovers 2-2 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Ewood Park
+LOCATION:Ewood Park\, Blackburn
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-lincoln-city-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:NORWICH | چمپیونشیپ | ه21 | ✈️ | Lincoln City FC 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Sincil Bank
+ ف‌ال\nورزشگاه: Sincil Bank\, Lincoln
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-lincoln-city-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Lincoln City FC 2-2 Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Sincil Bank
+LOCATION:Sincil Bank\, Lincoln
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-norwich-city-wolverhampton-wanderers-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:NORWICH | چمپیونشیپ | ه22 | 🏟️ | Wolverhampton Wande
  rers 🇬🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-norwich-city-wolverhampton-wanderers@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Norwich City - Wolverhampton Wanderers
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-west-ham-united-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:NORWICH | چمپیونشیپ | ه23 | ✈️ | West Ham United 🇬
  🇧
 DESCRIPTION:شروع: 16:00 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: London Stadium
+ ف‌ال\nورزشگاه: London Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-west-ham-united-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:West Ham United - Norwich City
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:London Stadium
+LOCATION:London Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-norwich-city-charlton-athletic-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:NORWICH | چمپیونشیپ | ه24 | 🏟️ | Charlton Athletic 
  🇬🇧
 DESCRIPTION:شروع: 20:45 (Europe/Madrid) · چمپیونشیپ ای‌ا
- ف‌ال\nورزشگاه: Carrow Road
+ ف‌ال\nورزشگاه: Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-norwich-city-charlton-athletic@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261229T194500Z
 DTEND:20261229T213000Z
 SUMMARY:Norwich City - Charlton Athletic
 DESCRIPTION:چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-norwich-city-lincoln-city-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:NORWICH | چمپیونشیپ | ه25 | 🏟️ | Lincoln City FC 
@@ -526,17 +526,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-norwich-city-lincoln-city-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Norwich City - Lincoln City FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-norwich-city-derby-county-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:NORWICH | جام حذفی انگلیس | دور سوم | 🏟️ | 
@@ -546,7 +546,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی انگلیس
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-norwich-city-derby-county@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
 SUMMARY:Norwich City - Derby County
@@ -555,7 +555,7 @@ LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-portsmouth-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:NORWICH | چمپیونشیپ | ه26 | ✈️ | Portsmouth FC 🇬
@@ -565,17 +565,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-portsmouth-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Portsmouth FC - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Fratton Park
+LOCATION:Fratton Park\, Portsmouth
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-watford-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:NORWICH | چمپیونشیپ | ه27 | ✈️ | Watford FC 🇬🇧
@@ -584,17 +584,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-watford-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Watford FC - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Vicarage Road
+LOCATION:Vicarage Road\, Watford
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-norwich-city-derby-county-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:NORWICH | چمپیونشیپ | ه28 | 🏟️ | Derby County 🇬
@@ -604,17 +604,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-norwich-city-derby-county@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Norwich City - Derby County · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-norwich-city-bristol-city-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:NORWICH | چمپیونشیپ | ه29 | 🏟️ | Bristol City FC 
@@ -624,17 +624,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-norwich-city-bristol-city-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Norwich City - Bristol City FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-cardiff-city-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:NORWICH | چمپیونشیپ | ه30 | ✈️ | Cardiff City 🇬
@@ -644,17 +644,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-cardiff-city-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cardiff City - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Cardiff City Stadium
+LOCATION:Cardiff City Stadium\, Cardiff
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-norwich-city-middlesbrough-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:NORWICH | چمپیونشیپ | ه31 | 🏟️ | Middlesbrough 🇬
@@ -664,17 +664,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-norwich-city-middlesbrough@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Norwich City - Middlesbrough · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270217-southampton-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:NORWICH | چمپیونشیپ | ه32 | ✈️ | Southampton 🇬🇧
@@ -683,17 +683,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270217-southampton-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Southampton - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:St Mary's Stadium
+LOCATION:St Mary's Stadium\, Southampton
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-bolton-wanderers-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NORWICH | چمپیونشیپ | ه33 | ✈️ | Bolton Wanderers FC 
@@ -703,17 +703,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-bolton-wanderers-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Bolton Wanderers FC - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Toughsheet Community Stadium
+LOCATION:Toughsheet Community Stadium\, Horwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-norwich-city-swansea-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NORWICH | چمپیونشیپ | ه34 | 🏟️ | Swansea City 🇬
@@ -723,17 +723,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-norwich-city-swansea-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Norwich City - Swansea City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270302-norwich-city-millwall-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:NORWICH | چمپیونشیپ | ه35 | 🏟️ | Millwall FC 🇬
@@ -743,17 +743,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270302-norwich-city-millwall-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Norwich City - Millwall FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-west-bromwich-albion-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:NORWICH | چمپیونشیپ | ه36 | ✈️ | West Bromwich Albion
@@ -763,17 +763,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-west-bromwich-albion-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:West Bromwich Albion - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:The Hawthorns
+LOCATION:The Hawthorns\, West Bromwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-norwich-city-preston-north-end-fc-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:NORWICH | چمپیونشیپ | ه37 | 🏟️ | Preston North End F
@@ -783,17 +783,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-norwich-city-preston-north-end-fc@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Norwich City - Preston North End FC · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270316-wrexham-afc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:NORWICH | چمپیونشیپ | ه38 | ✈️ | Wrexham AFC 🇬🇧
@@ -802,17 +802,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270316-wrexham-afc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Wrexham AFC - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Racecourse Ground
+LOCATION:Racecourse Ground\, Wrexham
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-norwich-city-west-ham-united-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:NORWICH | چمپیونشیپ | ه39 | 🏟️ | West Ham United 
@@ -822,17 +822,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-norwich-city-west-ham-united@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Norwich City - West Ham United · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-wolverhampton-wanderers-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:NORWICH | چمپیونشیپ | ه40 | ✈️ | Wolverhampton Wander
@@ -842,17 +842,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-wolverhampton-wanderers-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Wolverhampton Wanderers - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Molineux Stadium
+LOCATION:Molineux Stadium\, Wolverhampton
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270407-birmingham-city-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:NORWICH | چمپیونشیپ | ه41 | ✈️ | Birmingham City 🇬
@@ -862,17 +862,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270407-birmingham-city-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Birmingham City - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:St Andrew's
+LOCATION:St Andrew's\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-norwich-city-sheffield-united-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:NORWICH | چمپیونشیپ | ه42 | 🏟️ | Sheffield United 
@@ -882,17 +882,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-norwich-city-sheffield-united@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Norwich City - Sheffield United · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-burnley-fc-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NORWICH | چمپیونشیپ | ه43 | ✈️ | Burnley FC 🇬🇧
@@ -901,17 +901,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-burnley-fc-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Burnley FC - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Turf Moor
+LOCATION:Turf Moor\, Burnley
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270420-norwich-city-stoke-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:NORWICH | چمپیونشیپ | ه44 | 🏟️ | Stoke City 🇬🇧
@@ -920,17 +920,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270420-norwich-city-stoke-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Norwich City - Stoke City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-norwich-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:NORWICH | چمپیونشیپ | ه45 | 🏟️ | Blackburn Rovers 
@@ -940,17 +940,17 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-norwich-city-blackburn-rovers@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Norwich City - Blackburn Rovers · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Carrow Road
+LOCATION:Carrow Road\, Norwich
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-queens-park-rangers-norwich-city-dia@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NORWICH | چمپیونشیپ | ه46 | ✈️ | Queens Park Rangers 
@@ -960,12 +960,12 @@ DESCRIPTION:زمان در انتظار تأیید · چمپیونشیپ ا
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-queens-park-rangers-norwich-city@sportcal
-DTSTAMP:20261213T164635Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Queens Park Rangers - Norwich City · TBD
 DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
  ی نیست. · چمپیونشیپ ای‌اف‌ال
-LOCATION:Loftus Road
+LOCATION:Loftus Road\, London
 END:VEVENT
 END:VCALENDAR

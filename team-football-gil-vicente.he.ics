@@ -9,83 +9,84 @@ X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga\, Taça
 X-SPORTCAL-COMBINED:primeira,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:primeira-20260809-gil-vicente-rio-ave-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ1 | 🏟️ | Rio Ave 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260809-gil-vicente-rio-ave@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260809T193000Z
 DTEND:20260809T211500Z
 SUMMARY:Gil Vicente 1-0 Rio Ave
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260824-gil-vicente-casa-pia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ3 | 🏟️ | Casa Pia 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:15 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260824-gil-vicente-casa-pia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260824T191500Z
 DTEND:20260824T210000Z
 SUMMARY:Gil Vicente 2-0 Casa Pia
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260830-fc-famalicao-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ4 | ✈️ | FC Famalic
  ão 🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Municipal de Famalicão
+ ה ליגה\nאצטדיון: Estádio Municipal de Famalicão\, Vila Nova 
+ de Famalicão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260830-fc-famalicao-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260830T193000Z
 DTEND:20260830T211500Z
 SUMMARY:FC Famalicão 0-0 Gil Vicente
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Municipal de Famalicão
+LOCATION:Estádio Municipal de Famalicão\, Vila Nova de Famalicão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260906-gil-vicente-academico-viseu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ5 | 🏟️ | Academico
   Viseu 🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260906-gil-vicente-academico-viseu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260906T193000Z
 DTEND:20260906T211500Z
 SUMMARY:Gil Vicente 0-1 Academico Viseu
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260913-benfica-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ6 | ✈️ | Benfica 
@@ -95,7 +96,7 @@ DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · פריימיר
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260913-benfica-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260913T170000Z
 DTEND:20260913T184500Z
 SUMMARY:Benfica 3-1 Gil Vicente
@@ -104,46 +105,47 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260919-gil-vicente-maritimo-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ7 | 🏟️ | Maritimo 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 16:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260919-gil-vicente-maritimo@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20260919T143000Z
 DTEND:20260919T161500Z
 SUMMARY:Gil Vicente 1-1 Maritimo
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261009-moreirense-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ8 | ✈️ | Moreirense
   🇵🇹
 DESCRIPTION:שריקת פתיחה: 19:45 (Europe/Madrid) · פריימיר
  ה ליגה\nאצטדיון: Estádio Comendador Joaquim de Almeida Freita
- s
+ s\, Moreira de Cónegos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261009-moreirense-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261009T174500Z
 DTEND:20261009T193000Z
 SUMMARY:Moreirense 0-1 Gil Vicente
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Comendador Joaquim de Almeida Freitas
+LOCATION:Estádio Comendador Joaquim de Almeida Freitas\, Moreira de Cóneg
+ os
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:GIL VICENTE | גביע פורטוגל | סיבוב שלישי | ✈
@@ -153,7 +155,7 @@ DESCRIPTION:גביע פורטוגל\nאצטדיון: Campo Chã das Padeira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:União de Santarém 2-3 Gil Vicente
@@ -162,45 +164,45 @@ LOCATION:Campo Chã das Padeiras
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-sporting-braga-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ2 | ✈️ | Sporting B
  raga 🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:15 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Municipal de Braga
+ ה ליגה\nאצטדיון: Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-sporting-braga-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261019T191500Z
 DTEND:20261019T210000Z
 SUMMARY:Sporting Braga 1-2 Gil Vicente
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Municipal de Braga
+LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261024-gil-vicente-fc-porto-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ9 | 🏟️ | FC Porto 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261024-gil-vicente-fc-porto@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261024T193000Z
 DTEND:20261024T211500Z
 SUMMARY:Gil Vicente 0-1 FC Porto
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20261029-benfica-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:GIL VICENTE | גביע הליגה הפורטוגלי | רבעי ג
@@ -210,7 +212,7 @@ DESCRIPTION:שריקת פתיחה: 21:45 (Europe/Madrid) · גביע הלי
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20261029-benfica-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261029T204500Z
 DTEND:20261029T223000Z
 SUMMARY:Benfica 4-1 Gil Vicente
@@ -219,45 +221,45 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261102-gil-vicente-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ10 | 🏟️ | Vitoria 
  Guimaraes 🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:15 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261102-gil-vicente-vitoria-guimaraes@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261102T201500Z
 DTEND:20261102T220000Z
 SUMMARY:Gil Vicente 0-0 Vitoria Guimaraes
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261108-santa-clara-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ11 | ✈️ | Santa Cla
  ra 🇵🇹
 DESCRIPTION:שריקת פתיחה: 16:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio de São Miguel
+ ה ליגה\nאצטדיון: Estádio de São Miguel\, Ponta Delgada
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261108-santa-clara-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261108T153000Z
 DTEND:20261108T171500Z
 SUMMARY:Santa Clara 1-2 Gil Vicente
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio de São Miguel
+LOCATION:Estádio de São Miguel\, Ponta Delgada
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GIL VICENTE | גביע פורטוגל | סיבוב רביעי | 
@@ -267,7 +269,7 @@ DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio Cidade de Bar
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gil Vicente 3-1 Olhanense
@@ -276,102 +278,103 @@ LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261129-gil-vicente-estoril-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ12 | 🏟️ | Estoril 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261129-gil-vicente-estoril@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261129T180000Z
 DTEND:20261129T194500Z
 SUMMARY:Gil Vicente 4-1 Estoril
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-estrela-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ13 | ✈️ | Estrela 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 16:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio José Gomes
+ ה ליגה\nאצטדיון: Estádio José Gomes\, Amadora
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-estrela-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261206T153000Z
 DTEND:20261206T171500Z
 SUMMARY:Estrela 1-0 Gil Vicente
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio José Gomes
+LOCATION:Estádio José Gomes\, Amadora
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-gil-vicente-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ14 | 🏟️ | Sporting
   Portugal 🇵🇹
 DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-gil-vicente-sporting-portugal@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261212T203000Z
 DTEND:20261212T221500Z
 SUMMARY:Gil Vicente 0-4 Sporting Portugal
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-alverca-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ15 | ✈️ | Alverca 
  🇵🇹
 DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Complexo Desportivo FC Alverca
+ ה ליגה\nאצטדיון: Complexo Desportivo FC Alverca\, Alverca do R
+ ibatejo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-alverca-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261219T180000Z
 DTEND:20261219T194500Z
 SUMMARY:Alverca - Gil Vicente
 DESCRIPTION:פריימירה ליגה
-LOCATION:Complexo Desportivo FC Alverca
+LOCATION:Complexo Desportivo FC Alverca\, Alverca do Ribatejo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-gil-vicente-fc-arouca-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ16 | 🏟️ | FC Arouc
  a 🇵🇹
 DESCRIPTION:שריקת פתיחה: 19:45 (Europe/Madrid) · פריימיר
- ה ליגה\nאצטדיון: Estádio Cidade de Barcelos
+ ה ליגה\nאצטדיון: Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-gil-vicente-fc-arouca@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART:20261228T184500Z
 DTEND:20261228T203000Z
 SUMMARY:Gil Vicente - FC Arouca
 DESCRIPTION:פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:GIL VICENTE | גביע פורטוגל | סיבוב חמישי | 
@@ -380,7 +383,7 @@ DESCRIPTION:השעה ממתינה לאישור · גביע פורטוגל
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Gil Vicente - Sporting Braga · TBD
@@ -390,7 +393,7 @@ LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-cd-nacional-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ17 | ✈️ | CD Nacion
@@ -399,17 +402,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-cd-nacional-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CD Nacional - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio da Madeira
+LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-rio-ave-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ18 | ✈️ | Rio Ave 
@@ -418,17 +421,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-rio-ave-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Rio Ave - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio dos Arcos
+LOCATION:Estádio dos Arcos\, Vila do Conde
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-gil-vicente-sporting-braga-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ19 | 🏟️ | Sporting
@@ -437,17 +440,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-gil-vicente-sporting-braga@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Gil Vicente - Sporting Braga · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-casa-pia-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ20 | ✈️ | Casa Pia 
@@ -456,17 +459,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-casa-pia-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Casa Pia - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Municipal de Rio Maior
+LOCATION:Estádio Municipal de Rio Maior\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-gil-vicente-fc-famalicao-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ21 | 🏟️ | FC Famal
@@ -475,17 +478,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-gil-vicente-fc-famalicao@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Gil Vicente - FC Famalicão · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-academico-viseu-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ22 | ✈️ | Academico
@@ -494,17 +497,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-academico-viseu-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Academico Viseu - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Municipal do Fontelo
+LOCATION:Estádio Municipal do Fontelo\, Viseu
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-gil-vicente-benfica-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ23 | 🏟️ | Benfica 
@@ -513,17 +516,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-gil-vicente-benfica@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Gil Vicente - Benfica · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-maritimo-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ24 | ✈️ | Maritimo 
@@ -532,17 +535,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-maritimo-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Maritimo - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio do Marítimo
+LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-gil-vicente-moreirense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ25 | 🏟️ | Moreiren
@@ -551,17 +554,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-gil-vicente-moreirense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Gil Vicente - Moreirense · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-fc-porto-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ26 | ✈️ | FC Porto 
@@ -570,7 +573,7 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-fc-porto-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:FC Porto - Gil Vicente · TBD
@@ -580,7 +583,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-vitoria-guimaraes-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ27 | ✈️ | Vitoria G
@@ -589,17 +592,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-vitoria-guimaraes-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Vitoria Guimaraes - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio D. Afonso Henriques
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-gil-vicente-santa-clara-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ28 | 🏟️ | Santa Cl
@@ -608,17 +611,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-gil-vicente-santa-clara@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Gil Vicente - Santa Clara · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-estoril-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ29 | ✈️ | Estoril 
@@ -627,17 +630,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-estoril-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Estoril - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio António Coimbra da Mota
+LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-gil-vicente-estrela-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ30 | 🏟️ | Estrela 
@@ -646,17 +649,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-gil-vicente-estrela@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Gil Vicente - Estrela · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-sporting-portugal-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ31 | ✈️ | Sporting 
@@ -665,17 +668,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-sporting-portugal-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Sporting Portugal - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio José Alvalade
+LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-gil-vicente-alverca-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ32 | 🏟️ | Alverca 
@@ -684,17 +687,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-gil-vicente-alverca@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Gil Vicente - Alverca · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-fc-arouca-gil-vicente-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ33 | ✈️ | FC Arouca
@@ -703,17 +706,17 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-fc-arouca-gil-vicente@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:FC Arouca - Gil Vicente · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Municipal de Arouca
+LOCATION:Estádio Municipal de Arouca\, Arouca
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-gil-vicente-cd-nacional-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:GIL VICENTE | פריימירה ליגה | מ34 | 🏟️ | CD Nacio
@@ -722,12 +725,12 @@ DESCRIPTION:השעה ממתינה לאישור · פריימירה ליגה
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-gil-vicente-cd-nacional@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T142614Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Gil Vicente - CD Nacional · TBD
 DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
  ה רשמית. · פריימירה ליגה
-LOCATION:Estádio Cidade de Barcelos
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 END:VCALENDAR
