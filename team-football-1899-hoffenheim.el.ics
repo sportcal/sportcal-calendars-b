@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Bundesliga\, Europa League.
 X-SPORTCAL-COMBINED:bundesliga,europa
 BEGIN:VEVENT
 UID:bundesliga-20260829-1-fc-koln-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 1η | ✈️ | 1.FC Köln
@@ -18,7 +18,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-1-fc-koln-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260829T133000Z
 DTEND:20260829T151500Z
 SUMMARY:1.FC Köln 3-2 1899 Hoffenheim
@@ -27,45 +27,45 @@ LOCATION:RheinEnergieStadion\, Cologne
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-1899-hoffenheim-borussia-dortmund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 2η | 🏟️ | Borussia 
  Dortmund 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-1899-hoffenheim-borussia-dortmund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260905T133000Z
 DTEND:20260905T151500Z
 SUMMARY:1899 Hoffenheim 2-3 Borussia Dortmund
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-1899-hoffenheim-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 3η | 🏟️ | VfB Stutt
  gart 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-1899-hoffenheim-vfb-stuttgart@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260912T133000Z
 DTEND:20260912T151500Z
 SUMMARY:1899 Hoffenheim 2-1 VfB Stuttgart
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-ofi-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 1η | ✈️ | OFI 🇬
@@ -75,7 +75,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-ofi-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260917T164500Z
 DTEND:20260917T183000Z
 SUMMARY:OFI 2-0 1899 Hoffenheim
@@ -84,122 +84,122 @@ LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260920-sc-paderborn-07-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 4η | ✈️ | SC Paderbo
  rn 07 🇩🇪
 DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: Home Deluxe Arena
+ α\nΣτάδιο: Home Deluxe Arena\, Paderborn
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260920-sc-paderborn-07-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260920T173000Z
 DTEND:20260920T191500Z
 SUMMARY:SC Paderborn 07 3-1 1899 Hoffenheim
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:Home Deluxe Arena
+LOCATION:Home Deluxe Arena\, Paderborn
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261010-1899-hoffenheim-hamburger-sv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 5η | 🏟️ | Hamburger
   SV 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261010-1899-hoffenheim-hamburger-sv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261010T133000Z
 DTEND:20261010T151500Z
 SUMMARY:1899 Hoffenheim 2-3 Hamburger SV
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-1899-hoffenheim-besiktas-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 2η | 🏟️ | Beşiktaş
   🇹🇷
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena
+ κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-1899-hoffenheim-besiktas@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:1899 Hoffenheim 2-3 Beşiktaş
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-borussia-monchengladbach-1899-hoffenheim-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 6η | ✈️ | Borussia M
  önchengladbach 🇩🇪
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: Borussia-Park
+ α\nΣτάδιο: Borussia-Park\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-borussia-monchengladbach-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Borussia Mönchengladbach 1-2 1899 Hoffenheim
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:Borussia-Park
+LOCATION:Borussia-Park\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-1899-hoffenheim-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 3η | 🏟️ | Olympique 
  Lyonnais 🇫🇷
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena
+ κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-1899-hoffenheim-olympique-lyonnais@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:1899 Hoffenheim 3-0 Olympique Lyonnais
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261025-1899-hoffenheim-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 7η | 🏟️ | Bayer Lev
  erkusen 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261025-1899-hoffenheim-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261025T143000Z
 DTEND:20261025T161500Z
 SUMMARY:1899 Hoffenheim 3-0 Bayer Leverkusen
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-werder-bremen-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 8η | ✈️ | Werder Bre
@@ -209,7 +209,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-werder-bremen-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261031T143000Z
 DTEND:20261031T161500Z
 SUMMARY:Werder Bremen 2-0 1899 Hoffenheim
@@ -218,7 +218,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-crystal-palace-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 4η | ✈️ | Crystal Pal
@@ -228,7 +228,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-crystal-palace-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:Crystal Palace 1-1 1899 Hoffenheim
@@ -237,83 +237,83 @@ LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261108-1899-hoffenheim-fc-schalke-04-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 9η | 🏟️ | FC Schalk
  e 04 🇩🇪
 DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261108-1899-hoffenheim-fc-schalke-04@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261108T183000Z
 DTEND:20261108T201500Z
 SUMMARY:1899 Hoffenheim 2-1 FC Schalke 04
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-eintracht-frankfurt-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 10η | ✈️ | Eintracht
   Frankfurt 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: Deutsche Bank Park
+ α\nΣτάδιο: Deutsche Bank Park\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-eintracht-frankfurt-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Eintracht Frankfurt 1-0 1899 Hoffenheim
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:Deutsche Bank Park
+LOCATION:Deutsche Bank Park\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-1899-hoffenheim-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 5η | 🏟️ | SK Sturm G
  raz 🇦🇹
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena
+ κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-1899-hoffenheim-sk-sturm-graz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:1899 Hoffenheim 3-1 SK Sturm Graz
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261129-1899-hoffenheim-fc-augsburg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 11η | 🏟️ | FC Augsb
  urg 🇩🇪
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261129-1899-hoffenheim-fc-augsburg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261129T163000Z
 DTEND:20261129T181500Z
 SUMMARY:1899 Hoffenheim 0-4 FC Augsburg
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-sc-freiburg-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 12η | ✈️ | SC Freibu
@@ -323,7 +323,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-sc-freiburg-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:SC Freiburg 1-1 1899 Hoffenheim
@@ -332,7 +332,7 @@ LOCATION:Europa-Park Stadion\, Freiburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-rsc-anderlecht-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 6η | ✈️ | RSC Anderle
@@ -342,7 +342,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-rsc-anderlecht-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:RSC Anderlecht 1-4 1899 Hoffenheim
@@ -351,64 +351,64 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-1899-hoffenheim-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 13η | 🏟️ | Bayern M
  ünchen 🇩🇪
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-1899-hoffenheim-bayern-munchen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261213T163000Z
 DTEND:20261213T181500Z
 SUMMARY:1899 Hoffenheim 3-1 Bayern München
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-1-fc-union-berlin-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 14η | ✈️ | 1. FC Uni
  on Berlin 🇩🇪
 DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: Stadion An der Alten Försterei
+ α\nΣτάδιο: Stadion An der Alten Försterei\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-1-fc-union-berlin-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261220T163000Z
 DTEND:20261220T181500Z
 SUMMARY:1. FC Union Berlin - 1899 Hoffenheim
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:Stadion An der Alten Försterei
+LOCATION:Stadion An der Alten Försterei\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-1899-hoffenheim-sv-elversberg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 15η | 🏟️ | SV Elver
  sberg 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-1899-hoffenheim-sv-elversberg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270109T143000Z
 DTEND:20270109T161500Z
 SUMMARY:1899 Hoffenheim - SV Elversberg
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-fsv-mainz-05-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 16η | ✈️ | FSV Mainz
@@ -418,7 +418,7 @@ DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-fsv-mainz-05-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270112T193000Z
 DTEND:20270112T211500Z
 SUMMARY:FSV Mainz 05 - 1899 Hoffenheim
@@ -427,26 +427,26 @@ LOCATION:MEWA Arena\, Mainz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-1899-hoffenheim-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 17η | 🏟️ | RB Leipz
  ig 🇩🇪
 DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-1899-hoffenheim-rb-leipzig@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270116T143000Z
 DTEND:20270116T161500Z
 SUMMARY:1899 Hoffenheim - RB Leipzig
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-olympiakos-piraeus-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 7η | ✈️ | Olympiakos 
@@ -456,7 +456,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-olympiakos-piraeus-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:Olympiakos Piraeus - 1899 Hoffenheim
@@ -465,45 +465,45 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-1899-hoffenheim-1-fc-koln-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 18η | 🏟️ | 1.FC Kö
  ln 🇩🇪
 DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Μπουντεσλίγκ
- α\nΣτάδιο: PreZero Arena
+ α\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-1899-hoffenheim-1-fc-koln@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270124T183000Z
 DTEND:20270124T201500Z
 SUMMARY:1899 Hoffenheim - 1.FC Köln
 DESCRIPTION:Μπουντεσλίγκα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-1899-hoffenheim-ferencvarosi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:HOFFENHEIM | Γιουρόπα Λιγκ | 8η | 🏟️ | Ferencvaro
  si 🇭🇺
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
- κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena
+ κ ΟΥΕΦΑ\nΣτάδιο: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-1899-hoffenheim-ferencvarosi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:1899 Hoffenheim - Ferencvarosi
 DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-borussia-dortmund-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 19η | ✈️ | Borussia 
@@ -513,7 +513,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-borussia-dortmund-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Borussia Dortmund - 1899 Hoffenheim · TBD
@@ -524,7 +524,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-vfb-stuttgart-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 20η | ✈️ | VfB Stutt
@@ -534,7 +534,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-vfb-stuttgart-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:VfB Stuttgart - 1899 Hoffenheim · TBD
@@ -545,7 +545,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-1899-hoffenheim-sc-paderborn-07-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 21η | 🏟️ | SC Pader
@@ -555,18 +555,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-1899-hoffenheim-sc-paderborn-07@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:1899 Hoffenheim - SC Paderborn 07 · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-hamburger-sv-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 22η | ✈️ | Hamburger
@@ -576,19 +576,19 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-hamburger-sv-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Hamburger SV - 1899 Hoffenheim · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:Volksparkstadion
+LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-1899-hoffenheim-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 23η | 🏟️ | Borussia
@@ -598,18 +598,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-1899-hoffenheim-borussia-monchengladbach@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:1899 Hoffenheim - Borussia Mönchengladbach · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-bayer-leverkusen-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 24η | ✈️ | Bayer Lev
@@ -619,18 +619,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-bayer-leverkusen-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Bayer Leverkusen - 1899 Hoffenheim · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-1899-hoffenheim-werder-bremen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 25η | 🏟️ | Werder B
@@ -640,18 +640,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-1899-hoffenheim-werder-bremen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:1899 Hoffenheim - Werder Bremen · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-fc-schalke-04-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 26η | ✈️ | FC Schalk
@@ -661,7 +661,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-fc-schalke-04-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:FC Schalke 04 - 1899 Hoffenheim · TBD
@@ -672,7 +672,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-1899-hoffenheim-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 27η | 🏟️ | Eintrach
@@ -682,18 +682,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-1899-hoffenheim-eintracht-frankfurt@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:1899 Hoffenheim - Eintracht Frankfurt · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-fc-augsburg-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 28η | ✈️ | FC Augsbu
@@ -703,7 +703,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-fc-augsburg-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:FC Augsburg - 1899 Hoffenheim · TBD
@@ -714,7 +714,7 @@ LOCATION:WWK Arena\, Augsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-1899-hoffenheim-sc-freiburg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 29η | 🏟️ | SC Freib
@@ -724,18 +724,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-1899-hoffenheim-sc-freiburg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:1899 Hoffenheim - SC Freiburg · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-bayern-munchen-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 30η | ✈️ | Bayern M
@@ -745,7 +745,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-bayern-munchen-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Bayern München - 1899 Hoffenheim · TBD
@@ -756,7 +756,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-1899-hoffenheim-1-fc-union-berlin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 31η | 🏟️ | 1. FC Un
@@ -766,18 +766,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-1899-hoffenheim-1-fc-union-berlin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:1899 Hoffenheim - 1. FC Union Berlin · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-sv-elversberg-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 32η | ✈️ | SV Elvers
@@ -787,18 +787,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-sv-elversberg-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:SV Elversberg - 1899 Hoffenheim · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:Waldstadion an der Kaiserlinde
+LOCATION:Waldstadion an der Kaiserlinde\, Spiesen-Elversberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-1899-hoffenheim-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 33η | 🏟️ | FSV Main
@@ -808,18 +808,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Μπουντεσλίγ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-1899-hoffenheim-fsv-mainz-05@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:1899 Hoffenheim - FSV Mainz 05 · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Μπουντεσλίγ
  κα
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-rb-leipzig-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:HOFFENHEIM | Μπουντεσλίγκα | 34η | ✈️ | RB Leipzi
@@ -829,7 +829,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Μπουντεσλίγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-rb-leipzig-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:RB Leipzig - 1899 Hoffenheim
