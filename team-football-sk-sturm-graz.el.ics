@@ -4,12 +4,827 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SK Sturm Graz · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Austrian Cup\, Austrian Bundesliga\, E
- uropa League.
-X-SPORTCAL-COMBINED:austriancup,bundesligaat,europa
+X-WR-CALDESC:Totes les competicions: Austrian Cup\, Austrian Bundesliga\, C
+ hampions\, Conference League\, Europa League.
+X-SPORTCAL-COMBINED:austriancup,bundesligaat,champions,conference,europa
+BEGIN:VEVENT
+UID:europa-20110915-sk-sturm-graz-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 1η | 🏟️ | Lokomotiv 
+ Moscow
+DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: UPC-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-sk-sturm-graz-lokomotiv-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110915T190500Z
+DTEND:20110915T205000Z
+SUMMARY:SK Sturm Graz 1-2 Lokomotiv Moscow
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:UPC-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-aek-athene-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 2η | ✈️ | AEK Athene 
+ 🇬🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-aek-athene-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T170000Z
+DTEND:20110929T184500Z
+SUMMARY:AEK Athene 1-2 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-sk-sturm-graz-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 3η | 🏟️ | RSC Anderl
+ echt 🇧🇪
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: UPC-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-sk-sturm-graz-rsc-anderlecht@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111020T170000Z
+DTEND:20111020T184500Z
+SUMMARY:SK Sturm Graz 0-2 RSC Anderlecht
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:UPC-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-rsc-anderlecht-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 4η | ✈️ | RSC Anderle
+ cht 🇧🇪
+DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-rsc-anderlecht-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111103T200500Z
+DTEND:20111103T215000Z
+SUMMARY:RSC Anderlecht 3-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111201-lokomotiv-moscow-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111201
+DTEND;VALUE=DATE:20111202
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 5η | ✈️ | Lokomotiv M
+ oscow
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111201-lokomotiv-moscow-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111201T170000Z
+DTEND:20111201T184500Z
+SUMMARY:Lokomotiv Moscow 3-1 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111214-sk-sturm-graz-aek-athene-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111214
+DTEND;VALUE=DATE:20111215
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 6η | 🏟️ | AEK Athene
+  🇬🇷
+DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: UPC-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111214-sk-sturm-graz-aek-athene@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111214T200500Z
+DTEND:20111214T215000Z
+SUMMARY:SK Sturm Graz 1-3 AEK Athene
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:UPC-Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210916-as-monaco-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210916
+DTEND;VALUE=DATE:20210917
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 1η | ✈️ | AS Monaco 
+ 🇲🇨
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210916-as-monaco-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210916T190000Z
+DTEND:20210916T204500Z
+SUMMARY:AS Monaco 1-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210930-sk-sturm-graz-psv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210930
+DTEND;VALUE=DATE:20211001
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 2η | 🏟️ | PSV 🇳
+ 🇱
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210930-sk-sturm-graz-psv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210930T164500Z
+DTEND:20210930T183000Z
+SUMMARY:SK Sturm Graz 1-4 PSV
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211021-sk-sturm-graz-real-sociedad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211021
+DTEND;VALUE=DATE:20211022
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 3η | 🏟️ | Real Socie
+ dad 🇪🇸
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211021-sk-sturm-graz-real-sociedad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211021T190000Z
+DTEND:20211021T204500Z
+SUMMARY:SK Sturm Graz 0-1 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211104-real-sociedad-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211104
+DTEND;VALUE=DATE:20211105
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 4η | ✈️ | Real Socied
+ ad 🇪🇸
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Reale Arena\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211104-real-sociedad-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211104T174500Z
+DTEND:20211104T193000Z
+SUMMARY:Real Sociedad 1-1 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Reale Arena\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211125-psv-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211125
+DTEND;VALUE=DATE:20211126
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 5η | ✈️ | PSV 🇳
+ 🇱
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211125-psv-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211125T200000Z
+DTEND:20211125T214500Z
+SUMMARY:PSV 2-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211209-sk-sturm-graz-as-monaco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211209
+DTEND;VALUE=DATE:20211210
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 6η | 🏟️ | AS Monaco 
+ 🇲🇨
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20211209-sk-sturm-graz-as-monaco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211209T174500Z
+DTEND:20211209T193000Z
+SUMMARY:SK Sturm Graz 1-1 AS Monaco
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220908-sk-sturm-graz-fc-midtjylland-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 1η | 🏟️ | FC Midtjyl
+ land 🇩🇰
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220908-sk-sturm-graz-fc-midtjylland@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:SK Sturm Graz 1-0 FC Midtjylland
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220915-feyenoord-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 2η | ✈️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220915-feyenoord-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:Feyenoord 6-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221006-sk-sturm-graz-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 3η | 🏟️ | S.S. Lazio
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221006-sk-sturm-graz-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T164500Z
+DTEND:20221006T183000Z
+SUMMARY:SK Sturm Graz 0-0 S.S. Lazio
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221013-s-s-lazio-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 4η | ✈️ | S.S. Lazio
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221013-s-s-lazio-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T190000Z
+DTEND:20221013T204500Z
+SUMMARY:S.S. Lazio 2-2 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221027-sk-sturm-graz-feyenoord-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 5η | 🏟️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221027-sk-sturm-graz-feyenoord@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T190000Z
+DTEND:20221027T204500Z
+SUMMARY:SK Sturm Graz 1-0 Feyenoord
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221103-fc-midtjylland-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 6η | ✈️ | FC Midtjyll
+ and 🇩🇰
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221103-fc-midtjylland-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:FC Midtjylland 2-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230921-sk-sturm-graz-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230921
+DTEND;VALUE=DATE:20230922
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 1η | 🏟️ | Sporting P
+ ortugal 🇵🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230921-sk-sturm-graz-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230921T190000Z
+DTEND:20230921T204500Z
+SUMMARY:SK Sturm Graz 1-2 Sporting Portugal
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231005-rakow-czestochowa-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231005
+DTEND;VALUE=DATE:20231006
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 2η | ✈️ | Raków Czę
+ stochowa
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231005-rakow-czestochowa-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231005T164500Z
+DTEND:20231005T183000Z
+SUMMARY:Raków Częstochowa 0-1 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231026-sk-sturm-graz-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231026
+DTEND;VALUE=DATE:20231027
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 3η | 🏟️ | Atalanta 
+ 🇮🇹
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231026-sk-sturm-graz-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231026T164500Z
+DTEND:20231026T183000Z
+SUMMARY:SK Sturm Graz 2-2 Atalanta
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231109-atalanta-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 4η | ✈️ | Atalanta 
+ 🇮🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231109-atalanta-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231109T200000Z
+DTEND:20231109T214500Z
+SUMMARY:Atalanta 1-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231130-sk-sturm-graz-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 5η | 🏟️ | Raków Cz
+ ęstochowa
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231130-sk-sturm-graz-rakow-czestochowa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231130T174500Z
+DTEND:20231130T193000Z
+SUMMARY:SK Sturm Graz 0-1 Raków Częstochowa
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Merkur Arena\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231214-sporting-portugal-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231214
+DTEND;VALUE=DATE:20231215
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 6η | ✈️ | Sporting Po
+ rtugal 🇵🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231214-sporting-portugal-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231214T200000Z
+DTEND:20231214T214500Z
+SUMMARY:Sporting Portugal 3-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240215-sk-sturm-graz-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240215
+DTEND;VALUE=DATE:20240216
+SUMMARY:STURM GRAZ | Κόνφερενς Λιγκ | Πλέι-οφ | 🏟️ 
+ | SK Slovan Bratislava 🇸🇰
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240215-sk-sturm-graz-sk-slovan-bratislava@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240215T174500Z
+DTEND:20240215T193000Z
+SUMMARY:SK Sturm Graz 4-1 SK Slovan Bratislava
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240222-sk-slovan-bratislava-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240222
+DTEND;VALUE=DATE:20240223
+SUMMARY:STURM GRAZ | Κόνφερενς Λιγκ | Πλέι-οφ | ✈️ |
+  SK Slovan Bratislava 🇸🇰
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240222-sk-slovan-bratislava-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240222T200000Z
+DTEND:20240222T214500Z
+SUMMARY:SK Slovan Bratislava 0-1 SK Sturm Graz
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240307-sk-sturm-graz-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240307
+DTEND;VALUE=DATE:20240308
+SUMMARY:STURM GRAZ | Κόνφερενς Λιγκ | Φάση των 16 | 
+ 🏟️ | Lille 🇫🇷
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240307-sk-sturm-graz-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240307T174500Z
+DTEND:20240307T193000Z
+SUMMARY:SK Sturm Graz 0-3 Lille
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240314-lille-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240314
+DTEND;VALUE=DATE:20240315
+SUMMARY:STURM GRAZ | Κόνφερενς Λιγκ | Φάση των 16 | ✈
+ ️ | Lille 🇫🇷
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20240314-lille-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240314T200000Z
+DTEND:20240314T214500Z
+SUMMARY:Lille 1-1 SK Sturm Graz
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20240919-brest-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240919
+DTEND;VALUE=DATE:20240920
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 1η | ✈️ | Brest
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20240919-brest-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240919T190000Z
+DTEND:20240919T204500Z
+SUMMARY:Brest 2-1 SK Sturm Graz
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241002-sk-sturm-graz-club-brugge-kv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 2η | 🏟️ | Club Bru
+ gge KV 🇧🇪
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241002-sk-sturm-graz-club-brugge-kv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241002T190000Z
+DTEND:20241002T204500Z
+SUMMARY:SK Sturm Graz 0-1 Club Brugge KV
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241022-sk-sturm-graz-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241022
+DTEND;VALUE=DATE:20241023
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 3η | 🏟️ | Sporting
+  Portugal 🇵🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241022-sk-sturm-graz-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241022T190000Z
+DTEND:20241022T204500Z
+SUMMARY:SK Sturm Graz 0-2 Sporting Portugal
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241105-borussia-dortmund-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241105
+DTEND;VALUE=DATE:20241106
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 4η | ✈️ | Borussia 
+ Dortmund 🇩🇪
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ\nΣτάδιο: Signal Iduna Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241105-borussia-dortmund-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241105T200000Z
+DTEND:20241105T214500Z
+SUMMARY:Borussia Dortmund 1-0 SK Sturm Graz
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+LOCATION:Signal Iduna Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241127-sk-sturm-graz-girona-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241127
+DTEND;VALUE=DATE:20241128
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 5η | 🏟️ | Girona F
+ C
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241127-sk-sturm-graz-girona-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241127T174500Z
+DTEND:20241127T193000Z
+SUMMARY:SK Sturm Graz 1-0 Girona FC
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241211-lille-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241211
+DTEND;VALUE=DATE:20241212
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 6η | ✈️ | Lille 
+ 🇫🇷
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ\nΣτάδιο: Decathlon Arena – Stade Pierre-Mauroy\, L
+ ille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20241211-lille-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241211T174500Z
+DTEND:20241211T193000Z
+SUMMARY:Lille 3-2 SK Sturm Graz
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250121-atalanta-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250121
+DTEND;VALUE=DATE:20250122
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 7η | ✈️ | Atalanta 
+ 🇮🇹
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250121-atalanta-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250121T174500Z
+DTEND:20250121T193000Z
+SUMMARY:Atalanta 5-0 SK Sturm Graz
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250129-sk-sturm-graz-rb-leipzig-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250129
+DTEND;VALUE=DATE:20250130
+SUMMARY:STURM GRAZ | Τσάμπιονς Λιγκ | 8η | 🏟️ | RB Leipz
+ ig 🇩🇪
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250129-sk-sturm-graz-rb-leipzig@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250129T200000Z
+DTEND:20250129T214500Z
+SUMMARY:SK Sturm Graz 1-0 RB Leipzig
+DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20250924-fc-midtjylland-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 1η | ✈️ | FC Midtjyll
+ and 🇩🇰
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: MCH Arena\, Herning
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20250924-fc-midtjylland-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250924T164500Z
+DTEND:20250924T183000Z
+SUMMARY:FC Midtjylland 2-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:MCH Arena\, Herning
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251002-sk-sturm-graz-rangers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 2η | 🏟️ | Rangers
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251002-sk-sturm-graz-rangers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T190000Z
+DTEND:20251002T204500Z
+SUMMARY:SK Sturm Graz 2-1 Rangers
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251023-celtic-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 3η | ✈️ | Celtic 🇬
+ 🇧
+DESCRIPTION:Έναρξη: 22:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251023-celtic-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T200000Z
+DTEND:20251023T214500Z
+SUMMARY:Celtic 2-1 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251106-sk-sturm-graz-nottingham-forest-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 4η | 🏟️ | Nottingham
+  Forest
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251106-sk-sturm-graz-nottingham-forest@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T174500Z
+DTEND:20251106T193000Z
+SUMMARY:SK Sturm Graz 0-0 Nottingham Forest
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251127-panathinaikos-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 5η | ✈️ | Panathinaik
+ os 🇬🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251127-panathinaikos-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T190000Z
+DTEND:20251127T204500Z
+SUMMARY:Panathinaikos 2-1 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251211-sk-sturm-graz-red-star-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 6η | 🏟️ | Red Star B
+ elgrade 🇷🇸
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20251211-sk-sturm-graz-red-star-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T174500Z
+DTEND:20251211T193000Z
+SUMMARY:SK Sturm Graz 0-1 Red Star Belgrade
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260122-feyenoord-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 7η | ✈️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260122-feyenoord-sk-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260122T174500Z
+DTEND:20260122T193000Z
+SUMMARY:Feyenoord 3-0 SK Sturm Graz
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260129-sk-sturm-graz-sk-brann-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 8η | 🏟️ | SK Brann 
+ 🇳🇴
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20260129-sk-sturm-graz-sk-brann@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260129T200000Z
+DTEND:20260129T214500Z
+SUMMARY:SK Sturm Graz 1-0 SK Brann
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Liebenauer Stadium\, Graz
+END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260724-sv-seekirchen-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:STURM GRAZ | Κύπελλο Αυστρίας | Πρώτος γύρ
@@ -19,7 +834,7 @@ DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κύπελλο Αυστ
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260724-sv-seekirchen-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260724T183000Z
 DTEND:20260724T201500Z
 SUMMARY:SV Seekirchen 0-3 SK Sturm Graz
@@ -28,7 +843,7 @@ LOCATION:Sportzentrum Aug\, Seekirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260801-wsg-tirol-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 1η | 
@@ -38,7 +853,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260801-wsg-tirol-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260801T150000Z
 DTEND:20260801T164500Z
 SUMMARY:WSG Tirol 1-1 SK Sturm Graz
@@ -47,7 +862,7 @@ LOCATION:Tivoli Stadion Tirol\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260808-tsv-hartberg-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 2η | 
@@ -57,7 +872,7 @@ DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260808-tsv-hartberg-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T173000Z
 DTEND:20260808T191500Z
 SUMMARY:TSV Hartberg 0-2 SK Sturm Graz
@@ -66,7 +881,7 @@ LOCATION:Stadion Hartberg\, Hartberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260815-sk-sturm-graz-scr-altach-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 3η | 
@@ -76,7 +891,7 @@ DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260815-sk-sturm-graz-scr-altach@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260815T173000Z
 DTEND:20260815T191500Z
 SUMMARY:SK Sturm Graz 1-0 SCR Altach
@@ -85,7 +900,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260822-sk-sturm-graz-austria-lustenau-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 4η | 
@@ -95,7 +910,7 @@ DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260822-sk-sturm-graz-austria-lustenau@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260822T173000Z
 DTEND:20260822T191500Z
 SUMMARY:SK Sturm Graz 1-1 Austria Lustenau
@@ -104,7 +919,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260830-sk-rapid-wien-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 5η | 
@@ -114,7 +929,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260830-sk-rapid-wien-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:SK Rapid Wien 3-1 SK Sturm Graz
@@ -123,7 +938,7 @@ LOCATION:Allianz Stadion\, Hütteldorf
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260905-ask-voitsberg-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:STURM GRAZ | Κύπελλο Αυστρίας | Δεύτερος γ
@@ -133,7 +948,7 @@ DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Αυστ
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260905-ask-voitsberg-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260905T133000Z
 DTEND:20260905T151500Z
 SUMMARY:ASK Voitsberg 1-4 SK Sturm Graz
@@ -142,7 +957,7 @@ LOCATION:Münzer Bioindustrie Sportpark\, Voitsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260913-sk-sturm-graz-lask-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 6η | 
@@ -152,7 +967,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260913-sk-sturm-graz-lask@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260913T150000Z
 DTEND:20260913T164500Z
 SUMMARY:SK Sturm Graz 2-1 LASK
@@ -161,7 +976,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-sk-sturm-graz-stade-rennais-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 1η | 🏟️ | Stade Renn
@@ -171,7 +986,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-sk-sturm-graz-stade-rennais@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:SK Sturm Graz 0-0 Stade Rennais
@@ -180,7 +995,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260920-rb-salzburg-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 7η | 
@@ -190,7 +1005,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20260920-rb-salzburg-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260920T150000Z
 DTEND:20260920T164500Z
 SUMMARY:RB Salzburg 3-0 SK Sturm Graz
@@ -199,7 +1014,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261010-fk-austria-wien-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 8η | 
@@ -209,7 +1024,7 @@ DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261010-fk-austria-wien-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261010T173000Z
 DTEND:20261010T191500Z
 SUMMARY:FK Austria Wien 0-2 SK Sturm Graz
@@ -218,7 +1033,7 @@ LOCATION:Generali Arena\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-afc-bournemouth-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 2η | ✈️ | AFC Bournem
@@ -228,7 +1043,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-afc-bournemouth-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:AFC Bournemouth 3-0 SK Sturm Graz
@@ -237,7 +1052,7 @@ LOCATION:Vitality Stadium\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261018-sk-sturm-graz-grazer-ak-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 9η | 
@@ -247,7 +1062,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261018-sk-sturm-graz-grazer-ak@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261018T150000Z
 DTEND:20261018T164500Z
 SUMMARY:SK Sturm Graz 6-1 Grazer AK
@@ -256,7 +1071,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-sk-sturm-graz-olympique-marseille-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 3η | 🏟️ | Olympique 
@@ -266,7 +1081,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-sk-sturm-graz-olympique-marseille@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:SK Sturm Graz 1-0 Olympique Marseille
@@ -275,7 +1090,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261025-sk-sturm-graz-sv-ried-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 10η |
@@ -285,7 +1100,7 @@ DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261025-sk-sturm-graz-sv-ried@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261025T133000Z
 DTEND:20261025T151500Z
 SUMMARY:SK Sturm Graz 2-2 SV Ried
@@ -294,7 +1109,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20261029-sc-austria-lustenau-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:STURM GRAZ | Κύπελλο Αυστρίας | Τρίτος γύρ
@@ -304,7 +1119,7 @@ DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Αυστ
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20261029-sc-austria-lustenau-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261029T170000Z
 DTEND:20261029T184500Z
 SUMMARY:SC Austria Lustenau 3-2 SK Sturm Graz
@@ -313,7 +1128,7 @@ LOCATION:Sun Minimeal Arena\, Lustenau
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261101-wolfsberger-ac-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 11η |
@@ -323,7 +1138,7 @@ DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261101-wolfsberger-ac-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261101T133000Z
 DTEND:20261101T151500Z
 SUMMARY:Wolfsberger AC 1-1 SK Sturm Graz
@@ -332,7 +1147,7 @@ LOCATION:Lavanttal-Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-sk-sturm-graz-celje-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 4η | 🏟️ | Celje 🇸
@@ -342,7 +1157,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-sk-sturm-graz-celje@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:SK Sturm Graz 2-3 Celje
@@ -351,7 +1166,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261108-sk-sturm-graz-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 12η |
@@ -361,7 +1176,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261108-sk-sturm-graz-rb-salzburg@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261108T160000Z
 DTEND:20261108T174500Z
 SUMMARY:SK Sturm Graz 3-4 RB Salzburg
@@ -370,7 +1185,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261122-scr-altach-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 13η |
@@ -380,7 +1195,7 @@ DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261122-scr-altach-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261122T133000Z
 DTEND:20261122T151500Z
 SUMMARY:SCR Altach 1-0 SK Sturm Graz
@@ -389,7 +1204,7 @@ LOCATION:Stadion Schnabelholz\, Altach
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-1899-hoffenheim-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 5η | ✈️ | 1899 Hoffen
@@ -399,7 +1214,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-1899-hoffenheim-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:1899 Hoffenheim 3-1 SK Sturm Graz
@@ -408,7 +1223,7 @@ LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261129-sk-sturm-graz-wsg-tirol-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 14η |
@@ -418,7 +1233,7 @@ DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261129-sk-sturm-graz-wsg-tirol@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261129T133000Z
 DTEND:20261129T151500Z
 SUMMARY:SK Sturm Graz 1-2 WSG Tirol
@@ -427,7 +1242,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261206-sk-sturm-graz-fk-austria-wien-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 15η |
@@ -437,7 +1252,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261206-sk-sturm-graz-fk-austria-wien@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261206T160000Z
 DTEND:20261206T174500Z
 SUMMARY:SK Sturm Graz 1-0 FK Austria Wien
@@ -446,7 +1261,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-az-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 6η | ✈️ | AZ 🇳🇱
@@ -455,7 +1270,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-az-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:AZ 1-0 SK Sturm Graz
@@ -464,7 +1279,7 @@ LOCATION:AFAS Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261213-grazer-ak-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 16η |
@@ -474,7 +1289,7 @@ DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20261213-grazer-ak-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261213T133000Z
 DTEND:20261213T151500Z
 SUMMARY:Grazer AK 1-3 SK Sturm Graz
@@ -483,7 +1298,7 @@ LOCATION:Liebenauer Stadium\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-sk-sturm-graz-ofi-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 7η | 🏟️ | OFI 🇬
@@ -493,7 +1308,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-sk-sturm-graz-ofi@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:SK Sturm Graz - OFI
@@ -502,7 +1317,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270123-sk-sturm-graz-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 17η |
@@ -512,7 +1327,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270123-sk-sturm-graz-wolfsberger-ac@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:SK Sturm Graz - Wolfsberger AC · TBD
@@ -523,7 +1338,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-dinamo-zagreb-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:STURM GRAZ | Γιουρόπα Λιγκ | 8η | ✈️ | Dinamo Zagr
@@ -533,7 +1348,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-dinamo-zagreb-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Dinamo Zagreb - SK Sturm Graz
@@ -542,7 +1357,7 @@ LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270130-lask-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 18η |
@@ -552,7 +1367,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270130-lask-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LASK - SK Sturm Graz · TBD
@@ -563,7 +1378,7 @@ LOCATION:Raiffeisen Arena\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270206-austria-lustenau-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 19η |
@@ -573,7 +1388,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270206-austria-lustenau-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Austria Lustenau - SK Sturm Graz · TBD
@@ -584,7 +1399,7 @@ LOCATION:Reichshofstadion\, Vorarlberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270213-sk-sturm-graz-sk-rapid-wien-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 20η |
@@ -594,7 +1409,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270213-sk-sturm-graz-sk-rapid-wien@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SK Sturm Graz - SK Rapid Wien · TBD
@@ -605,7 +1420,7 @@ LOCATION:Merkur Arena\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270220-sv-ried-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 21η |
@@ -615,7 +1430,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270220-sv-ried-sk-sturm-graz@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SV Ried - SK Sturm Graz · TBD
@@ -626,7 +1441,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270227-sk-sturm-graz-tsv-hartberg-dia@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:STURM GRAZ | Αυστριακή Μπουντεσλίγκα | 22η |
@@ -636,7 +1451,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Αυστριακή Μπ
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20270227-sk-sturm-graz-tsv-hartberg@sportcal
-DTSTAMP:20261215T130945Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SK Sturm Graz - TSV Hartberg · TBD

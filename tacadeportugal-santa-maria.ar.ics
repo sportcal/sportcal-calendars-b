@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santa Maria · كأس البرتغال
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-lusitania-santa-maria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:SANTA MARIA | كأس البرتغال | الدور الأول | ✈
+ ️ | Lusitânia 🇵🇹
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio João Paulo II\, Angra do Heroísmo\, A
+ zores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-lusitania-santa-maria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Lusitânia 0-1 Santa Maria
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio João Paulo II\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-santa-maria-pinhalnovense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:SANTA MARIA | كأس البرتغال | الدور الثاني | 
+ 🏟️ | Pinhalnovense 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio da Devesa\, Barcelos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-santa-maria-pinhalnovense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Santa Maria 1-1 Pinhalnovense
+DESCRIPTION:كأس البرتغال\nPinhalnovense won 5–4 on penalties.
+LOCATION:Estádio da Devesa\, Barcelos
+END:VEVENT
+END:VCALENDAR

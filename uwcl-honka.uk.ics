@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Honka · ЖІНОЧА ЛІГА ЧЕМПІОНІВ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20180912-honka-fc-zurich-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:HONKA | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | 1/16 фінал
+ у | 🏟️ | FC Zürich Women
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Жіноча Ліга 
+ чемпіонів УЄФА\nСтадіон: Telia 5G -areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20180912-honka-fc-zurich-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180912T150000Z
+DTEND:20180912T164500Z
+SUMMARY:Honka 0-1 FC Zürich Women
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Telia 5G -areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20180927-fc-zurich-women-honka-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:HONKA | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | 1/16 фінал
+ у | ✈️ | FC Zürich Women
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Жіноча Ліга 
+ чемпіонів УЄФА\nСтадіон: Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20180927-fc-zurich-women-honka@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180927T170000Z
+DTEND:20180927T184500Z
+SUMMARY:FC Zürich Women 5-1 Honka
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Letzigrund\, Zürich
+END:VEVENT
+END:VCALENDAR

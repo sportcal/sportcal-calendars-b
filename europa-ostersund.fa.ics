@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Östersund · لیگ اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20170914-zorya-luhansk-ostersund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:ÖSTERSUND | لیگ اروپا | ه1 | ✈️ | Zorya Luhansk
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-zorya-luhansk-ostersund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T190500Z
+DTEND:20170914T205000Z
+SUMMARY:Zorya Luhansk 0-2 Östersund
+DESCRIPTION:لیگ اروپا
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-ostersund-hertha-berlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:ÖSTERSUND | لیگ اروپا | ه2 | 🏟️ | Hertha Berlin
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-ostersund-hertha-berlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T170000Z
+DTEND:20170928T184500Z
+SUMMARY:Östersund 1-0 Hertha Berlin
+DESCRIPTION:لیگ اروپا
+LOCATION:Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-ostersund-athletic-bilbao-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:ÖSTERSUND | لیگ اروپا | ه3 | 🏟️ | Athletic Club 🇪
+ 🇸
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-ostersund-athletic-bilbao@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T170000Z
+DTEND:20171019T184500Z
+SUMMARY:Östersund 2-2 Athletic Club
+DESCRIPTION:لیگ اروپا
+LOCATION:Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-athletic-bilbao-ostersund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:ÖSTERSUND | لیگ اروپا | ه4 | ✈️ | Athletic Club 🇪
+ 🇸
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-athletic-bilbao-ostersund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T200500Z
+DTEND:20171102T215000Z
+SUMMARY:Athletic Club 1-0 Östersund
+DESCRIPTION:لیگ اروپا
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-ostersund-zorya-luhansk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:ÖSTERSUND | لیگ اروپا | ه5 | 🏟️ | Zorya Luhansk
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-ostersund-zorya-luhansk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T180000Z
+DTEND:20171123T194500Z
+SUMMARY:Östersund 2-0 Zorya Luhansk
+DESCRIPTION:لیگ اروپا
+LOCATION:Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-hertha-berlin-ostersund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:ÖSTERSUND | لیگ اروپا | ه6 | ✈️ | Hertha Berlin
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-hertha-berlin-ostersund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T200500Z
+DTEND:20171207T215000Z
+SUMMARY:Hertha Berlin 1-1 Östersund
+DESCRIPTION:لیگ اروپا
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180215-ostersund-arsenal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:ÖSTERSUND | لیگ اروپا | مرحله یک‌شانزدهم 
+ نهایی | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180215-ostersund-arsenal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180215T180000Z
+DTEND:20180215T194500Z
+SUMMARY:Östersund 0-3 Arsenal
+DESCRIPTION:لیگ اروپا
+LOCATION:Jämtkraft Arena\, Östersund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180222-arsenal-ostersund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180222
+DTEND;VALUE=DATE:20180223
+SUMMARY:ÖSTERSUND | لیگ اروپا | مرحله یک‌شانزدهم 
+ نهایی | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180222-arsenal-ostersund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180222T200500Z
+DTEND:20180222T215000Z
+SUMMARY:Arsenal 1-2 Östersund
+DESCRIPTION:لیگ اروپا
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

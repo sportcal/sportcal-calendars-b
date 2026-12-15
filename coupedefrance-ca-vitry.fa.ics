@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CA Vitry · کوپ دو فرانس
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210207-ca-vitry-saint-brice-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:CA VITRY | کوپ دو فرانس | Combined Paris-Île-de-France a
+ nd Bourgogne-Franche-Comté group | 🏟️ | Saint-Brice FC 🇫🇷
+DESCRIPTION:شروع: 13:30 (Europe/Madrid) · کوپ دو فرانس\nور
+ زشگاه: Stade Roger Couderc\, Vitry-sur-Seine
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-ca-vitry-saint-brice-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T123000Z
+DTEND:20210207T141500Z
+SUMMARY:CA Vitry 0-4 Saint-Brice FC
+DESCRIPTION:کوپ دو فرانس
+LOCATION:Stade Roger Couderc\, Vitry-sur-Seine
+END:VEVENT
+END:VCALENDAR

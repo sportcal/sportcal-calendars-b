@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diables Noirs · Κουπ ντε Φρανς
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20221029-annecy-diables-noirs-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:DIABLES NOIRS | Κουπ ντε Φρανς | Γύρος 7 - Group 7
+ C | ✈️ | Annecy 🇫🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Parc des Sports\, Annecy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221029-annecy-diables-noirs@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221029T140000Z
+DTEND:20221029T154500Z
+SUMMARY:Annecy 8-1 Diables Noirs
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Parc des Sports\, Annecy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-us-crepy-en-valois-diables-noirs-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:DIABLES NOIRS | Κουπ ντε Φρανς | Γύρος 7 - Group 7
+ C | ✈️ | US Crépy-en-Valois 🇫🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Complexe Sportif Patrice Cauvin\, Crépy-en-Valois
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-us-crepy-en-valois-diables-noirs@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241116T130000Z
+DTEND:20241116T144500Z
+SUMMARY:US Crépy-en-Valois 0-0 Diables Noirs
+DESCRIPTION:Κουπ ντε Φρανς\nDiables Noirs won 4–2 on penaltie
+ s.
+LOCATION:Complexe Sportif Patrice Cauvin\, Crépy-en-Valois
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241120-usc-corte-diables-noirs-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:DIABLES NOIRS | Κουπ ντε Φρανς | Γύρος 8 - Group 8
+ C | ✈️ | USC Corte 🇫🇷
+DESCRIPTION:Κουπ ντε Φρανς
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241120-usc-corte-diables-noirs@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:USC Corte 2-0 Diables Noirs
+DESCRIPTION:Κουπ ντε Φρανς
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gent · ליגת הנוער
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20150916-gent-lyon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:GENT | ליגת הנוער | מ1 | 🏟️ | Lyon
+DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · ליגת הנו
+ ער של אופ"א\nאצטדיון: PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150916-gent-lyon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150916T120000Z
+DTEND:20150916T134500Z
+SUMMARY:Gent 0-3 Lyon
+DESCRIPTION:ליגת הנוער של אופ"א
+LOCATION:PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150929-zenit-saint-petersburg-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150929
+DTEND;VALUE=DATE:20150930
+SUMMARY:GENT | ליגת הנוער | מ2 | ✈️ | Zenit Saint Petersburg
+DESCRIPTION:שריקת פתיחה: 10:00 (Europe/Madrid) · ליגת הנו
+ ער של אופ"א\nאצטדיון: Minor Sport Arena Petrovsky\, Saint P
+ etersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150929-zenit-saint-petersburg-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150929T080000Z
+DTEND:20150929T094500Z
+SUMMARY:Zenit Saint Petersburg 0-1 Gent
+DESCRIPTION:ליגת הנוער של אופ"א
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151020-valencia-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151020
+DTEND;VALUE=DATE:20151021
+SUMMARY:GENT | ליגת הנוער | מ3 | ✈️ | Valencia
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · ליגת הנו
+ ער של אופ"א\nאצטדיון: Antonio Puchades – Ciudad Deportiva
+  de Paterna\, Paterna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151020-valencia-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151020T140000Z
+DTEND:20151020T154500Z
+SUMMARY:Valencia 5-1 Gent
+DESCRIPTION:ליגת הנוער של אופ"א
+LOCATION:Antonio Puchades – Ciudad Deportiva de Paterna\, Paterna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151104-gent-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151104
+DTEND;VALUE=DATE:20151105
+SUMMARY:GENT | ליגת הנוער | מ4 | 🏟️ | Valencia
+DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · ליגת הנו
+ ער של אופ"א\nאצטדיון: PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151104-gent-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151104T130000Z
+DTEND:20151104T144500Z
+SUMMARY:Gent 0-4 Valencia
+DESCRIPTION:ליגת הנוער של אופ"א
+LOCATION:PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151124-lyon-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151124
+DTEND;VALUE=DATE:20151125
+SUMMARY:GENT | ליגת הנוער | מ5 | ✈️ | Lyon
+DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · ליגת הנו
+ ער של אופ"א\nאצטדיון: Plaine des Jeux de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151124-lyon-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151124T130000Z
+DTEND:20151124T144500Z
+SUMMARY:Lyon 4-0 Gent
+DESCRIPTION:ליגת הנוער של אופ"א
+LOCATION:Plaine des Jeux de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151209-gent-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151209
+DTEND;VALUE=DATE:20151210
+SUMMARY:GENT | ליגת הנוער | מ6 | 🏟️ | Zenit Saint Petersburg
+DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · ליגת הנו
+ ער של אופ"א\nאצטדיון: PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151209-gent-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151209T130000Z
+DTEND:20151209T144500Z
+SUMMARY:Gent 0-2 Zenit Saint Petersburg
+DESCRIPTION:ליגת הנוער של אופ"א
+LOCATION:PGB-stadion\, Ghent
+END:VEVENT
+END:VCALENDAR

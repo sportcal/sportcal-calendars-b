@@ -7,8 +7,217 @@ X-WR-CALNAME:Fátima · جام حذفی پرتغال
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20120826-fatima-vitoria-de-sernache-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور اول | 🏟️ | 
+ Vitória de Sernache 🇵🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal de Fátima\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-fatima-vitoria-de-sernache@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Fátima 2-0 Vitória de Sernache
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal de Fátima\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-fatima-sporting-de-pombal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور دوم | 🏟️ | 
+ Sporting de Pombal 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal de Fátima\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-fatima-sporting-de-pombal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Fátima 4-1 Sporting de Pombal
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal de Fátima\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-fatima-penalva-do-castelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121021
+DTEND;VALUE=DATE:20121022
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور سوم | 🏟️ | 
+ Penalva do Castelo 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal de Fátima\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-fatima-penalva-do-castelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121021T140000Z
+DTEND:20121021T154500Z
+SUMMARY:Fátima 0-0 Penalva do Castelo
+DESCRIPTION:جام حذفی پرتغال\nPenalva do Castelo won 4–3 on p
+ enalties.
+LOCATION:Estádio Municipal de Fátima\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-oleiros-fatima-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور اول | ✈️ | O
+ leiros 🇵🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Municipal de Oleiros\, Oleiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-oleiros-fatima@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Oleiros 2-0 Fátima
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Municipal de Oleiros\, Oleiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-fatima-oliveirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور دوم | 🏟️ | 
+ Oliveirense 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Papa Francisco\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-fatima-oliveirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Fátima 1-0 Oliveirense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Papa Francisco\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-fatima-boavista-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور سوم | 🏟️ | 
+ Boavista 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Papa Francisco\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-fatima-boavista@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181021T140000Z
+DTEND:20181021T154500Z
+SUMMARY:Fátima 1-4 Boavista
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Papa Francisco\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-marinhense-fatima-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور اول | ✈️ | M
+ arinhense 🇵🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal da Marinha Grande\, Marinha Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-marinhense-fatima@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Marinhense 0-0 Fátima
+DESCRIPTION:جام حذفی پرتغال\nFátima won 4–1 on penalties.
+LOCATION:Estádio Municipal da Marinha Grande\, Marinha Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-fatima-coutada-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور دوم | 🏟️ | 
+ Coutada 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Papa Francisco\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-fatima-coutada@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Fátima 4-0 Coutada
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Papa Francisco\, Fátima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-marinhense-fatima-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191020
+DTEND;VALUE=DATE:20191021
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور سوم | ✈️ | M
+ arinhense 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal da Marinha Grande\, Marinha Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-marinhense-fatima@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191020T140000Z
+DTEND:20191020T154500Z
+SUMMARY:Marinhense 1-0 Fátima
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal da Marinha Grande\, Marinha Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-fatima-oleiros-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور اول | 🏟️ | 
+ Oleiros 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Complexo Desportivo Ribeiro Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-fatima-oleiros@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Fátima 0-3 Oleiros
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Complexo Desportivo Ribeiro Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-fatima-sanjoanense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:FÁTIMA | جام حذفی پرتغال | دور دوم | 🏟️ | 
+ Sanjoanense 🇵🇹
+DESCRIPTION:جام حذفی پرتغال
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-fatima-sanjoanense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Fátima 0-0 Sanjoanense
+DESCRIPTION:جام حذفی پرتغال\nSanjoanense won 4–2 on penaltie
+ s.
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260829-fatima-benfica-castelo-branco-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:FÁTIMA | جام حذفی پرتغال | دور اول | 🏟️ | 
@@ -17,7 +226,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260829-fatima-benfica-castelo-branco@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Fátima 3-1 Benfica Castelo Branco
@@ -25,7 +234,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-fatima-vinhais-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:FÁTIMA | جام حذفی پرتغال | دور دوم | 🏟️ | 
@@ -34,7 +243,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-fatima-vinhais@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Fátima 4-1 Vinhais
@@ -42,7 +251,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-fatima-academico-viseu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:FÁTIMA | جام حذفی پرتغال | دور سوم | 🏟️ | 
@@ -51,7 +260,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-fatima-academico-viseu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Fátima 1-0 Academico Viseu
@@ -59,7 +268,7 @@ DESCRIPTION:جام حذفی پرتغال
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-farense-fatima-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:FÁTIMA | جام حذفی پرتغال | دور چهارم | ✈️
@@ -69,7 +278,7 @@ DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Estádio de São
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-farense-fatima@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Farense 1-0 Fátima

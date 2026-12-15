@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Lormont · Κουπ ντε Φρανς
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-football-club-libourne-us-lormont-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:US LORMONT | Κουπ ντε Φρανς | Γύρος 7 | ✈️ | F
+ ootball Club Libourne 🇫🇷
+DESCRIPTION:Κουπ ντε Φρανς
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-football-club-libourne-us-lormont@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:Football Club Libourne 1-2 US Lormont
+DESCRIPTION:Κουπ ντε Φρανς\nΜετά την παράταση.
+END:VEVENT
+END:VCALENDAR

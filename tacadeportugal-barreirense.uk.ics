@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barreirense · Кубок Португалії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-barreirense-oeiras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:BARREIRENSE | Кубок Португалії | Перший рау
+ нд | 🏟️ | Oeiras 🇵🇹
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo da Verderena\, Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-barreirense-oeiras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Barreirense 2-2 Oeiras
+DESCRIPTION:Кубок Португалії\nOeiras won 5–4 on penalties.
+LOCATION:Campo da Verderena\, Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-oriental-barreirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:BARREIRENSE | Кубок Португалії | Перший рау
+ нд | ✈️ | Oriental 🇵🇹
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Engenheiro Carlos Salema\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-oriental-barreirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Oriental 3-1 Barreirense
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Engenheiro Carlos Salema\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-desportivo-de-moncao-barreirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:BARREIRENSE | Кубок Португалії | Другий рау
+ нд | ✈️ | Desportivo de Monção 🇵🇹
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Manuel Lima\, Monção
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-desportivo-de-moncao-barreirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Desportivo de Monção 2-0 Barreirense
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Manuel Lima\, Monção
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210910-real-sc-barreirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210910
+DTEND;VALUE=DATE:20210911
+SUMMARY:BARREIRENSE | Кубок Португалії | Перший рау
+ нд | ✈️ | Real SC 🇵🇹
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Nº 1 Real Sport Clube\, Queluz
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210910-real-sc-barreirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210910T190000Z
+DTEND:20210910T204500Z
+SUMMARY:Real SC 1-0 Barreirense
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Nº 1 Real Sport Clube\, Queluz
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-cinfaes-barreirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:BARREIRENSE | Кубок Португалії | Другий рау
+ нд | ✈️ | Cinfães 🇵🇹
+DESCRIPTION:Кубок Португалії
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-cinfaes-barreirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Cinfães 3-2 Barreirense
+DESCRIPTION:Кубок Португалії\nПісля додатково
+ го часу.
+END:VEVENT
+END:VCALENDAR

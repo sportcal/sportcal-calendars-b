@@ -7,8 +7,338 @@ X-WR-CALNAME:Torreense · Κύπελλο Πορτογαλίας
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20120826-torreense-futebol-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Πρώτος γ
+ ύρος | 🏟️ | Futebol Benfica 🇵🇹
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Parque de Jogos Manuel Marques\, Torres Vedr
+ as
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-torreense-futebol-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Torreense 2-2 Futebol Benfica
+DESCRIPTION:Κύπελλο Πορτογαλίας\nFutebol Benfica won 5–
+ 4 on penalties.
+LOCATION:Parque de Jogos Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-torreense-coutada-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Πρώτος γ
+ ύρος | 🏟️ | Coutada 🇵🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-torreense-coutada@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Torreense 2-0 Coutada
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-eirense-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Δεύτερο
+ ς γύρος | ✈️ | Eirense 🇵🇹
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Campo do Vale do Fôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-eirense-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Eirense 0-3 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Campo do Vale do Fôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-torreense-rio-ave-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τρίτος γ
+ ύρος | 🏟️ | Rio Ave 🇵🇹
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-torreense-rio-ave@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181021T140000Z
+DTEND:20181021T154500Z
+SUMMARY:Torreense 1-5 Rio Ave
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-sao-roque-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Πρώτος γ
+ ύρος | ✈️ | São Roque 🇵🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Campo de Jogos de São Roque\, São Roque
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-sao-roque-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:São Roque 0-1 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Campo de Jogos de São Roque\, São Roque
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-aguias-do-moradal-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Δεύτερο
+ ς γύρος | ✈️ | Águias do Moradal 🇵🇹
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio do Ventoso\, Estreito\, Oleiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-aguias-do-moradal-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T150000Z
+DTEND:20190929T164500Z
+SUMMARY:Águias do Moradal 1-0 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio do Ventoso\, Estreito\, Oleiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-torreense-uniao-de-almeirim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Πρώτος γ
+ ύρος | 🏟️ | União de Almeirim 🇵🇹
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Campo Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-torreense-uniao-de-almeirim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T150000Z
+DTEND:20200927T164500Z
+SUMMARY:Torreense 3-0 União de Almeirim
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Campo Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-idanhense-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Δεύτερο
+ ς γύρος | ✈️ | Idanhense 🇵🇹
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Municipal Idanha-a-Nova\, Idanha-a-
+ Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-idanhense-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Idanhense 0-8 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Municipal Idanha-a-Nova\, Idanha-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201122-torreense-alverca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201122
+DTEND;VALUE=DATE:20201123
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τρίτος γ
+ ύρος | 🏟️ | Alverca 🇵🇹
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201122-torreense-alverca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201122T110000Z
+DTEND:20201122T124500Z
+SUMMARY:Torreense 2-0 Alverca
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201214-torreense-amora-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201214
+DTEND;VALUE=DATE:20201215
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τέταρτο
+ ς γύρος | 🏟️ | Amora 🇵🇹
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201214-torreense-amora@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201214T110000Z
+DTEND:20201214T124500Z
+SUMMARY:Torreense 1-0 Amora
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210113-sporting-braga-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210113
+DTEND;VALUE=DATE:20210114
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Πέμπτος 
+ γύρος | ✈️ | Sporting Braga 🇵🇹
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210113-sporting-braga-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210113T153000Z
+DTEND:20210113T171500Z
+SUMMARY:Sporting Braga 5-0 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-fontinhas-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Δεύτερο
+ ς γύρος | ✈️ | Fontinhas 🇵🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Campo Municipal Dr. Durval Monteiro\, Fontin
+ has
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-fontinhas-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T130000Z
+DTEND:20210925T144500Z
+SUMMARY:Fontinhas 0-1 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Campo Municipal Dr. Durval Monteiro\, Fontinhas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-torreense-fafe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τρίτος γ
+ ύρος | 🏟️ | Fafe 🇵🇹
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-torreense-fafe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211017T140000Z
+DTEND:20211017T154500Z
+SUMMARY:Torreense 1-1 Fafe
+DESCRIPTION:Κύπελλο Πορτογαλίας\nTorreense won 3–1 on p
+ enalties.
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211121-paredes-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τέταρτο
+ ς γύρος | ✈️ | Paredes 🇵🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Cidade Desportiva De Paredes\, Paredes
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211121-paredes-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211121T140000Z
+DTEND:20211121T154500Z
+SUMMARY:Paredes 1-0 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Cidade Desportiva De Paredes\, Paredes
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-belenenses-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Δεύτερο
+ ς γύρος | ✈️ | Belenenses 🇵🇹
+DESCRIPTION:Έναρξη: 17:45 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-belenenses-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221001T154500Z
+DTEND:20221001T173000Z
+SUMMARY:Belenenses 3-1 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-academica-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Δεύτερο
+ ς γύρος | ✈️ | Académica 🇵🇹
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio C
+ idade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-academica-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:Académica 0-1 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΜετά την παρά
+ ταση.
+LOCATION:Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-o-elvas-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τρίτος γ
+ ύρος | ✈️ | O Elvas 🇵🇹
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio P
+ atalino
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-o-elvas-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:O Elvas 3-2 Torreense
+DESCRIPTION:Κύπελλο Πορτογαλίας\nΜετά την παρά
+ ταση.
+LOCATION:Estádio Patalino
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:TORREENSE | Κύπελλο Πορτογαλίας | Τέταρτο
@@ -18,7 +348,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio M
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Torreense 1-3 Benfica

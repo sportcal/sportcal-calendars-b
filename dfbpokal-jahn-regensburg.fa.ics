@@ -1,0 +1,433 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jahn Regensburg · جام حذفی آلمان
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20100813-jahn-regensburg-arminia-bielefeld-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  Arminia Bielefeld 🇩🇪
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20100813-jahn-regensburg-arminia-bielefeld@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100813T170000Z
+DTEND:20100813T184500Z
+SUMMARY:Jahn Regensburg 1-1 Arminia Bielefeld
+DESCRIPTION:جام حذفی آلمان\nArminia Bielefeld won 6–5 on pena
+ lties.
+LOCATION:Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110729-jahn-regensburg-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110729
+DTEND;VALUE=DATE:20110730
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  Borussia Mönchengladbach 🇩🇪
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110729-jahn-regensburg-borussia-monchengladbach@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110729T183000Z
+DTEND:20110729T201500Z
+SUMMARY:Jahn Regensburg 1-3 Borussia Mönchengladbach
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20120820-jahn-regensburg-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120820
+DTEND;VALUE=DATE:20120821
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  Bayern Munich 🇩🇪
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20120820-jahn-regensburg-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120820T183000Z
+DTEND:20120820T201500Z
+SUMMARY:Jahn Regensburg 0-4 Bayern Munich
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130805-jahn-regensburg-union-berlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130805
+DTEND;VALUE=DATE:20130806
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  Union Berlin 🇩🇪
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130805-jahn-regensburg-union-berlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130805T163000Z
+DTEND:20130805T181500Z
+SUMMARY:Jahn Regensburg 1-2 Union Berlin
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160821-jahn-regensburg-hertha-bsc-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160821
+DTEND;VALUE=DATE:20160822
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  Hertha BSC 🇩🇪
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Continental Arena\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160821-jahn-regensburg-hertha-bsc-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160821T163000Z
+DTEND:20160821T181500Z
+SUMMARY:Jahn Regensburg 1-1 Hertha BSC
+DESCRIPTION:جام حذفی آلمان\nHertha BSC won 5–3 on penalties.
+LOCATION:Continental Arena\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170812-jahn-regensburg-darmstadt-98-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  Darmstadt 98 🇩🇪
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Continental Arena\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170812-jahn-regensburg-darmstadt-98@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170812T163000Z
+DTEND:20170812T181500Z
+SUMMARY:Jahn Regensburg 3-1 Darmstadt 98
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Continental Arena\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171025-jahn-regensburg-1-fc-heidenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور دوم | 🏟️ |
+  1. FC Heidenheim 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Continental Arena\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171025-jahn-regensburg-1-fc-heidenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171025T184500Z
+DTEND:20171025T203000Z
+SUMMARY:Jahn Regensburg 2-5 1. FC Heidenheim
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Continental Arena\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20180819-chemie-leipzig-jahn-regensburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180819
+DTEND;VALUE=DATE:20180820
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | ✈️ | 
+ Chemie Leipzig 🇩🇪
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Alfred-Kunze-Sportpark\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20180819-chemie-leipzig-jahn-regensburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180819T133000Z
+DTEND:20180819T151500Z
+SUMMARY:Chemie Leipzig 2-1 Jahn Regensburg
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Alfred-Kunze-Sportpark\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190811-1-fc-saarbrucken-jahn-regensburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | ✈️ | 
+ 1. FC Saarbrücken 🇩🇪
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Hermann-Neuberger-Stadion\, Völklingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190811-1-fc-saarbrucken-jahn-regensburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190811T133000Z
+DTEND:20190811T151500Z
+SUMMARY:1. FC Saarbrücken 3-2 Jahn Regensburg
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Hermann-Neuberger-Stadion\, Völklingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200913-fc-kaiserslautern-jahn-regensburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200913
+DTEND;VALUE=DATE:20200914
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | ✈️ | 
+ 1. FC Kaiserslautern 🇩🇪
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200913-fc-kaiserslautern-jahn-regensburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200913T133000Z
+DTEND:20200913T151500Z
+SUMMARY:1. FC Kaiserslautern 1-1 Jahn Regensburg
+DESCRIPTION:جام حذفی آلمان\nJahn Regensburg won 4–3 on penalt
+ ies.
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20201223-wehen-wiesbaden-jahn-regensburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور دوم | ✈️ | 
+ Wehen Wiesbaden 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Brita-Arena\, Wiesbaden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20201223-wehen-wiesbaden-jahn-regensburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T194500Z
+DTEND:20201223T213000Z
+SUMMARY:Wehen Wiesbaden 0-0 Jahn Regensburg
+DESCRIPTION:جام حذفی آلمان\nJahn Regensburg won 4–2 on penalt
+ ies.
+LOCATION:Brita-Arena\, Wiesbaden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210203-jahn-regensburg-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210203
+DTEND;VALUE=DATE:20210204
+SUMMARY:REGENSBURG | جام حذفی آلمان | مرحله یک‌هشت
+ م نهایی | 🏟️ | 1. FC Köln 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210203-jahn-regensburg-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210203T194500Z
+DTEND:20210203T213000Z
+SUMMARY:Jahn Regensburg 2-2 1. FC Köln
+DESCRIPTION:جام حذفی آلمان\nJahn Regensburg won 4–3 on penalt
+ ies.
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210407-jahn-regensburg-sv-werder-bremen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:REGENSBURG | جام حذفی آلمان | یک‌چهارم نها
+ یی | 🏟️ | Werder Bremen 🇩🇪
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210407-jahn-regensburg-sv-werder-bremen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210407T163000Z
+DTEND:20210407T181500Z
+SUMMARY:Jahn Regensburg 0-1 Werder Bremen
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210808-rot-wei-koblenz-jahn-regensburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210808
+DTEND;VALUE=DATE:20210809
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | ✈️ | 
+ Rot-Weiß Koblenz 🇩🇪
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Stadion Oberwerth\, Koblenz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210808-rot-wei-koblenz-jahn-regensburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210808T133000Z
+DTEND:20210808T151500Z
+SUMMARY:Rot-Weiß Koblenz 0-3 Jahn Regensburg
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Stadion Oberwerth\, Koblenz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20211027-jahn-regensburg-hansa-rostock-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور دوم | 🏟️ |
+  Hansa Rostock 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20211027-jahn-regensburg-hansa-rostock@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211027T184500Z
+DTEND:20211027T203000Z
+SUMMARY:Jahn Regensburg 3-3 Hansa Rostock
+DESCRIPTION:جام حذفی آلمان\nHansa Rostock won 4–2 on penaltie
+ s.
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220730-jahn-regensburg-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220730
+DTEND;VALUE=DATE:20220731
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  1. FC Köln 🇩🇪
+DESCRIPTION:شروع: 15:31 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220730-jahn-regensburg-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220730T133100Z
+DTEND:20220730T151600Z
+SUMMARY:Jahn Regensburg 2-2 1. FC Köln
+DESCRIPTION:جام حذفی آلمان\nJahn Regensburg won 4–3 on penalt
+ ies.
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20221019-jahn-regensburg-fortuna-dusseldorf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور دوم | 🏟️ |
+  Fortuna Düsseldorf 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20221019-jahn-regensburg-fortuna-dusseldorf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221019T184500Z
+DTEND:20221019T203000Z
+SUMMARY:Jahn Regensburg 0-3 Fortuna Düsseldorf
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230814-jahn-regensburg-1-fc-magdeburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230814
+DTEND;VALUE=DATE:20230815
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  1.FC Magdeburg 🇩🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230814-jahn-regensburg-1-fc-magdeburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230814T160000Z
+DTEND:20230814T174500Z
+SUMMARY:Jahn Regensburg 1-2 1.FC Magdeburg
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240818-jahn-regensburg-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  VfL Bochum 🇩🇪
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240818-jahn-regensburg-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240818T133000Z
+DTEND:20240818T151500Z
+SUMMARY:Jahn Regensburg 1-0 VfL Bochum
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241029-jahn-regensburg-greuther-furth-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور دوم | 🏟️ |
+  Greuther Fürth 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241029-jahn-regensburg-greuther-furth@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241029T194500Z
+DTEND:20241029T213000Z
+SUMMARY:Jahn Regensburg 1-0 Greuther Fürth
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241203-jahn-regensburg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:REGENSBURG | جام حذفی آلمان | مرحله یک‌هشت
+ م نهایی | 🏟️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241203-jahn-regensburg-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241203T170000Z
+DTEND:20241203T184500Z
+SUMMARY:Jahn Regensburg 0-3 VfB Stuttgart
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250817-jahn-regensburg-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:REGENSBURG | جام حذفی آلمان | دور اول | 🏟️ |
+  1. FC Köln 🇩🇪
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی آلمان\n
+ ورزشگاه: Jahnstadion\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250817-jahn-regensburg-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250817T133000Z
+DTEND:20250817T151500Z
+SUMMARY:Jahn Regensburg 1-2 1. FC Köln
+DESCRIPTION:جام حذفی آلمان
+LOCATION:Jahnstadion\, Regensburg
+END:VEVENT
+END:VCALENDAR

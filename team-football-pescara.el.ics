@@ -1,0 +1,3360 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pescara · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie A\, Serie B\, Ser
+ ie C.
+X-SPORTCAL-COMBINED:coppa,seriea,serieb,seriecb
+BEGIN:VEVENT
+UID:coppa-20100815-albinoleffe-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100815
+DTEND;VALUE=DATE:20100816
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | ✈
+ ️ | AlbinoLeffe 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100815-albinoleffe-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100815T160000Z
+DTEND:20100815T174500Z
+SUMMARY:AlbinoLeffe 3-1 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100822-pescara-siena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100822
+DTEND;VALUE=DATE:20100823
+SUMMARY:PESCARA | Σέριε Β | 1η | 🏟️ | Siena 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100822-pescara-siena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100822
+DTEND;VALUE=DATE:20100823
+SUMMARY:Pescara 1-1 Siena
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100830-empoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100830
+DTEND;VALUE=DATE:20100831
+SUMMARY:PESCARA | Σέριε Β | 2η | ✈️ | Empoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 10º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100830-empoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100830
+DTEND;VALUE=DATE:20100831
+SUMMARY:Empoli 0-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:10º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100905-triestina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:PESCARA | Σέριε Β | 3η | ✈️ | Triestina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100905-triestina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:Triestina 1-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100911-pescara-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100911
+DTEND;VALUE=DATE:20100912
+SUMMARY:PESCARA | Σέριε Β | 4η | 🏟️ | Atalanta 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100911-pescara-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100911
+DTEND;VALUE=DATE:20100912
+SUMMARY:Pescara 0-2 Atalanta
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100917-varese-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100917
+DTEND;VALUE=DATE:20100918
+SUMMARY:PESCARA | Σέριε Β | 5η | ✈️ | Varese 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone A della Lega 
+ Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100917-varese-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100917
+DTEND;VALUE=DATE:20100918
+SUMMARY:Varese 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone A della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100925-pescara-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100925
+DTEND;VALUE=DATE:20100926
+SUMMARY:PESCARA | Σέριε Β | 6η | 🏟️ | Torino 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100925-pescara-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100925
+DTEND;VALUE=DATE:20100926
+SUMMARY:Pescara 2-0 Torino
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101002-albinoleffe-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101002
+DTEND;VALUE=DATE:20101003
+SUMMARY:PESCARA | Σέριε Β | 7η | ✈️ | AlbinoLeffe 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 11º posto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101002-albinoleffe-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101002
+DTEND;VALUE=DATE:20101003
+SUMMARY:AlbinoLeffe 1-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:11º posto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101009-pescara-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101009
+DTEND;VALUE=DATE:20101010
+SUMMARY:PESCARA | Σέριε Β | 8η | 🏟️ | US Sassuolo 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101009-pescara-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101009
+DTEND;VALUE=DATE:20101010
+SUMMARY:Pescara 1-0 US Sassuolo
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101013-reggina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101013
+DTEND;VALUE=DATE:20101014
+SUMMARY:PESCARA | Σέριε Β | 9η | ✈️ | Reggina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 12º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101013-reggina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101013
+DTEND;VALUE=DATE:20101014
+SUMMARY:Reggina 1-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:12º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101016-pescara-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101016
+DTEND;VALUE=DATE:20101017
+SUMMARY:PESCARA | Σέριε Β | 10η | 🏟️ | Grosseto 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101016-pescara-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101016
+DTEND;VALUE=DATE:20101017
+SUMMARY:Pescara 4-2 Grosseto
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101023-padova-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101023
+DTEND;VALUE=DATE:20101024
+SUMMARY:PESCARA | Σέριε Β | 11η | ✈️ | Padova 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 19º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101023-padova-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101023
+DTEND;VALUE=DATE:20101024
+SUMMARY:Padova 3-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:19º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101030-pescara-modena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101030
+DTEND;VALUE=DATE:20101031
+SUMMARY:PESCARA | Σέριε Β | 12η | 🏟️ | Modena 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101030-pescara-modena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101030
+DTEND;VALUE=DATE:20101031
+SUMMARY:Pescara 0-2 Modena
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101106-crotone-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101106
+DTEND;VALUE=DATE:20101107
+SUMMARY:PESCARA | Σέριε Β | 13η | ✈️ | Crotone 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 8º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101106-crotone-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101106
+DTEND;VALUE=DATE:20101107
+SUMMARY:Crotone 0-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:8º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101109-pescara-piacenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:PESCARA | Σέριε Β | 14η | 🏟️ | Piacenza 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101109-pescara-piacenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:Pescara 2-2 Piacenza
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101115-pescara-ascoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101115
+DTEND;VALUE=DATE:20101116
+SUMMARY:PESCARA | Σέριε Β | 15η | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101115-pescara-ascoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101115
+DTEND;VALUE=DATE:20101116
+SUMMARY:Pescara 1-2 Ascoli
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101120-frosinone-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:PESCARA | Σέριε Β | 16η | ✈️ | Frosinone 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 16º posto in Serie B\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101120-frosinone-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:Frosinone 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:16º posto in Serie B\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101127-pescara-portogruaro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:PESCARA | Σέριε Β | 17η | 🏟️ | Portogruaro 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101127-pescara-portogruaro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:Pescara 4-2 Portogruaro
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101204-livorno-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:PESCARA | Σέριε Β | 18η | ✈️ | Livorno 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 20º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101204-livorno-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:Livorno 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:20º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101211-pescara-vicenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101211
+DTEND;VALUE=DATE:20101212
+SUMMARY:PESCARA | Σέριε Β | 19η | 🏟️ | Vicenza 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101211-pescara-vicenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101211
+DTEND;VALUE=DATE:20101212
+SUMMARY:Pescara 1-0 Vicenza
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101217-novara-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101217
+DTEND;VALUE=DATE:20101218
+SUMMARY:PESCARA | Σέριε Β | 20η | ✈️ | Novara 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 1º posto nel girone A della Lega 
+ Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101217-novara-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101217
+DTEND;VALUE=DATE:20101218
+SUMMARY:Novara 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:1º posto nel girone A della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110108-pescara-cittadella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110108
+DTEND;VALUE=DATE:20110109
+SUMMARY:PESCARA | Σέριε Β | 21η | 🏟️ | Cittadella 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110108-pescara-cittadella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110108
+DTEND;VALUE=DATE:20110109
+SUMMARY:Pescara 1-0 Cittadella
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110114-siena-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110114
+DTEND;VALUE=DATE:20110115
+SUMMARY:PESCARA | Σέριε Β | 22η | ✈️ | Siena 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110114-siena-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110114
+DTEND;VALUE=DATE:20110115
+SUMMARY:Siena 1-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110129-pescara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110129
+DTEND;VALUE=DATE:20110130
+SUMMARY:PESCARA | Σέριε Β | 24η | 🏟️ | Triestina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110129-pescara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110129
+DTEND;VALUE=DATE:20110130
+SUMMARY:Pescara 0-0 Triestina
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110205-atalanta-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110205
+DTEND;VALUE=DATE:20110206
+SUMMARY:PESCARA | Σέριε Β | 25η | ✈️ | Atalanta 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 18º posto in Serie A\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110205-atalanta-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110205
+DTEND;VALUE=DATE:20110206
+SUMMARY:Atalanta 0-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:18º posto in Serie A\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110212-pescara-varese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110212
+DTEND;VALUE=DATE:20110213
+SUMMARY:PESCARA | Σέριε Β | 26η | 🏟️ | Varese 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110212-pescara-varese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110212
+DTEND;VALUE=DATE:20110213
+SUMMARY:Pescara 0-1 Varese
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110219-torino-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110219
+DTEND;VALUE=DATE:20110220
+SUMMARY:PESCARA | Σέριε Β | 27η | ✈️ | Torino 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 5º posto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110219-torino-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110219
+DTEND;VALUE=DATE:20110220
+SUMMARY:Torino 1-3 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:5º posto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110222-pescara-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110222
+DTEND;VALUE=DATE:20110223
+SUMMARY:PESCARA | Σέριε Β | 23η | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110222-pescara-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110222
+DTEND;VALUE=DATE:20110223
+SUMMARY:Pescara 0-1 Empoli
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110226-pescara-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110226
+DTEND;VALUE=DATE:20110227
+SUMMARY:PESCARA | Σέριε Β | 28η | 🏟️ | AlbinoLeffe 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110226-pescara-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110226
+DTEND;VALUE=DATE:20110227
+SUMMARY:Pescara 0-2 AlbinoLeffe
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110301-us-sassuolo-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110301
+DTEND;VALUE=DATE:20110302
+SUMMARY:PESCARA | Σέριε Β | 29η | ✈️ | US Sassuolo 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 4º posto in Serie B\, Reggio Emil
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110301-us-sassuolo-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110301
+DTEND;VALUE=DATE:20110302
+SUMMARY:US Sassuolo 0-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:4º posto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110305-pescara-reggina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110305
+DTEND;VALUE=DATE:20110306
+SUMMARY:PESCARA | Σέριε Β | 30η | 🏟️ | Reggina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110305-pescara-reggina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110305
+DTEND;VALUE=DATE:20110306
+SUMMARY:Pescara 0-0 Reggina
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110312-grosseto-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110312
+DTEND;VALUE=DATE:20110313
+SUMMARY:PESCARA | Σέριε Β | 31η | ✈️ | Grosseto 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 7º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110312-grosseto-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110312
+DTEND;VALUE=DATE:20110313
+SUMMARY:Grosseto 2-3 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:7º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110319-pescara-padova-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110319
+DTEND;VALUE=DATE:20110320
+SUMMARY:PESCARA | Σέριε Β | 32η | 🏟️ | Padova 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110319-pescara-padova@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110319
+DTEND;VALUE=DATE:20110320
+SUMMARY:Pescara 2-0 Padova
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110327-modena-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:PESCARA | Σέριε Β | 33η | ✈️ | Modena 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110327-modena-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:Modena 0-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110402-pescara-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110402
+DTEND;VALUE=DATE:20110403
+SUMMARY:PESCARA | Σέριε Β | 34η | 🏟️ | Crotone 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110402-pescara-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110402
+DTEND;VALUE=DATE:20110403
+SUMMARY:Pescara 0-1 Crotone
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110409-piacenza-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110409
+DTEND;VALUE=DATE:20110410
+SUMMARY:PESCARA | Σέριε Β | 35η | ✈️ | Piacenza 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 15º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110409-piacenza-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110409
+DTEND;VALUE=DATE:20110410
+SUMMARY:Piacenza 2-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:15º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110417-ascoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:PESCARA | Σέριε Β | 36η | ✈️ | Ascoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 9º posto in Serie B\, Ascoli Pice
+ no
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110417-ascoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:Ascoli 0-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:9º posto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110421-pescara-frosinone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110421
+DTEND;VALUE=DATE:20110422
+SUMMARY:PESCARA | Σέριε Β | 37η | 🏟️ | Frosinone 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110421-pescara-frosinone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110421
+DTEND;VALUE=DATE:20110422
+SUMMARY:Pescara 1-1 Frosinone
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110430-portogruaro-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110430
+DTEND;VALUE=DATE:20110501
+SUMMARY:PESCARA | Σέριε Β | 38η | ✈️ | Portogruaro 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 1º posto nel girone B della Lega 
+ Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110430-portogruaro-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110430
+DTEND;VALUE=DATE:20110501
+SUMMARY:Portogruaro 2-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:1º posto nel girone B della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110506-pescara-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110506
+DTEND;VALUE=DATE:20110507
+SUMMARY:PESCARA | Σέριε Β | 39η | 🏟️ | Livorno 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110506-pescara-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110506
+DTEND;VALUE=DATE:20110507
+SUMMARY:Pescara 1-0 Livorno
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110514-vicenza-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110514
+DTEND;VALUE=DATE:20110515
+SUMMARY:PESCARA | Σέριε Β | 40η | ✈️ | Vicenza 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 14º posto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110514-vicenza-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110514
+DTEND;VALUE=DATE:20110515
+SUMMARY:Vicenza 2-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:14º posto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110521-pescara-novara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110521
+DTEND;VALUE=DATE:20110522
+SUMMARY:PESCARA | Σέριε Β | 41η | 🏟️ | Novara 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 2º posto nel girone B della Lega 
+ Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110521-pescara-novara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110521
+DTEND;VALUE=DATE:20110522
+SUMMARY:Pescara 2-1 Novara
+DESCRIPTION:Σέριε Β
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110529-cittadella-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110529
+DTEND;VALUE=DATE:20110530
+SUMMARY:PESCARA | Σέριε Β | 42η | ✈️ | Cittadella 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 6º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110529-cittadella-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110529
+DTEND;VALUE=DATE:20110530
+SUMMARY:Cittadella 2-3 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:6º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-pescara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Triestina 🇮🇹
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-pescara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T153000Z
+DTEND:20110814T171500Z
+SUMMARY:Pescara 2-2 Triestina
+DESCRIPTION:Κόπα Ιτάλια\nTriestina won 10–9 on penalties.
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110826-verona-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:PESCARA | Σέριε Β | 1η | ✈️ | Verona 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 5º posto nel girone A di Prima Di
+ visione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110826-verona-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:Verona 1-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:5º posto nel girone A di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110830-pescara-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110830
+DTEND;VALUE=DATE:20110831
+SUMMARY:PESCARA | Σέριε Β | 2η | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110830-pescara-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110830
+DTEND;VALUE=DATE:20110831
+SUMMARY:Pescara 3-2 Empoli
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110904-modena-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110904
+DTEND;VALUE=DATE:20110905
+SUMMARY:PESCARA | Σέριε Β | 3η | ✈️ | Modena 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 10º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110904-modena-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110904
+DTEND;VALUE=DATE:20110905
+SUMMARY:Modena 3-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:10º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110910-pescara-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110910
+DTEND;VALUE=DATE:20110911
+SUMMARY:PESCARA | Σέριε Β | 4η | 🏟️ | Crotone 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110910-pescara-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110910
+DTEND;VALUE=DATE:20110911
+SUMMARY:Pescara 2-0 Crotone
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110917-reggina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110917
+DTEND;VALUE=DATE:20110918
+SUMMARY:PESCARA | Σέριε Β | 5η | ✈️ | Reggina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 6º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110917-reggina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110917
+DTEND;VALUE=DATE:20110918
+SUMMARY:Reggina 4-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:6º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110924-juve-stabia-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110924
+DTEND;VALUE=DATE:20110925
+SUMMARY:PESCARA | Σέριε Β | 6η | ✈️ | Juve Stabia 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 5º posto nel girone B di Prima Di
+ visione\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110924-juve-stabia-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110924
+DTEND;VALUE=DATE:20110925
+SUMMARY:Juve Stabia 3-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:5º posto nel girone B di Prima Divisione\, Castellammare di Stabi
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111001-pescara-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111001
+DTEND;VALUE=DATE:20111002
+SUMMARY:PESCARA | Σέριε Β | 7η | 🏟️ | AlbinoLeffe 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111001-pescara-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111001
+DTEND;VALUE=DATE:20111002
+SUMMARY:Pescara 5-3 AlbinoLeffe
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111005-us-sassuolo-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:PESCARA | Σέριε Β | 8η | ✈️ | US Sassuolo 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 16º posto in Serie B\, Reggio Emi
+ lia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111005-us-sassuolo-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:US Sassuolo 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:16º posto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111008-pescara-cittadella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111008
+DTEND;VALUE=DATE:20111009
+SUMMARY:PESCARA | Σέριε Β | 9η | 🏟️ | Cittadella 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111008-pescara-cittadella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111008
+DTEND;VALUE=DATE:20111009
+SUMMARY:Pescara 1-0 Cittadella
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111017-brescia-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111017
+DTEND;VALUE=DATE:20111018
+SUMMARY:PESCARA | Σέριε Β | 10η | ✈️ | Brescia 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111017-brescia-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111017
+DTEND;VALUE=DATE:20111018
+SUMMARY:Brescia 0-3 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111022-pescara-ascoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111022
+DTEND;VALUE=DATE:20111023
+SUMMARY:PESCARA | Σέριε Β | 11η | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111022-pescara-ascoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111022
+DTEND;VALUE=DATE:20111023
+SUMMARY:Pescara 4-1 Ascoli
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111028-bari-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111028
+DTEND;VALUE=DATE:20111029
+SUMMARY:PESCARA | Σέριε Β | 12η | ✈️ | Bari 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 20º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111028-bari-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111028
+DTEND;VALUE=DATE:20111029
+SUMMARY:Bari 0-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:20º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111101-pescara-varese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111101
+DTEND;VALUE=DATE:20111102
+SUMMARY:PESCARA | Σέριε Β | 13η | 🏟️ | Varese 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111101-pescara-varese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111101
+DTEND;VALUE=DATE:20111102
+SUMMARY:Pescara 3-1 Varese
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111105-livorno-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111105
+DTEND;VALUE=DATE:20111106
+SUMMARY:PESCARA | Σέριε Β | 14η | ✈️ | Livorno 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 7º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111105-livorno-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111105
+DTEND;VALUE=DATE:20111106
+SUMMARY:Livorno 3-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:7º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111112-pescara-padova-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111112
+DTEND;VALUE=DATE:20111113
+SUMMARY:PESCARA | Σέριε Β | 15η | 🏟️ | Padova 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111112-pescara-padova@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111112
+DTEND;VALUE=DATE:20111113
+SUMMARY:Pescara 1-1 Padova
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111119-pescara-gubbio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:PESCARA | Σέριε Β | 16η | 🏟️ | Gubbio 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111119-pescara-gubbio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:Pescara 2-1 Gubbio
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111127-vicenza-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111127
+DTEND;VALUE=DATE:20111128
+SUMMARY:PESCARA | Σέριε Β | 17η | ✈️ | Vicenza 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 12º posto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111127-vicenza-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111127
+DTEND;VALUE=DATE:20111128
+SUMMARY:Vicenza 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:12º posto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111203-pescara-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111203
+DTEND;VALUE=DATE:20111204
+SUMMARY:PESCARA | Σέριε Β | 18η | 🏟️ | Grosseto 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111203-pescara-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111203
+DTEND;VALUE=DATE:20111204
+SUMMARY:Pescara 1-2 Grosseto
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111210-torino-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111210
+DTEND;VALUE=DATE:20111211
+SUMMARY:PESCARA | Σέριε Β | 19η | ✈️ | Torino 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 8º posto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111210-torino-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111210
+DTEND;VALUE=DATE:20111211
+SUMMARY:Torino 4-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:8º posto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111219-pescara-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111219
+DTEND;VALUE=DATE:20111220
+SUMMARY:PESCARA | Σέριε Β | 20η | 🏟️ | Sampdoria 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111219-pescara-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111219
+DTEND;VALUE=DATE:20111220
+SUMMARY:Pescara 1-0 Sampdoria
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120106-nocerina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120106
+DTEND;VALUE=DATE:20120107
+SUMMARY:PESCARA | Σέριε Β | 21η | ✈️ | Nocerina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 1º posto nel girone B di Prima Di
+ visione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120106-nocerina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120106
+DTEND;VALUE=DATE:20120107
+SUMMARY:Nocerina 2-4 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120116-pescara-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120116
+DTEND;VALUE=DATE:20120117
+SUMMARY:PESCARA | Σέριε Β | 22η | 🏟️ | Verona 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120116-pescara-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120116
+DTEND;VALUE=DATE:20120117
+SUMMARY:Pescara 1-3 Verona
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120121-empoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120121
+DTEND;VALUE=DATE:20120122
+SUMMARY:PESCARA | Σέριε Β | 23η | ✈️ | Empoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 9º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120121-empoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120121
+DTEND;VALUE=DATE:20120122
+SUMMARY:Empoli 2-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:9º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120127-pescara-modena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120127
+DTEND;VALUE=DATE:20120128
+SUMMARY:PESCARA | Σέριε Β | 24η | 🏟️ | Modena 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120127-pescara-modena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120127
+DTEND;VALUE=DATE:20120128
+SUMMARY:Pescara 1-3 Modena
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120131-crotone-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120131
+DTEND;VALUE=DATE:20120201
+SUMMARY:PESCARA | Σέριε Β | 25η | ✈️ | Crotone 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 11º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120131-crotone-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120131
+DTEND;VALUE=DATE:20120201
+SUMMARY:Crotone 2-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:11º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120218-albinoleffe-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120218
+DTEND;VALUE=DATE:20120219
+SUMMARY:PESCARA | Σέριε Β | 28η | ✈️ | AlbinoLeffe 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 18º posto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120218-albinoleffe-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120218
+DTEND;VALUE=DATE:20120219
+SUMMARY:AlbinoLeffe 1-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:18º posto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120224-pescara-reggina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120224
+DTEND;VALUE=DATE:20120225
+SUMMARY:PESCARA | Σέριε Β | 26η | 🏟️ | Reggina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120224-pescara-reggina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120224
+DTEND;VALUE=DATE:20120225
+SUMMARY:Pescara 2-0 Reggina
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120303-pescara-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120303
+DTEND;VALUE=DATE:20120304
+SUMMARY:PESCARA | Σέριε Β | 29η | 🏟️ | US Sassuolo 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120303-pescara-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120303
+DTEND;VALUE=DATE:20120304
+SUMMARY:Pescara 2-3 US Sassuolo
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120306-pescara-juve-stabia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120306
+DTEND;VALUE=DATE:20120307
+SUMMARY:PESCARA | Σέριε Β | 27η | 🏟️ | Juve Stabia 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120306-pescara-juve-stabia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120306
+DTEND;VALUE=DATE:20120307
+SUMMARY:Pescara 0-2 Juve Stabia
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120310-cittadella-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120310
+DTEND;VALUE=DATE:20120311
+SUMMARY:PESCARA | Σέριε Β | 30η | ✈️ | Cittadella 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 14º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120310-cittadella-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120310
+DTEND;VALUE=DATE:20120311
+SUMMARY:Cittadella 2-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:14º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120319-pescara-brescia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120319
+DTEND;VALUE=DATE:20120320
+SUMMARY:PESCARA | Σέριε Β | 31η | 🏟️ | Brescia 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120319-pescara-brescia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120319
+DTEND;VALUE=DATE:20120320
+SUMMARY:Pescara 1-1 Brescia
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120324-ascoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120324
+DTEND;VALUE=DATE:20120325
+SUMMARY:PESCARA | Σέριε Β | 32η | ✈️ | Ascoli 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 17º posto in Serie B\, Ascoli Pic
+ eno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120324-ascoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120324
+DTEND;VALUE=DATE:20120325
+SUMMARY:Ascoli 0-3 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:17º posto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120331-pescara-bari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:PESCARA | Σέριε Β | 33η | 🏟️ | Bari 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120331-pescara-bari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:Pescara 2-1 Bari
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120405-varese-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120405
+DTEND;VALUE=DATE:20120406
+SUMMARY:PESCARA | Σέριε Β | 34η | ✈️ | Varese 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 4º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120405-varese-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120405
+DTEND;VALUE=DATE:20120406
+SUMMARY:Varese 1-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:4º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120414-pescara-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120414
+DTEND;VALUE=DATE:20120415
+SUMMARY:PESCARA | Σέριε Β | 35η | 🏟️ | Livorno 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120414-pescara-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120414
+DTEND;VALUE=DATE:20120415
+SUMMARY:Pescara 2-0 Livorno
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120420-padova-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120420
+DTEND;VALUE=DATE:20120421
+SUMMARY:PESCARA | Σέριε Β | 36η | ✈️ | Padova 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 5º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120420-padova-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120420
+DTEND;VALUE=DATE:20120421
+SUMMARY:Padova 6-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:5º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120428-gubbio-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:PESCARA | Σέριε Β | 37η | ✈️ | Gubbio 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 1º posto nel girone A di Prima Di
+ visione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120428-gubbio-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:Gubbio 2-0 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:1º posto nel girone A di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120501-pescara-vicenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:PESCARA | Σέριε Β | 38η | 🏟️ | Vicenza 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120501-pescara-vicenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:Pescara 0-6 Vicenza
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120505-grosseto-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120505
+DTEND;VALUE=DATE:20120506
+SUMMARY:PESCARA | Σέριε Β | 39η | ✈️ | Grosseto 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 15º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120505-grosseto-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120505
+DTEND;VALUE=DATE:20120506
+SUMMARY:Grosseto 4-2 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:15º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120512-pescara-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120512
+DTEND;VALUE=DATE:20120513
+SUMMARY:PESCARA | Σέριε Β | 40η | 🏟️ | Torino 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120512-pescara-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120512
+DTEND;VALUE=DATE:20120513
+SUMMARY:Pescara 0-2 Torino
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120520-sampdoria-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:PESCARA | Σέριε Β | 41η | ✈️ | Sampdoria 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 18º posto in Serie A\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120520-sampdoria-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:Sampdoria 3-1 Pescara
+DESCRIPTION:Σέριε Β
+LOCATION:18º posto in Serie A\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120526-pescara-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120526
+DTEND;VALUE=DATE:20120527
+SUMMARY:PESCARA | Σέριε Β | 42η | 🏟️ | Nocerina 🇮🇹
+DESCRIPTION:Σέριε Β\nΣτάδιο: 13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120526-pescara-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120526
+DTEND;VALUE=DATE:20120527
+SUMMARY:Pescara 0-1 Nocerina
+DESCRIPTION:Σέριε Β
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120818-pescara-carpi-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | 🏟️
+  | Carpi 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120818-pescara-carpi@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120818T184500Z
+DTEND:20120818T203000Z
+SUMMARY:Pescara 1-0 Carpi
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20121205-cagliari-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τέταρτος γύρος | ✈
+ ️ | Cagliari 🇮🇹
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Is Arenas\, Quartu Sant'Elena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20121205-cagliari-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121205T173000Z
+DTEND:20121205T191500Z
+SUMMARY:Cagliari 4-2 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Is Arenas\, Quartu Sant'Elena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-pescara-pordenone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130811
+DTEND;VALUE=DATE:20130812
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Pordenone 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-pescara-pordenone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130811T184500Z
+DTEND:20130811T203000Z
+SUMMARY:Pescara 1-0 Pordenone
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130817-torino-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | ✈️ 
+ | Torino 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Olimpico di Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130817-torino-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130817T183000Z
+DTEND:20130817T201500Z
+SUMMARY:Torino 1-2 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Olimpico di Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20131203-spezia-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131203
+DTEND;VALUE=DATE:20131204
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τέταρτος γύρος | ✈
+ ️ | Spezia 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Alberto Picco\, La Spezia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20131203-spezia-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131203T140000Z
+DTEND:20131203T154500Z
+SUMMARY:Spezia 3-0 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Alberto Picco\, La Spezia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-pescara-renate-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Renate 🇮🇹
+DESCRIPTION:Κόπα Ιτάλια\nΣτάδιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-pescara-renate@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:Pescara 1-1 Renate
+DESCRIPTION:Κόπα Ιτάλια\nPescara won 5–4 on penalties.
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140822-pescara-chievo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | 🏟️
+  | Chievo 🇮🇹
+DESCRIPTION:Κόπα Ιτάλια\nΣτάδιο: Stadio Adriatico - Giovann
+ i Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140822-pescara-chievo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Pescara 1-0 Chievo
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20141202-sassuolo-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141202
+DTEND;VALUE=DATE:20141203
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τέταρτος γύρος | ✈
+ ️ | US Sassuolo 🇮🇹
+DESCRIPTION:Κόπα Ιτάλια\nΣτάδιο: Stadio Città del Tricolor
+ e\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20141202-sassuolo-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141202
+DTEND;VALUE=DATE:20141203
+SUMMARY:US Sassuolo 1-0 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-pescara-sudtirol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Südtirol 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-pescara-sudtirol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T184500Z
+DTEND:20150809T203000Z
+SUMMARY:Pescara 2-0 Südtirol
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150816-torino-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150816
+DTEND;VALUE=DATE:20150817
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | ✈️ 
+ | Torino 🇮🇹
+DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Olimpico di Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150816-torino-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150816T191500Z
+DTEND:20150816T210000Z
+SUMMARY:Torino 4-1 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Olimpico di Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160813-pescara-frosinone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160813
+DTEND;VALUE=DATE:20160814
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | 🏟️
+  | Frosinone 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160813-pescara-frosinone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160813T183000Z
+DTEND:20160813T201500Z
+SUMMARY:Pescara 2-0 Frosinone
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160821-pescara-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160821
+DTEND;VALUE=DATE:20160822
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160821-pescara-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160821T184500Z
+DTEND:20160821T203000Z
+SUMMARY:Pescara 2-2 Napoli
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160828-us-sassuolo-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160828
+DTEND;VALUE=DATE:20160829
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | US Sassuolo 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Mapei Stadium – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160828-us-sassuolo-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160828T184500Z
+DTEND:20160828T203000Z
+SUMMARY:US Sassuolo 0-3 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160911-pescara-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160911
+DTEND;VALUE=DATE:20160912
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Inter 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160911-pescara-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160911T184500Z
+DTEND:20160911T203000Z
+SUMMARY:Pescara 1-2 Inter
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160917-s-s-lazio-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160917
+DTEND;VALUE=DATE:20160918
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | S.S. Lazio 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160917-s-s-lazio-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160917T160000Z
+DTEND:20160917T174500Z
+SUMMARY:S.S. Lazio 3-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160921-pescara-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Torino 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160921-pescara-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160921T184500Z
+DTEND:20160921T203000Z
+SUMMARY:Pescara 0-0 Torino
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160925-fc-genoa-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160925
+DTEND;VALUE=DATE:20160926
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | FC Genoa 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20160925-fc-genoa-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160925T130000Z
+DTEND:20160925T144500Z
+SUMMARY:FC Genoa 1-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161001-pescara-chievo-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161001
+DTEND;VALUE=DATE:20161002
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Chievo Verona 🇮
+ 🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161001-pescara-chievo-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161001T160000Z
+DTEND:20161001T174500Z
+SUMMARY:Pescara 0-2 Chievo Verona
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161015-pescara-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161015
+DTEND;VALUE=DATE:20161016
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Sampdoria 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161015-pescara-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161015T160000Z
+DTEND:20161015T174500Z
+SUMMARY:Pescara 1-1 Sampdoria
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161023-udinese-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161023
+DTEND;VALUE=DATE:20161024
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Udinese 🇮🇹
+DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Dacia Arena\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161023-udinese-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161023T103000Z
+DTEND:20161023T121500Z
+SUMMARY:Udinese 3-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Dacia Arena\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161026-pescara-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Atalanta 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161026-pescara-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161026T184500Z
+DTEND:20161026T203000Z
+SUMMARY:Pescara 0-1 Atalanta
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161030-ac-milan-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161030
+DTEND;VALUE=DATE:20161031
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161030-ac-milan-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161030T140000Z
+DTEND:20161030T154500Z
+SUMMARY:AC Milan 1-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161106-pescara-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161106
+DTEND;VALUE=DATE:20161107
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161106-pescara-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161106T113000Z
+DTEND:20161106T131500Z
+SUMMARY:Pescara 0-4 Empoli
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161119-juventus-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161119
+DTEND;VALUE=DATE:20161120
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161119-juventus-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161119T194500Z
+DTEND:20161119T213000Z
+SUMMARY:Juventus 3-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161127-as-roma-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161127
+DTEND;VALUE=DATE:20161128
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161127-as-roma-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161127T194500Z
+DTEND:20161127T213000Z
+SUMMARY:AS Roma 3-2 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20161130-atalanta-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τέταρτος γύρος | ✈
+ ️ | Atalanta 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20161130-atalanta-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161130T170000Z
+DTEND:20161130T184500Z
+SUMMARY:Atalanta 3-0 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161204-pescara-cagliari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Cagliari 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161204-pescara-cagliari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161204T140000Z
+DTEND:20161204T154500Z
+SUMMARY:Pescara 1-1 Cagliari
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161210-crotone-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161210
+DTEND;VALUE=DATE:20161211
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Crotone 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161210-crotone-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161210T170000Z
+DTEND:20161210T184500Z
+SUMMARY:Crotone 2-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161218-pescara-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161218
+DTEND;VALUE=DATE:20161219
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Bologna 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161218-pescara-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161218T140000Z
+DTEND:20161218T154500Z
+SUMMARY:Pescara 0-3 Bologna
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161222-palermo-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161222
+DTEND;VALUE=DATE:20161223
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Palermo 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20161222-palermo-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161222T194500Z
+DTEND:20161222T213000Z
+SUMMARY:Palermo 1-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170115-napoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170115
+DTEND;VALUE=DATE:20170116
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Napoli 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170115-napoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170115T140000Z
+DTEND:20170115T154500Z
+SUMMARY:Napoli 3-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170122-pescara-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170122
+DTEND;VALUE=DATE:20170123
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | US Sassuolo 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170122-pescara-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170122T140000Z
+DTEND:20170122T154500Z
+SUMMARY:Pescara 1-3 US Sassuolo
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170128-inter-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Inter 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170128-inter-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170128T194500Z
+DTEND:20170128T213000Z
+SUMMARY:Inter 3-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170201-pescara-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170201
+DTEND;VALUE=DATE:20170202
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Fiorentina 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170201-pescara-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170201T194500Z
+DTEND:20170201T213000Z
+SUMMARY:Pescara 1-2 Fiorentina
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170205-pescara-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170205
+DTEND;VALUE=DATE:20170206
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | S.S. Lazio 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170205-pescara-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170205T140000Z
+DTEND:20170205T154500Z
+SUMMARY:Pescara 2-6 S.S. Lazio
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170212-torino-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170212
+DTEND;VALUE=DATE:20170213
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Torino 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170212-torino-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170212T140000Z
+DTEND:20170212T154500Z
+SUMMARY:Torino 5-3 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170219-pescara-fc-genoa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170219
+DTEND;VALUE=DATE:20170220
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | FC Genoa 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170219-pescara-fc-genoa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170219T140000Z
+DTEND:20170219T154500Z
+SUMMARY:Pescara 5-0 FC Genoa
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170226-chievo-verona-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170226
+DTEND;VALUE=DATE:20170227
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Chievo Verona 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Marc'Antonio Bentegodi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170226-chievo-verona-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170226T140000Z
+DTEND:20170226T154500Z
+SUMMARY:Chievo Verona 2-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Marc'Antonio Bentegodi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170304-sampdoria-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170304
+DTEND;VALUE=DATE:20170305
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Sampdoria 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170304-sampdoria-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170304T170000Z
+DTEND:20170304T184500Z
+SUMMARY:Sampdoria 3-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170312-pescara-udinese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170312
+DTEND;VALUE=DATE:20170313
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Udinese 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170312-pescara-udinese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170312T140000Z
+DTEND:20170312T154500Z
+SUMMARY:Pescara 1-3 Udinese
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170319-atalanta-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170319
+DTEND;VALUE=DATE:20170320
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Atalanta 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170319-atalanta-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170319T140000Z
+DTEND:20170319T154500Z
+SUMMARY:Atalanta 3-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170402-pescara-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170402
+DTEND;VALUE=DATE:20170403
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170402-pescara-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170402T130000Z
+DTEND:20170402T144500Z
+SUMMARY:Pescara 1-1 AC Milan
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170408-empoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170408
+DTEND;VALUE=DATE:20170409
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Empoli 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170408-empoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170408T130000Z
+DTEND:20170408T144500Z
+SUMMARY:Empoli 1-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170415-pescara-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170415
+DTEND;VALUE=DATE:20170416
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170415-pescara-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170415T130000Z
+DTEND:20170415T144500Z
+SUMMARY:Pescara 0-2 Juventus
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170424-pescara-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170424
+DTEND;VALUE=DATE:20170425
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | AS Roma 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170424-pescara-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170424T184500Z
+DTEND:20170424T203000Z
+SUMMARY:Pescara 1-4 AS Roma
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170430-cagliari-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Cagliari 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170430-cagliari-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170430T130000Z
+DTEND:20170430T144500Z
+SUMMARY:Cagliari 1-0 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170507-pescara-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170507
+DTEND;VALUE=DATE:20170508
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Crotone 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170507-pescara-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170507T130000Z
+DTEND:20170507T144500Z
+SUMMARY:Pescara 0-1 Crotone
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170514-bologna-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170514
+DTEND;VALUE=DATE:20170515
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Bologna 🇮🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170514-bologna-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170514T130000Z
+DTEND:20170514T144500Z
+SUMMARY:Bologna 3-1 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170522-pescara-palermo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170522
+DTEND;VALUE=DATE:20170523
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | 🏟️ | Palermo 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170522-pescara-palermo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170522T184500Z
+DTEND:20170522T203000Z
+SUMMARY:Pescara 2-0 Palermo
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170528-fiorentina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170528
+DTEND;VALUE=DATE:20170529
+SUMMARY:PESCARA | Σέριε Α | 2016-17 | ✈️ | Fiorentina 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Σέριε Α\nΣτάδ
+ ιο: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170528-fiorentina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170528T184500Z
+DTEND:20170528T203000Z
+SUMMARY:Fiorentina 2-2 Pescara
+DESCRIPTION:Σέριε Α
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-pescara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Triestina 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-pescara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170806T183000Z
+DTEND:20170806T201500Z
+SUMMARY:Pescara 5-3 Triestina
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-brescia-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | ✈️ 
+ | Brescia 🇮🇹
+DESCRIPTION:Κόπα Ιτάλια\nΣτάδιο: Stadio Mario Rigamonti\, B
+ rescia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-brescia-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Brescia 1-3 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Mario Rigamonti\, Brescia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20171128-sampdoria-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171128
+DTEND;VALUE=DATE:20171129
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τέταρτος γύρος | ✈
+ ️ | Sampdoria 🇮🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20171128-sampdoria-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171128T200000Z
+DTEND:20171128T214500Z
+SUMMARY:Sampdoria 4-1 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-pescara-pordenone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180805
+DTEND;VALUE=DATE:20180806
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Pordenone 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico-Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-pescara-pordenone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180805T183000Z
+DTEND:20180805T201500Z
+SUMMARY:Pescara 2-2 Pordenone
+DESCRIPTION:Κόπα Ιτάλια\nPescara won 4–3 on penalties.
+LOCATION:Stadio Adriatico-Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-chievo-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | ✈️ 
+ | Chievo 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-chievo-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180812T183000Z
+DTEND:20180812T201500Z
+SUMMARY:Chievo 1-0 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-pescara-mantova-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | Mantova 🇮🇹
+DESCRIPTION:Κόπα Ιτάλια\nΣτάδιο: Stadio Adriatico – Giova
+ nni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-pescara-mantova@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:Pescara 3-2 Mantova
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico – Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190818-empoli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190818
+DTEND;VALUE=DATE:20190819
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | ✈️ 
+ | Empoli 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190818-empoli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190818T183000Z
+DTEND:20190818T201500Z
+SUMMARY:Empoli 2-1 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-pescara-san-nicolo-notaresco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:PESCARA | Κόπα Ιτάλια | Δεύτερος γύρος | 
+ 🏟️ | San Nicolò Notaresco 🇮🇹
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico – Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-pescara-san-nicolo-notaresco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200930T133000Z
+DTEND:20200930T151500Z
+SUMMARY:Pescara 1-1 San Nicolò Notaresco
+DESCRIPTION:Κόπα Ιτάλια\nPescara won 8–7 on penalties.
+LOCATION:Stadio Adriatico – Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20201028-parma-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:PESCARA | Κόπα Ιτάλια | Τρίτος γύρος | ✈️ 
+ | Parma 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20201028-parma-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201028T170000Z
+DTEND:20201028T184500Z
+SUMMARY:Parma 3-1 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230806-reggiana-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230806
+DTEND;VALUE=DATE:20230807
+SUMMARY:PESCARA | Κόπα Ιτάλια | Προκριματικός γύρ
+ ος | ✈️ | Reggiana 🇮🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Comunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230806-reggiana-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230806T160000Z
+DTEND:20230806T174500Z
+SUMMARY:Reggiana 6-2 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Comunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250810-pescara-rimini-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250810
+DTEND;VALUE=DATE:20250811
+SUMMARY:PESCARA | Κόπα Ιτάλια | Προκριματικός γύρ
+ ος | 🏟️ | Rimini 🇮🇹
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250810-pescara-rimini@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250810T183000Z
+DTEND:20250810T201500Z
+SUMMARY:Pescara 1-0 Rimini
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250817-parma-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:PESCARA | Κόπα Ιτάλια | Πρώτος γύρος | ✈️ 
+ | Parma 🇮🇹
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κόπα Ιτάλια\n
+ Στάδιο: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250817-parma-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250817T163000Z
+DTEND:20250817T181500Z
+SUMMARY:Parma 2-0 Pescara
+DESCRIPTION:Κόπα Ιτάλια
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260822-pescara-vis-pesaro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:PESCARA | Serie C · Girone B | 1η | 🏟️ | Vis Pesaro 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260822-pescara-vis-pesaro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:Pescara 2-0 Vis Pesaro
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260829-forli-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:PESCARA | Serie C · Girone B | 2η | ✈️ | Forlì 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Tullo Morgagni
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260829-forli-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Forlì 6-3 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Tullo Morgagni
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260906-pescara-ravenna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:PESCARA | Serie C · Girone B | 3η | 🏟️ | Ravenna 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260906-pescara-ravenna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Pescara 0-0 Ravenna
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260912-atalanta-u23-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:PESCARA | Serie C · Girone B | 4η | ✈️ | Atalanta U23 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Comunale (Caravaggio)
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260912-atalanta-u23-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Atalanta U23 2-1 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Comunale (Caravaggio)
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260916-pescara-gubbio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:PESCARA | Serie C · Girone B | 5η | 🏟️ | Gubbio 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260916-pescara-gubbio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Pescara 1-1 Gubbio
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260920-vado-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:PESCARA | Serie C · Girone B | 6η | ✈️ | Vado 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Ferruccio Chittolina
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260920-vado-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Vado 0-1 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Ferruccio Chittolina
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260927-pescara-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:PESCARA | Serie C · Girone B | 7η | 🏟️ | Spezia 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260927-pescara-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Pescara 1-2 Spezia
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261003-livorno-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:PESCARA | Serie C · Girone B | 8η | ✈️ | Livorno 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Armando Picchi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261003-livorno-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:Livorno 0-1 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Armando Picchi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261012-pescara-guidonia-montecelio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:PESCARA | Serie C · Girone B | 9η | 🏟️ | Guidonia Montecelio
+  🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261012-pescara-guidonia-montecelio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Pescara 1-1 Guidonia Montecelio
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261018-pescara-ostiamare-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:PESCARA | Serie C · Girone B | 10η | 🏟️ | Ostiamare 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261018-pescara-ostiamare@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Pescara 2-0 Ostiamare
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261023-perugia-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:PESCARA | Serie C · Girone B | 11η | ✈️ | Perugia 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261023-perugia-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Perugia 1-2 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261031-pescara-torres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:PESCARA | Serie C · Girone B | 12η | 🏟️ | Torres 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261031-pescara-torres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Pescara 0-0 Torres
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261108-grosseto-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:PESCARA | Serie C · Girone B | 13η | ✈️ | Grosseto 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Olimpico Carlo 
+ Zecchini
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261108-grosseto-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Grosseto 1-3 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261115-pescara-sambenedettese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:PESCARA | Serie C · Girone B | 14η | 🏟️ | Sambenedettese 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261115-pescara-sambenedettese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Pescara 3-1 Sambenedettese
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261121-pineto-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:PESCARA | Serie C · Girone B | 15η | ✈️ | Pineto 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261121-pineto-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Pineto 1-1 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261128-pescara-pianese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:PESCARA | Serie C · Girone B | 16η | 🏟️ | Pianese 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261128-pescara-pianese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Pescara 2-2 Pianese
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261205-campobasso-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:PESCARA | Serie C · Girone B | 17η | ✈️ | Campobasso 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Stadio Antonio Molinar
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261205-campobasso-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Campobasso 0-1 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261213-reggiana-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PESCARA | Serie C · Girone B | 18η | ✈️ | Reggiana 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone B\nΣτάδιο: Mapei Stadium - Città
+  del Tricolore
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261213-reggiana-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Reggiana 1-2 Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Mapei Stadium - Città del Tricolore
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261219-pescara-latina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:PESCARA | Serie C · Girone B | 19η | 🏟️ | Latina 🇮🇹
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Σέριε Γ · Girone 
+ B\nΣτάδιο: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261219-pescara-latina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20261219T163000Z
+DTEND:20261219T181500Z
+SUMMARY:Pescara - Latina
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270103-vis-pesaro-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:PESCARA | Serie C · Girone B | 20η | ✈️ | Vis Pesaro 🇮🇹
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Σέριε Γ · Girone 
+ B\nΣτάδιο: Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270103-vis-pesaro-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20270103T163000Z
+DTEND:20270103T181500Z
+SUMMARY:Vis Pesaro - Pescara
+DESCRIPTION:Σέριε Γ · Girone B
+LOCATION:Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270110-pescara-forli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:PESCARA | Serie C · Girone B | 21η | 🏟️ | Forlì 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270110-pescara-forli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Pescara - Forlì · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270117-ravenna-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:PESCARA | Serie C · Girone B | 22η | ✈️ | Ravenna 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270117-ravenna-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Ravenna - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Bruno Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270124-pescara-atalanta-u23-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:PESCARA | Serie C · Girone B | 23η | 🏟️ | Atalanta U23 🇮
+ 🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270124-pescara-atalanta-u23@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Pescara - Atalanta U23 · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270131-gubbio-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:PESCARA | Serie C · Girone B | 24η | ✈️ | Gubbio 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270131-gubbio-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Gubbio - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Pietro Barbetti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270207-pescara-vado-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:PESCARA | Serie C · Girone B | 25η | 🏟️ | Vado 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270207-pescara-vado@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Pescara - Vado · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270210-spezia-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:PESCARA | Serie C · Girone B | 26η | ✈️ | Spezia 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270210-spezia-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Spezia - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270214-pescara-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:PESCARA | Serie C · Girone B | 27η | 🏟️ | Livorno 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270214-pescara-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Pescara - Livorno · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270221-guidonia-montecelio-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:PESCARA | Serie C · Girone B | 28η | ✈️ | Guidonia Montecelio
+  🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270221-guidonia-montecelio-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Guidonia Montecelio - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Città dell'Aria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270228-ostiamare-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:PESCARA | Serie C · Girone B | 29η | ✈️ | Ostiamare 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270228-ostiamare-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ostiamare - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Pasquale Giannattasio
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270303-pescara-perugia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:PESCARA | Serie C · Girone B | 30η | 🏟️ | Perugia 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270303-pescara-perugia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Pescara - Perugia · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270307-torres-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:PESCARA | Serie C · Girone B | 31η | ✈️ | Torres 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270307-torres-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Torres - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Vanni Sanna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270314-pescara-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:PESCARA | Serie C · Girone B | 32η | 🏟️ | Grosseto 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270314-pescara-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Pescara - Grosseto · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270321-sambenedettese-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:PESCARA | Serie C · Girone B | 33η | ✈️ | Sambenedettese 🇮
+ 🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270321-sambenedettese-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Sambenedettese - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Riviera delle Palme
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270327-pescara-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:PESCARA | Serie C · Girone B | 34η | 🏟️ | Pineto 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270327-pescara-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Pescara - Pineto · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270404-pianese-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:PESCARA | Serie C · Girone B | 35η | ✈️ | Pianese 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270404-pianese-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Pianese - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270411-pescara-campobasso-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:PESCARA | Serie C · Girone B | 36η | 🏟️ | Campobasso 🇮
+ 🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270411-pescara-campobasso@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Pescara - Campobasso · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270418-pescara-reggiana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:PESCARA | Serie C · Girone B | 37η | 🏟️ | Reggiana 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270418-pescara-reggiana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Pescara - Reggiana · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270425-latina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:PESCARA | Serie C · Girone B | 38η | ✈️ | Latina 🇮🇹
+DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
+  B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270425-latina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Latina - Pescara · TBD
+DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
+ ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
+  B
+END:VEVENT
+END:VCALENDAR

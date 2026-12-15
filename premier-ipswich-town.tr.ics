@@ -7,8 +7,791 @@ X-WR-CALNAME:Ipswich Town · Belarus Premier Ligi
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
+UID:premier-hist-20240817-ipswich-town-liverpool-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240817
+DTEND;VALUE=DATE:20240818
+SUMMARY:IPSWICH | Belarus Premier Ligi | H1 | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240817-ipswich-town-liverpool@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240817T113000Z
+DTEND:20240817T131500Z
+SUMMARY:Ipswich Town 0-2 Liverpool
+DESCRIPTION:Sonuç: 0 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240824-manchester-city-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:IPSWICH | Belarus Premier Ligi | H2 | ✈️ | Manchester City 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: City of Manchester Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240824-manchester-city-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240824T140000Z
+DTEND:20240824T154500Z
+SUMMARY:Manchester City 4-1 Ipswich Town
+DESCRIPTION:Sonuç: 4 – 1 · Stadyum: City of Manchester Stadium · Belar
+ us Premier Ligi
+LOCATION:City of Manchester Stadium\, Manchester
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240831-ipswich-town-fulham-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:IPSWICH | Belarus Premier Ligi | H3 | 🏟️ | Fulham 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240831-ipswich-town-fulham@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240831T140000Z
+DTEND:20240831T154500Z
+SUMMARY:Ipswich Town 1-1 Fulham
+DESCRIPTION:Sonuç: 1 – 1 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240914-brighton-hove-albion-fc-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:IPSWICH | Belarus Premier Ligi | H4 | ✈️ | Brighton & Hove Albi
+ on FC 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Falmer Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240914-brighton-hove-albion-fc-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240914T140000Z
+DTEND:20240914T154500Z
+SUMMARY:Brighton & Hove Albion FC 0-0 Ipswich Town
+DESCRIPTION:Sonuç: 0 – 0 · Stadyum: Falmer Stadium · Belarus Premier L
+ igi
+LOCATION:Falmer Stadium\, Brighton
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240921-southampton-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:IPSWICH | Belarus Premier Ligi | H5 | ✈️ | Southampton 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: St Mary's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240921-southampton-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240921T140000Z
+DTEND:20240921T154500Z
+SUMMARY:Southampton 1-1 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 1 · Stadyum: St Mary's Stadium · Belarus Premie
+ r Ligi
+LOCATION:St Mary's Stadium\, Southampton
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240929-ipswich-town-aston-villa-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:IPSWICH | Belarus Premier Ligi | H6 | 🏟️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240929-ipswich-town-aston-villa@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240929T130000Z
+DTEND:20240929T144500Z
+SUMMARY:Ipswich Town 2-2 Aston Villa
+DESCRIPTION:Sonuç: 2 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241005-west-ham-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:IPSWICH | Belarus Premier Ligi | H7 | ✈️ | West Ham United 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: London Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241005-west-ham-united-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241005T140000Z
+DTEND:20241005T154500Z
+SUMMARY:West Ham United 4-1 Ipswich Town
+DESCRIPTION:Sonuç: 4 – 1 · Stadyum: London Stadium · Belarus Premier L
+ igi
+LOCATION:London Stadium\, London
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241019-ipswich-town-everton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241019
+DTEND;VALUE=DATE:20241020
+SUMMARY:IPSWICH | Belarus Premier Ligi | H8 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241019-ipswich-town-everton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241019T140000Z
+DTEND:20241019T154500Z
+SUMMARY:Ipswich Town 0-2 Everton
+DESCRIPTION:Sonuç: 0 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241026-brentford-fc-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:IPSWICH | Belarus Premier Ligi | H9 | ✈️ | Brentford FC 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Brentford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241026-brentford-fc-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241026T140000Z
+DTEND:20241026T154500Z
+SUMMARY:Brentford FC 4-3 Ipswich Town
+DESCRIPTION:Sonuç: 4 – 3 · Stadyum: Brentford Community Stadium · Bela
+ rus Premier Ligi
+LOCATION:Brentford Community Stadium\, London
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241102-ipswich-town-leicester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:IPSWICH | Belarus Premier Ligi | H10 | 🏟️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241102-ipswich-town-leicester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241102T150000Z
+DTEND:20241102T164500Z
+SUMMARY:Ipswich Town 1-1 Leicester City
+DESCRIPTION:Sonuç: 1 – 1 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241110-tottenham-hotspur-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:IPSWICH | Belarus Premier Ligi | H11 | ✈️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Tottenham Hotspur Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241110-tottenham-hotspur-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241110T140000Z
+DTEND:20241110T154500Z
+SUMMARY:Tottenham Hotspur 1-2 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 2 · Stadyum: Tottenham Hotspur Stadium · Belaru
+ s Premier Ligi
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241124-ipswich-town-manchester-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:IPSWICH | Belarus Premier Ligi | H12 | 🏟️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241124-ipswich-town-manchester-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241124T163000Z
+DTEND:20241124T181500Z
+SUMMARY:Ipswich Town 1-1 Manchester United
+DESCRIPTION:Sonuç: 1 – 1 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241130-nottingham-forest-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:IPSWICH | Belarus Premier Ligi | H13 | ✈️ | Nottingham Forest 
+ 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: City Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241130-nottingham-forest-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Nottingham Forest 1-0 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 0 · Stadyum: City Ground · Belarus Premier Ligi
+LOCATION:City Ground\, West Bridgford
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241203-ipswich-town-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:IPSWICH | Belarus Premier Ligi | H14 | 🏟️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:Başlama: 20:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241203-ipswich-town-crystal-palace@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241203T193000Z
+DTEND:20241203T211500Z
+SUMMARY:Ipswich Town 0-1 Crystal Palace
+DESCRIPTION:Sonuç: 0 – 1 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241208-ipswich-town-afc-bournemouth-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:IPSWICH | Belarus Premier Ligi | H15 | 🏟️ | AFC Bournemouth 
+ 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241208-ipswich-town-afc-bournemouth@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241208T140000Z
+DTEND:20241208T154500Z
+SUMMARY:Ipswich Town 1-2 AFC Bournemouth
+DESCRIPTION:Sonuç: 1 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241214-wolverhampton-wanderers-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:IPSWICH | Belarus Premier Ligi | H16 | ✈️ | Wolverhampton Wande
+ rers 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Molineux Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241214-wolverhampton-wanderers-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241214T150000Z
+DTEND:20241214T164500Z
+SUMMARY:Wolverhampton Wanderers 1-2 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 2 · Stadyum: Molineux Stadium · Belarus Premier
+  Ligi
+LOCATION:Molineux Stadium\, Wolverhampton
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241221-ipswich-town-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:IPSWICH | Belarus Premier Ligi | H17 | 🏟️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241221-ipswich-town-newcastle-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241221T150000Z
+DTEND:20241221T164500Z
+SUMMARY:Ipswich Town 0-4 Newcastle United
+DESCRIPTION:Sonuç: 0 – 4 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241227-arsenal-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241227
+DTEND;VALUE=DATE:20241228
+SUMMARY:IPSWICH | Belarus Premier Ligi | H18 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Başlama: 21:15 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Emirates Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241227-arsenal-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241227T201500Z
+DTEND:20241227T220000Z
+SUMMARY:Arsenal 1-0 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 0 · Stadyum: Emirates Stadium · Belarus Premier
+  Ligi
+LOCATION:Emirates Stadium\, London
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241230-ipswich-town-chelsea-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241230
+DTEND;VALUE=DATE:20241231
+SUMMARY:IPSWICH | Belarus Premier Ligi | H19 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241230-ipswich-town-chelsea@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241230T194500Z
+DTEND:20241230T213000Z
+SUMMARY:Ipswich Town 2-0 Chelsea
+DESCRIPTION:Sonuç: 2 – 0 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250105-fulham-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:IPSWICH | Belarus Premier Ligi | H20 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Craven Cottage
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250105-fulham-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250105T140000Z
+DTEND:20250105T154500Z
+SUMMARY:Fulham 2-2 Ipswich Town
+DESCRIPTION:Sonuç: 2 – 2 · Stadyum: Craven Cottage · Belarus Premier L
+ igi
+LOCATION:Craven Cottage\, Fulham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250116-ipswich-town-brighton-hove-albion-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250116
+DTEND;VALUE=DATE:20250117
+SUMMARY:IPSWICH | Belarus Premier Ligi | H21 | 🏟️ | Brighton & Hove Al
+ bion FC 🇬🇧
+DESCRIPTION:Başlama: 20:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250116-ipswich-town-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250116T193000Z
+DTEND:20250116T211500Z
+SUMMARY:Ipswich Town 0-2 Brighton & Hove Albion FC
+DESCRIPTION:Sonuç: 0 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250119-ipswich-town-manchester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:IPSWICH | Belarus Premier Ligi | H22 | 🏟️ | Manchester City 
+ 🇬🇧
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250119-ipswich-town-manchester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250119T163000Z
+DTEND:20250119T181500Z
+SUMMARY:Ipswich Town 0-6 Manchester City
+DESCRIPTION:Sonuç: 0 – 6 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250125-liverpool-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:IPSWICH | Belarus Premier Ligi | H23 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Anfield
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250125-liverpool-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250125T150000Z
+DTEND:20250125T164500Z
+SUMMARY:Liverpool 4-1 Ipswich Town
+DESCRIPTION:Sonuç: 4 – 1 · Stadyum: Anfield · Belarus Premier Ligi
+LOCATION:Anfield\, Liverpool
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250201-ipswich-town-southampton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:IPSWICH | Belarus Premier Ligi | H24 | 🏟️ | Southampton 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250201-ipswich-town-southampton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250201T150000Z
+DTEND:20250201T164500Z
+SUMMARY:Ipswich Town 1-2 Southampton
+DESCRIPTION:Sonuç: 1 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250215-aston-villa-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250215
+DTEND;VALUE=DATE:20250216
+SUMMARY:IPSWICH | Belarus Premier Ligi | H25 | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Villa Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250215-aston-villa-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250215T150000Z
+DTEND:20250215T164500Z
+SUMMARY:Aston Villa 1-1 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 1 · Stadyum: Villa Park · Belarus Premier Ligi
+LOCATION:Villa Park\, Birmingham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250222-ipswich-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:IPSWICH | Belarus Premier Ligi | H26 | 🏟️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250222-ipswich-town-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250222T150000Z
+DTEND:20250222T164500Z
+SUMMARY:Ipswich Town 1-4 Tottenham Hotspur
+DESCRIPTION:Sonuç: 1 – 4 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250226-manchester-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:IPSWICH | Belarus Premier Ligi | H27 | ✈️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Başlama: 20:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Old Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250226-manchester-united-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250226T193000Z
+DTEND:20250226T211500Z
+SUMMARY:Manchester United 3-2 Ipswich Town
+DESCRIPTION:Sonuç: 3 – 2 · Stadyum: Old Trafford · Belarus Premier Lig
+ i
+LOCATION:Old Trafford\, Trafford
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250308-crystal-palace-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:IPSWICH | Belarus Premier Ligi | H28 | ✈️ | Crystal Palace 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Selhurst Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250308-crystal-palace-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250308T150000Z
+DTEND:20250308T164500Z
+SUMMARY:Crystal Palace 1-0 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 0 · Stadyum: Selhurst Park · Belarus Premier Li
+ gi
+LOCATION:Selhurst Park\, Selhurst
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250315-ipswich-town-nottingham-forest-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250315
+DTEND;VALUE=DATE:20250316
+SUMMARY:IPSWICH | Belarus Premier Ligi | H29 | 🏟️ | Nottingham Forest 
+ 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250315-ipswich-town-nottingham-forest@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250315T150000Z
+DTEND:20250315T164500Z
+SUMMARY:Ipswich Town 2-4 Nottingham Forest
+DESCRIPTION:Sonuç: 2 – 4 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250402-afc-bournemouth-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:IPSWICH | Belarus Premier Ligi | H30 | ✈️ | AFC Bournemouth 
+ 🇬🇧
+DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Dean Court
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250402-afc-bournemouth-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250402T184500Z
+DTEND:20250402T203000Z
+SUMMARY:AFC Bournemouth 1-2 Ipswich Town
+DESCRIPTION:Sonuç: 1 – 2 · Stadyum: Dean Court · Belarus Premier Ligi
+LOCATION:Dean Court\, Bournemouth
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250405-ipswich-town-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250405
+DTEND;VALUE=DATE:20250406
+SUMMARY:IPSWICH | Belarus Premier Ligi | H31 | 🏟️ | Wolverhampton Wand
+ erers 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250405-ipswich-town-wolverhampton-wanderers@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250405T140000Z
+DTEND:20250405T154500Z
+SUMMARY:Ipswich Town 1-2 Wolverhampton Wanderers
+DESCRIPTION:Sonuç: 1 – 2 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250413-chelsea-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:IPSWICH | Belarus Premier Ligi | H32 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Stamford Bridge
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250413-chelsea-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250413T130000Z
+DTEND:20250413T144500Z
+SUMMARY:Chelsea 2-2 Ipswich Town
+DESCRIPTION:Sonuç: 2 – 2 · Stadyum: Stamford Bridge · Belarus Premier 
+ Ligi
+LOCATION:Stamford Bridge\, Fulham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250420-ipswich-town-arsenal-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:IPSWICH | Belarus Premier Ligi | H33 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250420-ipswich-town-arsenal@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250420T130000Z
+DTEND:20250420T144500Z
+SUMMARY:Ipswich Town 0-4 Arsenal
+DESCRIPTION:Sonuç: 0 – 4 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250426-newcastle-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250426
+DTEND;VALUE=DATE:20250427
+SUMMARY:IPSWICH | Belarus Premier Ligi | H34 | ✈️ | Newcastle United 
+ 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: St James' Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250426-newcastle-united-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250426T140000Z
+DTEND:20250426T154500Z
+SUMMARY:Newcastle United 3-0 Ipswich Town
+DESCRIPTION:Sonuç: 3 – 0 · Stadyum: St James' Park · Belarus Premier L
+ igi
+LOCATION:St James' Park\, Newcastle upon Tyne
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250503-everton-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:IPSWICH | Belarus Premier Ligi | H35 | ✈️ | Everton 🇬🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Goodison Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250503-everton-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250503T140000Z
+DTEND:20250503T154500Z
+SUMMARY:Everton 2-2 Ipswich Town
+DESCRIPTION:Sonuç: 2 – 2 · Stadyum: Goodison Park · Belarus Premier Li
+ gi
+LOCATION:Goodison Park\, Liverpool
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250510-ipswich-town-brentford-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:IPSWICH | Belarus Premier Ligi | H36 | 🏟️ | Brentford FC 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250510-ipswich-town-brentford-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250510T140000Z
+DTEND:20250510T154500Z
+SUMMARY:Ipswich Town 0-1 Brentford FC
+DESCRIPTION:Sonuç: 0 – 1 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250518-leicester-city-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:IPSWICH | Belarus Premier Ligi | H37 | ✈️ | Leicester City 🇬
+ 🇧
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250518-leicester-city-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250518T140000Z
+DTEND:20250518T154500Z
+SUMMARY:Leicester City 2-0 Ipswich Town
+DESCRIPTION:Sonuç: 2 – 0 · Stadyum: King Power Stadium · Belarus Premi
+ er Ligi
+LOCATION:King Power Stadium\, Leicester
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250525-ipswich-town-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250525
+DTEND;VALUE=DATE:20250526
+SUMMARY:IPSWICH | Belarus Premier Ligi | H38 | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
+ m: Portman Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250525-ipswich-town-west-ham-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250525T150000Z
+DTEND:20250525T164500Z
+SUMMARY:Ipswich Town 1-3 West Ham United
+DESCRIPTION:Sonuç: 1 – 3 · Stadyum: Portman Road · Belarus Premier Lig
+ i
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:IPSWICH | Belarus Premier Ligi | H1 | 🏟️ | Sunderland 🇬🇧
@@ -16,7 +799,7 @@ DESCRIPTION:Sonuç: 2 – 1 · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Ipswich Town 2-1 Sunderland
@@ -25,7 +808,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:IPSWICH | Belarus Premier Ligi | H2 | ✈️ | Manchester United 
@@ -34,7 +817,7 @@ DESCRIPTION:Sonuç: 5 – 2 · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Manchester United 5-2 Ipswich Town
@@ -43,7 +826,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:IPSWICH | Belarus Premier Ligi | H3 | 🏟️ | Liverpool 🇬🇧
@@ -51,7 +834,7 @@ DESCRIPTION:Sonuç: 0 – 2 · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Ipswich Town 0-2 Liverpool
@@ -60,7 +843,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:IPSWICH | Belarus Premier Ligi | H4 | ✈️ | Crystal Palace 🇬
@@ -69,7 +852,7 @@ DESCRIPTION:Sonuç: 2 – 3 · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Crystal Palace 2-3 Ipswich Town
@@ -78,7 +861,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:IPSWICH | Belarus Premier Ligi | H5 | ✈️ | Everton 🇬🇧
@@ -86,7 +869,7 @@ DESCRIPTION:Sonuç: 1 – 0 · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Everton 1-0 Ipswich Town
@@ -95,7 +878,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:IPSWICH | Belarus Premier Ligi | H6 | 🏟️ | Fulham 🇬🇧
@@ -104,7 +887,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Ipswich Town 2-1 Fulham
@@ -115,7 +898,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:IPSWICH | Belarus Premier Ligi | H7 | ✈️ | Manchester City 🇬
@@ -125,7 +908,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Manchester City 3-2 Ipswich Town
@@ -136,7 +919,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:IPSWICH | Belarus Premier Ligi | H8 | 🏟️ | Nottingham Forest 
@@ -146,7 +929,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261023T190000Z
 DTEND:20261023T204500Z
 SUMMARY:Ipswich Town 1-1 Nottingham Forest
@@ -157,7 +940,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:IPSWICH | Belarus Premier Ligi | H9 | ✈️ | Hull City 🇬🇧
@@ -166,7 +949,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Hull City 2-2 Ipswich Town
@@ -176,7 +959,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-ipswich-town-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:IPSWICH | Belarus Premier Ligi | H10 | 🏟️ | AFC Bournemouth 
@@ -186,7 +969,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-ipswich-town-afc-bournemouth@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Ipswich Town 1-2 AFC Bournemouth
@@ -197,7 +980,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:IPSWICH | Belarus Premier Ligi | H11 | ✈️ | Tottenham Hotspur 
@@ -207,7 +990,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Tottenham Hotspur 2-0 Ipswich Town
@@ -218,7 +1001,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-ipswich-town-aston-villa-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:IPSWICH | Belarus Premier Ligi | H12 | 🏟️ | Aston Villa 🇬
@@ -228,7 +1011,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-ipswich-town-aston-villa@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Ipswich Town 2-2 Aston Villa
@@ -239,7 +1022,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:IPSWICH | Belarus Premier Ligi | H13 | ✈️ | Coventry City 🇬
@@ -249,7 +1032,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Coventry City 2-0 Ipswich Town
@@ -260,7 +1043,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:IPSWICH | Belarus Premier Ligi | H14 | ✈️ | Leeds United 🇬
@@ -270,7 +1053,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Leeds United 2-1 Ipswich Town
@@ -280,7 +1063,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-ipswich-town-newcastle-united-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:IPSWICH | Belarus Premier Ligi | H15 | 🏟️ | Newcastle United 
@@ -290,7 +1073,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-ipswich-town-newcastle-united@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Ipswich Town 0-3 Newcastle United
@@ -301,7 +1084,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:IPSWICH | Belarus Premier Ligi | H16 | ✈️ | Brighton & Hove Alb
@@ -311,7 +1094,7 @@ DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T140000Z
 DTEND:20261220T154500Z
 SUMMARY:Brighton & Hove Albion FC - Ipswich Town
@@ -320,7 +1103,7 @@ LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:IPSWICH | Belarus Premier Ligi | H17 | 🏟️ | Brentford FC 🇬
@@ -330,7 +1113,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Ipswich Town - Brentford FC
@@ -339,7 +1122,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-ipswich-town-chelsea-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:IPSWICH | Belarus Premier Ligi | H18 | 🏟️ | Chelsea 🇬🇧
@@ -348,7 +1131,7 @@ DESCRIPTION:Başlama: 21:15 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-ipswich-town-chelsea@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261230T201500Z
 DTEND:20261230T220000Z
 SUMMARY:Ipswich Town - Chelsea
@@ -357,7 +1140,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:IPSWICH | Belarus Premier Ligi | H19 | ✈️ | Arsenal 🇬🇧
@@ -366,7 +1149,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Arsenal - Ipswich Town
@@ -375,7 +1158,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:IPSWICH | Belarus Premier Ligi | H20 | 🏟️ | Coventry City 🇬
@@ -385,7 +1168,7 @@ DESCRIPTION:Başlama: 20:30 (Europe/Madrid) · Belarus Premier Ligi\nStadyu
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Ipswich Town - Coventry City
@@ -394,7 +1177,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-afc-bournemouth-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:IPSWICH | Belarus Premier Ligi | H21 | ✈️ | AFC Bournemouth 
@@ -403,7 +1186,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-afc-bournemouth-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AFC Bournemouth - Ipswich Town · TBD
@@ -413,7 +1196,7 @@ LOCATION:Vitality Stadium\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:IPSWICH | Belarus Premier Ligi | H22 | 🏟️ | Hull City 🇬🇧
@@ -421,7 +1204,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Ipswich Town - Hull City · TBD
@@ -431,7 +1214,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-aston-villa-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:IPSWICH | Belarus Premier Ligi | H23 | ✈️ | Aston Villa 🇬
@@ -440,7 +1223,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-aston-villa-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Aston Villa - Ipswich Town · TBD
@@ -450,7 +1233,7 @@ LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:IPSWICH | Belarus Premier Ligi | H24 | 🏟️ | Tottenham Hotspur 
@@ -459,7 +1242,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Ipswich Town - Tottenham Hotspur · TBD
@@ -469,7 +1252,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:IPSWICH | Belarus Premier Ligi | H25 | 🏟️ | Arsenal 🇬🇧
@@ -477,7 +1260,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Ipswich Town - Arsenal · TBD
@@ -487,7 +1270,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-chelsea-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:IPSWICH | Belarus Premier Ligi | H26 | ✈️ | Chelsea 🇬🇧
@@ -495,7 +1278,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-chelsea-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Chelsea - Ipswich Town · TBD
@@ -505,7 +1288,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:IPSWICH | Belarus Premier Ligi | H27 | 🏟️ | Brighton & Hove Al
@@ -514,7 +1297,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Ipswich Town - Brighton & Hove Albion FC · TBD
@@ -524,7 +1307,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:IPSWICH | Belarus Premier Ligi | H28 | ✈️ | Brentford FC 🇬
@@ -533,7 +1316,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Brentford FC - Ipswich Town · TBD
@@ -543,7 +1326,7 @@ LOCATION:Gtech Community Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:IPSWICH | Belarus Premier Ligi | H29 | ✈️ | Liverpool 🇬🇧
@@ -551,7 +1334,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Liverpool - Ipswich Town · TBD
@@ -561,7 +1344,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:IPSWICH | Belarus Premier Ligi | H30 | 🏟️ | Crystal Palace 
@@ -570,7 +1353,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ipswich Town - Crystal Palace · TBD
@@ -580,7 +1363,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:IPSWICH | Belarus Premier Ligi | H31 | ✈️ | Sunderland 🇬🇧
@@ -588,7 +1371,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sunderland - Ipswich Town · TBD
@@ -598,7 +1381,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:IPSWICH | Belarus Premier Ligi | H33 | ✈️ | Newcastle United 
@@ -607,7 +1390,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Newcastle United - Ipswich Town · TBD
@@ -617,7 +1400,7 @@ LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:IPSWICH | Belarus Premier Ligi | H32 | 🏟️ | Manchester United 
@@ -626,7 +1409,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Ipswich Town - Manchester United · TBD
@@ -636,7 +1419,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:IPSWICH | Belarus Premier Ligi | H34 | 🏟️ | Leeds United 🇬
@@ -645,7 +1428,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ipswich Town - Leeds United · TBD
@@ -655,7 +1438,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:IPSWICH | Belarus Premier Ligi | H35 | ✈️ | Fulham 🇬🇧
@@ -663,7 +1446,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Fulham - Ipswich Town · TBD
@@ -673,7 +1456,7 @@ LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:IPSWICH | Belarus Premier Ligi | H36 | 🏟️ | Manchester City 
@@ -682,7 +1465,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Ipswich Town - Manchester City · TBD
@@ -692,7 +1475,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:IPSWICH | Belarus Premier Ligi | H37 | ✈️ | Nottingham Forest 
@@ -701,7 +1484,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Nottingham Forest - Ipswich Town · TBD
@@ -711,7 +1494,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:IPSWICH | Belarus Premier Ligi | H38 | 🏟️ | Everton 🇬🇧
@@ -719,7 +1502,7 @@ DESCRIPTION:Saat onay bekliyor · Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Ipswich Town - Everton · TBD

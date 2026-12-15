@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ginásio Figueirense · Кубок Португалии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-vila-cortes-ginasio-figueirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:GINÁSIO FIGUEIRENSE | Кубок Португалии | Первы
+ й раунд | ✈️ | Vila Cortês 🇵🇹
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Кубок Португ
+ алии\nСтадион: Estádio Municipal da Guarda\, Guarda
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-vila-cortes-ginasio-figueirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Vila Cortês 0-3 Ginásio Figueirense
+DESCRIPTION:Кубок Португалии
+LOCATION:Estádio Municipal da Guarda\, Guarda
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-louletano-ginasio-figueirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:GINÁSIO FIGUEIRENSE | Кубок Португалии | Второ
+ й раунд | ✈️ | Louletano 🇵🇹
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Португ
+ алии\nСтадион: Estádio Algarve\, Faro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-louletano-ginasio-figueirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Louletano 1-1 Ginásio Figueirense
+DESCRIPTION:Кубок Португалии\nLouletano won 4–2 on penalti
+ es.
+LOCATION:Estádio Algarve\, Faro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-ginasio-figueirense-sanjoanense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:GINÁSIO FIGUEIRENSE | Кубок Португалии | Первы
+ й раунд | 🏟️ | Sanjoanense 🇵🇹
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-ginasio-figueirense-sanjoanense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Ginásio Figueirense 0-5 Sanjoanense
+DESCRIPTION:Кубок Португалии
+END:VEVENT
+END:VCALENDAR

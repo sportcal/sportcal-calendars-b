@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Étaples · کوپ دو فرانس
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161111-as-etaples-valenciennes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161111
+DTEND;VALUE=DATE:20161112
+SUMMARY:AS ÉTAPLES | کوپ دو فرانس | دور 7 - Grup J | 🏟️ 
+ | Valenciennes 🇫🇷
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · کوپ دو فرانس\nور
+ زشگاه: Stade Ferdi Petit\, Le Touquet
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161111-as-etaples-valenciennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161111T170000Z
+DTEND:20161111T184500Z
+SUMMARY:AS Étaples 0-2 Valenciennes
+DESCRIPTION:کوپ دو فرانس
+LOCATION:Stade Ferdi Petit\, Le Touquet
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-as-etaples-quevilly-rouen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:AS ÉTAPLES | کوپ دو فرانس | دور 7 - گروه G | 🏟
+ ️ | Quevilly-Rouen 🇫🇷
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · کوپ دو فرانس\nور
+ زشگاه: Stade Gérard Houllier\, Le Touquet
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-as-etaples-quevilly-rouen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T180000Z
+DTEND:20211113T194500Z
+SUMMARY:AS Étaples 1-3 Quevilly-Rouen
+DESCRIPTION:کوپ دو فرانس
+LOCATION:Stade Gérard Houllier\, Le Touquet
+END:VEVENT
+END:VCALENDAR

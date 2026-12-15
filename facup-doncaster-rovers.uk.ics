@@ -7,8 +7,826 @@ X-WR-CALNAME:Doncaster Rovers · Кубок Англії
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:facup-20110108-doncaster-rovers-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110108
+DTEND;VALUE=DATE:20110109
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Wolverhampton Wanderers 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20110108-doncaster-rovers-wolverhampton-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110108T150000Z
+DTEND:20110108T164500Z
+SUMMARY:Doncaster Rovers 2-2 Wolverhampton Wanderers
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20110118-wolverhampton-wanderers-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110118
+DTEND;VALUE=DATE:20110119
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | ✈
+ ️ | Wolverhampton Wanderers 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Molineux Stadium\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20110118-wolverhampton-wanderers-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110118T194500Z
+DTEND:20110118T213000Z
+SUMMARY:Wolverhampton Wanderers 5-0 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Molineux Stadium\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20120107-doncaster-rovers-notts-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Notts County 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20120107-doncaster-rovers-notts-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:Doncaster Rovers 0-2 Notts County
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121103-doncaster-rovers-bradford-park-avenue-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | 
+ 🏟️ | Bradford Park Avenue 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121103-doncaster-rovers-bradford-park-avenue@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Doncaster Rovers 3-1 Bradford Park Avenue
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121201-oldham-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121201
+DTEND;VALUE=DATE:20121202
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121201-oldham-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121201T150000Z
+DTEND:20121201T164500Z
+SUMMARY:Oldham Athletic 3-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20140104-doncaster-rovers-stevenage-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140104
+DTEND;VALUE=DATE:20140105
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20140104-doncaster-rovers-stevenage@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140104T150000Z
+DTEND:20140104T164500Z
+SUMMARY:Doncaster Rovers 2-3 Stevenage
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141118-weston-super-mare-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141118
+DTEND;VALUE=DATE:20141119
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Weston-super-Mare 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Woodspring Stadium\, Weston-super-Mare
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141118-weston-super-mare-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141118T194500Z
+DTEND:20141118T213000Z
+SUMMARY:Weston-super-Mare 1-4 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Woodspring Stadium\, Weston-super-Mare
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141206-oldham-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141206-oldham-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T150000Z
+DTEND:20141206T164500Z
+SUMMARY:Oldham Athletic 0-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20150103-doncaster-rovers-bristol-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150103
+DTEND;VALUE=DATE:20150104
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Bristol City FC 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20150103-doncaster-rovers-bristol-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150103T150000Z
+DTEND:20150103T164500Z
+SUMMARY:Doncaster Rovers 1-1 Bristol City FC
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20150113-bristol-city-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150113
+DTEND;VALUE=DATE:20150114
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | ✈
+ ️ | Bristol City FC 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Ashton Gate Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20150113-bristol-city-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150113T194500Z
+DTEND:20150113T213000Z
+SUMMARY:Bristol City FC 2-0 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Ashton Gate Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-doncaster-rovers-stalybridge-celtic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | 
+ 🏟️ | Stalybridge Celtic 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-doncaster-rovers-stalybridge-celtic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151107T150000Z
+DTEND:20151107T164500Z
+SUMMARY:Doncaster Rovers 2-0 Stalybridge Celtic
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151206-cambridge-united-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Cambridge United 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151206-cambridge-united-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151206T140000Z
+DTEND:20151206T154500Z
+SUMMARY:Cambridge United 1-3 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20160109-doncaster-rovers-stoke-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Stoke City 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20160109-doncaster-rovers-stoke-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160109T150000Z
+DTEND:20160109T164500Z
+SUMMARY:Doncaster Rovers 1-2 Stoke City
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-oldham-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-oldham-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161105T150000Z
+DTEND:20161105T164500Z
+SUMMARY:Oldham Athletic 2-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Boundary Park\, Oldham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171104-ebbsfleet-united-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171104
+DTEND;VALUE=DATE:20171105
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Ebbsfleet United 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Stonebridge Road\, Northfleet
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171104-ebbsfleet-united-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171104T150000Z
+DTEND:20171104T164500Z
+SUMMARY:Ebbsfleet United 2-6 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Stonebridge Road\, Northfleet
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171203-doncaster-rovers-scunthorpe-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | 
+ 🏟️ | Scunthorpe United 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171203-doncaster-rovers-scunthorpe-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171203T140000Z
+DTEND:20171203T154500Z
+SUMMARY:Doncaster Rovers 3-0 Scunthorpe United
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20180106-doncaster-rovers-rochdale-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180106
+DTEND;VALUE=DATE:20180107
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Rochdale 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20180106-doncaster-rovers-rochdale@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180106T150000Z
+DTEND:20180106T164500Z
+SUMMARY:Doncaster Rovers 0-1 Rochdale
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181111-chorley-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Chorley 🇬🇧
+DESCRIPTION:Початок: 13:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Victory Park\, Chorley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181111-chorley-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181111T124500Z
+DTEND:20181111T143000Z
+SUMMARY:Chorley 2-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Victory Park\, Chorley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181120-doncaster-rovers-chorley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181120
+DTEND;VALUE=DATE:20181121
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | 
+ 🏟️ | Chorley 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181120-doncaster-rovers-chorley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181120T194500Z
+DTEND:20181120T213000Z
+SUMMARY:Doncaster Rovers 7-0 Chorley
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181201-charlton-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181201
+DTEND;VALUE=DATE:20181202
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Charlton Athletic 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: The Valley\, Charlton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181201-charlton-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181201T150000Z
+DTEND:20181201T164500Z
+SUMMARY:Charlton Athletic 0-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:The Valley\, Charlton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190106-preston-north-end-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | ✈
+ ️ | Preston North End FC 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190106-preston-north-end-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190106T140000Z
+DTEND:20190106T154500Z
+SUMMARY:Preston North End FC 1-3 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190126-doncaster-rovers-oldham-athletic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:DONCASTER | Кубок Англії | Четвертий раунд
+  | 🏟️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190126-doncaster-rovers-oldham-athletic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190126T150000Z
+DTEND:20190126T164500Z
+SUMMARY:Doncaster Rovers 2-1 Oldham Athletic
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190217-doncaster-rovers-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190217
+DTEND;VALUE=DATE:20190218
+SUMMARY:DONCASTER | Кубок Англії | П'ятий раунд | 🏟
+ ️ | Crystal Palace 🇬🇧
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190217-doncaster-rovers-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190217T160000Z
+DTEND:20190217T174500Z
+SUMMARY:Doncaster Rovers 0-2 Crystal Palace
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191109-afc-wimbledon-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191109
+DTEND;VALUE=DATE:20191110
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191109-afc-wimbledon-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191109T150000Z
+DTEND:20191109T164500Z
+SUMMARY:AFC Wimbledon 1-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191119-doncaster-rovers-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191119
+DTEND;VALUE=DATE:20191120
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | 
+ 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191119-doncaster-rovers-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191119T194500Z
+DTEND:20191119T213000Z
+SUMMARY:Doncaster Rovers 2-0 AFC Wimbledon
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191201-gillingham-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Gillingham 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Priestfield Stadium\, Gillingham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191201-gillingham-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191201T140000Z
+DTEND:20191201T154500Z
+SUMMARY:Gillingham 3-0 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Priestfield Stadium\, Gillingham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201107-fc-united-of-manchester-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201107
+DTEND;VALUE=DATE:20201108
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | FC United of Manchester 🇬🇧
+DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Broadhurst Park\, Moston\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201107-fc-united-of-manchester-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201107T173000Z
+DTEND:20201107T191500Z
+SUMMARY:FC United of Manchester 1-5 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Broadhurst Park\, Moston\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201129-carlisle-united-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201129
+DTEND;VALUE=DATE:20201130
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Carlisle United 🇬🇧
+DESCRIPTION:Початок: 14:30 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Brunton Park\, Carlisle
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201129-carlisle-united-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201129T133000Z
+DTEND:20201129T151500Z
+SUMMARY:Carlisle United 1-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Brunton Park\, Carlisle
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20210109-blackburn-rovers-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210109
+DTEND;VALUE=DATE:20210110
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | ✈
+ ️ | Blackburn Rovers 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Ewood Park\, Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20210109-blackburn-rovers-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210109T150000Z
+DTEND:20210109T164500Z
+SUMMARY:Blackburn Rovers 0-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Ewood Park\, Blackburn
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20210123-west-ham-united-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210123
+DTEND;VALUE=DATE:20210124
+SUMMARY:DONCASTER | Кубок Англії | Четвертий раунд
+  | ✈️ | West Ham United 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: London Stadium\, Stratford\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20210123-west-ham-united-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210123T150000Z
+DTEND:20210123T164500Z
+SUMMARY:West Ham United 4-0 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:London Stadium\, Stratford\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211106-scunthorpe-united-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211106
+DTEND;VALUE=DATE:20211107
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Scunthorpe United 🇬🇧
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211106-scunthorpe-united-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211106T130000Z
+DTEND:20211106T144500Z
+SUMMARY:Scunthorpe United 0-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211204-doncaster-rovers-mansfield-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211204
+DTEND;VALUE=DATE:20211205
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | 
+ 🏟️ | Mansfield Town 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211204-doncaster-rovers-mansfield-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211204T150000Z
+DTEND:20211204T164500Z
+SUMMARY:Doncaster Rovers 2-3 Mansfield Town
+DESCRIPTION:Кубок Англії
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221105-doncaster-rovers-king-s-lynn-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | 
+ 🏟️ | King's Lynn Town 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221105-doncaster-rovers-king-s-lynn-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221105T150000Z
+DTEND:20221105T164500Z
+SUMMARY:Doncaster Rovers 0-1 King's Lynn Town
+DESCRIPTION:Кубок Англії
+LOCATION:Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-doncaster-rovers-accrington-stanley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | 
+ 🏟️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-doncaster-rovers-accrington-stanley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231104T150000Z
+DTEND:20231104T164500Z
+SUMMARY:Doncaster Rovers 2-2 Accrington Stanley
+DESCRIPTION:Кубок Англії
+LOCATION:Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231114-accrington-stanley-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231114
+DTEND;VALUE=DATE:20231115
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Crown Ground\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231114-accrington-stanley-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231114T194500Z
+DTEND:20231114T213000Z
+SUMMARY:Accrington Stanley 1-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Crown Ground\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231202-peterborough-united-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Peterborough United 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231202-peterborough-united-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231202T150000Z
+DTEND:20231202T164500Z
+SUMMARY:Peterborough United 2-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241102-barrow-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Barrow 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241102-barrow-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241102T150000Z
+DTEND:20241102T164500Z
+SUMMARY:Barrow 0-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241201-kettering-town-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Kettering Town 🇬🇧
+DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Latimer Park\, Burton Latimer
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241201-kettering-town-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241201T120000Z
+DTEND:20241201T134500Z
+SUMMARY:Kettering Town 1-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Latimer Park\, Burton Latimer
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20250112-hull-city-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | ✈
+ ️ | Hull City 🇬🇧
+DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: MKM Stadium\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20250112-hull-city-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250112T120000Z
+DTEND:20250112T134500Z
+SUMMARY:Hull City 1-1 Doncaster Rovers
+DESCRIPTION:Кубок Англії\nDoncaster Rovers won 5–4 on penaltie
+ s.
+LOCATION:MKM Stadium\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20250210-doncaster-rovers-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250210
+DTEND;VALUE=DATE:20250211
+SUMMARY:DONCASTER | Кубок Англії | Четвертий раунд
+  | 🏟️ | Crystal Palace 🇬🇧
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20250210-doncaster-rovers-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250210T194500Z
+DTEND:20250210T213000Z
+SUMMARY:Doncaster Rovers 0-2 Crystal Palace
+DESCRIPTION:Кубок Англії
+LOCATION:Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251101-crewe-alexandra-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
+ ️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251101-crewe-alexandra-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251101T150000Z
+DTEND:20251101T164500Z
+SUMMARY:Crewe Alexandra 1-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251206-chesterfield-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:DONCASTER | Кубок Англії | Другий раунд | ✈
+ ️ | Chesterfield 🇬🇧
+DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251206-chesterfield-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251206T193000Z
+DTEND:20251206T211500Z
+SUMMARY:Chesterfield 1-2 Doncaster Rovers
+DESCRIPTION:Кубок Англії
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20260110-doncaster-rovers-southampton-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:DONCASTER | Кубок Англії | Третій раунд | 
+ 🏟️ | Southampton 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
+ ї\nСтадіон: Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20260110-doncaster-rovers-southampton@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260110T150000Z
+DTEND:20260110T164500Z
+SUMMARY:Doncaster Rovers 2-3 Southampton
+DESCRIPTION:Кубок Англії
+LOCATION:Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-kidderminster-harriers-doncaster-rovers-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:DONCASTER | Кубок Англії | Перший раунд | ✈
@@ -18,7 +836,7 @@ DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Англі
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-kidderminster-harriers-doncaster-rovers@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Kidderminster Harriers 3-0 Doncaster Rovers

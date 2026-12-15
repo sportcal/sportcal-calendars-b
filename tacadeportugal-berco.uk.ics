@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Berço · Кубок Португалії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20190907-pevidem-berco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190907
+DTEND;VALUE=DATE:20190908
+SUMMARY:BERÇO | Кубок Португалії | Перший раунд 
+ | ✈️ | Pevidém 🇵🇹
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Parque de Jogos Albano Martins Coelho Lima\, P
+ evidém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190907-pevidem-berco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190907T150000Z
+DTEND:20190907T164500Z
+SUMMARY:Pevidém 1-3 Berço
+DESCRIPTION:Кубок Португалії
+LOCATION:Parque de Jogos Albano Martins Coelho Lima\, Pevidém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190928-berco-feirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190928
+DTEND;VALUE=DATE:20190929
+SUMMARY:BERÇO | Кубок Португалії | Другий раунд 
+ | 🏟️ | Feirense 🇵🇹
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Complexo Desportivo D. Maria Teresa\, São Mar
+ tinho de Sande\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190928-berco-feirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190928T140000Z
+DTEND:20190928T154500Z
+SUMMARY:Berço 1-3 Feirense
+DESCRIPTION:Кубок Португалії
+LOCATION:Complexo Desportivo D. Maria Teresa\, São Martinho de Sande\, Gui
+ marães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200926-berco-vilaverdense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200926
+DTEND;VALUE=DATE:20200927
+SUMMARY:BERÇO | Кубок Португалії | Перший раунд 
+ | 🏟️ | Vilaverdense 🇵🇹
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Gémeos Castro\, Candoso\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200926-berco-vilaverdense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200926T150000Z
+DTEND:20200926T164500Z
+SUMMARY:Berço 1-2 Vilaverdense
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Gémeos Castro\, Candoso\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-berco-joane-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:BERÇO | Кубок Португалії | Перший раунд 
+ | 🏟️ | Joane 🇵🇹
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Da Pista De Atletismo Gémeos Castro\, G
+ uimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-berco-joane@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Berço 2-1 Joane
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Da Pista De Atletismo Gémeos Castro\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-limianos-berco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:BERÇO | Кубок Португалії | Другий раунд 
+ | ✈️ | Limianos 🇵🇹
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Cruzeiro\, Ponte de Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-limianos-berco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Limianos 0-1 Berço
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Cruzeiro\, Ponte de Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211016-berco-belenenses-sad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:BERÇO | Кубок Португалії | Третій раунд 
+ | 🏟️ | Belenenses SAD 🇵🇹
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Порту
+ галії\nСтадіон: Campo Gémeos Castro\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211016-berco-belenenses-sad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211016T140000Z
+DTEND:20211016T154500Z
+SUMMARY:Berço 1-2 Belenenses SAD
+DESCRIPTION:Кубок Португалії
+LOCATION:Campo Gémeos Castro\, Guimarães
+END:VEVENT
+END:VCALENDAR

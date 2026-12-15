@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wisła Kraków · הליגה האירופית
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20110915-wis-a-krakow-odense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | מ1 | 🏟️ | Oden
+ se
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stadion im. Henryka Reymana\,
+  Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-wis-a-krakow-odense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110915T190500Z
+DTEND:20110915T205000Z
+SUMMARY:Wisła Kraków 1-3 Odense
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-fc-twente-wis-a-krakow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | מ2 | ✈️ | FC Tw
+ ente 🇳🇱
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-fc-twente-wis-a-krakow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T170000Z
+DTEND:20110929T184500Z
+SUMMARY:FC Twente 4-1 Wisła Kraków
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-wis-a-krakow-fulham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | מ3 | 🏟️ | Fulh
+ am
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stadion im. Henryka Reymana\,
+  Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-wis-a-krakow-fulham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111020T170000Z
+DTEND:20111020T184500Z
+SUMMARY:Wisła Kraków 1-0 Fulham
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-fulham-wis-a-krakow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | מ4 | ✈️ | Fulha
+ m
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Craven Cottage\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-fulham-wis-a-krakow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111103T200500Z
+DTEND:20111103T215000Z
+SUMMARY:Fulham 4-1 Wisła Kraków
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Craven Cottage\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111201-odense-wis-a-krakow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111201
+DTEND;VALUE=DATE:20111202
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | מ5 | ✈️ | Odens
+ e
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: TRE-FOR Park\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111201-odense-wis-a-krakow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111201T180000Z
+DTEND:20111201T194500Z
+SUMMARY:Odense 1-2 Wisła Kraków
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:TRE-FOR Park\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111214-wis-a-krakow-fc-twente-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111214
+DTEND;VALUE=DATE:20111215
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | מ6 | 🏟️ | FC T
+ wente 🇳🇱
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stadion im. Henryka Reymana\,
+  Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111214-wis-a-krakow-fc-twente@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111214T200500Z
+DTEND:20111214T215000Z
+SUMMARY:Wisła Kraków 2-1 FC Twente
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120216-wis-a-krakow-standard-liege-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120216
+DTEND;VALUE=DATE:20120217
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | 1/16 גמר | 🏟
+ ️ | Standard Liège
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stadion Miejski im. Henryka R
+ eymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120216-wis-a-krakow-standard-liege@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120216T200500Z
+DTEND:20120216T215000Z
+SUMMARY:Wisła Kraków 1-1 Standard Liège
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120223-standard-liege-wis-a-krakow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120223
+DTEND;VALUE=DATE:20120224
+SUMMARY:WISŁA KRAKÓW | הליגה האירופית | 1/16 גמר | ✈️
+  | Standard Liège
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stade Maurice Dufrasne\, Liè
+ ge
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120223-standard-liege-wis-a-krakow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120223T180000Z
+DTEND:20120223T194500Z
+SUMMARY:Standard Liège 0-0 Wisła Kraków
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+END:VCALENDAR

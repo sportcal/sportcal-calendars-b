@@ -4,12 +4,479 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Shamrock Rovers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FAI Cup\, LOI Premier\, President's Cu
- p.
-X-SPORTCAL-COMBINED:faicup,irelandprem,presidentscup
+X-WR-CALDESC:Totes les competicions: Conference League\, Europa League\, FA
+ I Cup\, LOI Premier\, President's Cup.
+X-SPORTCAL-COMBINED:conference,europa,faicup,irelandprem,presidentscup
+BEGIN:VEVENT
+UID:europa-20110915-shamrock-rovers-rubin-kazan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:SHAMROCK | הליגה האירופית | מ1 | 🏟️ | Rubin Kaza
+ n
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-shamrock-rovers-rubin-kazan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110915T170000Z
+DTEND:20110915T184500Z
+SUMMARY:Shamrock Rovers 0-3 Rubin Kazan
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-tottenham-hotspur-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:SHAMROCK | הליגה האירופית | מ2 | ✈️ | Tottenham H
+ otspur
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-tottenham-hotspur-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T190500Z
+DTEND:20110929T205000Z
+SUMMARY:Tottenham Hotspur 3-1 Shamrock Rovers
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-paok-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:SHAMROCK | הליגה האירופית | מ3 | ✈️ | PAOK 🇬
+ 🇷
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-paok-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111020T190500Z
+DTEND:20111020T205000Z
+SUMMARY:PAOK 2-1 Shamrock Rovers
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-shamrock-rovers-paok-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:SHAMROCK | הליגה האירופית | מ4 | 🏟️ | PAOK 🇬
+ 🇷
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-shamrock-rovers-paok@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111103T180000Z
+DTEND:20111103T194500Z
+SUMMARY:Shamrock Rovers 1-3 PAOK
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111130-rubin-kazan-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111130
+DTEND;VALUE=DATE:20111201
+SUMMARY:SHAMROCK | הליגה האירופית | מ5 | ✈️ | Rubin Kazan
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111130-rubin-kazan-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111130T170000Z
+DTEND:20111130T184500Z
+SUMMARY:Rubin Kazan 4-1 Shamrock Rovers
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111215-shamrock-rovers-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111215
+DTEND;VALUE=DATE:20111216
+SUMMARY:SHAMROCK | הליגה האירופית | מ6 | 🏟️ | Tottenham 
+ Hotspur
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111215-shamrock-rovers-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111215T180000Z
+DTEND:20111215T194500Z
+SUMMARY:Shamrock Rovers 0-4 Tottenham Hotspur
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Tallaght Stadium\, Tallaght
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-shamrock-rovers-djurgarden-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:SHAMROCK | קונפרנס ליג | מ1 | 🏟️ | Djurgården
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-shamrock-rovers-djurgarden@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:Shamrock Rovers 0-0 Djurgården
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-kaa-gent-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:SHAMROCK | קונפרנס ליג | מ2 | ✈️ | KAA Gent 🇧🇪
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-kaa-gent-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:KAA Gent 3-0 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-molde-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:SHAMROCK | קונפרנס ליג | מ3 | ✈️ | Molde
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-molde-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T164500Z
+DTEND:20221006T183000Z
+SUMMARY:Molde 3-0 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-shamrock-rovers-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:SHAMROCK | קונפרנס ליג | מ4 | 🏟️ | Molde
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-shamrock-rovers-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T190000Z
+DTEND:20221013T204500Z
+SUMMARY:Shamrock Rovers 0-2 Molde
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-shamrock-rovers-kaa-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:SHAMROCK | קונפרנס ליג | מ5 | 🏟️ | KAA Gent 🇧
+ 🇪
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-shamrock-rovers-kaa-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T190000Z
+DTEND:20221027T204500Z
+SUMMARY:Shamrock Rovers 1-1 KAA Gent
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-djurgarden-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:SHAMROCK | קונפרנס ליג | מ6 | ✈️ | Djurgården
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-djurgarden-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:Djurgården 1-0 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-shamrock-rovers-apoel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:SHAMROCK | קונפרנס ליג | מ1 | 🏟️ | APOEL
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-shamrock-rovers-apoel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T190000Z
+DTEND:20241003T204500Z
+SUMMARY:Shamrock Rovers 1-1 APOEL
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-larne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:SHAMROCK | קונפרנס ליג | מ2 | ✈️ | Larne
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-larne-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T164500Z
+DTEND:20241024T183000Z
+SUMMARY:Larne 1-4 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:SHAMROCK | קונפרנס ליג | מ3 | 🏟️ | The New Saints
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:Shamrock Rovers 2-1 The New Saints
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-rapid-wien-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:SHAMROCK | קונפרנס ליג | מ4 | ✈️ | Rapid Wien
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-rapid-wien-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T200000Z
+DTEND:20241128T214500Z
+SUMMARY:Rapid Wien 1-1 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-shamrock-rovers-borac-banja-luka-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:SHAMROCK | קונפרנס ליג | מ5 | 🏟️ | Borac Banja Luka
+  🇧🇦
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-shamrock-rovers-borac-banja-luka@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T200000Z
+DTEND:20241212T214500Z
+SUMMARY:Shamrock Rovers 3-0 Borac Banja Luka
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-chelsea-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:SHAMROCK | קונפרנס ליג | מ6 | ✈️ | Chelsea
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-chelsea-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:Chelsea 5-1 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-molde-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:SHAMROCK | קונפרנס ליג | משחקי פלייאוף | ✈
+ ️ | Molde
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-molde-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250213T174500Z
+DTEND:20250213T193000Z
+SUMMARY:Molde 0-1 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-shamrock-rovers-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250220
+DTEND;VALUE=DATE:20250221
+SUMMARY:SHAMROCK | קונפרנס ליג | משחקי פלייאוף | 🏟
+ ️ | Molde
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-shamrock-rovers-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250220T200000Z
+DTEND:20250220T214500Z
+SUMMARY:Shamrock Rovers 0-1 Molde
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-sparta-praag-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:SHAMROCK | קונפרנס ליג | מ1 | ✈️ | Sparta Praag 🇨
+ 🇿
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-sparta-praag-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T190000Z
+DTEND:20251002T204500Z
+SUMMARY:Sparta Praag 4-1 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shamrock-rovers-celje-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:SHAMROCK | קונפרנס ליג | מ2 | 🏟️ | Celje 🇸🇮
+DESCRIPTION:שריקת פתיחה: 22:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shamrock-rovers-celje@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T200000Z
+DTEND:20251023T214500Z
+SUMMARY:Shamrock Rovers 0-2 Celje
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-aek-athene-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:SHAMROCK | קונפרנס ליג | מ3 | ✈️ | AEK Athene 🇬
+ 🇷
+DESCRIPTION:שריקת פתיחה: 17:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Agia Sophia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-aek-athene-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T164500Z
+DTEND:20251106T183000Z
+SUMMARY:AEK Athene 1-1 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Agia Sophia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-shamrock-rovers-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:SHAMROCK | קונפרנס ליג | מ4 | 🏟️ | Shakhtar Donetsk
+  🇺🇦
+DESCRIPTION:שריקת פתיחה: 22:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-shamrock-rovers-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T210000Z
+DTEND:20251127T224500Z
+SUMMARY:Shamrock Rovers 1-2 Shakhtar Donetsk
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-brei-ablik-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:SHAMROCK | קונפרנס ליג | מ5 | ✈️ | Breiðablik
+DESCRIPTION:שריקת פתיחה: 19:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-brei-ablik-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T184500Z
+DTEND:20251211T203000Z
+SUMMARY:Breiðablik 3-1 Shamrock Rovers
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:SHAMROCK | קונפרנס ליג | מ6 | 🏟️ | Ħamrun Spartans
+DESCRIPTION:שריקת פתיחה: 22:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T210000Z
+DTEND:20251218T224500Z
+SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025214Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:SHAMROCK | סופרקאפ אירלנד | גמר | 🏟️ | Derry C
@@ -19,7 +486,7 @@ DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · סופרקאפ
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025214Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260131T170000Z
 DTEND:20260131T184500Z
 SUMMARY:Shamrock Rovers 0-1 Derry City
@@ -28,7 +495,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ2 | 🏟️ | St P
@@ -38,7 +505,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Shamrock Rovers 2-0 St Patrick's Athletic
@@ -47,7 +514,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260223-shamrock-rovers-dundalk-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ1 | 🏟️ | Dund
@@ -57,7 +524,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260223-shamrock-rovers-dundalk@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:Shamrock Rovers 1-1 Dundalk
@@ -66,7 +533,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ4 | ✈️ | Bohem
@@ -76,7 +543,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Dalymount Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:Bohemians 3-2 Shamrock Rovers
@@ -85,7 +552,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ5 | 🏟️ | Derr
@@ -95,7 +562,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Shamrock Rovers 1-0 Derry City
@@ -104,7 +571,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ3 | ✈️ | Shelb
@@ -113,7 +580,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260309-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260309
 DTEND;VALUE=DATE:20260310
 SUMMARY:Shelbourne 2-2 Shamrock Rovers
@@ -122,7 +589,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-sligo-rovers-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ6 | ✈️ | Sligo
@@ -132,7 +599,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: The Showgrou
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-sligo-rovers-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Sligo Rovers 0-2 Shamrock Rovers
@@ -141,7 +608,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-drogheda-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ7 | ✈️ | Drogh
@@ -150,7 +617,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-drogheda-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Drogheda United 0-0 Shamrock Rovers
@@ -159,7 +626,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-shamrock-rovers-galway-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ8 | 🏟️ | Galw
@@ -169,7 +636,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-shamrock-rovers-galway-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Shamrock Rovers 2-0 Galway United
@@ -178,7 +645,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-waterford-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ9 | ✈️ | Water
@@ -188,7 +655,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Regional Spo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-waterford-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Waterford 1-1 Shamrock Rovers
@@ -197,7 +664,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ10 | 🏟️ | She
@@ -207,7 +674,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Shamrock Rovers 3-2 Shelbourne
@@ -216,7 +683,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ11 | ✈️ | St P
@@ -226,7 +693,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Richmond Par
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:St Patrick's Athletic 0-1 Shamrock Rovers
@@ -235,7 +702,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ12 | 🏟️ | Boh
@@ -245,7 +712,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -254,7 +721,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-derry-city-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ13 | ✈️ | Derr
@@ -264,7 +731,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Ryan McBride
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-derry-city-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Derry City 1-0 Shamrock Rovers
@@ -273,7 +740,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-shamrock-rovers-waterford-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ14 | 🏟️ | Wat
@@ -283,7 +750,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-shamrock-rovers-waterford@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Shamrock Rovers 1-0 Waterford
@@ -292,7 +759,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-shamrock-rovers-drogheda-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ15 | 🏟️ | Dro
@@ -302,7 +769,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-shamrock-rovers-drogheda-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Shamrock Rovers 4-1 Drogheda United
@@ -311,7 +778,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-galway-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ16 | ✈️ | Galw
@@ -321,7 +788,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Eamonn Deacy
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-galway-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Galway United 1-3 Shamrock Rovers
@@ -330,7 +797,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-dundalk-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ17 | ✈️ | Dund
@@ -339,7 +806,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-dundalk-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Dundalk 1-0 Shamrock Rovers
@@ -348,7 +815,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shamrock-rovers-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ18 | 🏟️ | Sli
@@ -358,7 +825,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-shamrock-rovers-sligo-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Shamrock Rovers 1-2 Sligo Rovers
@@ -367,7 +834,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ19 | ✈️ | Bohe
@@ -377,7 +844,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Dalymount Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Bohemians 1-2 Shamrock Rovers
@@ -386,7 +853,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ20 | 🏟️ | St 
@@ -396,7 +863,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Shamrock Rovers 1-0 St Patrick's Athletic
@@ -405,7 +872,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ21 | ✈️ | Shel
@@ -414,7 +881,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-shelbourne-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Shelbourne 2-1 Shamrock Rovers
@@ -423,7 +890,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-waterford-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ22 | ✈️ | Wate
@@ -433,7 +900,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Regional Spo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-waterford-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Waterford 0-2 Shamrock Rovers
@@ -442,7 +909,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ23 | 🏟️ | Der
@@ -452,7 +919,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Shamrock Rovers 1-1 Derry City
@@ -461,7 +928,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-shamrock-rovers-galway-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ24 | 🏟️ | Gal
@@ -471,7 +938,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-shamrock-rovers-galway-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Shamrock Rovers 3-1 Galway United
@@ -480,7 +947,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-sligo-rovers-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ25 | ✈️ | Slig
@@ -490,7 +957,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: The Showgrou
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-sligo-rovers-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Sligo Rovers 1-2 Shamrock Rovers
@@ -499,7 +966,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-shamrock-rovers-cork-city-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:SHAMROCK | גביע אירלנד | סיבוב שני | 🏟️ | Co
@@ -509,7 +976,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע איר
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-shamrock-rovers-cork-city@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260717T190000Z
 DTEND:20260717T204500Z
 SUMMARY:Shamrock Rovers 4-1 Cork City
@@ -518,7 +985,7 @@ LOCATION:Tallaght Stadium\, Tallaght\, Dublin 24
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260731-drogheda-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ27 | ✈️ | Drog
@@ -527,7 +994,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260731-drogheda-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Drogheda United 0-0 Shamrock Rovers
@@ -536,7 +1003,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260807-shamrock-rovers-dundalk-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ28 | 🏟️ | Dun
@@ -546,7 +1013,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260807-shamrock-rovers-dundalk@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Shamrock Rovers 3-2 Dundalk
@@ -555,7 +1022,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SHAMROCK | גביע אירלנד | סיבוב שלישי | ✈️ |
@@ -565,7 +1032,7 @@ DESCRIPTION:שריקת פתיחה: 15:00 (Europe/Madrid) · גביע איר
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260816T130000Z
 DTEND:20260816T144500Z
 SUMMARY:St Patrick's Athletic 3-2 Shamrock Rovers
@@ -574,7 +1041,7 @@ LOCATION:Richmond Park\, Inchicore\, Dublin 8
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260830-derry-city-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ29 | ✈️ | Derr
@@ -584,7 +1051,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Ryan McBride
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260830-derry-city-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Derry City 3-3 Shamrock Rovers
@@ -593,7 +1060,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ26 | 🏟️ | She
@@ -603,7 +1070,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260904-shamrock-rovers-shelbourne@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Shamrock Rovers 0-0 Shelbourne
@@ -612,7 +1079,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ30 | ✈️ | St P
@@ -622,7 +1089,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Richmond Par
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:St Patrick's Athletic 2-0 Shamrock Rovers
@@ -631,7 +1098,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-shamrock-rovers-waterford-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ32 | 🏟️ | Wat
@@ -641,7 +1108,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-shamrock-rovers-waterford@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Shamrock Rovers 3-2 Waterford
@@ -650,7 +1117,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261008-shamrock-rovers-drogheda-united-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ33 | 🏟️ | Dro
@@ -660,7 +1127,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261008-shamrock-rovers-drogheda-united@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Shamrock Rovers 3-1 Drogheda United
@@ -669,7 +1136,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ31 | 🏟️ | Boh
@@ -679,7 +1146,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -688,7 +1155,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-galway-united-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ34 | ✈️ | Galw
@@ -698,7 +1165,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Eamonn Deacy
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-galway-united-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Galway United 2-0 Shamrock Rovers
@@ -707,7 +1174,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-shamrock-rovers-sligo-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ35 | 🏟️ | Sli
@@ -717,7 +1184,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Tallaght Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-shamrock-rovers-sligo-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Shamrock Rovers 4-0 Sligo Rovers
@@ -726,7 +1193,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-dundalk-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:SHAMROCK | ליגת העל של אירלנד | מ36 | ✈️ | Dund
@@ -735,7 +1202,7 @@ DESCRIPTION:ליגת העל של אירלנד\nאצטדיון: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-dundalk-shamrock-rovers@sportcal
-DTSTAMP:20261212T025208Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Dundalk 3-1 Shamrock Rovers

@@ -7,8 +7,29 @@ X-WR-CALNAME:Lamelas · Κύπελλο Πορτογαλίας
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20221002-lamelas-camacha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:LAMELAS | Κύπελλο Πορτογαλίας | Δεύτερος 
+ γύρος | 🏟️ | Camacha 🇵🇹
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Πορτ
+ ογαλίας\nΣτάδιο: Complexo Desportivo Castro Daire\, Castro Da
+ ire
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-lamelas-camacha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T100000Z
+DTEND:20221002T114500Z
+SUMMARY:Lamelas 0-0 Camacha
+DESCRIPTION:Κύπελλο Πορτογαλίας\nCamacha won 6–5 on pen
+ alties.
+LOCATION:Complexo Desportivo Castro Daire\, Castro Daire
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260919-lamelas-cd-santo-antonio-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:LAMELAS | Κύπελλο Πορτογαλίας | Δεύτερος 
@@ -17,7 +38,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260919-lamelas-cd-santo-antonio@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Lamelas 4-1 CD Santo António
@@ -25,7 +46,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-lamelas-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LAMELAS | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -34,7 +55,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-lamelas-vitoria-guimaraes@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Lamelas 0-1 Vitoria Guimaraes

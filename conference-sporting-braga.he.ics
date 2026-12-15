@@ -7,8 +7,45 @@ X-WR-CALNAME:Sporting Braga · קונפרנס ליג
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:conference-20230216-sporting-braga-acf-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230216
+DTEND;VALUE=DATE:20230217
+SUMMARY:BRAGA | קונפרנס ליג | משחקי פלייאוף | 🏟️
+  | ACF Fiorentina
+DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א\nאצטדיון: Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20230216-sporting-braga-acf-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230216T174500Z
+DTEND:20230216T193000Z
+SUMMARY:Sporting Braga 0-4 ACF Fiorentina
+DESCRIPTION:קונפרנס ליג של אופ"א
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20230223-acf-fiorentina-sporting-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230223
+DTEND;VALUE=DATE:20230224
+SUMMARY:BRAGA | קונפרנס ליג | משחקי פלייאוף | ✈️ 
+ | ACF Fiorentina
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס 
+ ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20230223-acf-fiorentina-sporting-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230223T200000Z
+DTEND:20230223T214500Z
+SUMMARY:ACF Fiorentina 3-2 Sporting Braga
+DESCRIPTION:קונפרנס ליג של אופ"א
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20261015-fc-kopenhagen-sporting-braga-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:BRAGA | קונפרנס ליג | מ1 | ✈️ | FC Kopenhagen 🇩
@@ -18,7 +55,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-fc-kopenhagen-sporting-braga@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:FC Kopenhagen 3-0 Sporting Braga
@@ -27,7 +64,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-sporting-braga-kaa-gent-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:BRAGA | קונפרנס ליג | מ2 | 🏟️ | KAA Gent 🇧🇪
@@ -36,7 +73,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-sporting-braga-kaa-gent@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Sporting Braga 2-0 KAA Gent
@@ -45,7 +82,7 @@ LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-agf-aarhus-sporting-braga-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:BRAGA | קונפרנס ליג | מ3 | ✈️ | AGF Aarhus 🇩🇰
@@ -54,7 +91,7 @@ DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-agf-aarhus-sporting-braga@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:AGF Aarhus 0-0 Sporting Braga
@@ -63,7 +100,7 @@ LOCATION:Ceres Park & Arena\, Aarhus
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-sporting-braga-kups-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:BRAGA | קונפרנס ליג | מ4 | 🏟️ | KuPS 🇫🇮
@@ -72,7 +109,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-sporting-braga-kups@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Sporting Braga 4-0 KuPS
@@ -81,7 +118,7 @@ LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-sk-brann-sporting-braga-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:BRAGA | קונפרנס ליג | מ5 | ✈️ | SK Brann 🇳🇴
@@ -90,7 +127,7 @@ DESCRIPTION:שריקת פתיחה: 18:45 (Europe/Madrid) · קונפרנס
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-sk-brann-sporting-braga@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:SK Brann 1-0 Sporting Braga
@@ -99,7 +136,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-sporting-braga-egnatia-rrogozhine-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:BRAGA | קונפרנס ליג | מ6 | 🏟️ | Egnatia Rrogozhinë
@@ -109,7 +146,7 @@ DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קונפרנס
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-sporting-braga-egnatia-rrogozhine@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Sporting Braga - Egnatia Rrogozhinë

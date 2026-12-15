@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Selongey · Κουπ ντε Φρανς
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asc-le-geldar-dh-sc-selongey-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:SC SELONGEY | Κουπ ντε Φρανς | Γύρος 7 - Ties invo
+ lving overseas teams | ✈️ | ASC Le Geldar (DH) 🇫🇷
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade Georges-Chaumet\, Cayenne\, French Guiana
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asc-le-geldar-dh-sc-selongey@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T200000Z
+DTEND:20161112T214500Z
+SUMMARY:ASC Le Geldar (DH) 1-3 SC Selongey
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Stade Georges-Chaumet\, Cayenne\, French Guiana
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-hauts-lyonnais-sc-selongey-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:SC SELONGEY | Κουπ ντε Φρανς | Γύρος 8 - Όμιλ
+ ος D | ✈️ | Hauts Lyonnais 🇫🇷
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade Maurice Rousson\, Feurs
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-hauts-lyonnais-sc-selongey@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161203T170000Z
+DTEND:20161203T184500Z
+SUMMARY:Hauts Lyonnais 0-0 SC Selongey
+DESCRIPTION:Κουπ ντε Φρανς\nHauts Lyonnais won 4–3 on penalti
+ es.
+LOCATION:Stade Maurice Rousson\, Feurs
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ħamrun Spartans · لیگ کنفرانس اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:ĦAMRUN | لیگ کنفرانس اروپا | ه1 | ✈️ | Jagiell
+ onia Białystok 🇵🇱
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
+ پا\nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T164500Z
+DTEND:20251002T183000Z
+SUMMARY:Jagiellonia Białystok 1-0 Ħamrun Spartans
+DESCRIPTION:لیگ کنفرانس اروپا
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-amrun-spartans-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:ĦAMRUN | لیگ کنفرانس اروپا | ه2 | 🏟️ | Lausan
+ ne-Sport
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
+ پا\nورزشگاه: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-amrun-spartans-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T190000Z
+DTEND:20251023T204500Z
+SUMMARY:Ħamrun Spartans 0-1 Lausanne-Sport
+DESCRIPTION:لیگ کنفرانس اروپا
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-samsunspor-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:ĦAMRUN | لیگ کنفرانس اروپا | ه3 | ✈️ | Samsuns
+ por
+DESCRIPTION:شروع: 16:45 (Europe/Madrid) · لیگ کنفرانس ارو
+ پا\nورزشگاه: Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-samsunspor-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T154500Z
+DTEND:20251106T173000Z
+SUMMARY:Samsunspor 3-0 Ħamrun Spartans
+DESCRIPTION:لیگ کنفرانس اروپا
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-amrun-spartans-lincoln-red-imps-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:ĦAMRUN | لیگ کنفرانس اروپا | ه4 | 🏟️ | Lincol
+ n Red Imps 🇬🇮
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
+ پا\nورزشگاه: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-amrun-spartans-lincoln-red-imps@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T174500Z
+DTEND:20251127T193000Z
+SUMMARY:Ħamrun Spartans 3-1 Lincoln Red Imps
+DESCRIPTION:لیگ کنفرانس اروپا
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-amrun-spartans-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:ĦAMRUN | لیگ کنفرانس اروپا | ه5 | 🏟️ | Shakht
+ ar Donetsk 🇺🇦
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
+ پا\nورزشگاه: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-amrun-spartans-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T200000Z
+DTEND:20251211T214500Z
+SUMMARY:Ħamrun Spartans 0-2 Shakhtar Donetsk
+DESCRIPTION:لیگ کنفرانس اروپا
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:ĦAMRUN | لیگ کنفرانس اروپا | ه6 | ✈️ | Shamroc
+ k Rovers
+DESCRIPTION:شروع: 22:00 (Europe/Madrid) · لیگ کنفرانس ارو
+ پا\nورزشگاه: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T210000Z
+DTEND:20251218T224500Z
+SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
+DESCRIPTION:لیگ کنفرانس اروپا
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+END:VCALENDAR

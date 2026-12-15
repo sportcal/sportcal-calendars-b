@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alashkert · Κόνφερενς Λιγκ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20210914-maccabi-tel-aviv-alashkert-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210914
+DTEND;VALUE=DATE:20210915
+SUMMARY:ALASHKERT | Κόνφερενς Λιγκ | 1η | ✈️ | Maccabi Te
+ l Aviv 🇮🇱
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210914-maccabi-tel-aviv-alashkert@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210914T143000Z
+DTEND:20210914T161500Z
+SUMMARY:Maccabi Tel Aviv 4-1 Alashkert
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210930-alashkert-hjk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210930
+DTEND;VALUE=DATE:20211001
+SUMMARY:ALASHKERT | Κόνφερενς Λιγκ | 3η | 🏟️ | HJK
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20210930-alashkert-hjk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210930T164500Z
+DTEND:20210930T183000Z
+SUMMARY:Alashkert 2-4 HJK
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211021-alashkert-lask-linz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211021
+DTEND;VALUE=DATE:20211022
+SUMMARY:ALASHKERT | Κόνφερενς Λιγκ | 4η | 🏟️ | LASK Linz
+  🇦🇹
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211021-alashkert-lask-linz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211021T164500Z
+DTEND:20211021T183000Z
+SUMMARY:Alashkert 0-3 LASK Linz
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211104-lask-linz-alashkert-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211104
+DTEND;VALUE=DATE:20211105
+SUMMARY:ALASHKERT | Κόνφερενς Λιγκ | 5η | ✈️ | LASK Linz 
+ 🇦🇹
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211104-lask-linz-alashkert@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211104T174500Z
+DTEND:20211104T193000Z
+SUMMARY:LASK Linz 2-0 Alashkert
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211125-hjk-alashkert-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211125
+DTEND;VALUE=DATE:20211126
+SUMMARY:ALASHKERT | Κόνφερενς Λιγκ | 6η | ✈️ | HJK
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211125-hjk-alashkert@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211125T174500Z
+DTEND:20211125T193000Z
+SUMMARY:HJK 1-0 Alashkert
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211209-alashkert-maccabi-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211209
+DTEND;VALUE=DATE:20211210
+SUMMARY:ALASHKERT | Κόνφερενς Λιγκ | 2η | 🏟️ | Maccabi T
+ el Aviv 🇮🇱
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κόνφερενς Λι
+ γκ ΟΥΕΦΑ
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20211209-alashkert-maccabi-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211209T174500Z
+DTEND:20211209T193000Z
+SUMMARY:Alashkert 1-1 Maccabi Tel Aviv
+DESCRIPTION:Κόνφερενς Λιγκ ΟΥΕΦΑ
+END:VEVENT
+END:VCALENDAR

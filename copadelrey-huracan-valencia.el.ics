@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Huracán Valencia · Κόπα ντελ Ρέι
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120912-huracan-valencia-albacete-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:HURACÁN VALENCIA | Κόπα ντελ Ρέι | Δεύτερος γ
+ ύρος | 🏟️ | Albacete 🇪🇸
+DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Municipal Vicente Martínez Catalá\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-huracan-valencia-albacete@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T173000Z
+DTEND:20120912T191500Z
+SUMMARY:Huracán Valencia 1-1 Albacete
+DESCRIPTION:Κόπα ντελ Ρέι\nHuracán Valencia won 4–2 on penalt
+ ies.
+LOCATION:Municipal Vicente Martínez Catalá\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20121017-huracan-valencia-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121017
+DTEND;VALUE=DATE:20121018
+SUMMARY:HURACÁN VALENCIA | Κόπα ντελ Ρέι | Τρίτος γύρ
+ ος | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Municipal Vicente Martínez Catalá\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20121017-huracan-valencia-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121017T180000Z
+DTEND:20121017T194500Z
+SUMMARY:Huracán Valencia 1-2 Deportivo Alavés
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Municipal Vicente Martínez Catalá\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-olot-huracan-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:HURACÁN VALENCIA | Κόπα ντελ Ρέι | Πρώτος γύρ
+ ος | ✈️ | Olot 🇪🇸
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Municipal d'Olot\, Olot
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-olot-huracan-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130904T180000Z
+DTEND:20130904T194500Z
+SUMMARY:Olot 3-2 Huracán Valencia
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Municipal d'Olot\, Olot
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-huracan-valencia-socuellamos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:HURACÁN VALENCIA | Κόπα ντελ Ρέι | Δεύτερος γ
+ ύρος | 🏟️ | Socuéllamos 🇪🇸
+DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: San Gregorio\, Torrent
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-huracan-valencia-socuellamos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150909T173000Z
+DTEND:20150909T191500Z
+SUMMARY:Huracán Valencia 2-0 Socuéllamos
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:San Gregorio\, Torrent
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151014-barakaldo-huracan-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:HURACÁN VALENCIA | Κόπα ντελ Ρέι | Τρίτος γύρ
+ ος | ✈️ | Barakaldo 🇪🇸
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα ντελ Ρέι
+ \nΣτάδιο: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151014-barakaldo-huracan-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151014T183000Z
+DTEND:20151014T201500Z
+SUMMARY:Barakaldo 1-0 Huracán Valencia
+DESCRIPTION:Κόπα ντελ Ρέι
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+END:VCALENDAR

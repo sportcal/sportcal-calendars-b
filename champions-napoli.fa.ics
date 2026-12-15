@@ -7,8 +7,1282 @@ X-WR-CALNAME:Napoli · لیگ قهرمانان اروپا
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:champions-20110914-manchester-city-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | ✈️ | Manche
+ ster City 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20110914-manchester-city-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110914T184500Z
+DTEND:20110914T203000Z
+SUMMARY:Manchester City 1-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20110927-napoli-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110927
+DTEND;VALUE=DATE:20110928
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Villa
+ rreal 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20110927-napoli-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110927T184500Z
+DTEND:20110927T203000Z
+SUMMARY:Napoli 2-0 Villarreal
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111018-napoli-bayern-munchen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111018
+DTEND;VALUE=DATE:20111019
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | 🏟️ | Bayer
+ n München 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111018-napoli-bayern-munchen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111018T184500Z
+DTEND:20111018T203000Z
+SUMMARY:Napoli 1-1 Bayern München
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111102-bayern-munchen-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111102
+DTEND;VALUE=DATE:20111103
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | ✈️ | Bayern
+  München 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111102-bayern-munchen-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111102T194500Z
+DTEND:20111102T213000Z
+SUMMARY:Bayern München 3-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111122-napoli-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111122
+DTEND;VALUE=DATE:20111123
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | 🏟️ | Manch
+ ester City 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111122-napoli-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111122T194500Z
+DTEND:20111122T213000Z
+SUMMARY:Napoli 2-1 Manchester City
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111207-villarreal-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111207
+DTEND;VALUE=DATE:20111208
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | ✈️ | Villar
+ real 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Estadio de la Cerámica\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20111207-villarreal-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111207T194500Z
+DTEND:20111207T213000Z
+SUMMARY:Villarreal 0-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Estadio de la Cerámica\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20120221-napoli-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120221
+DTEND;VALUE=DATE:20120222
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | 🏟️ | Chelsea
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20120221-napoli-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120221T194500Z
+DTEND:20120221T213000Z
+SUMMARY:Napoli 3-1 Chelsea
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20120314-chelsea-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120314
+DTEND;VALUE=DATE:20120315
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | ✈️ | Chelsea
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20120314-chelsea-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120314T194500Z
+DTEND:20120314T213000Z
+SUMMARY:Chelsea 4-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20130918-napoli-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | 🏟️ | Borus
+ sia Dortmund 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20130918-napoli-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130918T184500Z
+DTEND:20130918T203000Z
+SUMMARY:Napoli 2-1 Borussia Dortmund
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131001-arsenal-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131001
+DTEND;VALUE=DATE:20131002
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | ✈️ | Arsena
+ l 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131001-arsenal-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131001T184500Z
+DTEND:20131001T203000Z
+SUMMARY:Arsenal 2-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131022-olympique-marseille-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131022
+DTEND;VALUE=DATE:20131023
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | Olympi
+ que Marseille 🇫🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131022-olympique-marseille-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131022T184500Z
+DTEND:20131022T203000Z
+SUMMARY:Olympique Marseille 1-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131106-napoli-olympique-marseille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | 🏟️ | Olymp
+ ique Marseille 🇫🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131106-napoli-olympique-marseille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131106T194500Z
+DTEND:20131106T213000Z
+SUMMARY:Napoli 3-2 Olympique Marseille
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131126-borussia-dortmund-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131126
+DTEND;VALUE=DATE:20131127
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | ✈️ | Boruss
+ ia Dortmund 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Signal Iduna Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131126-borussia-dortmund-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131126T194500Z
+DTEND:20131126T213000Z
+SUMMARY:Borussia Dortmund 3-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Signal Iduna Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131211-napoli-arsenal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | 🏟️ | Arsen
+ al 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20131211-napoli-arsenal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131211T194500Z
+DTEND:20131211T213000Z
+SUMMARY:Napoli 2-0 Arsenal
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160913-dynamo-kyiv-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160913
+DTEND;VALUE=DATE:20160914
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | ✈️ | Dynamo
+  Kyiv
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160913-dynamo-kyiv-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160913T184500Z
+DTEND:20160913T203000Z
+SUMMARY:Dynamo Kyiv 1-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160928-napoli-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160928
+DTEND;VALUE=DATE:20160929
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Benfi
+ ca 🇵🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160928-napoli-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160928T184500Z
+DTEND:20160928T203000Z
+SUMMARY:Napoli 4-2 Benfica
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161019-napoli-besiktas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | 🏟️ | Beşi
+ ktaş 🇹🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161019-napoli-besiktas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161019T184500Z
+DTEND:20161019T203000Z
+SUMMARY:Napoli 2-3 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161101-besiktas-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161101
+DTEND;VALUE=DATE:20161102
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | ✈️ | Beşik
+ taş 🇹🇷
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161101-besiktas-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161101T174500Z
+DTEND:20161101T193000Z
+SUMMARY:Beşiktaş 1-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161123-napoli-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161123
+DTEND;VALUE=DATE:20161124
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | 🏟️ | Dynam
+ o Kyiv
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161123-napoli-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161123T194500Z
+DTEND:20161123T213000Z
+SUMMARY:Napoli 0-0 Dynamo Kyiv
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161206-benfica-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161206
+DTEND;VALUE=DATE:20161207
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | ✈️ | Benfic
+ a 🇵🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161206-benfica-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161206T194500Z
+DTEND:20161206T213000Z
+SUMMARY:Benfica 1-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170215-real-madrid-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170215
+DTEND;VALUE=DATE:20170216
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170215-real-madrid-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170215T194500Z
+DTEND:20170215T213000Z
+SUMMARY:Real Madrid 3-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170307-napoli-real-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170307
+DTEND;VALUE=DATE:20170308
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170307-napoli-real-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170307T194500Z
+DTEND:20170307T213000Z
+SUMMARY:Napoli 1-3 Real Madrid
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170913-shakhtar-donetsk-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170913
+DTEND;VALUE=DATE:20170914
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | ✈️ | Shakht
+ ar Donetsk 🇺🇦
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadion Miejski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170913-shakhtar-donetsk-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170913T184500Z
+DTEND:20170913T203000Z
+SUMMARY:Shakhtar Donetsk 2-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170926-napoli-feyenoord-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170926
+DTEND;VALUE=DATE:20170927
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Feyen
+ oord 🇳🇱
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20170926-napoli-feyenoord@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170926T184500Z
+DTEND:20170926T203000Z
+SUMMARY:Napoli 3-1 Feyenoord
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171017-manchester-city-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171017
+DTEND;VALUE=DATE:20171018
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | Manche
+ ster City 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171017-manchester-city-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171017T184500Z
+DTEND:20171017T203000Z
+SUMMARY:Manchester City 2-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171101-napoli-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171101
+DTEND;VALUE=DATE:20171102
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | 🏟️ | Manch
+ ester City 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171101-napoli-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171101T194500Z
+DTEND:20171101T213000Z
+SUMMARY:Napoli 2-4 Manchester City
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171121-napoli-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171121
+DTEND;VALUE=DATE:20171122
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | 🏟️ | Shakh
+ tar Donetsk 🇺🇦
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171121-napoli-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171121T194500Z
+DTEND:20171121T213000Z
+SUMMARY:Napoli 3-0 Shakhtar Donetsk
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171206-feyenoord-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171206
+DTEND;VALUE=DATE:20171207
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | ✈️ | Feyeno
+ ord 🇳🇱
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20171206-feyenoord-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171206T194500Z
+DTEND:20171206T213000Z
+SUMMARY:Feyenoord 2-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20180918-red-star-belgrade-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180918
+DTEND;VALUE=DATE:20180919
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | ✈️ | Red St
+ ar Belgrade 🇷🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20180918-red-star-belgrade-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180918T190000Z
+DTEND:20180918T204500Z
+SUMMARY:Red Star Belgrade 0-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181003-napoli-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Liver
+ pool 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181003-napoli-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181003T190000Z
+DTEND:20181003T204500Z
+SUMMARY:Napoli 1-0 Liverpool
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181024-paris-saint-germain-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | Paris 
+ Saint-Germain 🇫🇷
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181024-paris-saint-germain-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181024T190000Z
+DTEND:20181024T204500Z
+SUMMARY:Paris Saint-Germain 2-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181106-napoli-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181106
+DTEND;VALUE=DATE:20181107
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | 🏟️ | Paris
+  Saint-Germain 🇫🇷
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181106-napoli-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181106T200000Z
+DTEND:20181106T214500Z
+SUMMARY:Napoli 1-1 Paris Saint-Germain
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181128-napoli-red-star-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181128
+DTEND;VALUE=DATE:20181129
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | 🏟️ | Red S
+ tar Belgrade 🇷🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181128-napoli-red-star-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181128T200000Z
+DTEND:20181128T214500Z
+SUMMARY:Napoli 3-1 Red Star Belgrade
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181211-liverpool-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181211
+DTEND;VALUE=DATE:20181212
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | ✈️ | Liverp
+ ool 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20181211-liverpool-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181211T200000Z
+DTEND:20181211T214500Z
+SUMMARY:Liverpool 1-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20190808-fc-barcelona-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190808
+DTEND;VALUE=DATE:20190809
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Spotify Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20190808-fc-barcelona-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190808T190000Z
+DTEND:20190808T204500Z
+SUMMARY:FC Barcelona 3-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Spotify Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20190917-napoli-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190917
+DTEND;VALUE=DATE:20190918
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | 🏟️ | Liver
+ pool 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20190917-napoli-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190917T190000Z
+DTEND:20190917T204500Z
+SUMMARY:Napoli 2-0 Liverpool
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191002-genk-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | ✈️ | Genk
+DESCRIPTION:شروع: 18:55 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191002-genk-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191002T165500Z
+DTEND:20191002T184000Z
+SUMMARY:Genk 0-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191023-rb-salzburg-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | RB Sal
+ zburg 🇦🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191023-rb-salzburg-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191023T190000Z
+DTEND:20191023T204500Z
+SUMMARY:RB Salzburg 2-3 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191105-napoli-rb-salzburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191105
+DTEND;VALUE=DATE:20191106
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | 🏟️ | RB Sa
+ lzburg 🇦🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191105-napoli-rb-salzburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191105T200000Z
+DTEND:20191105T214500Z
+SUMMARY:Napoli 1-1 RB Salzburg
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191127-liverpool-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191127
+DTEND;VALUE=DATE:20191128
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | ✈️ | Liverp
+ ool 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191127-liverpool-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191127T200000Z
+DTEND:20191127T214500Z
+SUMMARY:Liverpool 1-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191210-napoli-genk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191210
+DTEND;VALUE=DATE:20191211
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | 🏟️ | Genk
+DESCRIPTION:شروع: 18:55 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20191210-napoli-genk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191210T175500Z
+DTEND:20191210T194000Z
+SUMMARY:Napoli 4-0 Genk
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20200225-napoli-fc-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200225
+DTEND;VALUE=DATE:20200226
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20200225-napoli-fc-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200225T200000Z
+DTEND:20200225T214500Z
+SUMMARY:Napoli 1-1 FC Barcelona
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20220907-napoli-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220907
+DTEND;VALUE=DATE:20220908
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | 🏟️ | Liver
+ pool 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20220907-napoli-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220907T190000Z
+DTEND:20220907T204500Z
+SUMMARY:Napoli 4-1 Liverpool
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20220914-rangers-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | Ranger
+ s
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20220914-rangers-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220914T190000Z
+DTEND:20220914T204500Z
+SUMMARY:Rangers 0-3 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221004-ajax-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221004
+DTEND;VALUE=DATE:20221005
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | ✈️ | Ajax 
+ 🇳🇱
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221004-ajax-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221004T190000Z
+DTEND:20221004T204500Z
+SUMMARY:Ajax 1-6 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221012-napoli-ajax-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | 🏟️ | Ajax 
+ 🇳🇱
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221012-napoli-ajax@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221012T164500Z
+DTEND:20221012T183000Z
+SUMMARY:Napoli 4-2 Ajax
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221026-napoli-rangers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221026
+DTEND;VALUE=DATE:20221027
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Range
+ rs
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221026-napoli-rangers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221026T190000Z
+DTEND:20221026T204500Z
+SUMMARY:Napoli 3-0 Rangers
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221101-liverpool-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221101
+DTEND;VALUE=DATE:20221102
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | ✈️ | Liverp
+ ool 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20221101-liverpool-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221101T200000Z
+DTEND:20221101T214500Z
+SUMMARY:Liverpool 2-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230221-eintracht-frankfurt-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230221
+DTEND;VALUE=DATE:20230222
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | ✈️ | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230221-eintracht-frankfurt-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230221T200000Z
+DTEND:20230221T214500Z
+SUMMARY:Eintracht Frankfurt 0-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230315-napoli-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230315
+DTEND;VALUE=DATE:20230316
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | 🏟️ | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230315-napoli-eintracht-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230315T200000Z
+DTEND:20230315T214500Z
+SUMMARY:Napoli 3-0 Eintracht Frankfurt
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230412-ac-milan-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230412
+DTEND;VALUE=DATE:20230413
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | یک‌چهارم ن
+ هایی | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230412-ac-milan-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230412T190000Z
+DTEND:20230412T204500Z
+SUMMARY:AC Milan 1-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230418-napoli-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | یک‌چهارم ن
+ هایی | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230418-napoli-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230418T190000Z
+DTEND:20230418T204500Z
+SUMMARY:Napoli 1-1 AC Milan
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230920-sporting-braga-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230920
+DTEND;VALUE=DATE:20230921
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | ✈️ | Sporti
+ ng Braga 🇵🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20230920-sporting-braga-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230920T190000Z
+DTEND:20230920T204500Z
+SUMMARY:Sporting Braga 1-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231003-napoli-real-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Real 
+ Madrid 🇪🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231003-napoli-real-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231003T190000Z
+DTEND:20231003T204500Z
+SUMMARY:Napoli 2-3 Real Madrid
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231024-union-berlin-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | Union 
+ Berlin
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231024-union-berlin-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231024T190000Z
+DTEND:20231024T204500Z
+SUMMARY:Union Berlin 0-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231108-napoli-union-berlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | 🏟️ | Union
+  Berlin
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231108-napoli-union-berlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231108T174500Z
+DTEND:20231108T193000Z
+SUMMARY:Napoli 1-1 Union Berlin
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231129-real-madrid-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231129
+DTEND;VALUE=DATE:20231130
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | ✈️ | Real M
+ adrid 🇪🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231129-real-madrid-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231129T200000Z
+DTEND:20231129T214500Z
+SUMMARY:Real Madrid 4-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231212-napoli-sporting-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231212
+DTEND;VALUE=DATE:20231213
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | 🏟️ | Sport
+ ing Braga 🇵🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20231212-napoli-sporting-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231212T200000Z
+DTEND:20231212T214500Z
+SUMMARY:Napoli 2-0 Sporting Braga
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20240221-napoli-fc-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240221
+DTEND;VALUE=DATE:20240222
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20240221-napoli-fc-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240221T200000Z
+DTEND:20240221T214500Z
+SUMMARY:Napoli 1-1 FC Barcelona
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20240312-fc-barcelona-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240312
+DTEND;VALUE=DATE:20240313
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | مرحله یک‌ه
+ شتم نهایی | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Spotify Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20240312-fc-barcelona-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240312T200000Z
+DTEND:20240312T214500Z
+SUMMARY:FC Barcelona 3-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Spotify Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250918-manchester-city-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | ✈️ | Manche
+ ster City 🇬🇧
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250918-manchester-city-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250918T190000Z
+DTEND:20250918T204500Z
+SUMMARY:Manchester City 2-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251001-napoli-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | 🏟️ | Sport
+ ing Portugal 🇵🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251001-napoli-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251001T190000Z
+DTEND:20251001T204500Z
+SUMMARY:Napoli 2-1 Sporting Portugal
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251021-psv-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | ✈️ | PSV 
+ 🇳🇱
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251021-psv-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251021T190000Z
+DTEND:20251021T204500Z
+SUMMARY:PSV 6-2 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251104-napoli-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251104
+DTEND;VALUE=DATE:20251105
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | 🏟️ | Eintr
+ acht Frankfurt 🇩🇪
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251104-napoli-eintracht-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251104T174500Z
+DTEND:20251104T193000Z
+SUMMARY:Napoli 0-0 Eintracht Frankfurt
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251125-napoli-qarabag-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | 🏟️ | Qarab
+ ağ
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251125-napoli-qarabag@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251125T200000Z
+DTEND:20251125T214500Z
+SUMMARY:Napoli 2-0 Qarabağ
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251210-benfica-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | ✈️ | Benfic
+ a 🇵🇹
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251210-benfica-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251210T200000Z
+DTEND:20251210T214500Z
+SUMMARY:Benfica 2-0 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260120-fc-kopenhagen-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه7 | ✈️ | FC Kop
+ enhagen 🇩🇰
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260120-fc-kopenhagen-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260120T200000Z
+DTEND:20260120T214500Z
+SUMMARY:FC Kopenhagen 1-1 Napoli
+DESCRIPTION:لیگ قهرمانان اروپا
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260128-napoli-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه8 | 🏟️ | Chels
+ ea
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260128-napoli-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260128T200000Z
+DTEND:20260128T214500Z
+SUMMARY:Napoli 2-3 Chelsea
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20260909-napoli-arsenal-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه1 | 🏟️ | Arsen
@@ -18,7 +1292,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-napoli-arsenal@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260909T190000Z
 DTEND:20260909T204500Z
 SUMMARY:Napoli 0-1 Arsenal
@@ -27,7 +1301,7 @@ LOCATION:Stadio Diego Armando Maradona\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-villarreal-napoli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه2 | ✈️ | Villar
@@ -37,7 +1311,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-villarreal-napoli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261013T190000Z
 DTEND:20261013T204500Z
 SUMMARY:Villarreal 3-1 Napoli
@@ -46,7 +1320,7 @@ LOCATION:Estadio de la Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-napoli-bod-glimt-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه3 | 🏟️ | Bodø
@@ -56,7 +1330,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-napoli-bod-glimt@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
 SUMMARY:Napoli 4-3 Bodø/Glimt
@@ -65,7 +1339,7 @@ LOCATION:Stadio Diego Armando Maradona\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-fc-porto-napoli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه4 | ✈️ | FC Por
@@ -75,7 +1349,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-fc-porto-napoli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261104T200000Z
 DTEND:20261104T214500Z
 SUMMARY:FC Porto 4-1 Napoli
@@ -84,7 +1358,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-manchester-city-napoli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه5 | ✈️ | Manche
@@ -94,7 +1368,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-manchester-city-napoli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:Manchester City 2-2 Napoli
@@ -103,7 +1377,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-napoli-club-brugge-kv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه6 | 🏟️ | Club 
@@ -113,7 +1387,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-napoli-club-brugge-kv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261208T200000Z
 DTEND:20261208T214500Z
 SUMMARY:Napoli 2-1 Club Brugge KV
@@ -122,7 +1396,7 @@ LOCATION:Stadio Diego Armando Maradona\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-sabah-napoli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه7 | ✈️ | Sabah 
@@ -132,7 +1406,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-sabah-napoli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270120T174500Z
 DTEND:20270120T193000Z
 SUMMARY:Sabah - Napoli
@@ -141,7 +1415,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-napoli-viking-fk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:NAPOLI | لیگ قهرمانان اروپا | ه8 | 🏟️ | Vikin
@@ -151,7 +1425,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-napoli-viking-fk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Napoli - Viking FK

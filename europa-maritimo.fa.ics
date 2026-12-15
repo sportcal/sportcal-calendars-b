@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marítimo · لیگ اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20120920-maritimo-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:MARÍTIMO | لیگ اروپا | ه1 | 🏟️ | Newcastle United
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-maritimo-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T170000Z
+DTEND:20120920T184500Z
+SUMMARY:Marítimo 0-0 Newcastle United
+DESCRIPTION:لیگ اروپا
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-club-brugge-kv-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:MARÍTIMO | لیگ اروپا | ه2 | ✈️ | Club Brugge KV 🇧
+ 🇪
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-club-brugge-kv-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T190500Z
+DTEND:20121004T205000Z
+SUMMARY:Club Brugge KV 2-0 Marítimo
+DESCRIPTION:لیگ اروپا
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-maritimo-bordeaux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:MARÍTIMO | لیگ اروپا | ه3 | 🏟️ | Bordeaux
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-maritimo-bordeaux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T190500Z
+DTEND:20121025T205000Z
+SUMMARY:Marítimo 1-1 Bordeaux
+DESCRIPTION:لیگ اروپا
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-bordeaux-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:MARÍTIMO | لیگ اروپا | ه4 | ✈️ | Bordeaux
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-bordeaux-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T180000Z
+DTEND:20121108T194500Z
+SUMMARY:Bordeaux 1-0 Marítimo
+DESCRIPTION:لیگ اروپا
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-newcastle-united-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:MARÍTIMO | لیگ اروپا | ه5 | ✈️ | Newcastle United
+DESCRIPTION:شروع: 21:05 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-newcastle-united-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T200500Z
+DTEND:20121122T215000Z
+SUMMARY:Newcastle United 1-1 Marítimo
+DESCRIPTION:لیگ اروپا
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-maritimo-club-brugge-kv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:MARÍTIMO | لیگ اروپا | ه6 | 🏟️ | Club Brugge KV 🇧
+ 🇪
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-maritimo-club-brugge-kv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T180000Z
+DTEND:20121206T194500Z
+SUMMARY:Marítimo 2-1 Club Brugge KV
+DESCRIPTION:لیگ اروپا
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,199 @@ X-WR-CALNAME:Portimonense · جام حذفی پرتغال
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20181020-cova-da-piedade-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | ✈
+ ️ | Cova da Piedade 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal José Martins Vieira\, Cova da Piedad
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181020-cova-da-piedade-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181020T140000Z
+DTEND:20181020T154500Z
+SUMMARY:Cova da Piedade 2-1 Portimonense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal José Martins Vieira\, Cova da Piedade
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-academica-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | ✈
+ ️ | Académica 🇵🇹
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-academica-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191019T170000Z
+DTEND:20191019T184500Z
+SUMMARY:Académica 2-1 Portimonense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201120-uniao-de-leiria-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201120
+DTEND;VALUE=DATE:20201121
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | ✈
+ ️ | União de Leiria 🇵🇹
+DESCRIPTION:شروع: 22:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Dr. Magalhães Pessoa\, Leiria
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201120-uniao-de-leiria-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201120T210000Z
+DTEND:20201120T224500Z
+SUMMARY:União de Leiria 1-0 Portimonense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Dr. Magalhães Pessoa\, Leiria
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-oliveirense-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | ✈
+ ️ | Oliveirense 🇵🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Carlos Osório\, Oliveira de Azeméis
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-oliveirense-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211017T160000Z
+DTEND:20211017T174500Z
+SUMMARY:Oliveirense 3-3 Portimonense
+DESCRIPTION:جام حذفی پرتغال\nPortimonense won 5–4 on penalti
+ es.
+LOCATION:Estádio Carlos Osório\, Oliveira de Azeméis
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211119-penafiel-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211119
+DTEND;VALUE=DATE:20211120
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور چهارم | 
+ ✈️ | Penafiel 🇵🇹
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal 25 de Abril\, Penafiel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211119-penafiel-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211119T184500Z
+DTEND:20211119T203000Z
+SUMMARY:Penafiel 0-3 Portimonense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal 25 de Abril\, Penafiel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211221-fc-famalicao-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211221
+DTEND;VALUE=DATE:20211222
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور پنجم | ✈
+ ️ | FC Famalicão 🇵🇹
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211221-fc-famalicao-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211221T204500Z
+DTEND:20211221T223000Z
+SUMMARY:FC Famalicão 1-1 Portimonense
+DESCRIPTION:جام حذفی پرتغال\nPortimonense won 4–2 on penalti
+ es.
+LOCATION:Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220113-portimonense-mafra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220113
+DTEND;VALUE=DATE:20220114
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | یک‌چهارم ن
+ هایی | 🏟️ | Mafra 🇵🇹
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220113-portimonense-mafra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220113T204500Z
+DTEND:20220113T223000Z
+SUMMARY:Portimonense 2-4 Mafra
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221016-lank-vilaverdense-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | ✈
+ ️ | Länk Vilaverdense 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Campo Cruz do Reguengo\, Vila Verde
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221016-lank-vilaverdense-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221016T140000Z
+DTEND:20221016T154500Z
+SUMMARY:Länk Vilaverdense 2-0 Portimonense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Campo Cruz do Reguengo\, Vila Verde
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-vianense-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور دوم | ✈
+ ️ | Vianense 🇵🇹
+DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Estádio Dr. Jos
+ é de Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-vianense-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:Vianense 1-3 Portimonense
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Dr. José de Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241018-portimonense-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241018
+DTEND;VALUE=DATE:20241019
+SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | 🏟
+ ️ | Sporting Portugal 🇵🇹
+DESCRIPTION:جام حذفی پرتغال
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241018-portimonense-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241018
+DTEND;VALUE=DATE:20241019
+SUMMARY:Portimonense 1-2 Sporting Portugal
+DESCRIPTION:جام حذفی پرتغال
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260919-castro-daire-portimonense-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور دوم | ✈
@@ -18,7 +209,7 @@ DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Complexo Desporti
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260919-castro-daire-portimonense@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Castro Daire 0-1 Portimonense
@@ -27,7 +218,7 @@ LOCATION:Complexo Desportivo de Castro Daire
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-florgrade-portimonense-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور سوم | ✈
@@ -36,7 +227,7 @@ DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Campo do Cruzeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-florgrade-portimonense@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Florgrade 1-2 Portimonense
@@ -45,7 +236,7 @@ LOCATION:Campo do Cruzeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-estrela-portimonense-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:PORTIMONENSE | جام حذفی پرتغال | دور چهارم | 
@@ -55,7 +246,7 @@ DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Estádio José Go
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-estrela-portimonense@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Estrela 1-0 Portimonense

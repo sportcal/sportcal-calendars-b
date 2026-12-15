@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Créteil · Κουπ ντε Φρανς
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151113-creteil-valenciennes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151113
+DTEND;VALUE=DATE:20151114
+SUMMARY:CRÉTEIL | Κουπ ντε Φρανς | Γύρος 7 | 🏟️ | Va
+ lenciennes 🇫🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade Dominique Duvauchelle\, Créteil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151113-creteil-valenciennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151113T180000Z
+DTEND:20151113T194500Z
+SUMMARY:Créteil 0-1 Valenciennes
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Stade Dominique Duvauchelle\, Créteil
+END:VEVENT
+END:VCALENDAR

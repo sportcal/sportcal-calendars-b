@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Aixoise · קופ דה פראנס
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-as-aixoise-ajaccio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:AS AIXOISE | קופ דה פראנס | סיבוב 7 - בית A | 
+ 🏟️ | Ajaccio 🇫🇷
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Saint-Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-as-aixoise-ajaccio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T190000Z
+DTEND:20161112T204500Z
+SUMMARY:AS Aixoise 1-4 Ajaccio
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Saint-Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-fce-merignac-arlac-as-aixoise-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:AS AIXOISE | קופ דה פראנס | Combined Nouvelle-Aquitaine a
+ nd Occitanie group | ✈️ | FCE Mérignac Arlac 🇫🇷
+DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Joseph Antoine Cruchon\, Mérignac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-fce-merignac-arlac-as-aixoise@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T120000Z
+DTEND:20210207T134500Z
+SUMMARY:FCE Mérignac Arlac 1-0 AS Aixoise
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Joseph Antoine Cruchon\, Mérignac
+END:VEVENT
+END:VCALENDAR

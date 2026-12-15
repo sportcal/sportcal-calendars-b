@@ -7,8 +7,322 @@ X-WR-CALNAME:Villarreal · Юношеская лига
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:youthleague-20210914-villarreal-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210914
+DTEND;VALUE=DATE:20210915
+SUMMARY:VILLARREAL | Юношеская лига | Т1 | 🏟️ | Atalanta
+  🇮🇹
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del Vill
+ arreal\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210914-villarreal-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210914T140000Z
+DTEND:20210914T154500Z
+SUMMARY:Villarreal 2-0 Atalanta
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Castellón de 
+ la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210929-manchester-united-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:VILLARREAL | Юношеская лига | Т2 | ✈️ | Mancheste
+ r United 🇬🇧
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210929-manchester-united-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210929T130000Z
+DTEND:20210929T144500Z
+SUMMARY:Manchester United 1-4 Villarreal
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211020-young-boys-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211020
+DTEND;VALUE=DATE:20211021
+SUMMARY:VILLARREAL | Юношеская лига | Т3 | ✈️ | Young Boy
+ s
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Sportpark Wyler\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211020-young-boys-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211020T140000Z
+DTEND:20211020T154500Z
+SUMMARY:Young Boys 1-3 Villarreal
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Sportpark Wyler\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211102-villarreal-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211102
+DTEND;VALUE=DATE:20211103
+SUMMARY:VILLARREAL | Юношеская лига | Т4 | 🏟️ | Young Bo
+ ys
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del Vill
+ arreal\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211102-villarreal-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211102T160000Z
+DTEND:20211102T174500Z
+SUMMARY:Villarreal 3-3 Young Boys
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Castellón de 
+ la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211123-villarreal-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211123
+DTEND;VALUE=DATE:20211124
+SUMMARY:VILLARREAL | Юношеская лига | Т5 | 🏟️ | Manchest
+ er United 🇬🇧
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del Vill
+ arreal\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211123-villarreal-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211123T130000Z
+DTEND:20211123T144500Z
+SUMMARY:Villarreal 1-2 Manchester United
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Castellón de 
+ la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211208-atalanta-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211208
+DTEND;VALUE=DATE:20211209
+SUMMARY:VILLARREAL | Юношеская лига | Т6 | ✈️ | Atalanta 
+ 🇮🇹
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Centro Sportivo Bortolotti\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211208-atalanta-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211208T120000Z
+DTEND:20211208T134500Z
+SUMMARY:Atalanta 2-2 Villarreal
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Centro Sportivo Bortolotti\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220208-az-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220208
+DTEND;VALUE=DATE:20220209
+SUMMARY:VILLARREAL | Юношеская лига | Плей-офф | ✈️
+  | AZ 🇳🇱
+DESCRIPTION:Начало: 14:30 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220208-az-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220208T133000Z
+DTEND:20220208T151500Z
+SUMMARY:AZ 3-3 Villarreal
+DESCRIPTION:Юношеская лига УЕФА\nAZ won 4–3 on penalties
+ .
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250916-tottenham-hotspur-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250916
+DTEND;VALUE=DATE:20250917
+SUMMARY:VILLARREAL | Юношеская лига | Т1 | ✈️ | Tottenham
+  Hotspur
+DESCRIPTION:Начало: 14:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Tottenham Training Centre\, Enfield
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250916-tottenham-hotspur-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250916T120000Z
+DTEND:20250916T134500Z
+SUMMARY:Tottenham Hotspur 5-3 Villarreal
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Tottenham Training Centre\, Enfield
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251001-villarreal-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:VILLARREAL | Юношеская лига | Т2 | 🏟️ | Juventus
+  🇮🇹
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251001-villarreal-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251001T100000Z
+DTEND:20251001T114500Z
+SUMMARY:Villarreal 1-0 Juventus
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251021-villarreal-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:VILLARREAL | Юношеская лига | Т3 | 🏟️ | Manchest
+ er City 🇬🇧
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251021-villarreal-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251021T100000Z
+DTEND:20251021T114500Z
+SUMMARY:Villarreal 2-1 Manchester City
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251105-pafos-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:VILLARREAL | Юношеская лига | Т4 | ✈️ | Pafos 
+ 🇨🇾
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251105-pafos-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251105T120000Z
+DTEND:20251105T134500Z
+SUMMARY:Pafos 0-2 Villarreal
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251125-borussia-dortmund-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:VILLARREAL | Юношеская лига | Т5 | ✈️ | Borussia 
+ Dortmund 🇩🇪
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Dortmund Brackel Training Ground\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251125-borussia-dortmund-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251125T150000Z
+DTEND:20251125T164500Z
+SUMMARY:Borussia Dortmund 1-2 Villarreal
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Dortmund Brackel Training Ground\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251210-villarreal-fc-copenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:VILLARREAL | Юношеская лига | Т6 | 🏟️ | FC Copen
+ hagen
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251210-villarreal-fc-copenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251210T110000Z
+DTEND:20251210T124500Z
+SUMMARY:Villarreal 2-0 FC Copenhagen
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260204-villarreal-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:VILLARREAL | Юношеская лига | 1/16 финала | 🏟
+ ️ | Bayer Leverkusen 🇩🇪
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del Vill
+ arreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260204-villarreal-bayer-leverkusen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260204T140000Z
+DTEND:20260204T154500Z
+SUMMARY:Villarreal 3-2 Bayer Leverkusen
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260225-villarreal-legia-warsaw-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:VILLARREAL | Юношеская лига | 1/8 финала | 🏟
+ ️ | Legia Warsaw
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del Vill
+ arreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260225-villarreal-legia-warsaw@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260225T160000Z
+DTEND:20260225T174500Z
+SUMMARY:Villarreal 2-1 Legia Warsaw
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260317-villarreal-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:VILLARREAL | Юношеская лига | Четвертьфина
+ лы | 🏟️ | Paris Saint-Germain 🇫🇷
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Юношеская ли
+ га УЕФА\nСтадион: Mini Estadi de la Ciudad Deportiva del Vill
+ arreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260317-villarreal-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260317T160000Z
+DTEND:20260317T174500Z
+SUMMARY:Villarreal 0-1 Paris Saint-Germain
+DESCRIPTION:Юношеская лига УЕФА
+LOCATION:Mini Estadi de la Ciudad Deportiva del Villarreal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
 UID:youthleague-20260908-borussia-dortmund-villarreal-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:VILLARREAL | Юношеская лига | Т1 | ✈️ | Borussia 
@@ -18,7 +332,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Юношеская ли
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260908-borussia-dortmund-villarreal@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260908T140000Z
 DTEND:20260908T154500Z
 SUMMARY:Borussia Dortmund 2-3 Villarreal
@@ -27,7 +341,7 @@ LOCATION:Dortmund Brackel Training Ground\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-villarreal-napoli-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:VILLARREAL | Юношеская лига | Т2 | 🏟️ | Napoli 
@@ -37,7 +351,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Юношеская ли
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-villarreal-napoli@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261013T140000Z
 DTEND:20261013T154500Z
 SUMMARY:Villarreal 5-0 Napoli
@@ -46,7 +360,7 @@ LOCATION:Mini Estadi\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-liverpool-villarreal-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:VILLARREAL | Юношеская лига | Т3 | ✈️ | Liverpool
@@ -56,7 +370,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Юношеская ли
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-liverpool-villarreal@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261020T140000Z
 DTEND:20261020T154500Z
 SUMMARY:Liverpool 0-0 Villarreal
@@ -65,7 +379,7 @@ LOCATION:Liverpool Training Centre\, Kirkby
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-villarreal-paris-saint-germain-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:VILLARREAL | Юношеская лига | Т4 | 🏟️ | Paris Sa
@@ -75,7 +389,7 @@ DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Юношеская ли
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-villarreal-paris-saint-germain@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261103T120000Z
 DTEND:20261103T134500Z
 SUMMARY:Villarreal 3-0 Paris Saint-Germain
@@ -84,7 +398,7 @@ LOCATION:Ciudad Deportiva Villarreal CF\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-slavia-prague-villarreal-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:VILLARREAL | Юношеская лига | Т5 | ✈️ | Slavia Pr
@@ -94,7 +408,7 @@ DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Юношеская ли
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-slavia-prague-villarreal@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261125T120000Z
 DTEND:20261125T134500Z
 SUMMARY:Slavia Prague 1-2 Villarreal
@@ -103,7 +417,7 @@ LOCATION:Sports Centre Radotin\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-villarreal-sabah-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:VILLARREAL | Юношеская лига | Т6 | 🏟️ | Sabah 
@@ -114,7 +428,7 @@ DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Юношеская ли
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-villarreal-sabah@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261208T110000Z
 DTEND:20261208T124500Z
 SUMMARY:Villarreal 6-1 Sabah

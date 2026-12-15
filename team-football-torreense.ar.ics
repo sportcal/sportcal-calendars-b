@@ -8,8 +8,331 @@ X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Supe
  rtaça\, Taça de Portugal.
 X-SPORTCAL-COMBINED:europa,ligaportugal2,supertaca,tacadeportugal
 BEGIN:VEVENT
+UID:tacadeportugal-20120826-torreense-futebol-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:TORREENSE | كأس البرتغال | الدور الأول | 🏟
+ ️ | Futebol Benfica 🇵🇹
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Parque de Jogos Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-torreense-futebol-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Torreense 2-2 Futebol Benfica
+DESCRIPTION:كأس البرتغال\nFutebol Benfica won 5–4 on penalties
+ .
+LOCATION:Parque de Jogos Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-torreense-coutada-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:TORREENSE | كأس البرتغال | الدور الأول | 🏟
+ ️ | Coutada 🇵🇹
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-torreense-coutada@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Torreense 2-0 Coutada
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-eirense-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثاني | ✈
+ ️ | Eirense 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Campo do Vale do Fôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-eirense-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Eirense 0-3 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Campo do Vale do Fôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-torreense-rio-ave-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثالث | 
+ 🏟️ | Rio Ave 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-torreense-rio-ave@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181021T140000Z
+DTEND:20181021T154500Z
+SUMMARY:Torreense 1-5 Rio Ave
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-sao-roque-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:TORREENSE | كأس البرتغال | الدور الأول | ✈
+ ️ | São Roque 🇵🇹
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Campo de Jogos de São Roque\, São Roque
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-sao-roque-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:São Roque 0-1 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Campo de Jogos de São Roque\, São Roque
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-aguias-do-moradal-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثاني | ✈
+ ️ | Águias do Moradal 🇵🇹
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio do Ventoso\, Estreito\, Oleiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-aguias-do-moradal-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T150000Z
+DTEND:20190929T164500Z
+SUMMARY:Águias do Moradal 1-0 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio do Ventoso\, Estreito\, Oleiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-torreense-uniao-de-almeirim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:TORREENSE | كأس البرتغال | الدور الأول | 🏟
+ ️ | União de Almeirim 🇵🇹
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Campo Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-torreense-uniao-de-almeirim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T150000Z
+DTEND:20200927T164500Z
+SUMMARY:Torreense 3-0 União de Almeirim
+DESCRIPTION:كأس البرتغال
+LOCATION:Campo Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-idanhense-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثاني | ✈
+ ️ | Idanhense 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Municipal Idanha-a-Nova\, Idanha-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-idanhense-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Idanhense 0-8 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Municipal Idanha-a-Nova\, Idanha-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201122-torreense-alverca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201122
+DTEND;VALUE=DATE:20201123
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثالث | 
+ 🏟️ | Alverca 🇵🇹
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201122-torreense-alverca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201122T110000Z
+DTEND:20201122T124500Z
+SUMMARY:Torreense 2-0 Alverca
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201214-torreense-amora-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201214
+DTEND;VALUE=DATE:20201215
+SUMMARY:TORREENSE | كأس البرتغال | الدور الرابع | 
+ 🏟️ | Amora 🇵🇹
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201214-torreense-amora@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201214T110000Z
+DTEND:20201214T124500Z
+SUMMARY:Torreense 1-0 Amora
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210113-sporting-braga-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210113
+DTEND;VALUE=DATE:20210114
+SUMMARY:TORREENSE | كأس البرتغال | الدور الخامس | ✈
+ ️ | Sporting Braga 🇵🇹
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210113-sporting-braga-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210113T153000Z
+DTEND:20210113T171500Z
+SUMMARY:Sporting Braga 5-0 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-fontinhas-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثاني | ✈
+ ️ | Fontinhas 🇵🇹
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Campo Municipal Dr. Durval Monteiro\, Fontinhas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-fontinhas-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T130000Z
+DTEND:20210925T144500Z
+SUMMARY:Fontinhas 0-1 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Campo Municipal Dr. Durval Monteiro\, Fontinhas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-torreense-fafe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثالث | 
+ 🏟️ | Fafe 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-torreense-fafe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211017T140000Z
+DTEND:20211017T154500Z
+SUMMARY:Torreense 1-1 Fafe
+DESCRIPTION:كأس البرتغال\nTorreense won 3–1 on penalties.
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211121-paredes-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:TORREENSE | كأس البرتغال | الدور الرابع | ✈
+ ️ | Paredes 🇵🇹
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Cidade Desportiva De Paredes\, Paredes
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211121-paredes-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211121T140000Z
+DTEND:20211121T154500Z
+SUMMARY:Paredes 1-0 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Cidade Desportiva De Paredes\, Paredes
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-belenenses-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثاني | ✈
+ ️ | Belenenses 🇵🇹
+DESCRIPTION:ضربة البداية: 17:45 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-belenenses-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221001T154500Z
+DTEND:20221001T173000Z
+SUMMARY:Belenenses 3-1 Torreense
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-academica-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثاني | ✈
+ ️ | Académica 🇵🇹
+DESCRIPTION:كأس البرتغال\nالملعب: Estádio Cidade de Coimb
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-academica-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:Académica 0-1 Torreense
+DESCRIPTION:كأس البرتغال\nبعد الوقت الإضافي.
+LOCATION:Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-o-elvas-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:TORREENSE | كأس البرتغال | الدور الثالث | ✈
+ ️ | O Elvas 🇵🇹
+DESCRIPTION:كأس البرتغال\nالملعب: Estádio Patalino
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-o-elvas-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:O Elvas 3-2 Torreense
+DESCRIPTION:كأس البرتغال\nبعد الوقت الإضافي.
+LOCATION:Estádio Patalino
+END:VEVENT
+BEGIN:VEVENT
 UID:supertaca-20260801-fc-porto-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:TORREENSE | كأس السوبر البرتغالي | النهائي
@@ -20,7 +343,7 @@ DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · كأس الس
 END:VEVENT
 BEGIN:VEVENT
 UID:supertaca-20260801-fc-porto-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260801T191500Z
 DTEND:20260801T210000Z
 SUMMARY:FC Porto 1-0 Torreense
@@ -29,7 +352,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260809-farense-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -40,7 +363,7 @@ DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260809-farense-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260809T100000Z
 DTEND:20260809T114500Z
 SUMMARY:Farense 2-1 Torreense
@@ -49,7 +372,7 @@ LOCATION:Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260815-torreense-penafiel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -60,7 +383,7 @@ DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260815-torreense-penafiel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260815T100000Z
 DTEND:20260815T114500Z
 SUMMARY:Torreense 2-2 Penafiel
@@ -69,7 +392,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260822-lusitania-de-lourosa-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -80,7 +403,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260822-lusitania-de-lourosa-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260822T170000Z
 DTEND:20260822T184500Z
 SUMMARY:Lusitânia de Lourosa 2-2 Torreense
@@ -89,7 +412,7 @@ LOCATION:Estádio do Lusitânia de Lourosa FC
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260829-torreense-vizela-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -100,7 +423,7 @@ DESCRIPTION:ضربة البداية: 21:30 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260829-torreense-vizela@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260829T193000Z
 DTEND:20260829T211500Z
 SUMMARY:Torreense 0-3 Vizela
@@ -109,7 +432,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-benfica-b-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -119,7 +442,7 @@ DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-benfica-b-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260905T143000Z
 DTEND:20260905T161500Z
 SUMMARY:Benfica B 0-2 Torreense
@@ -128,7 +451,7 @@ LOCATION:Benfica Campus
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260911-torreense-leixoes-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -139,7 +462,7 @@ DESCRIPTION:ضربة البداية: 19:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260911-torreense-leixoes@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260911T174500Z
 DTEND:20260911T193000Z
 SUMMARY:Torreense 0-0 Leixões
@@ -148,7 +471,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-lillestrom-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:TORREENSE | الدوري الأوروبي | ج1 | ✈️ | Lillestr
@@ -158,7 +481,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-lillestrom-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Lillestrom 1-2 Torreense
@@ -167,7 +490,7 @@ LOCATION:Åråsen Stadion\, Lillestrøm
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261010-tondela-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -178,7 +501,7 @@ DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261010-tondela-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261010T100000Z
 DTEND:20261010T114500Z
 SUMMARY:Tondela 1-0 Torreense
@@ -187,7 +510,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-torreense-sunderland-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:TORREENSE | الدوري الأوروبي | ج2 | 🏟️ | Sunderl
@@ -197,7 +520,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-torreense-sunderland@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Torreense 1-2 Sunderland
@@ -206,7 +529,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-ferencvarosi-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:TORREENSE | الدوري الأوروبي | ج3 | ✈️ | Ferencva
@@ -216,7 +539,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-ferencvarosi-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:Ferencvarosi 4-1 Torreense
@@ -225,7 +548,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261026-torreense-amarante-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -236,7 +559,7 @@ DESCRIPTION:ضربة البداية: 21:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261026-torreense-amarante@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261026T204500Z
 DTEND:20261026T223000Z
 SUMMARY:Torreense 1-0 Amarante
@@ -245,7 +568,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261031-portimonense-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -256,7 +579,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261031-portimonense-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261031T140000Z
 DTEND:20261031T154500Z
 SUMMARY:Portimonense 0-0 Torreense
@@ -265,7 +588,7 @@ LOCATION:Estádio Municipal de Portimão
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-torreense-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:TORREENSE | الدوري الأوروبي | ج4 | 🏟️ | FC Arar
@@ -275,7 +598,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-torreense-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Torreense 3-2 FC Ararat-Armenia
@@ -284,7 +607,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261109-torreense-uniao-de-leiria-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -295,7 +618,7 @@ DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261109-torreense-uniao-de-leiria@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261109T201500Z
 DTEND:20261109T220000Z
 SUMMARY:Torreense 2-3 União de Leiria
@@ -304,7 +627,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:TORREENSE | كأس البرتغال | الدور الرابع | 
@@ -313,7 +636,7 @@ DESCRIPTION:كأس البرتغال\nالملعب: Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Torreense 1-3 Benfica
@@ -322,7 +645,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-torreense-celtic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:TORREENSE | الدوري الأوروبي | ج5 | 🏟️ | Celtic 
@@ -332,7 +655,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-torreense-celtic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Torreense 1-2 Celtic
@@ -341,7 +664,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261130-academica-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -352,7 +675,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261130-academica-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261130T180000Z
 DTEND:20261130T194500Z
 SUMMARY:Académica 0-0 Torreense
@@ -361,7 +684,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261206-torreense-sporting-b-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -372,7 +695,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261206-torreense-sporting-b@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261206T180000Z
 DTEND:20261206T194500Z
 SUMMARY:Torreense 3-2 Sporting B
@@ -381,7 +704,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-real-sociedad-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:TORREENSE | الدوري الأوروبي | ج6 | ✈️ | Real Soc
@@ -391,7 +714,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-real-sociedad-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Real Sociedad 3-2 Torreense
@@ -400,7 +723,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261214-felgueiras-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -411,7 +734,7 @@ DESCRIPTION:ضربة البداية: 19:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261214-felgueiras-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261214T184500Z
 DTEND:20261214T203000Z
 SUMMARY:Felgueiras 1-1 Torreense
@@ -420,7 +743,7 @@ LOCATION:Estádio Dr. Machado de Matos
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261220-torreense-feirense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -431,7 +754,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261220-torreense-feirense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T180000Z
 DTEND:20261220T194500Z
 SUMMARY:Torreense - Feirense
@@ -440,7 +763,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261227-chaves-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -451,7 +774,7 @@ DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261227-chaves-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261227T110000Z
 DTEND:20261227T124500Z
 SUMMARY:Chaves - Torreense
@@ -460,7 +783,7 @@ LOCATION:Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270103-porto-b-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -470,7 +793,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270103-porto-b-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Porto B - Torreense · TBD
@@ -481,7 +804,7 @@ LOCATION:Estádio Luís Filipe de Menezes
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-torreense-avs-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:TORREENSE | دوري الدرجة الثانية البرتغالي
@@ -491,7 +814,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · دوري الدر
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-torreense-avs@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Torreense - AVS · TBD
@@ -502,7 +825,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:TORREENSE | الدوري الأوروبي | ج7 | ✈️ | Lech Poz
@@ -512,7 +835,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Lech Poznań - Torreense
@@ -521,7 +844,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-torreense-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:TORREENSE | الدوري الأوروبي | ج8 | 🏟️ | Olympia
@@ -531,7 +854,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-torreense-olympiakos-piraeus@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Torreense - Olympiakos Piraeus

@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ħamrun Spartans · Liga Konferencji
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:ĦAMRUN | Liga Konferencji | K1 | ✈️ | Jagiellonia Białystok 
+ 🇵🇱
+DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Konferencji UEFA\nS
+ tadion: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T164500Z
+DTEND:20251002T183000Z
+SUMMARY:Jagiellonia Białystok 1-0 Ħamrun Spartans
+DESCRIPTION:Liga Konferencji UEFA
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-amrun-spartans-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:ĦAMRUN | Liga Konferencji | K2 | 🏟️ | Lausanne-Sport
+DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Konferencji UEFA\nS
+ tadion: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-amrun-spartans-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T190000Z
+DTEND:20251023T204500Z
+SUMMARY:Ħamrun Spartans 0-1 Lausanne-Sport
+DESCRIPTION:Liga Konferencji UEFA
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-samsunspor-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:ĦAMRUN | Liga Konferencji | K3 | ✈️ | Samsunspor
+DESCRIPTION:Rozpoczęcie: 16:45 (Europe/Madrid) · Liga Konferencji UEFA\nS
+ tadion: Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-samsunspor-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T154500Z
+DTEND:20251106T173000Z
+SUMMARY:Samsunspor 3-0 Ħamrun Spartans
+DESCRIPTION:Liga Konferencji UEFA
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-amrun-spartans-lincoln-red-imps-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:ĦAMRUN | Liga Konferencji | K4 | 🏟️ | Lincoln Red Imps 🇬
+ 🇮
+DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Konferencji UEFA\nS
+ tadion: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-amrun-spartans-lincoln-red-imps@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T174500Z
+DTEND:20251127T193000Z
+SUMMARY:Ħamrun Spartans 3-1 Lincoln Red Imps
+DESCRIPTION:Liga Konferencji UEFA
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-amrun-spartans-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:ĦAMRUN | Liga Konferencji | K5 | 🏟️ | Shakhtar Donetsk 🇺
+ 🇦
+DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Konferencji UEFA\nS
+ tadion: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-amrun-spartans-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T200000Z
+DTEND:20251211T214500Z
+SUMMARY:Ħamrun Spartans 0-2 Shakhtar Donetsk
+DESCRIPTION:Liga Konferencji UEFA
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:ĦAMRUN | Liga Konferencji | K6 | ✈️ | Shamrock Rovers
+DESCRIPTION:Rozpoczęcie: 22:00 (Europe/Madrid) · Liga Konferencji UEFA\nS
+ tadion: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T210000Z
+DTEND:20251218T224500Z
+SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
+DESCRIPTION:Liga Konferencji UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+END:VCALENDAR

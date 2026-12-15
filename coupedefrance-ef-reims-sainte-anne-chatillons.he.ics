@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EF Reims Sainte-Anne Châtillons · קופ דה פראנס
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210207-fc-saint-meziery-ef-reims-sainte-anne-chatillons
+ -dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:EF REIMS SAINTE-ANNE CHÂTILLONS | קופ דה פראנס | Grand E
+ st group | ✈️ | FC Saint-Meziery 🇫🇷
+DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Parc des Sports Hubert Clercy\, Saint-Mesmin
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-fc-saint-meziery-ef-reims-sainte-anne-chatillons
+ @sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T123000Z
+DTEND:20210207T141500Z
+SUMMARY:FC Saint-Meziery 0-0 EF Reims Sainte-Anne Châtillons
+DESCRIPTION:קופ דה פראנס\nFC Saint-Meziery won 5–4 on penalties
+ .
+LOCATION:Parc des Sports Hubert Clercy\, Saint-Mesmin
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-ef-reims-sainte-anne-chatillons-football-club-93
+ -bobigny-bagnolet-gagny-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:EF REIMS SAINTE-ANNE CHÂTILLONS | קופ דה פראנס | סיב
+ וב 7 - בית A | 🏟️ | Football Club 93 Bobigny-Bagnolet-Gagny 🇫
+ 🇷
+DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Robert Pirès\, Cormontreuil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-ef-reims-sainte-anne-chatillons-football-club-93
+ -bobigny-bagnolet-gagny@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211114T130000Z
+DTEND:20211114T144500Z
+SUMMARY:EF Reims Sainte-Anne Châtillons 1-1 Football Club 93 Bobigny-Bagno
+ let-Gagny
+DESCRIPTION:קופ דה פראנס\nEF Reims Sainte-Anne Châtillons won 4
+ –3 on penalties.
+LOCATION:Stade Robert Pirès\, Cormontreuil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-ef-reims-sainte-anne-chatillons-rs-magny-dia@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:EF REIMS SAINTE-ANNE CHÂTILLONS | קופ דה פראנס | סיב
+ וב 8 - בית A | 🏟️ | RS Magny 🇫🇷
+DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Robert Pirès\, Cormontreuil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-ef-reims-sainte-anne-chatillons-rs-magny@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART:20211128T123000Z
+DTEND:20211128T141500Z
+SUMMARY:EF Reims Sainte-Anne Châtillons 3-0 RS Magny
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Robert Pirès\, Cormontreuil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211219-ef-reims-sainte-anne-chatillons-reims-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:EF REIMS SAINTE-ANNE CHÂTILLONS | קופ דה פראנס | 1/32 ג
+ מר - בית D | 🏟️ | Reims 🇫🇷
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Auguste Delaune\, Reims
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211219-ef-reims-sainte-anne-chatillons-reims@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211219T150000Z
+DTEND:20211219T164500Z
+SUMMARY:EF Reims Sainte-Anne Châtillons 0-1 Reims
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Auguste Delaune\, Reims
+END:VEVENT
+END:VCALENDAR

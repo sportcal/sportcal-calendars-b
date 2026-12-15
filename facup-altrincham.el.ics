@@ -7,8 +7,217 @@ X-WR-CALNAME:Altrincham · Κύπελλο Αγγλίας
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:facup-20121104-burton-albion-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121104
+DTEND;VALUE=DATE:20121105
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | Burton Albion 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Pirelli Stadium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121104-burton-albion-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121104T150000Z
+DTEND:20121104T164500Z
+SUMMARY:Burton Albion 3-3 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Pirelli Stadium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121115-altrincham-burton-albion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121115
+DTEND;VALUE=DATE:20121116
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | 🏟️ | Burton Albion 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121115-altrincham-burton-albion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121115T194500Z
+DTEND:20121115T213000Z
+SUMMARY:Altrincham 0-2 Burton Albion
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141109-blyth-spartans-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141109
+DTEND;VALUE=DATE:20141110
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | Blyth Spartans 🇬🇧
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Croft Park\, Blyth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141109-blyth-spartans-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141109T140000Z
+DTEND:20141109T154500Z
+SUMMARY:Blyth Spartans 4-1 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Croft Park\, Blyth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-altrincham-barnsley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-altrincham-barnsley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151107T150000Z
+DTEND:20151107T164500Z
+SUMMARY:Altrincham 2-0 Barnsley
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151206-colchester-united-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Δεύτερος γύ
+ ρος | ✈️ | Colchester United 🇬🇧
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151206-colchester-united-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151206T140000Z
+DTEND:20151206T154500Z
+SUMMARY:Colchester United 3-2 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-lincoln-city-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | Lincoln City FC 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Sincil Bank\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-lincoln-city-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161105T150000Z
+DTEND:20161105T164500Z
+SUMMARY:Lincoln City FC 2-1 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Sincil Bank\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191110-york-city-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | York City 🇬🇧
+DESCRIPTION:Έναρξη: 13:45 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Bootham Crescent\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191110-york-city-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191110T124500Z
+DTEND:20191110T143000Z
+SUMMARY:York City 0-1 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Bootham Crescent\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191130-portsmouth-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191130
+DTEND;VALUE=DATE:20191201
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Δεύτερος γύ
+ ρος | ✈️ | Portsmouth FC 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191130-portsmouth-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191130T150000Z
+DTEND:20191130T164500Z
+SUMMARY:Portsmouth FC 2-1 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211106-gateshead-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211106
+DTEND;VALUE=DATE:20211107
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | Gateshead 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: International Stadium\, Gateshead
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211106-gateshead-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211106T150000Z
+DTEND:20211106T164500Z
+SUMMARY:Gateshead 2-2 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:International Stadium\, Gateshead
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211116-altrincham-gateshead-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211116
+DTEND;VALUE=DATE:20211117
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | 🏟️ | Gateshead 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211116-altrincham-gateshead@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211116T194500Z
+DTEND:20211116T213000Z
+SUMMARY:Altrincham 2-3 Gateshead
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251101-slough-town-altrincham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
+ ς | ✈️ | Slough Town 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Αγγλ
+ ίας\nΣτάδιο: Arbour Park\, Slough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251101-slough-town-altrincham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251101T150000Z
+DTEND:20251101T164500Z
+SUMMARY:Slough Town 2-1 Altrincham
+DESCRIPTION:Κύπελλο Αγγλίας
+LOCATION:Arbour Park\, Slough
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-altrincham-notts-county-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ALTRINCHAM | Κύπελλο Αγγλίας | Πρώτος γύρο
@@ -18,7 +227,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κύπελλο Αγγλ
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-altrincham-notts-county@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261107T173000Z
 DTEND:20261107T191500Z
 SUMMARY:Altrincham 2-2 Notts County

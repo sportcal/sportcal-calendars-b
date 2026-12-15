@@ -1,0 +1,604 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zenit Saint Petersburg · لیگ جوانان اروپا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20130918-atletico-madrid-zenit-saint-petersburg-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه1 | ✈
+ ️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ciudad Deportiva Cerro Del Espino\, Majadahonda
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20130918-atletico-madrid-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130918T100000Z
+DTEND:20130918T114500Z
+SUMMARY:Atlético de Madrid 4-2 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ciudad Deportiva Cerro Del Espino\, Majadahonda
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131001-zenit-saint-petersburg-austria-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131001
+DTEND;VALUE=DATE:20131002
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه2 | 
+ 🏟️ | Austria Wien
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131001-zenit-saint-petersburg-austria-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131001T090000Z
+DTEND:20131001T104500Z
+SUMMARY:Zenit Saint Petersburg 0-3 Austria Wien
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131022-porto-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131022
+DTEND;VALUE=DATE:20131023
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه3 | ✈
+ ️ | Porto
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: CTFD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131022-porto-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131022T100000Z
+DTEND:20131022T114500Z
+SUMMARY:Porto 2-2 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:CTFD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131106-zenit-saint-petersburg-porto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه4 | 
+ 🏟️ | Porto
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131106-zenit-saint-petersburg-porto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131106T090000Z
+DTEND:20131106T104500Z
+SUMMARY:Zenit Saint Petersburg 1-2 Porto
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131126-zenit-saint-petersburg-atletico-madrid-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131126
+DTEND;VALUE=DATE:20131127
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه5 | 
+ 🏟️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131126-zenit-saint-petersburg-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131126T090000Z
+DTEND:20131126T104500Z
+SUMMARY:Zenit Saint Petersburg 3-4 Atlético de Madrid
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131211-austria-wien-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه6 | ✈
+ ️ | Austria Wien
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131211-austria-wien-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131211T100000Z
+DTEND:20131211T114500Z
+SUMMARY:Austria Wien 2-1 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140916-benfica-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140916
+DTEND;VALUE=DATE:20140917
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه1 | ✈
+ ️ | Benfica 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Caixa Futebol Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140916-benfica-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140916T140000Z
+DTEND:20140916T154500Z
+SUMMARY:Benfica 0-0 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Caixa Futebol Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141001-zenit-saint-petersburg-monaco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141001
+DTEND;VALUE=DATE:20141002
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه2 | 
+ 🏟️ | Monaco
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141001-zenit-saint-petersburg-monaco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141001T090000Z
+DTEND:20141001T104500Z
+SUMMARY:Zenit Saint Petersburg 0-3 Monaco
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141022-bayer-leverkusen-zenit-saint-petersburg-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه3 | ✈
+ ️ | Bayer Leverkusen 🇩🇪
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ulrich Haberland Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141022-bayer-leverkusen-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141022T110000Z
+DTEND:20141022T124500Z
+SUMMARY:Bayer Leverkusen 1-4 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ulrich Haberland Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141104-zenit-saint-petersburg-bayer-leverkusen-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141104
+DTEND;VALUE=DATE:20141105
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه4 | 
+ 🏟️ | Bayer Leverkusen 🇩🇪
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141104-zenit-saint-petersburg-bayer-leverkusen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141104T100000Z
+DTEND:20141104T114500Z
+SUMMARY:Zenit Saint Petersburg 0-3 Bayer Leverkusen
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141126-zenit-saint-petersburg-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141126
+DTEND;VALUE=DATE:20141127
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه5 | 
+ 🏟️ | Benfica 🇵🇹
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141126-zenit-saint-petersburg-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141126T100000Z
+DTEND:20141126T114500Z
+SUMMARY:Zenit Saint Petersburg 5-1 Benfica
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141209-monaco-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141209
+DTEND;VALUE=DATE:20141210
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه6 | ✈
+ ️ | Monaco
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stade de formation AS Monaco 1\, La Turbie
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141209-monaco-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141209T140000Z
+DTEND:20141209T154500Z
+SUMMARY:Monaco 1-3 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stade de formation AS Monaco 1\, La Turbie
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150225-chelsea-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150225
+DTEND;VALUE=DATE:20150226
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | مرحل
+ ه یک‌هشتم نهایی | ✈️ | Chelsea
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: EBB Stadium\, Aldershot
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150225-chelsea-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150225T190000Z
+DTEND:20150225T204500Z
+SUMMARY:Chelsea 3-1 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:EBB Stadium\, Aldershot
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150916-valencia-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه1 | ✈
+ ️ | Valencia
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Antonio Puchades – Ciudad Deportiva de Paterna\, Pat
+ erna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150916-valencia-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150916T140000Z
+DTEND:20150916T154500Z
+SUMMARY:Valencia 2-0 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Antonio Puchades – Ciudad Deportiva de Paterna\, Paterna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150929-zenit-saint-petersburg-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150929
+DTEND;VALUE=DATE:20150930
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه2 | 
+ 🏟️ | Gent
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150929-zenit-saint-petersburg-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150929T080000Z
+DTEND:20150929T094500Z
+SUMMARY:Zenit Saint Petersburg 0-1 Gent
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151020-zenit-saint-petersburg-lyon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151020
+DTEND;VALUE=DATE:20151021
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه3 | 
+ 🏟️ | Lyon
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151020-zenit-saint-petersburg-lyon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151020T080000Z
+DTEND:20151020T094500Z
+SUMMARY:Zenit Saint Petersburg 3-1 Lyon
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151104-lyon-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151104
+DTEND;VALUE=DATE:20151105
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه4 | ✈
+ ️ | Lyon
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Plaine des Jeux de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151104-lyon-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151104T140000Z
+DTEND:20151104T154500Z
+SUMMARY:Lyon 6-0 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Plaine des Jeux de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151124-zenit-saint-petersburg-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151124
+DTEND;VALUE=DATE:20151125
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه5 | 
+ 🏟️ | Valencia
+DESCRIPTION:شروع: 09:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151124-zenit-saint-petersburg-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151124T080000Z
+DTEND:20151124T094500Z
+SUMMARY:Zenit Saint Petersburg 0-1 Valencia
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Minor Sport Arena Petrovsky\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151209-gent-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151209
+DTEND;VALUE=DATE:20151210
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه6 | ✈
+ ️ | Gent
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151209-gent-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151209T130000Z
+DTEND:20151209T144500Z
+SUMMARY:Gent 0-2 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:PGB-stadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190917-lyon-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190917
+DTEND;VALUE=DATE:20190918
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه1 | ✈
+ ️ | Lyon
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Groupama OL Training Center\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190917-lyon-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190917T130000Z
+DTEND:20190917T144500Z
+SUMMARY:Lyon 4-2 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Groupama OL Training Center\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191002-zenit-saint-petersburg-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه2 | 
+ 🏟️ | Benfica 🇵🇹
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191002-zenit-saint-petersburg-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191002T100000Z
+DTEND:20191002T114500Z
+SUMMARY:Zenit Saint Petersburg 1-7 Benfica
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191023-rb-leipzig-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه3 | ✈
+ ️ | RB Leipzig 🇩🇪
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion am Cottaweg\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191023-rb-leipzig-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191023T120000Z
+DTEND:20191023T134500Z
+SUMMARY:RB Leipzig 1-1 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion am Cottaweg\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191105-zenit-saint-petersburg-rb-leipzig-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191105
+DTEND;VALUE=DATE:20191106
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه4 | 
+ 🏟️ | RB Leipzig 🇩🇪
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191105-zenit-saint-petersburg-rb-leipzig@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191105T090000Z
+DTEND:20191105T104500Z
+SUMMARY:Zenit Saint Petersburg 0-2 RB Leipzig
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191127-zenit-saint-petersburg-lyon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191127
+DTEND;VALUE=DATE:20191128
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه5 | 
+ 🏟️ | Lyon
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191127-zenit-saint-petersburg-lyon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191127T090000Z
+DTEND:20191127T104500Z
+SUMMARY:Zenit Saint Petersburg 3-1 Lyon
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191210-benfica-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191210
+DTEND;VALUE=DATE:20191211
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه6 | ✈
+ ️ | Benfica 🇵🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Benfica Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191210-benfica-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191210T160000Z
+DTEND:20191210T174500Z
+SUMMARY:Benfica 1-0 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Benfica Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210914-chelsea-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210914
+DTEND;VALUE=DATE:20210915
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه1 | ✈
+ ️ | Chelsea
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Chelsea Football Club Training Ground\, Stoke d'Aberno
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210914-chelsea-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210914T120000Z
+DTEND:20210914T134500Z
+SUMMARY:Chelsea 3-1 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Chelsea Football Club Training Ground\, Stoke d'Abernon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210929-zenit-saint-petersburg-malmo-ff-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه2 | 
+ 🏟️ | Malmö FF 🇸🇪
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210929-zenit-saint-petersburg-malmo-ff@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210929T080000Z
+DTEND:20210929T094500Z
+SUMMARY:Zenit Saint Petersburg 3-2 Malmö FF
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211020-zenit-saint-petersburg-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211020
+DTEND;VALUE=DATE:20211021
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه3 | 
+ 🏟️ | Juventus 🇮🇹
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211020-zenit-saint-petersburg-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211020T100000Z
+DTEND:20211020T114500Z
+SUMMARY:Zenit Saint Petersburg 0-2 Juventus
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211102-juventus-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211102
+DTEND;VALUE=DATE:20211103
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه4 | ✈
+ ️ | Juventus 🇮🇹
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Juventus Training Ground\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211102-juventus-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211102T140000Z
+DTEND:20211102T154500Z
+SUMMARY:Juventus 4-2 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Juventus Training Ground\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211123-malmo-ff-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211123
+DTEND;VALUE=DATE:20211124
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه5 | ✈
+ ️ | Malmö FF 🇸🇪
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Malmö Idrottsplats\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211123-malmo-ff-zenit-saint-petersburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211123T140000Z
+DTEND:20211123T154500Z
+SUMMARY:Malmö FF 1-3 Zenit Saint Petersburg
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Malmö Idrottsplats\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211208-zenit-saint-petersburg-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211208
+DTEND;VALUE=DATE:20211209
+SUMMARY:ZENIT SAINT PETERSBURG | لیگ جوانان اروپا | ه6 | 
+ 🏟️ | Chelsea
+DESCRIPTION:شروع: 08:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Smena Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211208-zenit-saint-petersburg-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211208T070000Z
+DTEND:20211208T084500Z
+SUMMARY:Zenit Saint Petersburg 1-1 Chelsea
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Smena Stadium\, Saint Petersburg
+END:VEVENT
+END:VCALENDAR

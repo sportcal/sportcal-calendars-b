@@ -4,11 +4,588 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Estoril · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça de Portugal.
-X-SPORTCAL-COMBINED:primeira,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Primeira Liga\, Taça 
+ de Portugal.
+X-SPORTCAL-COMBINED:europa,primeira,tacadeportugal
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-estoril-pacos-de-ferreira-pl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121021
+DTEND;VALUE=DATE:20121022
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | 🏟
+ ️ | Paços de Ferreira (PL) 🇵🇹
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-estoril-pacos-de-ferreira-pl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121021T150000Z
+DTEND:20121021T164500Z
+SUMMARY:Estoril 1-2 Paços de Ferreira (PL)
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130919-estoril-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130919
+DTEND;VALUE=DATE:20130920
+SUMMARY:ESTORIL | الدوري الأوروبي | ج1 | 🏟️ | Sevilla F
+ C
+DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Estádio António Coimbra da Mota\, Estori
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130919-estoril-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130919T190500Z
+DTEND:20130919T205000Z
+SUMMARY:Estoril 1-2 Sevilla FC
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131003-slovan-liberec-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131003
+DTEND;VALUE=DATE:20131004
+SUMMARY:ESTORIL | الدوري الأوروبي | ج2 | ✈️ | Slovan Lib
+ erec
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Stadion u Nisy\, Liberec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131003-slovan-liberec-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131003T170000Z
+DTEND:20131003T184500Z
+SUMMARY:Slovan Liberec 2-1 Estoril
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Stadion u Nisy\, Liberec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131024-sc-freiburg-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131024
+DTEND;VALUE=DATE:20131025
+SUMMARY:ESTORIL | الدوري الأوروبي | ج3 | ✈️ | SC Freibur
+ g 🇩🇪
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Mage Solar Stadion\, Freiburg im Breisgau
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131024-sc-freiburg-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131024T170000Z
+DTEND:20131024T184500Z
+SUMMARY:SC Freiburg 1-1 Estoril
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Mage Solar Stadion\, Freiburg im Breisgau
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131107-estoril-sc-freiburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131107
+DTEND;VALUE=DATE:20131108
+SUMMARY:ESTORIL | الدوري الأوروبي | ج4 | 🏟️ | SC Freibu
+ rg 🇩🇪
+DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Estádio António Coimbra da Mota\, Estori
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131107-estoril-sc-freiburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131107T200500Z
+DTEND:20131107T215000Z
+SUMMARY:Estoril 0-0 SC Freiburg
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131128-sevilla-fc-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131128
+DTEND;VALUE=DATE:20131129
+SUMMARY:ESTORIL | الدوري الأوروبي | ج5 | ✈️ | Sevilla FC
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131128-sevilla-fc-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131128T180000Z
+DTEND:20131128T194500Z
+SUMMARY:Sevilla FC 1-1 Estoril
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131212-estoril-slovan-liberec-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131212
+DTEND;VALUE=DATE:20131213
+SUMMARY:ESTORIL | الدوري الأوروبي | ج6 | 🏟️ | Slovan Li
+ berec
+DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Estádio António Coimbra da Mota\, Estori
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20131212-estoril-slovan-liberec@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131212T200500Z
+DTEND:20131212T215000Z
+SUMMARY:Estoril 1-2 Slovan Liberec
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20140918-psv-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140918
+DTEND;VALUE=DATE:20140919
+SUMMARY:ESTORIL | الدوري الأوروبي | ج1 | ✈️ | PSV 🇳
+ 🇱
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20140918-psv-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140918T170000Z
+DTEND:20140918T184500Z
+SUMMARY:PSV 1-0 Estoril
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141002-estoril-panathinaikos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141002
+DTEND;VALUE=DATE:20141003
+SUMMARY:ESTORIL | الدوري الأوروبي | ج2 | 🏟️ | Panathina
+ ikos 🇬🇷
+DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Estádio António Coimbra da Mota\, Estori
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141002-estoril-panathinaikos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141002T190500Z
+DTEND:20141002T205000Z
+SUMMARY:Estoril 2-0 Panathinaikos
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141023-estoril-dynamo-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141023
+DTEND;VALUE=DATE:20141024
+SUMMARY:ESTORIL | الدوري الأوروبي | ج3 | 🏟️ | Dynamo Mo
+ scow
+DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Estádio António Coimbra da Mota\, Estori
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141023-estoril-dynamo-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141023T190500Z
+DTEND:20141023T205000Z
+SUMMARY:Estoril 1-2 Dynamo Moscow
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141106-dynamo-moscow-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:ESTORIL | الدوري الأوروبي | ج4 | ✈️ | Dynamo Mos
+ cow
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Arena Khimki\, Khimki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141106-dynamo-moscow-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141106T170000Z
+DTEND:20141106T184500Z
+SUMMARY:Dynamo Moscow 1-0 Estoril
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Arena Khimki\, Khimki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141127-estoril-psv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:ESTORIL | الدوري الأوروبي | ج5 | 🏟️ | PSV 🇳
+ 🇱
+DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Estádio António Coimbra da Mota\, Estori
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141127-estoril-psv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141127T200500Z
+DTEND:20141127T215000Z
+SUMMARY:Estoril 3-3 PSV
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141211-panathinaikos-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:ESTORIL | الدوري الأوروبي | ج6 | ✈️ | Panathinai
+ kos 🇬🇷
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141211-panathinaikos-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141211T180000Z
+DTEND:20141211T194500Z
+SUMMARY:Panathinaikos 1-1 Estoril
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-vasco-da-gama-vidigueira-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثاني | ✈
+ ️ | Vasco da Gama Vidigueira 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Municipal de Vidigueira\, Vidigueira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-vasco-da-gama-vidigueira-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Vasco da Gama Vidigueira 0-1 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Municipal de Vidigueira\, Vidigueira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-estoril-tondela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | 🏟
+ ️ | Tondela 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-estoril-tondela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181021T140000Z
+DTEND:20181021T154500Z
+SUMMARY:Estoril 1-1 Tondela
+DESCRIPTION:كأس البرتغال\nTondela won 4–3 on penalties.
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-pinhalnovense-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثاني | ✈
+ ️ | Pinhalnovense 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Campo de Jogos Santos Jorge\, Pinhal Novo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-pinhalnovense-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Pinhalnovense 1-2 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Campo de Jogos Santos Jorge\, Pinhal Novo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-varzim-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191020
+DTEND;VALUE=DATE:20191021
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | ✈
+ ️ | Varzim 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio do Varzim SC\, Póvoa de Varzim
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-varzim-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191020T140000Z
+DTEND:20191020T154500Z
+SUMMARY:Varzim 1-0 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio do Varzim SC\, Póvoa de Varzim
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201009-sertanense-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201009
+DTEND;VALUE=DATE:20201010
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثاني | ✈
+ ️ | Sertanense 🇵🇹
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Campo do Dr. Marques dos Santos\, Sertã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201009-sertanense-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201009T100000Z
+DTEND:20201009T114500Z
+SUMMARY:Sertanense 0-4 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Campo do Dr. Marques dos Santos\, Sertã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201209-estoril-lusitano-de-evora-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201209
+DTEND;VALUE=DATE:20201210
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | 🏟
+ ️ | Lusitano de Évora 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201209-estoril-lusitano-de-evora@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201209T150000Z
+DTEND:20201209T164500Z
+SUMMARY:Estoril 5-0 Lusitano de Évora
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201212-estoril-boavista-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201212
+DTEND;VALUE=DATE:20201213
+SUMMARY:ESTORIL | كأس البرتغال | الدور الرابع | 🏟
+ ️ | Boavista 🇵🇹
+DESCRIPTION:ضربة البداية: 22:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201212-estoril-boavista@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201212T210000Z
+DTEND:20201212T224500Z
+SUMMARY:Estoril 2-1 Boavista
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210112-rio-ave-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210112
+DTEND;VALUE=DATE:20210113
+SUMMARY:ESTORIL | كأس البرتغال | الدور الخامس | ✈
+ ️ | Rio Ave 🇵🇹
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio dos Arcos\, Vila do Conde
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210112-rio-ave-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210112T140000Z
+DTEND:20210112T154500Z
+SUMMARY:Rio Ave 1-2 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio dos Arcos\, Vila do Conde
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210127-maritimo-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210127
+DTEND;VALUE=DATE:20210128
+SUMMARY:ESTORIL | كأس البرتغال | ربع النهائي | ✈️ 
+ | Maritimo 🇵🇹
+DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210127-maritimo-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210127T201500Z
+DTEND:20210127T220000Z
+SUMMARY:Maritimo 1-3 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210211-estoril-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210211
+DTEND;VALUE=DATE:20210212
+SUMMARY:ESTORIL | كأس البرتغال | نصف النهائي | 🏟️
+  | Benfica 🇵🇹
+DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210211-estoril-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210211T201500Z
+DTEND:20210211T220000Z
+SUMMARY:Estoril 1-3 Benfica
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210304-benfica-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210304
+DTEND;VALUE=DATE:20210305
+SUMMARY:ESTORIL | كأس البرتغال | نصف النهائي | ✈️ 
+ | Benfica 🇵🇹
+DESCRIPTION:ضربة البداية: 22:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210304-benfica-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210304T210000Z
+DTEND:20210304T224500Z
+SUMMARY:Benfica 2-0 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-felgueiras-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | ✈
+ ️ | Felgueiras 🇵🇹
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio Dr. Machado de Matos\, Felgueiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-felgueiras-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211017T140000Z
+DTEND:20211017T154500Z
+SUMMARY:Felgueiras 0-1 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio Dr. Machado de Matos\, Felgueiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211121-serpa-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:ESTORIL | كأس البرتغال | الدور الرابع | ✈
+ ️ | Serpa 🇵🇹
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Complexo Desportivo Manuel Baião\, Serpa
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211121-serpa-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211121T110000Z
+DTEND:20211121T124500Z
+SUMMARY:Serpa 0-5 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Complexo Desportivo Manuel Baião\, Serpa
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211221-tondela-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211221
+DTEND;VALUE=DATE:20211222
+SUMMARY:ESTORIL | كأس البرتغال | الدور الخامس | ✈
+ ️ | Tondela 🇵🇹
+DESCRIPTION:ضربة البداية: 19:45 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211221-tondela-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211221T184500Z
+DTEND:20211221T203000Z
+SUMMARY:Tondela 3-1 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221014-amora-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221014
+DTEND;VALUE=DATE:20221015
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | ✈
+ ️ | Amora 🇵🇹
+DESCRIPTION:ضربة البداية: 21:45 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Complexo Municipal de Atletismo Carla Sacramento
+ \, Amora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221014-amora-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221014T194500Z
+DTEND:20221014T213000Z
+SUMMARY:Amora 2-3 Estoril
+DESCRIPTION:كأس البرتغال
+LOCATION:Complexo Municipal de Atletismo Carla Sacramento\, Amora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221109-estoril-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:ESTORIL | كأس البرتغال | الدور الرابع | 🏟
+ ️ | Benfica 🇵🇹
+DESCRIPTION:ضربة البداية: 21:45 (Europe/Madrid) · كأس الب
+ رتغال\nالملعب: Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221109-estoril-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221109T204500Z
+DTEND:20221109T223000Z
+SUMMARY:Estoril 0-1 Benfica
+DESCRIPTION:كأس البرتغال
+LOCATION:Estádio António Coimbra da Mota\, Estoril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-lusitano-evora-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | ✈
+ ️ | Lusitano Évora 🇵🇹
+DESCRIPTION:كأس البرتغال\nالملعب: Campo Estrela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-lusitano-evora-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Lusitano Évora 0-0 Estoril
+DESCRIPTION:كأس البرتغال\nLusitano Évora won 4–3 on penalties
+ .
+LOCATION:Campo Estrela
+END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260807-estoril-fc-famalicao-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج1 | 
@@ -19,7 +596,7 @@ DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260807-estoril-fc-famalicao@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260807T191500Z
 DTEND:20260807T210000Z
 SUMMARY:Estoril 1-1 FC Famalicão
@@ -28,7 +605,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-cd-nacional-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج2 | 
@@ -39,7 +616,7 @@ DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-cd-nacional-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260816T143000Z
 DTEND:20260816T161500Z
 SUMMARY:CD Nacional 2-0 Estoril
@@ -48,7 +625,7 @@ LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260822-estoril-rio-ave-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج3 | 
@@ -59,7 +636,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260822-estoril-rio-ave@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260822T170000Z
 DTEND:20260822T184500Z
 SUMMARY:Estoril 0-2 Rio Ave
@@ -68,7 +645,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260831-benfica-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج4 | 
@@ -78,7 +655,7 @@ DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260831-benfica-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260831T191500Z
 DTEND:20260831T210000Z
 SUMMARY:Benfica 2-1 Estoril
@@ -87,7 +664,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260907-estoril-fc-arouca-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج5 | 
@@ -98,7 +675,7 @@ DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260907-estoril-fc-arouca@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260907T191500Z
 DTEND:20260907T210000Z
 SUMMARY:Estoril 0-0 FC Arouca
@@ -107,7 +684,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260914-sporting-braga-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج6 | 
@@ -118,7 +695,7 @@ DESCRIPTION:ضربة البداية: 21:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260914-sporting-braga-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260914T194500Z
 DTEND:20260914T213000Z
 SUMMARY:Sporting Braga 1-0 Estoril
@@ -127,7 +704,7 @@ LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260920-estoril-casa-pia-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج7 | 
@@ -138,7 +715,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260920-estoril-casa-pia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260920T170000Z
 DTEND:20260920T184500Z
 SUMMARY:Estoril 1-2 Casa Pia
@@ -147,7 +724,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261010-academico-viseu-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج8 | 
@@ -158,7 +735,7 @@ DESCRIPTION:ضربة البداية: 21:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261010-academico-viseu-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261010T193000Z
 DTEND:20261010T211500Z
 SUMMARY:Academico Viseu 2-1 Estoril
@@ -167,7 +744,7 @@ LOCATION:Estádio Municipal do Fontelo\, Viseu
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-salgueiros-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ESTORIL | كأس البرتغال | الدور الثالث | ✈
@@ -177,7 +754,7 @@ DESCRIPTION:كأس البرتغال\nالملعب: Complexo Desportivo de C
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-salgueiros-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Salgueiros 1-1 Estoril
@@ -186,7 +763,7 @@ LOCATION:Complexo Desportivo de Campanhã
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261025-estoril-moreirense-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج9 | 
@@ -197,7 +774,7 @@ DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261025-estoril-moreirense@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261025T153000Z
 DTEND:20261025T171500Z
 SUMMARY:Estoril 1-3 Moreirense
@@ -206,7 +783,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261031-fc-porto-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج10 | 
@@ -217,7 +794,7 @@ DESCRIPTION:ضربة البداية: 21:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261031-fc-porto-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261031T203000Z
 DTEND:20261031T221500Z
 SUMMARY:FC Porto 4-0 Estoril
@@ -226,7 +803,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-estoril-felgueiras-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ESTORIL | كأس البرتغال | الدور الرابع | 🏟
@@ -236,7 +813,7 @@ DESCRIPTION:كأس البرتغال\nالملعب: Estádio António Coimbr
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-estoril-felgueiras@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Estoril 2-3 Felgueiras
@@ -245,7 +822,7 @@ LOCATION:Estádio António Coimbra da Mota
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261129-gil-vicente-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج12 | 
@@ -256,7 +833,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261129-gil-vicente-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261129T180000Z
 DTEND:20261129T194500Z
 SUMMARY:Gil Vicente 4-1 Estoril
@@ -265,7 +842,7 @@ LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-estoril-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج13 | 
@@ -276,7 +853,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-estoril-vitoria-guimaraes@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261206T180000Z
 DTEND:20261206T194500Z
 SUMMARY:Estoril 0-0 Vitoria Guimaraes
@@ -285,7 +862,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-estoril-santa-clara-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج14 | 
@@ -296,7 +873,7 @@ DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-estoril-santa-clara@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261212T153000Z
 DTEND:20261212T171500Z
 SUMMARY:Estoril 2-0 Santa Clara
@@ -305,7 +882,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-sporting-portugal-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج15 | 
@@ -316,7 +893,7 @@ DESCRIPTION:ضربة البداية: 21:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-sporting-portugal-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261222T204500Z
 DTEND:20261222T223000Z
 SUMMARY:Sporting Portugal - Estoril
@@ -325,7 +902,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-estoril-alverca-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج16 | 
@@ -336,7 +913,7 @@ DESCRIPTION:ضربة البداية: 21:15 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-estoril-alverca@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261230T201500Z
 DTEND:20261230T220000Z
 SUMMARY:Estoril - Alverca
@@ -345,7 +922,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-estrela-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج17 | 
@@ -355,7 +932,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-estrela-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Estrela - Estoril · TBD
@@ -365,7 +942,7 @@ LOCATION:Estádio José Gomes\, Amadora
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-fc-famalicao-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج18 | 
@@ -375,7 +952,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-fc-famalicao-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:FC Famalicão - Estoril · TBD
@@ -385,7 +962,7 @@ LOCATION:Estádio Municipal de Famalicão\, Vila Nova de Famalicão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-estoril-cd-nacional-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج19 | 
@@ -395,7 +972,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-estoril-cd-nacional@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Estoril - CD Nacional · TBD
@@ -405,7 +982,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-rio-ave-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج20 | 
@@ -415,7 +992,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-rio-ave-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rio Ave - Estoril · TBD
@@ -425,7 +1002,7 @@ LOCATION:Estádio dos Arcos\, Vila do Conde
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-estoril-benfica-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج21 | 
@@ -435,7 +1012,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-estoril-benfica@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Estoril - Benfica · TBD
@@ -445,7 +1022,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-fc-arouca-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج22 | 
@@ -455,7 +1032,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-fc-arouca-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:FC Arouca - Estoril · TBD
@@ -465,7 +1042,7 @@ LOCATION:Estádio Municipal de Arouca\, Arouca
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-estoril-sporting-braga-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج23 | 
@@ -475,7 +1052,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-estoril-sporting-braga@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Estoril - Sporting Braga · TBD
@@ -485,7 +1062,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-casa-pia-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج24 | 
@@ -495,7 +1072,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-casa-pia-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Casa Pia - Estoril · TBD
@@ -505,7 +1082,7 @@ LOCATION:Estádio Municipal de Rio Maior\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-estoril-academico-viseu-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج25 | 
@@ -515,7 +1092,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-estoril-academico-viseu@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Estoril - Academico Viseu · TBD
@@ -525,7 +1102,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-moreirense-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج26 | 
@@ -535,7 +1112,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-moreirense-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Moreirense - Estoril · TBD
@@ -546,7 +1123,7 @@ LOCATION:Estádio Comendador Joaquim de Almeida Freitas\, Moreira de Cóneg
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-estoril-fc-porto-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج27 | 
@@ -556,7 +1133,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-estoril-fc-porto@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Estoril - FC Porto · TBD
@@ -566,7 +1143,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-maritimo-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج28 | 
@@ -576,7 +1153,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-maritimo-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Maritimo - Estoril · TBD
@@ -586,7 +1163,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-estoril-gil-vicente-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج29 | 
@@ -596,7 +1173,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-estoril-gil-vicente@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Estoril - Gil Vicente · TBD
@@ -606,7 +1183,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-vitoria-guimaraes-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج30 | 
@@ -616,7 +1193,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-vitoria-guimaraes-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Vitoria Guimaraes - Estoril · TBD
@@ -626,7 +1203,7 @@ LOCATION:Estádio D. Afonso Henriques\, Guimarães
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-santa-clara-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج31 | 
@@ -636,7 +1213,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-santa-clara-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Santa Clara - Estoril · TBD
@@ -646,7 +1223,7 @@ LOCATION:Estádio de São Miguel\, Ponta Delgada
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-estoril-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج32 | 
@@ -656,7 +1233,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-estoril-sporting-portugal@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Estoril - Sporting Portugal · TBD
@@ -666,7 +1243,7 @@ LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-alverca-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج33 | 
@@ -676,7 +1253,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-alverca-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Alverca - Estoril · TBD
@@ -686,7 +1263,7 @@ LOCATION:Complexo Desportivo FC Alverca\, Alverca do Ribatejo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-estoril-estrela-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:ESTORIL | الدوري البرتغالي الممتاز | ج34 | 
@@ -696,7 +1273,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-estoril-estrela@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Estoril - Estrela · TBD

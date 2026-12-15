@@ -1,0 +1,503 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lorient · كوب دي فرانس
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20150103-us-avranches-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150103
+DTEND;VALUE=DATE:20150104
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 | ✈️ | US Av
+ ranches 🇫🇷
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade René Fenouillère\, Avranches
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20150103-us-avranches-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150103T170000Z
+DTEND:20150103T184500Z
+SUMMARY:US Avranches 1-0 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade René Fenouillère\, Avranches
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160103-lorient-tours-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160103
+DTEND;VALUE=DATE:20160104
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 | 🏟️ | Tour
+ s 🇫🇷
+DESCRIPTION:ضربة البداية: 14:15 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160103-lorient-tours@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160103T131500Z
+DTEND:20160103T150000Z
+SUMMARY:Lorient 3-2 Tours
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160120-boulogne-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 | ✈️ | Boulo
+ gne 🇫🇷
+DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade de la Libération\, Boulogne-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160120-boulogne-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160120T183000Z
+DTEND:20160120T201500Z
+SUMMARY:Boulogne 1-3 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade de la Libération\, Boulogne-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160210-sarre-union-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160210
+DTEND;VALUE=DATE:20160211
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ16 | ✈️ | Sarre
+ -Union 🇫🇷
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Omnisports\, Sarre-Union
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160210-sarre-union-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160210T180000Z
+DTEND:20160210T194500Z
+SUMMARY:Sarre-Union 0-4 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Omnisports\, Sarre-Union
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160302-lorient-gazelec-ajaccio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:LORIENT | كوب دي فرانس | ربع النهائي | 🏟️ 
+ | Gazélec Ajaccio 🇫🇷
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160302-lorient-gazelec-ajaccio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160302T180000Z
+DTEND:20160302T194500Z
+SUMMARY:Lorient 3-0 Gazélec Ajaccio
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160419-lorient-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160419
+DTEND;VALUE=DATE:20160420
+SUMMARY:LORIENT | كوب دي فرانس | نصف النهائي | 🏟️ 
+ | Paris Saint-Germain 🇫🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160419-lorient-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160419T190000Z
+DTEND:20160419T204500Z
+SUMMARY:Lorient 0-1 Paris Saint-Germain
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170108-lorient-nice-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 - المجموع
+ ة A | 🏟️ | Nice 🇫🇷
+DESCRIPTION:ضربة البداية: 14:15 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170108-lorient-nice@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170108T131500Z
+DTEND:20170108T150000Z
+SUMMARY:Lorient 2-1 Nice
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170131-chateauroux-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170131
+DTEND;VALUE=DATE:20170201
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 | ✈️ | Chât
+ eauroux 🇫🇷
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Gaston Petit\, Châteauroux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170131-chateauroux-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170131T170000Z
+DTEND:20170131T184500Z
+SUMMARY:Châteauroux 2-3 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Gaston Petit\, Châteauroux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170228-bordeaux-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170228
+DTEND;VALUE=DATE:20170301
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ16 | ✈️ | Borde
+ aux 🇫🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Matmut Atlantique\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170228-bordeaux-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170228T200000Z
+DTEND:20170228T214500Z
+SUMMARY:Bordeaux 2-1 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Matmut Atlantique\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-stella-maris-douarnenez-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:LORIENT | كوب دي فرانس | الدور 7 - Group 7A | ✈️
+  | Stella Maris Douarnenez 🇫🇷
+DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Xavier Trellu\, Douarnenez
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-stella-maris-douarnenez-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171112T133000Z
+DTEND:20171112T151500Z
+SUMMARY:Stella Maris Douarnenez 0-4 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Xavier Trellu\, Douarnenez
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-sene-fc-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171202
+DTEND;VALUE=DATE:20171203
+SUMMARY:LORIENT | كوب دي فرانس | الدور 8 - Group 8B | ✈️
+  | Séné FC 🇫🇷
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade de la Rabine\, Vannes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-sene-fc-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171202T170000Z
+DTEND:20171202T184500Z
+SUMMARY:Séné FC 1-6 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade de la Rabine\, Vannes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180107-angers-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 - Group 9D | ✈
+ ️ | Angers 🇫🇷
+DESCRIPTION:ضربة البداية: 14:15 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Raymond Kopa\, Angers
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180107-angers-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180107T131500Z
+DTEND:20180107T150000Z
+SUMMARY:Angers 0-2 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Raymond Kopa\, Angers
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180124-montpellier-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180124
+DTEND;VALUE=DATE:20180125
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 | ✈️ | Montp
+ ellier 🇫🇷
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180124-montpellier-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180124T173000Z
+DTEND:20180124T191500Z
+SUMMARY:Montpellier 4-3 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181118-us-saint-malo-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181118
+DTEND;VALUE=DATE:20181119
+SUMMARY:LORIENT | كوب دي فرانس | الدور 7 - Group 7C | ✈️
+  | US Saint-Malo 🇫🇷
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade de Marville\, Saint-Malo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181118-us-saint-malo-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181118T153000Z
+DTEND:20181118T171500Z
+SUMMARY:US Saint-Malo 1-0 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade de Marville\, Saint-Malo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-lorient-guingamp-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:LORIENT | كوب دي فرانس | الدور 7 - Group 7H | 🏟
+ ️ | Guingamp 🇫🇷
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-lorient-guingamp@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191116T163000Z
+DTEND:20191116T181500Z
+SUMMARY:Lorient 3-0 Guingamp
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-stade-pontivyen-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191207
+DTEND;VALUE=DATE:20191208
+SUMMARY:LORIENT | كوب دي فرانس | الدور 8 - Group 8D | ✈️
+  | Stade Pontivyen 🇫🇷
+DESCRIPTION:ضربة البداية: 14:15 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Faubourg de Verdun\, Pontivy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-stade-pontivyen-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191207T131500Z
+DTEND:20191207T150000Z
+SUMMARY:Stade Pontivyen 0-1 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Faubourg de Verdun\, Pontivy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200105-lorient-brest-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 - Group 9D | 
+ 🏟️ | Brest 🇫🇷
+DESCRIPTION:ضربة البداية: 14:15 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200105-lorient-brest@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200105T131500Z
+DTEND:20200105T150000Z
+SUMMARY:Lorient 2-1 Brest
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200119-lorient-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200119
+DTEND;VALUE=DATE:20200120
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 | 🏟️ | Pari
+ s Saint-Germain 🇫🇷
+DESCRIPTION:ضربة البداية: 20:55 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200119-lorient-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200119T195500Z
+DTEND:20200119T214000Z
+SUMMARY:Lorient 0-1 Paris Saint-Germain
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210209-lorient-paris-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210209
+DTEND;VALUE=DATE:20210210
+SUMMARY:LORIENT | كوب دي فرانس | Professional path - المجمو
+ عة E | 🏟️ | Paris FC 🇫🇷
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210209-lorient-paris-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210209T173000Z
+DTEND:20210209T191500Z
+SUMMARY:Lorient 2-1 Paris FC
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210306-le-puy-foot-43-auvergne-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 - المجموع
+ ة D | ✈️ | Le Puy Foot 43 Auvergne 🇫🇷
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Charles Massot\, Le Puy-en-Velay
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210306-le-puy-foot-43-auvergne-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210306T153000Z
+DTEND:20210306T171500Z
+SUMMARY:Le Puy Foot 43 Auvergne 1-0 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Charles Massot\, Le Puy-en-Velay
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211218-rennes-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 - المجموع
+ ة A | ✈️ | Rennes 🇫🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211218-rennes-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211218T200000Z
+DTEND:20211218T214500Z
+SUMMARY:Rennes 1-0 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230108-as-la-chataigneraie-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 - المجموع
+ ة B | ✈️ | AS La Châtaigneraie 🇫🇷
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Henri Desgrange\, La Roche-sur-Yon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230108-as-la-chataigneraie-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230108T143000Z
+DTEND:20230108T161500Z
+SUMMARY:AS La Châtaigneraie 0-6 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Henri Desgrange\, La Roche-sur-Yon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230121-bastia-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230121
+DTEND;VALUE=DATE:20230122
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 | ✈️ | Basti
+ a 🇫🇷
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Armand-Cesari\, Bastia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230121-bastia-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230121T170000Z
+DTEND:20230121T184500Z
+SUMMARY:Bastia 1-1 Lorient
+DESCRIPTION:كوب دي فرانس\nLorient won 4–1 on penalties.
+LOCATION:Stade Armand-Cesari\, Bastia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230209-lorient-lens-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230209
+DTEND;VALUE=DATE:20230210
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ16 | 🏟️ | Lens
+  🇫🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230209-lorient-lens@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230209T200000Z
+DTEND:20230209T214500Z
+SUMMARY:Lorient 1-1 Lens
+DESCRIPTION:كوب دي فرانس\nLens won 4–2 on penalties.
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240106-sochaux-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ64 - المجموع
+ ة B | ✈️ | Sochaux 🇫🇷
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Auguste-Bonal\, Montbéliard
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240106-sochaux-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240106T170000Z
+DTEND:20240106T184500Z
+SUMMARY:Sochaux 2-1 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Auguste-Bonal\, Montbéliard
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250115-cannes-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:LORIENT | كوب دي فرانس | دور الـ32 | ✈️ | Canne
+ s 🇫🇷
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كوب دي 
+ فرانس\nالملعب: Stade Pierre de Coubertin\, Cannes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250115-cannes-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250115T173000Z
+DTEND:20250115T191500Z
+SUMMARY:Cannes 2-1 Lorient
+DESCRIPTION:كوب دي فرانس
+LOCATION:Stade Pierre de Coubertin\, Cannes
+END:VEVENT
+END:VCALENDAR

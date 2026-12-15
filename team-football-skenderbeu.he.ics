@@ -1,0 +1,297 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Skënderbeu · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Albanian Cup.
+X-SPORTCAL-COMBINED:europa,kupashqiperise
+BEGIN:VEVENT
+UID:europa-20150917-skenderbeu-besiktas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ1 | 🏟️ | Beşikt
+ aş 🇹🇷
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20150917-skenderbeu-besiktas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150917T190500Z
+DTEND:20150917T205000Z
+SUMMARY:Skënderbeu 0-1 Beşiktaş
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-lokomotiv-moscow-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151001
+DTEND;VALUE=DATE:20151002
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ2 | ✈️ | Lokomoti
+ v Moscow
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-lokomotiv-moscow-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151001T170000Z
+DTEND:20151001T184500Z
+SUMMARY:Lokomotiv Moscow 2-0 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-sporting-portugal-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151022
+DTEND;VALUE=DATE:20151023
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ3 | ✈️ | Sporting
+  Portugal 🇵🇹
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Estádio José Alvalade\, Lis
+ bon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-sporting-portugal-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151022T170000Z
+DTEND:20151022T184500Z
+SUMMARY:Sporting Portugal 5-1 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-skenderbeu-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151105
+DTEND;VALUE=DATE:20151106
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ4 | 🏟️ | Sportin
+ g Portugal 🇵🇹
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-skenderbeu-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151105T200500Z
+DTEND:20151105T215000Z
+SUMMARY:Skënderbeu 3-0 Sporting Portugal
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-besiktas-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151126
+DTEND;VALUE=DATE:20151127
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ5 | ✈️ | Beşikta
+ ş 🇹🇷
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Atatürk Olympic Stadium\, Is
+ tanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-besiktas-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151126T180000Z
+DTEND:20151126T194500Z
+SUMMARY:Beşiktaş 2-0 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-skenderbeu-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151210
+DTEND;VALUE=DATE:20151211
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ6 | 🏟️ | Lokomot
+ iv Moscow
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-skenderbeu-lokomotiv-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151210T200500Z
+DTEND:20151210T215000Z
+SUMMARY:Skënderbeu 0-3 Lokomotiv Moscow
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-dynamo-kyiv-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ1 | ✈️ | Dynamo K
+ yiv
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: NSC Olimpiyskiy Stadium\, Kyi
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-dynamo-kyiv-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T170000Z
+DTEND:20170914T184500Z
+SUMMARY:Dynamo Kyiv 3-1 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:NSC Olimpiyskiy Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-skenderbeu-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ2 | 🏟️ | Young B
+ oys
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-skenderbeu-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T190500Z
+DTEND:20170928T205000Z
+SUMMARY:Skënderbeu 1-1 Young Boys
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-skenderbeu-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ3 | 🏟️ | Partiza
+ n Belgrade
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-skenderbeu-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T190500Z
+DTEND:20171019T205000Z
+SUMMARY:Skënderbeu 0-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-partizan-belgrade-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ4 | ✈️ | Partizan
+  Belgrade
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-partizan-belgrade-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T180000Z
+DTEND:20171102T194500Z
+SUMMARY:Partizan Belgrade 2-0 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-skenderbeu-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ5 | 🏟️ | Dynamo 
+ Kyiv
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-skenderbeu-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T200500Z
+DTEND:20171123T215000Z
+SUMMARY:Skënderbeu 3-2 Dynamo Kyiv
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-young-boys-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:SKËNDERBEU | הליגה האירופית | מ6 | ✈️ | Young Bo
+ ys
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-young-boys-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T180000Z
+DTEND:20171207T194500Z
+SUMMARY:Young Boys 2-1 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-skenderbeu-naftetari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:SKËNDERBEU | גביע אלבניה | 1/32 גמר | 🏟️ | Naft
+ ëtari 🇦🇱
+DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · גביע אלב
+ ניה\nאצטדיון: Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-skenderbeu-naftetari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20261006T113000Z
+DTEND:20261006T131500Z
+SUMMARY:Skënderbeu 4-1 Naftëtari
+DESCRIPTION:גביע אלבניה
+LOCATION:Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-skenderbeu-apolonia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:SKËNDERBEU | גביע אלבניה | 1/16 גמר | 🏟️ | Apolo
+ nia 🇦🇱
+DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · גביע אלב
+ ניה\nאצטדיון: Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261117-skenderbeu-apolonia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20261117T120000Z
+DTEND:20261117T134500Z
+SUMMARY:Skënderbeu 2-1 Apolonia
+DESCRIPTION:גביע אלבניה
+LOCATION:Skënderbeu Stadium\, Korçë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-partizani-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:SKËNDERBEU | גביע אלבניה | שמינית גמר | ✈️ 
+ | Partizani 🇦🇱
+DESCRIPTION:השעה ממתינה לאישור · גביע אלבניה
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-partizani-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Partizani - Skënderbeu · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · גביע אלבניה
+LOCATION:Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+END:VCALENDAR

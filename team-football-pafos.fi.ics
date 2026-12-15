@@ -4,12 +4,316 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Pafos · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, First Division\, C
- ypriot Cup.
-X-SPORTCAL-COMBINED:conference,cyfirstdiv,cypriotcup
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, First 
+ Division\, Cypriot Cup.
+X-SPORTCAL-COMBINED:champions,conference,cyfirstdiv,cypriotcup
+BEGIN:VEVENT
+UID:conference-20241003-petrocub-hincesti-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:PAFOS | Konferenssiliiga | K1 | ✈️ | Petrocub Hîncești
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-petrocub-hincesti-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T190000Z
+DTEND:20241003T204500Z
+SUMMARY:Petrocub Hîncești 1-4 Pafos
+DESCRIPTION:UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-pafos-1-fc-heidenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:PAFOS | Konferenssiliiga | K2 | 🏟️ | 1. FC Heidenheim
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
+ nStadion: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-pafos-1-fc-heidenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T190000Z
+DTEND:20241024T204500Z
+SUMMARY:Pafos 0-1 1. FC Heidenheim
+DESCRIPTION:UEFA:n Konferenssiliiga
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-pafos-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:PAFOS | Konferenssiliiga | K3 | 🏟️ | Astana
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga\
+ nStadion: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-pafos-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:Pafos 1-0 Astana
+DESCRIPTION:UEFA:n Konferenssiliiga
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-acf-fiorentina-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:PAFOS | Konferenssiliiga | K4 | ✈️ | ACF Fiorentina
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-acf-fiorentina-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T200000Z
+DTEND:20241128T214500Z
+SUMMARY:ACF Fiorentina 3-2 Pafos
+DESCRIPTION:UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-pafos-celje-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:PAFOS | Konferenssiliiga | K5 | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
+ nStadion: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-pafos-celje@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T200000Z
+DTEND:20241212T214500Z
+SUMMARY:Pafos 2-0 Celje
+DESCRIPTION:UEFA:n Konferenssiliiga
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-fc-lugano-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:PAFOS | Konferenssiliiga | K6 | ✈️ | FC Lugano 🇨🇭
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
+ nStadion: Cornaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-fc-lugano-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:FC Lugano 2-2 Pafos
+DESCRIPTION:UEFA:n Konferenssiliiga
+LOCATION:Cornaredo Stadium\, Lugano
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-omonia-nicosia-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:PAFOS | Konferenssiliiga | Pudotuspelit | ✈️ | Omonia Nicosia 
+ 🇨🇾
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-omonia-nicosia-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250213T200000Z
+DTEND:20250213T214500Z
+SUMMARY:Omonia Nicosia 1-1 Pafos
+DESCRIPTION:UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-pafos-omonia-nicosia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250220
+DTEND;VALUE=DATE:20250221
+SUMMARY:PAFOS | Konferenssiliiga | Pudotuspelit | 🏟️ | Omonia Nicosia 
+ 🇨🇾
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga\
+ nStadion: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-pafos-omonia-nicosia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250220T174500Z
+DTEND:20250220T193000Z
+SUMMARY:Pafos 2-1 Omonia Nicosia
+DESCRIPTION:UEFA:n Konferenssiliiga
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250306-pafos-djurgarden-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:PAFOS | Konferenssiliiga | Neljännesvälierät | 🏟️ | Djurgå
+ rden
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
+ nStadion: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250306-pafos-djurgarden@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250306T200000Z
+DTEND:20250306T214500Z
+SUMMARY:Pafos 1-0 Djurgården
+DESCRIPTION:UEFA:n Konferenssiliiga
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250313-djurgarden-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250313
+DTEND;VALUE=DATE:20250314
+SUMMARY:PAFOS | Konferenssiliiga | Neljännesvälierät | ✈️ | Djurgår
+ den
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250313-djurgarden-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250313T174500Z
+DTEND:20250313T193000Z
+SUMMARY:Djurgården 3-0 Pafos
+DESCRIPTION:UEFA:n Konferenssiliiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250917-olympiakos-piraeus-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:PAFOS | Mestarien liiga | K1 | ✈️ | Olympiakos Piraeus 🇬🇷
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250917-olympiakos-piraeus-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250917T164500Z
+DTEND:20250917T183000Z
+SUMMARY:Olympiakos Piraeus 0-0 Pafos
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250930-pafos-bayern-munchen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:PAFOS | Mestarien liiga | K2 | 🏟️ | Bayern München 🇩🇪
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20250930-pafos-bayern-munchen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250930T190000Z
+DTEND:20250930T204500Z
+SUMMARY:Pafos 1-5 Bayern München
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251021-kairat-almaty-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:PAFOS | Mestarien liiga | K3 | ✈️ | Kairat Almaty 🇰🇿
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251021-kairat-almaty-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251021T164500Z
+DTEND:20251021T183000Z
+SUMMARY:Kairat Almaty 0-0 Pafos
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251105-pafos-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:PAFOS | Mestarien liiga | K4 | 🏟️ | Villarreal 🇪🇸
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251105-pafos-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251105T174500Z
+DTEND:20251105T193000Z
+SUMMARY:Pafos 1-0 Villarreal
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251126-pafos-as-monaco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251126
+DTEND;VALUE=DATE:20251127
+SUMMARY:PAFOS | Mestarien liiga | K5 | 🏟️ | AS Monaco 🇲🇨
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251126-pafos-as-monaco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251126T174500Z
+DTEND:20251126T193000Z
+SUMMARY:Pafos 2-2 AS Monaco
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251210-juventus-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:PAFOS | Mestarien liiga | K6 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20251210-juventus-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251210T200000Z
+DTEND:20251210T214500Z
+SUMMARY:Juventus 2-0 Pafos
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260121-chelsea-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:PAFOS | Mestarien liiga | K7 | ✈️ | Chelsea
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260121-chelsea-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260121T200000Z
+DTEND:20260121T214500Z
+SUMMARY:Chelsea 1-0 Pafos
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260128-pafos-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:PAFOS | Mestarien liiga | K8 | 🏟️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Mestarien liiga
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20260128-pafos-sk-slavia-praha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260128T200000Z
+DTEND:20260128T214500Z
+SUMMARY:Pafos 4-1 SK Slavia Praha
+DESCRIPTION:UEFA:n Mestarien liiga
+END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-karmiotissa-pano-polemidia-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K1 | ✈️ | Karmiotis
@@ -19,7 +323,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Ammochostos Epistro
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-karmiotissa-pano-polemidia-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Karmiotissa Pano Polemidia 0-3 Pafos
@@ -28,7 +332,7 @@ LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260907-pafos-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K2 | 🏟️ | Olympiak
@@ -38,7 +342,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Kyriakides
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260907-pafos-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:Pafos 0-0 Olympiakos Nicosia
@@ -47,7 +351,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260913-aek-larnaca-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K3 | ✈️ | AEK Larna
@@ -57,7 +361,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSZ Stadium\, Larna
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260913-aek-larnaca-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:AEK Larnaca 0-1 Pafos
@@ -66,7 +370,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260918-pafos-ael-limassol-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K4 | 🏟️ | AEL Lima
@@ -76,7 +380,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Kyriakides
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260918-pafos-ael-limassol@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Pafos 0-2 AEL Limassol
@@ -85,7 +389,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K5 | ✈️ | Anorthosi
@@ -95,7 +399,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Anorthosis Famagusta 1-3 Pafos
@@ -104,7 +408,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-atalanta-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:PAFOS | Konferenssiliiga | K1 | ✈️ | Atalanta 🇮🇹
@@ -113,7 +417,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-atalanta-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Atalanta 3-1 Pafos
@@ -122,7 +426,7 @@ LOCATION:New Balance Arena\, Bergamo
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-pafos-apoel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K6 | 🏟️ | APOEL 
@@ -132,7 +436,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Kyriakides
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-pafos-apoel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Pafos 0-0 APOEL
@@ -141,7 +445,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-pafos-riga-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:PAFOS | Konferenssiliiga | K2 | 🏟️ | Riga 🇱🇻
@@ -150,7 +454,7 @@ DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-pafos-riga@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:Pafos 1-1 Riga
@@ -159,7 +463,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261026-nea-salamis-famagusta-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K7 | ✈️ | Nea Salam
@@ -169,7 +473,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261026-nea-salamis-famagusta-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Nea Salamis Famagusta 0-0 Pafos
@@ -178,7 +482,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-apollon-limassol-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K8 | ✈️ | Apollon L
@@ -188,7 +492,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSO Stadium\, Limas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-apollon-limassol-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Apollon Limassol 2-2 Pafos
@@ -197,7 +501,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-fc-twente-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:PAFOS | Konferenssiliiga | K3 | ✈️ | FC Twente 🇳🇱
@@ -206,7 +510,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-fc-twente-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:FC Twente 3-1 Pafos
@@ -215,7 +519,7 @@ LOCATION:De Grolsch Veste
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-pafos-omonia-29m-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K9 | 🏟️ | Omonia 2
@@ -225,7 +529,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Kyriakides
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-pafos-omonia-29m@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Pafos 4-2 Omonia 29M
@@ -234,7 +538,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-aradippou-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K10 | ✈️ | Omonia A
@@ -244,7 +548,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Aradippou Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-aradippou-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Omonia Aradippou 1-2 Pafos
@@ -253,7 +557,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-pafos-fc-midtjylland-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:PAFOS | Konferenssiliiga | K4 | 🏟️ | FC Midtjylland 🇩🇰
@@ -262,7 +566,7 @@ DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-pafos-fc-midtjylland@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Pafos 0-2 FC Midtjylland
@@ -271,7 +575,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261129-pafos-aris-limassol-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K11 | 🏟️ | Aris Li
@@ -281,7 +585,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Kyriakides
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261129-pafos-aris-limassol@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Pafos 0-1 Aris Limassol
@@ -290,7 +594,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-omonia-nicosia-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K12 | ✈️ | Omonia N
@@ -300,7 +604,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSP Stadium\, Nicos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-omonia-nicosia-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Omonia Nicosia 0-0 Pafos
@@ -309,7 +613,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261206-pafos-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K13 | 🏟️ | Krasava
@@ -319,7 +623,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Kyriakides
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261206-pafos-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Pafos 2-0 Krasava ENY Ypsonas
@@ -328,7 +632,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-mjallby-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:PAFOS | Konferenssiliiga | K5 | ✈️ | Mjällby 🇸🇪
@@ -337,7 +641,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-mjallby-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Mjällby 0-1 Pafos
@@ -346,7 +650,7 @@ LOCATION:Strandvallen\, Sölvesborg
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261214-pafos-karmiotissa-pano-polemidia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K14 | 🏟️ | Karmiot
@@ -356,7 +660,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261214-pafos-karmiotissa-pano-polemidia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261214T170000Z
 DTEND:20261214T184500Z
 SUMMARY:Pafos 7-1 Karmiotissa Pano Polemidia
@@ -365,7 +669,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-pafos-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:PAFOS | Konferenssiliiga | K6 | 🏟️ | Heart of Midlothian 🇬
@@ -375,7 +679,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-pafos-heart-of-midlothian@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Pafos - Heart of Midlothian
@@ -384,7 +688,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261221-olympiakos-nicosia-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K15 | ✈️ | Olympiak
@@ -394,7 +698,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261221-olympiakos-nicosia-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261221T170000Z
 DTEND:20261221T184500Z
 SUMMARY:Olympiakos Nicosia - Pafos
@@ -403,7 +707,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-pafos-aek-larnaca-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K16 | 🏟️ | AEK Lar
@@ -413,7 +717,7 @@ DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-pafos-aek-larnaca@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270102T160000Z
 DTEND:20270102T174500Z
 SUMMARY:Pafos - AEK Larnaca
@@ -422,7 +726,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-ael-limassol-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K17 | ✈️ | AEL Lima
@@ -432,7 +736,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-ael-limassol-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270108T170000Z
 DTEND:20270108T184500Z
 SUMMARY:AEL Limassol - Pafos
@@ -441,7 +745,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K18 | 🏟️ | Anortho
@@ -451,7 +755,7 @@ DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270112T160000Z
 DTEND:20270112T174500Z
 SUMMARY:Pafos - Anorthosis Famagusta
@@ -460,7 +764,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-apoel-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K19 | ✈️ | APOEL 
@@ -470,7 +774,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-apoel-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270117T170000Z
 DTEND:20270117T184500Z
 SUMMARY:APOEL - Pafos
@@ -479,7 +783,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270123-pafos-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K20 | 🏟️ | Nea Sal
@@ -489,7 +793,7 @@ DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270123-pafos-nea-salamis-famagusta@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270123T140000Z
 DTEND:20270123T154500Z
 SUMMARY:Pafos - Nea Salamis Famagusta
@@ -498,7 +802,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-nea-salamis-famagusta-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:PAFOS | Kyproksen cup | Toinen kierros | ✈️ | Nea Salamis Famag
@@ -507,7 +811,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen cup
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-nea-salamis-famagusta-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Nea Salamis Famagusta - Pafos · TBD
@@ -517,7 +821,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-pafos-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K21 | 🏟️ | Apollon
@@ -527,7 +831,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-pafos-apollon-limassol@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270131T170000Z
 DTEND:20270131T184500Z
 SUMMARY:Pafos - Apollon Limassol
@@ -536,7 +840,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-29m-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K22 | ✈️ | Omonia 2
@@ -545,7 +849,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-29m-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Omonia 29M - Pafos · TBD
@@ -555,7 +859,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-pafos-omonia-aradippou-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K23 | 🏟️ | Omonia 
@@ -564,7 +868,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-pafos-omonia-aradippou@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Pafos - Omonia Aradippou · TBD
@@ -574,7 +878,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-aris-limassol-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K24 | ✈️ | Aris Lim
@@ -583,7 +887,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-aris-limassol-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Aris Limassol - Pafos · TBD
@@ -593,7 +897,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-pafos-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K25 | 🏟️ | Omonia 
@@ -602,7 +906,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-pafos-omonia-nicosia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Pafos - Omonia Nicosia · TBD
@@ -612,7 +916,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-krasava-eny-ypsonas-pafos-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:PAFOS | Kyproksen ensimmäinen divisioona | K26 | ✈️ | Krasava 
@@ -621,7 +925,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-krasava-eny-ypsonas-pafos@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Krasava ENY Ypsonas - Pafos · TBD

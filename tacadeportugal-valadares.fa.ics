@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valadares · جام حذفی پرتغال
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-coimbroes-valadares-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:VALADARES | جام حذفی پرتغال | دور اول | ✈️ |
+  Coimbrões 🇵🇹
+DESCRIPTION:جام حذفی پرتغال\nورزشگاه: Parque Silva Mato
+ s\, Coimbrões\, Santa Marinha
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-coimbroes-valadares@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:Coimbrões 1-2 Valadares
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Parque Silva Matos\, Coimbrões\, Santa Marinha
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201028-felgueiras-1932-valadares-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:VALADARES | جام حذفی پرتغال | دور دوم | ✈️ |
+  Felgueiras 1932 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Dr. Machado de Matos\, Felgueiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201028-felgueiras-1932-valadares@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201028T150000Z
+DTEND:20201028T164500Z
+SUMMARY:Felgueiras 1932 2-1 Valadares
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Dr. Machado de Matos\, Felgueiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210926-sp-ideal-valadares-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:VALADARES | جام حذفی پرتغال | دور دوم | ✈️ |
+  Sp. Ideal 🇵🇹
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Estádio Municipal da Ribeira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210926-sp-ideal-valadares@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210926T100000Z
+DTEND:20210926T114500Z
+SUMMARY:Sp. Ideal 0-3 Valadares
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Estádio Municipal da Ribeira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211016-valadares-casa-pia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:VALADARES | جام حذفی پرتغال | دور سوم | 🏟️ 
+ | Casa Pia 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی پرتغال
+ \nورزشگاه: Complexo Desportivo Valadares\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211016-valadares-casa-pia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211016T140000Z
+DTEND:20211016T154500Z
+SUMMARY:Valadares 1-3 Casa Pia
+DESCRIPTION:جام حذفی پرتغال
+LOCATION:Complexo Desportivo Valadares\, Vila Nova de Gaia
+END:VEVENT
+END:VCALENDAR

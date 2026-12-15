@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASA Tel Aviv · لیگ قهرمانان زنان اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20110927-asa-tel-aviv-torres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110927
+DTEND;VALUE=DATE:20110928
+SUMMARY:ASA TEL AVIV | لیگ قهرمانان زنان اروپا | مرح
+ له یک‌شانزدهم نهایی | 🏟️ | Torres
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ قهرمانان زن
+ ان اروپا\nورزشگاه: Ness Ziona Stadium\, Ness Ziona
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20110927-asa-tel-aviv-torres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110927T150000Z
+DTEND:20110927T164500Z
+SUMMARY:ASA Tel Aviv 0-2 Torres
+DESCRIPTION:لیگ قهرمانان زنان اروپا
+LOCATION:Ness Ziona Stadium\, Ness Ziona
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20111005-torres-asa-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:ASA TEL AVIV | لیگ قهرمانان زنان اروپا | مرح
+ له یک‌شانزدهم نهایی | ✈️ | Torres
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ قهرمانان زن
+ ان اروپا\nورزشگاه: Vanni Sanna\, Sassari
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20111005-torres-asa-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111005T100000Z
+DTEND:20111005T114500Z
+SUMMARY:Torres 3-2 ASA Tel Aviv
+DESCRIPTION:لیگ قهرمانان زنان اروپا
+LOCATION:Vanni Sanna\, Sassari
+END:VEVENT
+END:VCALENDAR

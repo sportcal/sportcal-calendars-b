@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Auxerre · لیگ قهرمانان اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-20100915-ac-milan-auxerre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:AUXERRE | لیگ قهرمانان اروپا | ه1 | ✈️ | AC Mi
+ lan 🇮🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100915-ac-milan-auxerre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100915T184500Z
+DTEND:20100915T203000Z
+SUMMARY:AC Milan 2-0 Auxerre
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100928-auxerre-real-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100928
+DTEND;VALUE=DATE:20100929
+SUMMARY:AUXERRE | لیگ قهرمانان اروپا | ه2 | 🏟️ | Real
+  Madrid 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100928-auxerre-real-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100928T184500Z
+DTEND:20100928T203000Z
+SUMMARY:Auxerre 0-1 Real Madrid
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101019-ajax-auxerre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101019
+DTEND;VALUE=DATE:20101020
+SUMMARY:AUXERRE | لیگ قهرمانان اروپا | ه3 | ✈️ | Ajax 
+ 🇳🇱
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101019-ajax-auxerre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101019T184500Z
+DTEND:20101019T203000Z
+SUMMARY:Ajax 2-1 Auxerre
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101103-auxerre-ajax-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101103
+DTEND;VALUE=DATE:20101104
+SUMMARY:AUXERRE | لیگ قهرمانان اروپا | ه4 | 🏟️ | Ajax
+  🇳🇱
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101103-auxerre-ajax@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101103T194500Z
+DTEND:20101103T213000Z
+SUMMARY:Auxerre 2-1 Ajax
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101123-auxerre-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101123
+DTEND;VALUE=DATE:20101124
+SUMMARY:AUXERRE | لیگ قهرمانان اروپا | ه5 | 🏟️ | AC M
+ ilan 🇮🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101123-auxerre-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101123T194500Z
+DTEND:20101123T213000Z
+SUMMARY:Auxerre 0-2 AC Milan
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101208-real-madrid-auxerre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101208
+DTEND;VALUE=DATE:20101209
+SUMMARY:AUXERRE | لیگ قهرمانان اروپا | ه6 | ✈️ | Real 
+ Madrid 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101208-real-madrid-auxerre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101208T194500Z
+DTEND:20101208T213000Z
+SUMMARY:Real Madrid 4-0 Auxerre
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+END:VCALENDAR

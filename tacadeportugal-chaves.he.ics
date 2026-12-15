@@ -7,8 +7,294 @@ X-WR-CALNAME:Chaves · גביע פורטוגל
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20120826-infesta-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב ראשון | ✈️ |
+  Infesta 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Parque de Jogos Manuel Ramos\, Senhora da Hora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-infesta-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Infesta 2-2 Chaves
+DESCRIPTION:גביע פורטוגל\nChaves won 5–3 on penalties.
+LOCATION:Parque de Jogos Manuel Ramos\, Senhora da Hora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-chaves-tirsense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שני | 🏟️ | Ti
+ rsense 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio Municipal Eng. Manuel Branco Teixeira\,
+  Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-chaves-tirsense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Chaves 0-2 Tirsense
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Municipal Eng. Manuel Branco Teixeira\, Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-pedras-salgadas-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שלישי | ✈️ |
+  Pedras Salgadas 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio da Portelinha\, Pedras Salgadas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-pedras-salgadas-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181021T140000Z
+DTEND:20181021T154500Z
+SUMMARY:Pedras Salgadas 1-4 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio da Portelinha\, Pedras Salgadas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181125-santa-clara-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181125
+DTEND;VALUE=DATE:20181126
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב רביעי | ✈️ |
+  Santa Clara 🇵🇹
+DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio de São Migue
+ l\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181125-santa-clara-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181125
+DTEND;VALUE=DATE:20181126
+SUMMARY:Santa Clara 1-2 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio de São Miguel\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181219-desportivo-das-aves-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב חמישי | ✈️ |
+  Desportivo das Aves 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181219-desportivo-das-aves-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181219T160000Z
+DTEND:20181219T174500Z
+SUMMARY:Desportivo das Aves 2-0 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-mirandela-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שני | ✈️ | Mir
+ andela 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio São Sebastião\, Mirandela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-mirandela-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Mirandela 1-2 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio São Sebastião\, Mirandela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-chaves-boavista-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191020
+DTEND;VALUE=DATE:20191021
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שלישי | 🏟️ 
+ | Boavista 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio Municipal Eng. Manuel Branco Teixeira\,
+  Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-chaves-boavista@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191020T150000Z
+DTEND:20191020T164500Z
+SUMMARY:Chaves 2-1 Boavista
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Municipal Eng. Manuel Branco Teixeira\, Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191124-chaves-belenenses-sad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191124
+DTEND;VALUE=DATE:20191125
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב רביעי | 🏟️ 
+ | Belenenses SAD 🇵🇹
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio Municipal Eng. Manuel Branco Teixeira\,
+  Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191124-chaves-belenenses-sad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191124T200000Z
+DTEND:20191124T214500Z
+SUMMARY:Chaves 1-0 Belenenses SAD
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Municipal Eng. Manuel Branco Teixeira\, Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191217-academico-viseu-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב חמישי | ✈️ |
+  Academico Viseu 🇵🇹
+DESCRIPTION:שריקת פתיחה: 15:15 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191217-academico-viseu-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T141500Z
+DTEND:20191217T160000Z
+SUMMARY:Academico Viseu 1-0 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-espinho-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שני | ✈️ | Esp
+ inho 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio Marques da Silva\, Ovar
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-espinho-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Espinho 1-0 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Marques da Silva\, Ovar
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-felgueiras-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שני | ✈️ | Fel
+ gueiras 🇵🇹
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio Dr. Machado de Matos\, Felgueiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-felgueiras-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T190000Z
+DTEND:20210925T204500Z
+SUMMARY:Felgueiras 2-0 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Dr. Machado de Matos\, Felgueiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221016-valadares-gaia-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שלישי | ✈️ |
+  Valadares Gaia 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Complexo Desportivo Valadares\, Valadares
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221016-valadares-gaia-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221016T140000Z
+DTEND:20221016T154500Z
+SUMMARY:Valadares Gaia 3-2 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Complexo Desportivo Valadares\, Valadares
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-limianos-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שני | ✈️ | Lim
+ ianos 🇵🇹
+DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio Municipal do 
+ Cruzeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-limianos-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Limianos 0-2 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Municipal do Cruzeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-chaves-lusitania-de-lourosa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב שלישי | 🏟️ 
+ | Lusitânia de Lourosa 🇵🇹
+DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio Municipal de 
+ Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-chaves-lusitania-de-lourosa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Chaves 2-0 Lusitânia de Lourosa
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Municipal de Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241123-casa-pia-chaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:CHAVES | גביע פורטוגל | סיבוב רביעי | ✈️ |
+  Casa Pia 🇵🇹
+DESCRIPTION:גביע פורטוגל
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241123-casa-pia-chaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:Casa Pia 3-0 Chaves
+DESCRIPTION:גביע פורטוגל
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260920-guarda-fc-chaves-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CHAVES | גביע פורטוגל | סיבוב שני | ✈️ | Gua
@@ -17,7 +303,7 @@ DESCRIPTION:גביע פורטוגל\nאצטדיון: Doosan Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-guarda-fc-chaves@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Guarda FC 2-3 Chaves
@@ -26,7 +312,7 @@ LOCATION:Doosan Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261016-chaves-marialvas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:CHAVES | גביע פורטוגל | סיבוב שלישי | 🏟️ 
@@ -36,7 +322,7 @@ DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio Municipal de
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261016-chaves-marialvas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Chaves 2-1 Marialvas
@@ -45,7 +331,7 @@ LOCATION:Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CHAVES | גביע פורטוגל | סיבוב רביעי | ✈️ |
@@ -54,7 +340,7 @@ DESCRIPTION:גביע פורטוגל\nאצטדיון: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Maritimo 0-0 Chaves

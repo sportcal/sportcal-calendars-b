@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pontivy · קופ דה פראנס
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-a-s-pirae-dh-pontivy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:PONTIVY | קופ דה פראנס | סיבוב 7 | ✈️ | A.S. Pir
+ ae (DH) 🇫🇷
+DESCRIPTION:שריקת פתיחה: 01:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Pater Te Hono Nui\, Pirae\, Tahiti
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-a-s-pirae-dh-pontivy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T000000Z
+DTEND:20151115T014500Z
+SUMMARY:A.S. Pirae (DH) 5-6 Pontivy
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Pater Te Hono Nui\, Pirae\, Tahiti
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-saint-malo-pontivy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:PONTIVY | קופ דה פראנס | סיבוב 8 | ✈️ | Saint-Ma
+ lo 🇫🇷
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade de Marville\, Saint-Malo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-saint-malo-pontivy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Saint-Malo 3-0 Pontivy
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade de Marville\, Saint-Malo
+END:VEVENT
+END:VCALENDAR

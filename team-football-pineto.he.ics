@@ -1,0 +1,700 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pineto · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie C.
+X-SPORTCAL-COMBINED:coppa,seriecb
+BEGIN:VEVENT
+UID:coppa-20200923-feralpisalo-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:PINETO | קופה איטליה | סיבוב ראשון | ✈️ | F
+ eralpisalò 🇮🇹
+DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · קופה איט
+ ליה\nאצטדיון: Stadio Lino Turina\, Salò
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-feralpisalo-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200923T163000Z
+DTEND:20200923T181500Z
+SUMMARY:Feralpisalò 1-0 Pineto
+DESCRIPTION:קופה איטליה
+LOCATION:Stadio Lino Turina\, Salò
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260823-latina-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:PINETO | Serie C · Girone B | מ1 | ✈️ | Latina 🇮🇹
+DESCRIPTION:סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260823-latina-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:Latina 0-0 Pineto
+DESCRIPTION:סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260829-pineto-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:PINETO | Serie C · Girone B | מ2 | 🏟️ | Livorno 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260829-pineto-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Pineto 0-0 Livorno
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260906-perugia-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:PINETO | Serie C · Girone B | מ3 | ✈️ | Perugia 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260906-perugia-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Perugia 2-1 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260912-pineto-sambenedettese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:PINETO | Serie C · Girone B | מ4 | 🏟️ | Sambenedettese 🇮
+ 🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260912-pineto-sambenedettese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Pineto 2-1 Sambenedettese
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260916-pineto-forli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:PINETO | Serie C · Girone B | מ5 | 🏟️ | Forlì 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260916-pineto-forli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Pineto 1-1 Forlì
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260920-campobasso-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:PINETO | Serie C · Girone B | מ6 | ✈️ | Campobasso 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Stadio Antonio Molina
+ ri
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260920-campobasso-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Campobasso 2-2 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260926-pineto-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:PINETO | Serie C · Girone B | מ7 | 🏟️ | Grosseto 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260926-pineto-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Pineto 0-4 Grosseto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261004-guidonia-montecelio-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:PINETO | Serie C · Girone B | מ8 | ✈️ | Guidonia Montecelio 
+ 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Città dell'Aria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261004-guidonia-montecelio-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Guidonia Montecelio 1-0 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Città dell'Aria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261017-pianese-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:PINETO | Serie C · Girone B | מ10 | ✈️ | Pianese 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261017-pianese-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Pianese 0-0 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261020-pineto-reggiana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:PINETO | Serie C · Girone B | מ9 | 🏟️ | Reggiana 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261020-pineto-reggiana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Pineto 2-0 Reggiana
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261023-pineto-gubbio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:PINETO | Serie C · Girone B | מ11 | 🏟️ | Gubbio 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261023-pineto-gubbio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Pineto 1-0 Gubbio
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261101-ravenna-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:PINETO | Serie C · Girone B | מ12 | ✈️ | Ravenna 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Bruno Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261101-ravenna-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Ravenna 2-1 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Bruno Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261109-pineto-vis-pesaro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:PINETO | Serie C · Girone B | מ13 | 🏟️ | Vis Pesaro 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261109-pineto-vis-pesaro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Pineto 1-0 Vis Pesaro
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261121-pineto-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:PINETO | Serie C · Girone B | מ15 | 🏟️ | Pescara 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261121-pineto-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Pineto 1-1 Pescara
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261125-atalanta-u23-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:PINETO | Serie C · Girone B | מ14 | ✈️ | Atalanta U23 🇮
+ 🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Comunale (Caravaggio)
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261125-atalanta-u23-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Atalanta U23 1-1 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Comunale (Caravaggio)
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261129-spezia-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:PINETO | Serie C · Girone B | מ16 | ✈️ | Spezia 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261129-spezia-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Spezia 2-1 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261206-ostiamare-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PINETO | Serie C · Girone B | מ17 | ✈️ | Ostiamare 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pasquale Giannattasio
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261206-ostiamare-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Ostiamare 0-2 Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pasquale Giannattasio
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261212-pineto-torres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PINETO | Serie C · Girone B | מ18 | 🏟️ | Torres 🇮🇹
+DESCRIPTION:סרייה C · Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261212-pineto-torres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Pineto 2-0 Torres
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261219-vado-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:PINETO | Serie C · Girone B | מ19 | ✈️ | Vado 🇮🇹
+DESCRIPTION:שריקת פתיחה: 17:30 (Europe/Madrid) · סרייה C ·
+  Girone B\nאצטדיון: Ferruccio Chittolina
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20261219-vado-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20261219T163000Z
+DTEND:20261219T181500Z
+SUMMARY:Vado - Pineto
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Ferruccio Chittolina
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270104-pineto-latina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:PINETO | Serie C · Girone B | מ20 | 🏟️ | Latina 🇮🇹
+DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · סרייה C ·
+  Girone B\nאצטדיון: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270104-pineto-latina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20270104T193000Z
+DTEND:20270104T211500Z
+SUMMARY:Pineto - Latina
+DESCRIPTION:סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270110-livorno-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:PINETO | Serie C · Girone B | מ21 | ✈️ | Livorno 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270110-livorno-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Livorno - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Armando Picchi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270117-pineto-perugia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:PINETO | Serie C · Girone B | מ22 | 🏟️ | Perugia 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270117-pineto-perugia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Pineto - Perugia · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270124-sambenedettese-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:PINETO | Serie C · Girone B | מ23 | ✈️ | Sambenedettese 🇮
+ 🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270124-sambenedettese-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Sambenedettese - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Stadio Riviera delle Palme
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270131-forli-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:PINETO | Serie C · Girone B | מ24 | ✈️ | Forlì 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270131-forli-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Forlì - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Tullo Morgagni
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270207-pineto-campobasso-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:PINETO | Serie C · Girone B | מ25 | 🏟️ | Campobasso 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270207-pineto-campobasso@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Pineto - Campobasso · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270210-grosseto-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:PINETO | Serie C · Girone B | מ26 | ✈️ | Grosseto 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270210-grosseto-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Grosseto - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Stadio Olimpico Carlo Zecchini
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270214-pineto-guidonia-montecelio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:PINETO | Serie C · Girone B | מ27 | 🏟️ | Guidonia Montecelio
+  🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270214-pineto-guidonia-montecelio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Pineto - Guidonia Montecelio · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270221-reggiana-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:PINETO | Serie C · Girone B | מ28 | ✈️ | Reggiana 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270221-reggiana-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Reggiana - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Mapei Stadium - Città del Tricolore
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270228-pineto-pianese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:PINETO | Serie C · Girone B | מ29 | 🏟️ | Pianese 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270228-pineto-pianese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Pineto - Pianese · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270303-gubbio-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:PINETO | Serie C · Girone B | מ30 | ✈️ | Gubbio 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270303-gubbio-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Gubbio - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pietro Barbetti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270307-pineto-ravenna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:PINETO | Serie C · Girone B | מ31 | 🏟️ | Ravenna 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270307-pineto-ravenna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pineto - Ravenna · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270314-vis-pesaro-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:PINETO | Serie C · Girone B | מ32 | ✈️ | Vis Pesaro 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270314-vis-pesaro-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Vis Pesaro - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270321-pineto-atalanta-u23-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:PINETO | Serie C · Girone B | מ33 | 🏟️ | Atalanta U23 🇮
+ 🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270321-pineto-atalanta-u23@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Pineto - Atalanta U23 · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270327-pescara-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:PINETO | Serie C · Girone B | מ34 | ✈️ | Pescara 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270327-pescara-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Pescara - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270404-pineto-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:PINETO | Serie C · Girone B | מ35 | 🏟️ | Spezia 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270404-pineto-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Pineto - Spezia · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270411-pineto-ostiamare-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:PINETO | Serie C · Girone B | מ36 | 🏟️ | Ostiamare 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270411-pineto-ostiamare@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Pineto - Ostiamare · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270418-torres-pineto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:PINETO | Serie C · Girone B | מ37 | ✈️ | Torres 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270418-torres-pineto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Torres - Pineto · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Stadio Vanni Sanna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270425-pineto-vado-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:PINETO | Serie C · Girone B | מ38 | 🏟️ | Vado 🇮🇹
+DESCRIPTION:השעה ממתינה לאישור · סרייה C · Girone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20270425-pineto-vado@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Pineto - Vado · TBD
+DESCRIPTION:ממתין לאישור: שעת הפתיחה עדיין אינ
+ ה רשמית. · סרייה C · Girone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+END:VCALENDAR

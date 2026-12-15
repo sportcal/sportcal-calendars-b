@@ -7,8 +7,46 @@ X-WR-CALNAME:AC Seyssinet · Κουπ ντε Φρανς
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:coupedefrance-20171111-ac-seyssinet-bourg-en-bresse-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:SEYSSINET | Κουπ ντε Φρανς | Γύρος 7 - Group 7B | 
+ 🏟️ | Bourg-en-Bresse 🇫🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade Joseph Guetat\, Seyssinet-Pariset
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171111-ac-seyssinet-bourg-en-bresse@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171111T180000Z
+DTEND:20171111T194500Z
+SUMMARY:AC Seyssinet 2-3 Bourg-en-Bresse
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Stade Joseph Guetat\, Seyssinet-Pariset
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210206-ac-seyssinet-annecy-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210206
+DTEND;VALUE=DATE:20210207
+SUMMARY:SEYSSINET | Κουπ ντε Φρανς | Auvergne-Rhône-Alpes grou
+ p | 🏟️ | Annecy FC 🇫🇷
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Κουπ ντε Φραν
+ ς\nΣτάδιο: Stade Joseph Guétat\, Seyssinet-Pariset
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210206-ac-seyssinet-annecy-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210206T133000Z
+DTEND:20210206T151500Z
+SUMMARY:AC Seyssinet 0-4 Annecy FC
+DESCRIPTION:Κουπ ντε Φρανς
+LOCATION:Stade Joseph Guétat\, Seyssinet-Pariset
+END:VEVENT
+BEGIN:VEVENT
 UID:coupedefrance-20261115-ac-seyssinet-nimes-olympique-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:SEYSSINET | Κουπ ντε Φρανς | Γύρος 7 | 🏟️ | N
@@ -18,7 +56,7 @@ DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κουπ ντε Φραν
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261115-ac-seyssinet-nimes-olympique@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261115T130000Z
 DTEND:20261115T144500Z
 SUMMARY:AC Seyssinet 0-2 Nîmes Olympique

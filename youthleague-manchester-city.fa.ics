@@ -7,8 +7,1656 @@ X-WR-CALNAME:Manchester City · لیگ جوانان اروپا
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:youthleague-20130917-viktoria-plzen-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | ✈️ | Viktoria Plz
+ eň
+DESCRIPTION:شروع: 11:30 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Training Center of FC Viktoria Plzeň\, Plzeň
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20130917-viktoria-plzen-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130917T093000Z
+DTEND:20130917T111500Z
+SUMMARY:Viktoria Plzeň 1-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Training Center of FC Viktoria Plzeň\, Plzeň
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131002-manchester-city-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | 🏟️ | Bayern Muni
+ ch 🇩🇪
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131002-manchester-city-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131002T140000Z
+DTEND:20131002T154500Z
+SUMMARY:Manchester City 6-0 Bayern Munich
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131023-cska-moscow-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | CSKA Moscow
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Oktyabr Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131023-cska-moscow-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131023T090000Z
+DTEND:20131023T104500Z
+SUMMARY:CSKA Moscow 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Oktyabr Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131105-manchester-city-cska-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131105
+DTEND;VALUE=DATE:20131106
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | CSKA Moscow
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131105-manchester-city-cska-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131105T150000Z
+DTEND:20131105T164500Z
+SUMMARY:Manchester City 1-2 CSKA Moscow
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131127-manchester-city-viktoria-plzen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Viktoria Pl
+ zeň
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131127-manchester-city-viktoria-plzen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131127T150000Z
+DTEND:20131127T164500Z
+SUMMARY:Manchester City 3-0 Viktoria Plzeň
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131210-bayern-munich-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131210
+DTEND;VALUE=DATE:20131211
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | Bayern Munic
+ h 🇩🇪
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Städtischesstadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20131210-bayern-munich-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131210T130000Z
+DTEND:20131210T144500Z
+SUMMARY:Bayern Munich 0-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Städtischesstadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140226-atletico-madrid-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140226
+DTEND;VALUE=DATE:20140227
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | ✈️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ciudad Deportiva Cerro Del Espino\, Majadahonda
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140226-atletico-madrid-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140226T190000Z
+DTEND:20140226T204500Z
+SUMMARY:Atlético de Madrid 0-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ciudad Deportiva Cerro Del Espino\, Majadahonda
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140318-manchester-city-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140318
+DTEND;VALUE=DATE:20140319
+SUMMARY:CITY | لیگ جوانان اروپا | یک‌چهارم نهای
+ ی | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140318-manchester-city-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140318T190000Z
+DTEND:20140318T204500Z
+SUMMARY:Manchester City 1-2 Benfica
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140917-bayern-munich-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140917
+DTEND;VALUE=DATE:20140918
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | ✈️ | Bayern Munic
+ h 🇩🇪
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion an der Grünwalder Straße\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140917-bayern-munich-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140917T123000Z
+DTEND:20140917T141500Z
+SUMMARY:Bayern Munich 1-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion an der Grünwalder Straße\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140930-manchester-city-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140930
+DTEND;VALUE=DATE:20141001
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | 🏟️ | AS Roma 
+ 🇮🇹
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20140930-manchester-city-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140930T130000Z
+DTEND:20140930T144500Z
+SUMMARY:Manchester City 2-1 AS Roma
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141021-cska-moscow-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141021
+DTEND;VALUE=DATE:20141022
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | CSKA Moscow
+DESCRIPTION:شروع: 11:30 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Oktyabr Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141021-cska-moscow-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141021T093000Z
+DTEND:20141021T111500Z
+SUMMARY:CSKA Moscow 0-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Oktyabr Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141105-manchester-city-cska-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141105
+DTEND;VALUE=DATE:20141106
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | CSKA Moscow
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141105-manchester-city-cska-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141105T140000Z
+DTEND:20141105T154500Z
+SUMMARY:Manchester City 4-2 CSKA Moscow
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141125-manchester-city-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141125
+DTEND;VALUE=DATE:20141126
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Bayern Muni
+ ch 🇩🇪
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141125-manchester-city-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141125T150000Z
+DTEND:20141125T164500Z
+SUMMARY:Manchester City 6-0 Bayern Munich
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ewen Fields\, Hyde
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141210-as-roma-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141210
+DTEND;VALUE=DATE:20141211
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | AS Roma 🇮
+ 🇹
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Campo Agostino Di Bartolomei\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20141210-as-roma-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141210T110000Z
+DTEND:20141210T124500Z
+SUMMARY:AS Roma 0-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Campo Agostino Di Bartolomei\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150224-manchester-city-schalke-04-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150224
+DTEND;VALUE=DATE:20150225
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | 🏟️ | Schalke 04
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150224-manchester-city-schalke-04@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150224T160000Z
+DTEND:20150224T174500Z
+SUMMARY:Manchester City 1-1 Schalke 04
+DESCRIPTION:لیگ جوانان اروپا\nManchester City won 3–1 on pe
+ nalties.
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150317-as-roma-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150317
+DTEND;VALUE=DATE:20150318
+SUMMARY:CITY | لیگ جوانان اروپا | یک‌چهارم نهای
+ ی | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadio Domenico Francioni\, Latina
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150317-as-roma-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150317T170000Z
+DTEND:20150317T184500Z
+SUMMARY:AS Roma 2-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadio Domenico Francioni\, Latina
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150915-manchester-city-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150915
+DTEND;VALUE=DATE:20150916
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | Juventus 
+ 🇮🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Etihad Campus\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150915-manchester-city-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150915T160000Z
+DTEND:20150915T174500Z
+SUMMARY:Manchester City 4-1 Juventus
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Etihad Campus\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150930-borussia-monchengladbach-manchester-city-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150930
+DTEND;VALUE=DATE:20151001
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | Borussia Mö
+ nchengladbach
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Fohlenplatz\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150930-borussia-monchengladbach-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150930T110000Z
+DTEND:20150930T124500Z
+SUMMARY:Borussia Mönchengladbach 1-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Fohlenplatz\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151021-manchester-city-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151021
+DTEND;VALUE=DATE:20151022
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | 🏟️ | Sevilla FC
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Etihad Campus\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151021-manchester-city-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151021T160000Z
+DTEND:20151021T174500Z
+SUMMARY:Manchester City 1-1 Sevilla FC
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Etihad Campus\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151103-sevilla-fc-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151103
+DTEND;VALUE=DATE:20151104
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | ✈️ | Sevilla FC
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Estadio Municipal Manuel Leonardo Ventura\, Pilas
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151103-sevilla-fc-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151103T130000Z
+DTEND:20151103T144500Z
+SUMMARY:Sevilla FC 0-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Estadio Municipal Manuel Leonardo Ventura\, Pilas
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151125-juventus-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151125
+DTEND;VALUE=DATE:20151126
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | ✈️ | Juventus 
+ 🇮🇹
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadio Silvio Piola\, Vercelli
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151125-juventus-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151125T130000Z
+DTEND:20151125T144500Z
+SUMMARY:Juventus 2-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadio Silvio Piola\, Vercelli
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151208-manchester-city-borussia-monchengladbach-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | 🏟️ | Borussia M
+ önchengladbach
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Etihad Campus\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151208-manchester-city-borussia-monchengladbach@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151208T130000Z
+DTEND:20151208T144500Z
+SUMMARY:Manchester City 1-1 Borussia Mönchengladbach
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Etihad Campus\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160223-real-madrid-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160223
+DTEND;VALUE=DATE:20160224
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Alfredo di Stéfano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160223-real-madrid-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160223T170000Z
+DTEND:20160223T184500Z
+SUMMARY:Real Madrid 3-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Alfredo di Stéfano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160913-manchester-city-borussia-monchengladbach-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160913
+DTEND;VALUE=DATE:20160914
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | Borussia M
+ önchengladbach
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160913-manchester-city-borussia-monchengladbach@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160913T140000Z
+DTEND:20160913T154500Z
+SUMMARY:Manchester City 4-1 Borussia Mönchengladbach
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160928-celtic-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160928
+DTEND;VALUE=DATE:20160929
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | Celtic 🇬
+ 🇧
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Cappielow Park\, Greenock
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160928-celtic-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160928T160000Z
+DTEND:20160928T174500Z
+SUMMARY:Celtic 0-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Cappielow Park\, Greenock
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161019-fc-barcelona-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | FC Barcelona
+  🇪🇸
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Mini Estadi\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161019-fc-barcelona-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161019T140000Z
+DTEND:20161019T154500Z
+SUMMARY:FC Barcelona 1-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Mini Estadi\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161101-manchester-city-fc-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161101
+DTEND;VALUE=DATE:20161102
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | FC Barcelon
+ a 🇪🇸
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161101-manchester-city-fc-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161101T150000Z
+DTEND:20161101T164500Z
+SUMMARY:Manchester City 0-2 FC Barcelona
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161123-borussia-monchengladbach-manchester-city-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161123
+DTEND;VALUE=DATE:20161124
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | ✈️ | Borussia Mö
+ nchengladbach
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Fohlenplatz\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161123-borussia-monchengladbach-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161123T150000Z
+DTEND:20161123T164500Z
+SUMMARY:Borussia Mönchengladbach 1-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Fohlenplatz\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161206-manchester-city-celtic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161206
+DTEND;VALUE=DATE:20161207
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | 🏟️ | Celtic 🇬
+ 🇧
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20161206-manchester-city-celtic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161206T130000Z
+DTEND:20161206T144500Z
+SUMMARY:Manchester City 3-2 Celtic
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170208-red-bull-salzburg-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:CITY | لیگ جوانان اروپا | پلی‌آف | ✈️ | Re
+ d Bull Salzburg
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion Salzburg\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170208-red-bull-salzburg-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170208T170000Z
+DTEND:20170208T184500Z
+SUMMARY:Red Bull Salzburg 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا\nRed Bull Salzburg won 4–3 on 
+ penalties.
+LOCATION:Stadion Salzburg\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170913-feyenoord-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170913
+DTEND;VALUE=DATE:20170914
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | ✈️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion Woudestein\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170913-feyenoord-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170913T130000Z
+DTEND:20170913T144500Z
+SUMMARY:Feyenoord 0-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion Woudestein\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170926-manchester-city-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170926
+DTEND;VALUE=DATE:20170927
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | 🏟️ | Shakhtar Do
+ netsk 🇺🇦
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170926-manchester-city-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170926T150000Z
+DTEND:20170926T164500Z
+SUMMARY:Manchester City 3-1 Shakhtar Donetsk
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171017-manchester-city-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171017
+DTEND;VALUE=DATE:20171018
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | 🏟️ | Napoli 🇮
+ 🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171017-manchester-city-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171017T140000Z
+DTEND:20171017T154500Z
+SUMMARY:Manchester City 3-1 Napoli
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171101-napoli-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171101
+DTEND;VALUE=DATE:20171102
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | ✈️ | Napoli 🇮
+ 🇹
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadio Pasquale Ianniello\, Frattamaggiore
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171101-napoli-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171101T130000Z
+DTEND:20171101T144500Z
+SUMMARY:Napoli 3-5 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadio Pasquale Ianniello\, Frattamaggiore
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171121-manchester-city-feyenoord-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171121
+DTEND;VALUE=DATE:20171122
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:شروع: 15:45 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171121-manchester-city-feyenoord@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171121T144500Z
+DTEND:20171121T163000Z
+SUMMARY:Manchester City 0-0 Feyenoord
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171206-shakhtar-donetsk-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171206
+DTEND;VALUE=DATE:20171207
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | Shakhtar Don
+ etsk 🇺🇦
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: FC Metalist Training Ground\, Vysokyi
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20171206-shakhtar-donetsk-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171206T110000Z
+DTEND:20171206T124500Z
+SUMMARY:Shakhtar Donetsk 2-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:FC Metalist Training Ground\, Vysokyi
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180220-manchester-city-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180220
+DTEND;VALUE=DATE:20180221
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | 🏟️ | Inter 🇮🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180220-manchester-city-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180220T170000Z
+DTEND:20180220T184500Z
+SUMMARY:Manchester City 1-1 Inter
+DESCRIPTION:لیگ جوانان اروپا\nManchester City won 3–2 on pe
+ nalties.
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180314-manchester-city-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:CITY | لیگ جوانان اروپا | یک‌چهارم نهای
+ ی | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180314-manchester-city-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180314T130000Z
+DTEND:20180314T144500Z
+SUMMARY:Manchester City 1-1 Liverpool
+DESCRIPTION:لیگ جوانان اروپا\nManchester City won 3–2 on pe
+ nalties.
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180420-manchester-city-fc-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:CITY | لیگ جوانان اروپا | نیمه‌نهایی | 
+ 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Colovray Stadium\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180420-manchester-city-fc-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180420T150000Z
+DTEND:20180420T164500Z
+SUMMARY:Manchester City 4-5 FC Barcelona
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Colovray Stadium\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180919-manchester-city-lyon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | Lyon
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180919-manchester-city-lyon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180919T130000Z
+DTEND:20180919T144500Z
+SUMMARY:Manchester City 1-4 Lyon
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181002-tsg-hoffenheim-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181002
+DTEND;VALUE=DATE:20181003
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | TSG Hoffenhe
+ im
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Dietmar-Hopp-Stadion\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181002-tsg-hoffenheim-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181002T120000Z
+DTEND:20181002T134500Z
+SUMMARY:TSG Hoffenheim 5-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Dietmar-Hopp-Stadion\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181023-shakhtar-donetsk-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181023
+DTEND;VALUE=DATE:20181024
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | Shakhtar Don
+ etsk 🇺🇦
+DESCRIPTION:شروع: 10:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: FC Metalist Training Ground\, Vysokyi
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181023-shakhtar-donetsk-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181023T080000Z
+DTEND:20181023T094500Z
+SUMMARY:Shakhtar Donetsk 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:FC Metalist Training Ground\, Vysokyi
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181107-manchester-city-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181107
+DTEND;VALUE=DATE:20181108
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | Shakhtar Do
+ netsk 🇺🇦
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181107-manchester-city-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181107T160000Z
+DTEND:20181107T174500Z
+SUMMARY:Manchester City 4-1 Shakhtar Donetsk
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181127-lyon-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181127
+DTEND;VALUE=DATE:20181128
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | ✈️ | Lyon
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Groupama OL Training Center\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181127-lyon-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181127T140000Z
+DTEND:20181127T154500Z
+SUMMARY:Lyon 2-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Groupama OL Training Center\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181212-manchester-city-tsg-hoffenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181212
+DTEND;VALUE=DATE:20181213
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | 🏟️ | TSG Hoffenh
+ eim
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20181212-manchester-city-tsg-hoffenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181212T160000Z
+DTEND:20181212T174500Z
+SUMMARY:Manchester City 2-1 TSG Hoffenheim
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190918-shakhtar-donetsk-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | ✈️ | Shakhtar Don
+ etsk 🇺🇦
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: FC Metalist Training Ground\, Vysokyi
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190918-shakhtar-donetsk-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190918T090000Z
+DTEND:20190918T104500Z
+SUMMARY:Shakhtar Donetsk 1-3 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:FC Metalist Training Ground\, Vysokyi
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191001-manchester-city-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191001
+DTEND;VALUE=DATE:20191002
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | 🏟️ | Dinamo Zagr
+ eb 🇭🇷
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191001-manchester-city-dinamo-zagreb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191001T150000Z
+DTEND:20191001T164500Z
+SUMMARY:Manchester City 2-2 Dinamo Zagreb
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191022-manchester-city-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191022
+DTEND;VALUE=DATE:20191023
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | 🏟️ | Atalanta 
+ 🇮🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191022-manchester-city-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191022T150000Z
+DTEND:20191022T164500Z
+SUMMARY:Manchester City 1-3 Atalanta
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191106-atalanta-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191106
+DTEND;VALUE=DATE:20191107
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | ✈️ | Atalanta 
+ 🇮🇹
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Centro Sportivo Bortolotti\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191106-atalanta-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191106T130000Z
+DTEND:20191106T144500Z
+SUMMARY:Atalanta 1-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Centro Sportivo Bortolotti\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191126-manchester-city-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191126
+DTEND;VALUE=DATE:20191127
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Shakhtar Do
+ netsk 🇺🇦
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191126-manchester-city-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191126T160000Z
+DTEND:20191126T174500Z
+SUMMARY:Manchester City 5-0 Shakhtar Donetsk
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191211-dinamo-zagreb-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191211
+DTEND;VALUE=DATE:20191212
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | Dinamo Zagre
+ b 🇭🇷
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion Hitrec-Kacian\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191211-dinamo-zagreb-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191211T120000Z
+DTEND:20191211T134500Z
+SUMMARY:Dinamo Zagreb 1-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion Hitrec-Kacian\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210915-manchester-city-rb-leipzig-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210915
+DTEND;VALUE=DATE:20210916
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | RB Leipzig 
+ 🇩🇪
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210915-manchester-city-rb-leipzig@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210915T150000Z
+DTEND:20210915T164500Z
+SUMMARY:Manchester City 5-1 RB Leipzig
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210928-paris-saint-germain-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210928
+DTEND;VALUE=DATE:20210929
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | Paris Saint-
+ Germain 🇫🇷
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stade Municipal Georges Lefèvre\, Saint-Germain-en-La
+ ye
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20210928-paris-saint-germain-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210928T140000Z
+DTEND:20210928T154500Z
+SUMMARY:Paris Saint-Germain 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stade Municipal Georges Lefèvre\, Saint-Germain-en-Laye
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211019-club-brugge-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211019
+DTEND;VALUE=DATE:20211020
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | Club Brugge
+DESCRIPTION:شروع: 13:30 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211019-club-brugge-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211019T113000Z
+DTEND:20211019T131500Z
+SUMMARY:Club Brugge 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211103-manchester-city-club-brugge-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211103
+DTEND;VALUE=DATE:20211104
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | Club Brugge
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211103-manchester-city-club-brugge@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211103T170000Z
+DTEND:20211103T184500Z
+SUMMARY:Manchester City 3-5 Club Brugge
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211124-manchester-city-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211124
+DTEND;VALUE=DATE:20211125
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Paris Saint
+ -Germain 🇫🇷
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211124-manchester-city-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211124T160000Z
+DTEND:20211124T174500Z
+SUMMARY:Manchester City 1-3 Paris Saint-Germain
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211207-rb-leipzig-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211207
+DTEND;VALUE=DATE:20211208
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | RB Leipzig 
+ 🇩🇪
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion am Cottaweg\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20211207-rb-leipzig-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211207T120000Z
+DTEND:20211207T134500Z
+SUMMARY:RB Leipzig 0-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion am Cottaweg\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220906-sevilla-fc-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220906
+DTEND;VALUE=DATE:20220907
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | ✈️ | Sevilla FC
+DESCRIPTION:شروع: 11:30 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Estadio Jesús Navas\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220906-sevilla-fc-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220906T093000Z
+DTEND:20220906T111500Z
+SUMMARY:Sevilla FC 1-5 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Estadio Jesús Navas\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220914-manchester-city-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | 🏟️ | Borussia Do
+ rtmund 🇩🇪
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220914-manchester-city-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220914T150000Z
+DTEND:20220914T164500Z
+SUMMARY:Manchester City 3-2 Borussia Dortmund
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221005-manchester-city-fc-copenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | 🏟️ | FC Copenhag
+ en
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221005-manchester-city-fc-copenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221005T150000Z
+DTEND:20221005T164500Z
+SUMMARY:Manchester City 1-1 FC Copenhagen
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221011-fc-copenhagen-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221011
+DTEND;VALUE=DATE:20221012
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | ✈️ | FC Copenhage
+ n
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Østerbro Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221011-fc-copenhagen-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221011T120000Z
+DTEND:20221011T134500Z
+SUMMARY:FC Copenhagen 1-3 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Østerbro Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221025-borussia-dortmund-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221025
+DTEND;VALUE=DATE:20221026
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | ✈️ | Borussia Dor
+ tmund 🇩🇪
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Dortmund Brackel Training Ground\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221025-borussia-dortmund-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221025T140000Z
+DTEND:20221025T154500Z
+SUMMARY:Borussia Dortmund 3-3 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Dortmund Brackel Training Ground\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221102-manchester-city-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221102
+DTEND;VALUE=DATE:20221103
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | 🏟️ | Sevilla FC
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20221102-manchester-city-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221102T140000Z
+DTEND:20221102T154500Z
+SUMMARY:Manchester City 1-0 Sevilla FC
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230228-hajduk-split-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230228
+DTEND;VALUE=DATE:20230301
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | ✈️ | Hajduk Split 🇭🇷
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion Poljud\, Split
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230228-hajduk-split-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230228T130000Z
+DTEND:20230228T144500Z
+SUMMARY:Hajduk Split 2-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion Poljud\, Split
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230919-manchester-city-red-star-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230919
+DTEND;VALUE=DATE:20230920
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | Red Star Be
+ lgrade 🇷🇸
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230919-manchester-city-red-star-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230919T150000Z
+DTEND:20230919T164500Z
+SUMMARY:Manchester City 5-2 Red Star Belgrade
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231004-rb-leipzig-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | RB Leipzig 
+ 🇩🇪
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadion am Cottaweg\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231004-rb-leipzig-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231004T120000Z
+DTEND:20231004T134500Z
+SUMMARY:RB Leipzig 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadion am Cottaweg\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231025-young-boys-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231025
+DTEND;VALUE=DATE:20231026
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | Young Boys
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Arena Thun\, Thun
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231025-young-boys-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231025T123000Z
+DTEND:20231025T141500Z
+SUMMARY:Young Boys 0-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Arena Thun\, Thun
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231107-manchester-city-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231107
+DTEND;VALUE=DATE:20231108
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | Young Boys
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231107-manchester-city-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231107T140000Z
+DTEND:20231107T154500Z
+SUMMARY:Manchester City 3-0 Young Boys
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231128-manchester-city-rb-leipzig-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231128
+DTEND;VALUE=DATE:20231129
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | RB Leipzig 
+ 🇩🇪
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231128-manchester-city-rb-leipzig@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231128T160000Z
+DTEND:20231128T174500Z
+SUMMARY:Manchester City 2-1 RB Leipzig
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231213-red-star-belgrade-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231213
+DTEND;VALUE=DATE:20231214
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | Red Star Bel
+ grade 🇷🇸
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Voždovac Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20231213-red-star-belgrade-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231213T130000Z
+DTEND:20231213T144500Z
+SUMMARY:Red Star Belgrade 2-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Voždovac Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240227-mainz-05-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | ✈️ | Mainz 05
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Bruchwegstadion\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240227-mainz-05-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240227T170000Z
+DTEND:20240227T184500Z
+SUMMARY:Mainz 05 2-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Bruchwegstadion\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240918-manchester-city-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | Inter 🇮
+ 🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240918-manchester-city-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240918T150000Z
+DTEND:20240918T164500Z
+SUMMARY:Manchester City 2-4 Inter
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241001-slovan-bratislava-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | Slovan Brati
+ slava
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: National Training Centre\, Senec
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241001-slovan-bratislava-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241001T120000Z
+DTEND:20241001T134500Z
+SUMMARY:Slovan Bratislava 0-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:National Training Centre\, Senec
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241023-manchester-city-sparta-prague-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241023
+DTEND;VALUE=DATE:20241024
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | 🏟️ | Sparta Prag
+ ue 🇨🇿
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241023-manchester-city-sparta-prague@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241023T150000Z
+DTEND:20241023T164500Z
+SUMMARY:Manchester City 3-0 Sparta Prague
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241105-sporting-cp-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241105
+DTEND;VALUE=DATE:20241106
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | ✈️ | Sporting CP 
+ 🇵🇹
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stadium Aurélio Pereira\, Alcochete
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241105-sporting-cp-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241105T140000Z
+DTEND:20241105T154500Z
+SUMMARY:Sporting CP 2-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stadium Aurélio Pereira\, Alcochete
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241126-manchester-city-feyenoord-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241126
+DTEND;VALUE=DATE:20241127
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241126-manchester-city-feyenoord@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241126T160000Z
+DTEND:20241126T174500Z
+SUMMARY:Manchester City 6-1 Feyenoord
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241211-juventus-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241211
+DTEND;VALUE=DATE:20241212
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | Juventus 
+ 🇮🇹
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Juventus Training Center\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241211-juventus-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241211T130000Z
+DTEND:20241211T144500Z
+SUMMARY:Juventus 1-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Juventus Training Center\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250212-midtjylland-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Midtjylland
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ikast Stadion\, Ikast
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250212-midtjylland-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250212T130000Z
+DTEND:20250212T144500Z
+SUMMARY:Midtjylland 2-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا\nManchester City won 5–4 on pe
+ nalties.
+LOCATION:Ikast Stadion\, Ikast
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250305-tsg-hoffenheim-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌هشتم 
+ نهایی | ✈️ | TSG Hoffenheim
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Dietmar-Hopp-Stadion\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250305-tsg-hoffenheim-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250305T150000Z
+DTEND:20250305T164500Z
+SUMMARY:TSG Hoffenheim 1-2 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Dietmar-Hopp-Stadion\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250402-az-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:CITY | لیگ جوانان اروپا | یک‌چهارم نهای
+ ی | ✈️ | AZ 🇳🇱
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250402-az-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250402T160000Z
+DTEND:20250402T174500Z
+SUMMARY:AZ 1-0 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:AZ Training Centre\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250918-manchester-city-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:CITY | لیگ جوانان اروپا | ه1 | 🏟️ | Napoli 🇮
+ 🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250918-manchester-city-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250918T140000Z
+DTEND:20250918T154500Z
+SUMMARY:Manchester City 2-0 Napoli
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251001-monaco-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:CITY | لیگ جوانان اروپا | ه2 | ✈️ | Monaco
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Stade de formation AS Monaco 1\, La Turbie
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251001-monaco-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251001T130000Z
+DTEND:20251001T144500Z
+SUMMARY:Monaco 3-5 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Stade de formation AS Monaco 1\, La Turbie
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251021-villarreal-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:CITY | لیگ جوانان اروپا | ه3 | ✈️ | Villarreal 
+ 🇪🇸
+DESCRIPTION:شروع: 12:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251021-villarreal-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251021T100000Z
+DTEND:20251021T114500Z
+SUMMARY:Villarreal 2-1 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Ciudad Deportiva Villarreal CF\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251105-manchester-city-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:CITY | لیگ جوانان اروپا | ه4 | 🏟️ | Borussia Do
+ rtmund 🇩🇪
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251105-manchester-city-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251105T150000Z
+DTEND:20251105T164500Z
+SUMMARY:Manchester City 0-3 Borussia Dortmund
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251125-manchester-city-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Bayer Lever
+ kusen 🇩🇪
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251125-manchester-city-bayer-leverkusen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251125T150000Z
+DTEND:20251125T164500Z
+SUMMARY:Manchester City 6-0 Bayer Leverkusen
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251210-real-madrid-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251210-real-madrid-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251210T150000Z
+DTEND:20251210T164500Z
+SUMMARY:Real Madrid 0-4 Manchester City
+DESCRIPTION:لیگ جوانان اروپا
+LOCATION:Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260204-hjk-manchester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:CITY | لیگ جوانان اروپا | مرحله یک‌شانز
+ دهم نهایی | ✈️ | HJK
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
+ ا\nورزشگاه: Helsinki Football Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20260204-hjk-manchester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260204T140000Z
+DTEND:20260204T154500Z
+SUMMARY:HJK 3-3 Manchester City
+DESCRIPTION:لیگ جوانان اروپا\nHJK won 5–4 on penalties.
+LOCATION:Helsinki Football Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
 UID:youthleague-20260908-porto-manchester-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:CITY | لیگ جوانان اروپا | ه1 | ✈️ | Porto
@@ -17,7 +1665,7 @@ DESCRIPTION:شروع: 13:00 (Europe/Madrid) · لیگ جوانان اروپ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260908-porto-manchester-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260908T110000Z
 DTEND:20260908T124500Z
 SUMMARY:Porto 3-1 Manchester City
@@ -26,7 +1674,7 @@ LOCATION:Estádio Luís Filipe Menezes\, Vila Nova de Gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-manchester-city-paris-saint-germain-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:CITY | لیگ جوانان اروپا | ه2 | 🏟️ | Paris Saint
@@ -36,7 +1684,7 @@ DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-manchester-city-paris-saint-germain@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261014T130000Z
 DTEND:20261014T144500Z
 SUMMARY:Manchester City 0-2 Paris Saint-Germain
@@ -45,7 +1693,7 @@ LOCATION:Academy Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-manchester-city-aek-athens-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:CITY | لیگ جوانان اروپا | ه3 | 🏟️ | AEK Athens
@@ -54,7 +1702,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-manchester-city-aek-athens@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261020T140000Z
 DTEND:20261020T154500Z
 SUMMARY:Manchester City 1-1 AEK Athens
@@ -63,7 +1711,7 @@ LOCATION:MCFC Academy Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261104-rb-leipzig-manchester-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:CITY | لیگ جوانان اروپا | ه4 | ✈️ | RB Leipzig 
@@ -73,7 +1721,7 @@ DESCRIPTION:شروع: 15:00 (Europe/Madrid) · لیگ جوانان اروپ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261104-rb-leipzig-manchester-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261104T140000Z
 DTEND:20261104T154500Z
 SUMMARY:RB Leipzig 1-2 Manchester City
@@ -82,7 +1730,7 @@ LOCATION:RB Leipzig Fußball-Akademie\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-manchester-city-napoli-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:CITY | لیگ جوانان اروپا | ه5 | 🏟️ | Napoli 🇮
@@ -92,7 +1740,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-manchester-city-napoli@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261124T150000Z
 DTEND:20261124T164500Z
 SUMMARY:Manchester City 4-1 Napoli
@@ -101,7 +1749,7 @@ LOCATION:MCFC Academy Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-fc-barcelona-manchester-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:CITY | لیگ جوانان اروپا | ه6 | ✈️ | FC Barcelona
@@ -111,7 +1759,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · لیگ جوانان اروپ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-fc-barcelona-manchester-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261208T150000Z
 DTEND:20261208T164500Z
 SUMMARY:FC Barcelona 1-3 Manchester City

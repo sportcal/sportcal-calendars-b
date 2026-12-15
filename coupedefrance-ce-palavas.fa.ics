@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CE Palavas · کوپ دو فرانس
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-ce-palavas-toulouse-rodeo-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:CE PALAVAS | کوپ دو فرانس | دور 7 - گروه B | 🏟
+ ️ | Toulouse Rodéo FC 🇫🇷
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · کوپ دو فرانس\nور
+ زشگاه: Stade Louis Baumes\, Palavas-les-Flots
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-ce-palavas-toulouse-rodeo-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T130000Z
+DTEND:20161112T144500Z
+SUMMARY:CE Palavas 0-0 Toulouse Rodéo FC
+DESCRIPTION:کوپ دو فرانس\nToulouse Rodéo FC won 7–6 on penalti
+ es.
+LOCATION:Stade Louis Baumes\, Palavas-les-Flots
+END:VEVENT
+END:VCALENDAR

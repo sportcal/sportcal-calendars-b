@@ -1,0 +1,621 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Partizan Belgrade · הליגה האירופית
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20120920-partizan-belgrade-neftci-baku-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ1 | 🏟️ | N
+ eftçi Baku
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-partizan-belgrade-neftci-baku@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T190500Z
+DTEND:20120920T205000Z
+SUMMARY:Partizan Belgrade 0-0 Neftçi Baku
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-rubin-kazan-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ2 | ✈️ | Ru
+ bin Kazan
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-rubin-kazan-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T160000Z
+DTEND:20121004T174500Z
+SUMMARY:Rubin Kazan 2-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-inter-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ3 | ✈️ | In
+ ter 🇮🇹
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-inter-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T170000Z
+DTEND:20121025T184500Z
+SUMMARY:Inter 1-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-partizan-belgrade-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ4 | 🏟️ | I
+ nter 🇮🇹
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-partizan-belgrade-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T200500Z
+DTEND:20121108T215000Z
+SUMMARY:Partizan Belgrade 1-3 Inter
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-neftci-baku-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ5 | ✈️ | Ne
+ ftçi Baku
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Tofiq Bahramov Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-neftci-baku-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T170000Z
+DTEND:20121122T184500Z
+SUMMARY:Neftçi Baku 1-1 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Tofiq Bahramov Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-partizan-belgrade-rubin-kazan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ6 | 🏟️ | R
+ ubin Kazan
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-partizan-belgrade-rubin-kazan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T200500Z
+DTEND:20121206T215000Z
+SUMMARY:Partizan Belgrade 1-1 Rubin Kazan
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20140918-partizan-belgrade-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140918
+DTEND;VALUE=DATE:20140919
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ1 | 🏟️ | T
+ ottenham Hotspur
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20140918-partizan-belgrade-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140918T170000Z
+DTEND:20140918T184500Z
+SUMMARY:Partizan Belgrade 0-0 Tottenham Hotspur
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141002-asteras-tripolis-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141002
+DTEND;VALUE=DATE:20141003
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ2 | ✈️ | As
+ teras Tripolis
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Theodoros Kolokotronis Stadiu
+ m\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141002-asteras-tripolis-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141002T190500Z
+DTEND:20141002T205000Z
+SUMMARY:Asteras Tripolis 2-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141023-partizan-belgrade-besiktas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141023
+DTEND;VALUE=DATE:20141024
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ3 | 🏟️ | B
+ eşiktaş 🇹🇷
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141023-partizan-belgrade-besiktas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141023T190500Z
+DTEND:20141023T205000Z
+SUMMARY:Partizan Belgrade 0-4 Beşiktaş
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141106-besiktas-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ4 | ✈️ | Be
+ şiktaş 🇹🇷
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Atatürk Olympic Stadium\, Is
+ tanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141106-besiktas-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141106T180000Z
+DTEND:20141106T194500Z
+SUMMARY:Beşiktaş 2-1 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141127-tottenham-hotspur-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ5 | ✈️ | To
+ ttenham Hotspur
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141127-tottenham-hotspur-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141127T200500Z
+DTEND:20141127T215000Z
+SUMMARY:Tottenham Hotspur 1-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141211-partizan-belgrade-asteras-tripolis-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ6 | 🏟️ | A
+ steras Tripolis
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141211-partizan-belgrade-asteras-tripolis@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141211T180000Z
+DTEND:20141211T194500Z
+SUMMARY:Partizan Belgrade 0-0 Asteras Tripolis
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20150917-partizan-belgrade-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ1 | 🏟️ | A
+ Z 🇳🇱
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20150917-partizan-belgrade-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150917T190500Z
+DTEND:20150917T205000Z
+SUMMARY:Partizan Belgrade 3-2 AZ
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-fc-augsburg-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151001
+DTEND;VALUE=DATE:20151002
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ2 | ✈️ | FC
+  Augsburg
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: WWK ARENA\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-fc-augsburg-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151001T170000Z
+DTEND:20151001T184500Z
+SUMMARY:FC Augsburg 1-3 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:WWK ARENA\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-partizan-belgrade-athletic-bilbao-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151022
+DTEND;VALUE=DATE:20151023
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ3 | 🏟️ | A
+ thletic Club 🇪🇸
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-partizan-belgrade-athletic-bilbao@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151022T170000Z
+DTEND:20151022T184500Z
+SUMMARY:Partizan Belgrade 0-2 Athletic Club
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-athletic-bilbao-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151105
+DTEND;VALUE=DATE:20151106
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ4 | ✈️ | At
+ hletic Club 🇪🇸
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-athletic-bilbao-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151105T200500Z
+DTEND:20151105T215000Z
+SUMMARY:Athletic Club 5-1 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-az-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151126
+DTEND;VALUE=DATE:20151127
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ5 | ✈️ | AZ
+  🇳🇱
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: AFAS Stadion\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-az-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151126T180000Z
+DTEND:20151126T194500Z
+SUMMARY:AZ 1-2 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:AFAS Stadion\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-partizan-belgrade-fc-augsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151210
+DTEND;VALUE=DATE:20151211
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ6 | 🏟️ | F
+ C Augsburg
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-partizan-belgrade-fc-augsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151210T200500Z
+DTEND:20151210T215000Z
+SUMMARY:Partizan Belgrade 1-3 FC Augsburg
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-young-boys-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ1 | ✈️ | Yo
+ ung Boys
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-young-boys-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T170000Z
+DTEND:20170914T184500Z
+SUMMARY:Young Boys 1-1 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-partizan-belgrade-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ2 | 🏟️ | D
+ ynamo Kyiv
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-partizan-belgrade-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T190500Z
+DTEND:20170928T205000Z
+SUMMARY:Partizan Belgrade 2-3 Dynamo Kyiv
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-skenderbeu-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ3 | ✈️ | Sk
+ ënderbeu
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-skenderbeu-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T190500Z
+DTEND:20171019T205000Z
+SUMMARY:Skënderbeu 0-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-partizan-belgrade-skenderbeu-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ4 | 🏟️ | S
+ kënderbeu
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-partizan-belgrade-skenderbeu@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T180000Z
+DTEND:20171102T194500Z
+SUMMARY:Partizan Belgrade 2-0 Skënderbeu
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-partizan-belgrade-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ5 | 🏟️ | Y
+ oung Boys
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-partizan-belgrade-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T200500Z
+DTEND:20171123T215000Z
+SUMMARY:Partizan Belgrade 2-1 Young Boys
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-dynamo-kyiv-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ6 | ✈️ | Dy
+ namo Kyiv
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: NSC Olimpiyskiy Stadium\, Kyi
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-dynamo-kyiv-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T180000Z
+DTEND:20171207T194500Z
+SUMMARY:Dynamo Kyiv 4-1 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:NSC Olimpiyskiy Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180215-partizan-belgrade-fc-viktoria-plzen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | 1/16 גמר | 
+ 🏟️ | FC Viktoria Plzen 🇨🇿
+DESCRIPTION:שריקת פתיחה: 21:05 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180215-partizan-belgrade-fc-viktoria-plzen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180215T200500Z
+DTEND:20180215T215000Z
+SUMMARY:Partizan Belgrade 1-1 FC Viktoria Plzen
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180222-fc-viktoria-plzen-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180222
+DTEND;VALUE=DATE:20180223
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | 1/16 גמר | ✈
+ ️ | FC Viktoria Plzen 🇨🇿
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Doosan Arena\, Plzeň
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180222-fc-viktoria-plzen-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180222T180000Z
+DTEND:20180222T194500Z
+SUMMARY:FC Viktoria Plzen 2-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Doosan Arena\, Plzeň
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20190919-partizan-belgrade-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190919
+DTEND;VALUE=DATE:20190920
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ1 | 🏟️ | A
+ Z 🇳🇱
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20190919-partizan-belgrade-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190919T190000Z
+DTEND:20190919T204500Z
+SUMMARY:Partizan Belgrade 2-2 AZ
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191003-astana-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191003
+DTEND;VALUE=DATE:20191004
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ2 | ✈️ | As
+ tana
+DESCRIPTION:שריקת פתיחה: 12:50 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191003-astana-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191003T105000Z
+DTEND:20191003T123500Z
+SUMMARY:Astana 1-2 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191024-partizan-belgrade-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191024
+DTEND;VALUE=DATE:20191025
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ3 | 🏟️ | M
+ anchester United 🇬🇧
+DESCRIPTION:שריקת פתיחה: 18:55 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191024-partizan-belgrade-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191024T165500Z
+DTEND:20191024T184000Z
+SUMMARY:Partizan Belgrade 0-1 Manchester United
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191107-manchester-united-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191107
+DTEND;VALUE=DATE:20191108
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ4 | ✈️ | Ma
+ nchester United 🇬🇧
+DESCRIPTION:שריקת פתיחה: 22:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191107-manchester-united-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191107T210000Z
+DTEND:20191107T224500Z
+SUMMARY:Manchester United 3-0 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191128-az-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191128
+DTEND;VALUE=DATE:20191129
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ5 | ✈️ | AZ
+  🇳🇱
+DESCRIPTION:שריקת פתיחה: 18:55 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Cars Jeans Stadion\, The Hagu
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191128-az-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191128T175500Z
+DTEND:20191128T194000Z
+SUMMARY:AZ 2-2 Partizan Belgrade
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Cars Jeans Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191212-partizan-belgrade-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191212
+DTEND;VALUE=DATE:20191213
+SUMMARY:PARTIZAN BELGRADE | הליגה האירופית | מ6 | 🏟️ | A
+ stana
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · הליגה הא
+ ירופית של אופ"א\nאצטדיון: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191212-partizan-belgrade-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191212T200000Z
+DTEND:20191212T214500Z
+SUMMARY:Partizan Belgrade 4-1 Astana
+DESCRIPTION:הליגה האירופית של אופ"א
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+END:VCALENDAR

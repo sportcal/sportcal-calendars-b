@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Samaritaine · קופ דה פראנס
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210114-club-franciscain-as-samaritaine-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210114
+DTEND;VALUE=DATE:20210115
+SUMMARY:AS SAMARITAINE | קופ דה פראנס | סיבוב 7 - Overseas t
+ ies | ✈️ | Club Franciscain 🇫🇷
+DESCRIPTION:שריקת פתיחה: 01:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Pierre Aliker\, Fort-de-France\, Martiniqu
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210114-club-franciscain-as-samaritaine@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210114T000000Z
+DTEND:20210114T014500Z
+SUMMARY:Club Franciscain 2-0 AS Samaritaine
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Pierre Aliker\, Fort-de-France\, Martinique
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-as-samaritaine-golden-lion-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:AS SAMARITAINE | קופ דה פראנס | סיבוב 7 - Overseas p
+ layoff ties | 🏟️ | Golden Lion FC 🇫🇷
+DESCRIPTION:שריקת פתיחה: 00:00 (Europe/Madrid) · קופ דה פ
+ ראנס\nאצטדיון: Stade Pierre-Aliker\, Fort-de-France\, Martiniqu
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-as-samaritaine-golden-lion-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231118T230000Z
+DTEND:20231119T004500Z
+SUMMARY:AS Samaritaine 0-1 Golden Lion FC
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Pierre-Aliker\, Fort-de-France\, Martinique
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-as-samaritaine-rc-saint-josep-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:AS SAMARITAINE | קופ דה פראנס | סיבוב 7 - Overseas p
+ layoff ties | 🏟️ | RC Saint-Josep 🇫🇷
+DESCRIPTION:קופ דה פראנס\nאצטדיון: Stade Pierre Aliker\, F
+ ort de France\, Martinique
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-as-samaritaine-rc-saint-josep@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:AS Samaritaine 1-2 RC Saint-Josep
+DESCRIPTION:קופ דה פראנס
+LOCATION:Stade Pierre Aliker\, Fort de France\, Martinique
+END:VEVENT
+END:VCALENDAR
