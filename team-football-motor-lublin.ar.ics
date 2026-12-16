@@ -7,8 +7,307 @@ X-WR-CALNAME:Motor Lublin · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Cup.
 X-SPORTCAL-COMBINED:ekstraklasa,pucharpolski
 BEGIN:VEVENT
+UID:pucharpolski-20110721-lzs-turbia-motor-lublin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110721
+DTEND;VALUE=DATE:20110722
+SUMMARY:MOTOR | كأس بولندا | Extra preliminary round | ✈️ | LZ
+ S Turbia 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110721-lzs-turbia-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110721
+DTEND;VALUE=DATE:20110722
+SUMMARY:LZS Turbia 1-0 Motor Lublin
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120718-legia-warsaw-youth-motor-lublin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:MOTOR | كأس بولندا | Extra preliminary round | ✈️ | Le
+ gia Warsaw youth 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120718-legia-warsaw-youth-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:Legia Warsaw youth 2-1 Motor Lublin
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-elana-torun-motor-lublin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:MOTOR | كأس بولندا | Extra preliminary round | ✈️ | El
+ ana Toruń 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-elana-torun-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:Elana Toruń 0-1 Motor Lublin
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130717-skra-ii-czestochowa-motor-lublin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130717
+DTEND;VALUE=DATE:20130718
+SUMMARY:MOTOR | كأس بولندا | الدور التمهيدي | ✈️ 
+ | Skra II Częstochowa 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130717-skra-ii-czestochowa-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130717
+DTEND;VALUE=DATE:20130718
+SUMMARY:Skra II Częstochowa 1-0 Motor Lublin
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-motor-lublin-jarota-jarocin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:MOTOR | كأس بولندا | الدور التمهيدي الأو
+ ل | 🏟️ | Jarota Jarocin 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-motor-lublin-jarota-jarocin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:Motor Lublin 5-0 Jarota Jarocin
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140726-motor-lublin-chrobry-g-ogow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:MOTOR | كأس بولندا | الدور التمهيدي الثا
+ ني | 🏟️ | Chrobry Głogów 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140726-motor-lublin-chrobry-g-ogow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:Motor Lublin 0-4 Chrobry Głogów
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210922-motor-lublin-podbeskidzie-bielsko-bia-a-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:MOTOR | كأس بولندا | دور الـ64 | 🏟️ | Podbeskid
+ zie Bielsko-Biała 🇵🇱
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210922-motor-lublin-podbeskidzie-bielsko-bia-a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T170000Z
+DTEND:20210922T184500Z
+SUMMARY:Motor Lublin 1-0 Podbeskidzie Bielsko-Biała
+DESCRIPTION:كأس بولندا
+LOCATION:Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211027-pogon-siedlce-motor-lublin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:MOTOR | كأس بولندا | دور الـ32 | ✈️ | Pogoń Sie
+ dlce 🇵🇱
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211027-pogon-siedlce-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T110000Z
+DTEND:20211027T124500Z
+SUMMARY:Pogoń Siedlce 0-5 Motor Lublin
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Siedlce
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-motor-lublin-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:MOTOR | كأس بولندا | دور الـ16 | 🏟️ | Legia War
+ saw 🇵🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-motor-lublin-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T190000Z
+DTEND:20211201T204500Z
+SUMMARY:Motor Lublin 1-2 Legia Warsaw
+DESCRIPTION:كأس بولندا
+LOCATION:Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220726-motor-lublin-slask-ii-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220726
+DTEND;VALUE=DATE:20220727
+SUMMARY:MOTOR | كأس بولندا | الدور التمهيدي | 🏟️
+  | Śląsk II Wrocław 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220726-motor-lublin-slask-ii-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220726
+DTEND;VALUE=DATE:20220727
+SUMMARY:Motor Lublin 4-2 Śląsk II Wrocław
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220831-polonia-sroda-wielkopolska-motor-lublin-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:MOTOR | كأس بولندا | الدور الأول | ✈️ | Polo
+ nia Środa Wielkopolska 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220831-polonia-sroda-wielkopolska-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:Polonia Środa Wielkopolska 0-2 Motor Lublin
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-motor-lublin-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:MOTOR | كأس بولندا | دور الـ32 | 🏟️ | Zagłębi
+ e Lubin 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-motor-lublin-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:Motor Lublin 1-0 Zagłębie Lubin
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221109-motor-lublin-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:MOTOR | كأس بولندا | دور الـ16 | 🏟️ | Wisła Kr
+ aków 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221109-motor-lublin-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:Motor Lublin 1-0 Wisła Kraków
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230301-motor-lublin-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:MOTOR | كأس بولندا | ربع النهائي | 🏟️ | Rak
+ ów Częstochowa 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230301-motor-lublin-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:Motor Lublin 0-3 Raków Częstochowa
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230809-motor-lublin-lech-poznan-ii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:MOTOR | كأس بولندا | الدور التمهيدي | 🏟️
+  | Lech Poznań II 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230809-motor-lublin-lech-poznan-ii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:Motor Lublin 1-0 Lech Poznań II
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230926-motor-lublin-puszcza-niepo-omice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:MOTOR | كأس بولندا | الدور الأول | 🏟️ | Pus
+ zcza Niepołomice 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230926-motor-lublin-puszcza-niepo-omice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:Motor Lublin 0-1 Puszcza Niepołomice
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241002-unia-skierniewice-motor-lublin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:MOTOR | كأس بولندا | الدور الأول | ✈️ | Unia
+  Skierniewice 🇵🇱
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Skierniewice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241002-unia-skierniewice-motor-lublin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241002T170000Z
+DTEND:20241002T184500Z
+SUMMARY:Unia Skierniewice 1-1 Motor Lublin
+DESCRIPTION:كأس بولندا\nUnia Skierniewice won 5–4 on penalties.
+LOCATION:Stadion Miejski\, Skierniewice
+END:VEVENT
+BEGIN:VEVENT
 UID:ekstraklasa-20260726-widzew-odz-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:MOTOR | إكستراكلاسا | ج1 | ✈️ | Widzew Łódź 🇵
@@ -18,7 +317,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260726-widzew-odz-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T153000Z
 DTEND:20260726T171500Z
 SUMMARY:Widzew Łódź 2-2 Motor Lublin
@@ -27,7 +326,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260731-motor-lublin-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:MOTOR | إكستراكلاسا | ج2 | 🏟️ | Jagiellonia Biały
@@ -37,7 +336,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260731-motor-lublin-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260731T183000Z
 DTEND:20260731T201500Z
 SUMMARY:Motor Lublin 1-2 Jagiellonia Białystok
@@ -46,7 +345,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260808-pogon-szczecin-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:MOTOR | إكستراكلاسا | ج3 | ✈️ | Pogoń Szczecin 
@@ -56,7 +355,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260808-pogon-szczecin-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T153000Z
 DTEND:20260808T171500Z
 SUMMARY:Pogoń Szczecin 3-1 Motor Lublin
@@ -65,7 +364,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-motor-lublin-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:MOTOR | إكستراكلاسا | ج4 | 🏟️ | GKS Katowice 🇵
@@ -75,7 +374,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-motor-lublin-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T124500Z
 DTEND:20260816T143000Z
 SUMMARY:Motor Lublin 1-0 GKS Katowice
@@ -84,7 +383,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260822-korona-kielce-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:MOTOR | إكستراكلاسا | ج5 | ✈️ | Korona Kielce 🇵
@@ -94,7 +393,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260822-korona-kielce-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T124500Z
 DTEND:20260822T143000Z
 SUMMARY:Korona Kielce 1-1 Motor Lublin
@@ -103,7 +402,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260829-motor-lublin-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:MOTOR | إكستراكلاسا | ج6 | 🏟️ | Piast Gliwice 🇵
@@ -113,7 +412,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260829-motor-lublin-piast-gliwice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260829T124500Z
 DTEND:20260829T143000Z
 SUMMARY:Motor Lublin 0-2 Piast Gliwice
@@ -122,7 +421,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260901-motor-lublin-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:MOTOR | كأس بولندا | الدور الأول | 🏟️ | Leg
@@ -132,7 +431,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260901-motor-lublin-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T183000Z
 DTEND:20260901T201500Z
 SUMMARY:Motor Lublin 3-0 Legia Warsaw
@@ -141,7 +440,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260905-motor-lublin-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:MOTOR | إكستراكلاسا | ج7 | 🏟️ | Legia Warsaw 🇵
@@ -151,7 +450,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260905-motor-lublin-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T181500Z
 DTEND:20260905T200000Z
 SUMMARY:Motor Lublin 2-3 Legia Warsaw
@@ -160,7 +459,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260911-rakow-czestochowa-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:MOTOR | إكستراكلاسا | ج8 | ✈️ | Raków Częstochowa
@@ -170,7 +469,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260911-rakow-czestochowa-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260911T160000Z
 DTEND:20260911T174500Z
 SUMMARY:Raków Częstochowa 2-1 Motor Lublin
@@ -179,7 +478,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-motor-lublin-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:MOTOR | إكستراكلاسا | ج9 | 🏟️ | Górnik Zabrze 
@@ -189,7 +488,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-motor-lublin-gornik-zabrze@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T181500Z
 DTEND:20260919T200000Z
 SUMMARY:Motor Lublin 0-0 Górnik Zabrze
@@ -198,7 +497,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261012-radomiak-radom-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:MOTOR | إكستراكلاسا | ج10 | ✈️ | Radomiak Radom 
@@ -209,7 +508,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261012-radomiak-radom-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261012T160000Z
 DTEND:20261012T174500Z
 SUMMARY:Radomiak Radom 2-3 Motor Lublin
@@ -218,7 +517,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-motor-lublin-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:MOTOR | إكستراكلاسا | ج11 | 🏟️ | Śląsk Wrocław 
@@ -228,7 +527,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-motor-lublin-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T124500Z
 DTEND:20261017T143000Z
 SUMMARY:Motor Lublin 3-2 Śląsk Wrocław
@@ -237,7 +536,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261023-motor-lublin-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:MOTOR | إكستراكلاسا | ج12 | 🏟️ | Zagłębie Lubin 
@@ -247,7 +546,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261023-motor-lublin-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261023T160000Z
 DTEND:20261023T174500Z
 SUMMARY:Motor Lublin 2-2 Zagłębie Lubin
@@ -256,7 +555,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261027-motor-lublin-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:MOTOR | كأس بولندا | دور الـ32 | 🏟️ | Raków Cz
@@ -266,7 +565,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كأس بول
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261027-motor-lublin-rakow-czestochowa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T163000Z
 DTEND:20261027T181500Z
 SUMMARY:Motor Lublin 1-1 Raków Częstochowa
@@ -275,7 +574,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261030-cracovia-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:MOTOR | إكستراكلاسا | ج13 | ✈️ | Cracovia 🇵🇱
@@ -284,7 +583,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261030-cracovia-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261030T170000Z
 DTEND:20261030T184500Z
 SUMMARY:Cracovia 1-2 Motor Lublin
@@ -293,7 +592,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261106-motor-lublin-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:MOTOR | إكستراكلاسا | ج14 | 🏟️ | Wisła Płock 
@@ -303,7 +602,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261106-motor-lublin-wis-a-p-ock@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261106T170000Z
 DTEND:20261106T184500Z
 SUMMARY:Motor Lublin 3-2 Wisła Płock
@@ -312,7 +611,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261123-wieczysta-krakow-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:MOTOR | إكستراكلاسا | ج15 | ✈️ | Wieczysta Kraków 
@@ -322,7 +621,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261123-wieczysta-krakow-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261123T180000Z
 DTEND:20261123T194500Z
 SUMMARY:Wieczysta Kraków 2-1 Motor Lublin
@@ -331,7 +630,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-wis-a-krakow-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MOTOR | إكستراكلاسا | ج16 | ✈️ | Wisła Kraków 
@@ -341,7 +640,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-wis-a-krakow-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T191500Z
 DTEND:20261128T210000Z
 SUMMARY:Wisła Kraków 1-1 Motor Lublin
@@ -350,7 +649,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-motor-lublin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:MOTOR | إكستراكلاسا | ج17 | 🏟️ | Lech Poznań 🇵
@@ -360,7 +659,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-motor-lublin-lech-poznan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T163000Z
 DTEND:20261205T181500Z
 SUMMARY:Motor Lublin 2-2 Lech Poznań
@@ -369,7 +668,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261212-motor-lublin-widzew-odz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:MOTOR | إكستراكلاسا | ج18 | 🏟️ | Widzew Łódź 
@@ -379,7 +678,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261212-motor-lublin-widzew-odz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T163000Z
 DTEND:20261212T181500Z
 SUMMARY:Motor Lublin 1-3 Widzew Łódź
@@ -388,7 +687,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270201-jagiellonia-bia-ystok-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:MOTOR | إكستراكلاسا | ج19 | ✈️ | Jagiellonia Biały
@@ -398,7 +697,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270201-jagiellonia-bia-ystok-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270201T180000Z
 DTEND:20270201T194500Z
 SUMMARY:Jagiellonia Białystok - Motor Lublin
@@ -407,7 +706,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-motor-lublin-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:MOTOR | إكستراكلاسا | ج20 | 🏟️ | Pogoń Szczecin 
@@ -417,7 +716,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-motor-lublin-pogon-szczecin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Motor Lublin - Pogoń Szczecin · TBD
@@ -427,7 +726,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-gks-katowice-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:MOTOR | إكستراكلاسا | ج21 | ✈️ | GKS Katowice 🇵
@@ -437,7 +736,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-gks-katowice-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GKS Katowice - Motor Lublin · TBD
@@ -447,7 +746,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-motor-lublin-korona-kielce-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:MOTOR | إكستراكلاسا | ج22 | 🏟️ | Korona Kielce 
@@ -457,7 +756,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-motor-lublin-korona-kielce@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Motor Lublin - Korona Kielce · TBD
@@ -467,7 +766,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-piast-gliwice-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:MOTOR | إكستراكلاسا | ج23 | ✈️ | Piast Gliwice 🇵
@@ -477,7 +776,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-piast-gliwice-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Piast Gliwice - Motor Lublin · TBD
@@ -487,7 +786,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-legia-warsaw-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:MOTOR | إكستراكلاسا | ج24 | ✈️ | Legia Warsaw 🇵
@@ -497,7 +796,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-legia-warsaw-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Legia Warsaw - Motor Lublin · TBD
@@ -507,7 +806,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-motor-lublin-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:MOTOR | إكستراكلاسا | ج25 | 🏟️ | Raków Częstocho
@@ -517,7 +816,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-motor-lublin-rakow-czestochowa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Motor Lublin - Raków Częstochowa · TBD
@@ -527,7 +826,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-gornik-zabrze-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:MOTOR | إكستراكلاسا | ج26 | ✈️ | Górnik Zabrze 
@@ -537,7 +836,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-gornik-zabrze-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Górnik Zabrze - Motor Lublin · TBD
@@ -547,7 +846,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-motor-lublin-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:MOTOR | إكستراكلاسا | ج27 | 🏟️ | Radomiak Radom 
@@ -557,7 +856,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-motor-lublin-radomiak-radom@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Motor Lublin - Radomiak Radom · TBD
@@ -567,7 +866,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-slask-wroc-aw-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:MOTOR | إكستراكلاسا | ج28 | ✈️ | Śląsk Wrocław 
@@ -577,7 +876,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-slask-wroc-aw-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Śląsk Wrocław - Motor Lublin · TBD
@@ -587,7 +886,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-zag-ebie-lubin-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:MOTOR | إكستراكلاسا | ج29 | ✈️ | Zagłębie Lubin 
@@ -597,7 +896,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-zag-ebie-lubin-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Zagłębie Lubin - Motor Lublin · TBD
@@ -607,7 +906,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-motor-lublin-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:MOTOR | إكستراكلاسا | ج30 | 🏟️ | Cracovia 🇵🇱
@@ -616,7 +915,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-motor-lublin-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Motor Lublin - Cracovia · TBD
@@ -626,7 +925,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-wis-a-p-ock-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:MOTOR | إكستراكلاسا | ج31 | ✈️ | Wisła Płock 🇵
@@ -636,7 +935,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-wis-a-p-ock-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Wisła Płock - Motor Lublin · TBD
@@ -646,7 +945,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-motor-lublin-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:MOTOR | إكستراكلاسا | ج32 | 🏟️ | Wieczysta Kraków
@@ -656,7 +955,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-motor-lublin-wieczysta-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Motor Lublin - Wieczysta Kraków · TBD
@@ -666,7 +965,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-motor-lublin-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:MOTOR | إكستراكلاسا | ج33 | 🏟️ | Wisła Kraków 
@@ -676,7 +975,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-motor-lublin-wis-a-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Motor Lublin - Wisła Kraków · TBD
@@ -686,7 +985,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-lech-poznan-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:MOTOR | إكستراكلاسا | ج34 | ✈️ | Lech Poznań 🇵
@@ -696,7 +995,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-lech-poznan-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Lech Poznań - Motor Lublin · TBD

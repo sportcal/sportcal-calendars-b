@@ -7,8 +7,78 @@ X-WR-CALNAME:Kohvile · Estonya Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20230621-kristiine-kohvile-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:KOHVILE | Estonya Kupası | Birinci tur | ✈️ | Kristiine 🇪
+ 🇪
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230621-kristiine-kohvile@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:Kristiine 2-3 Kohvile
+DESCRIPTION:Estonya Kupası\nUzatmaların ardından.
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230731-kohvile-viimsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:KOHVILE | Estonya Kupası | Son 64 turu | 🏟️ | Viimsi 🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230731-kohvile-viimsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:Kohvile 0-3 Viimsi
+DESCRIPTION:Estonya Kupası
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-johvi-phoenix-kohvile-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:KOHVILE | Estonya Kupası | Son 64 turu | ✈️ | Jõhvi Phoenix 
+ 🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Heino Lipp Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-johvi-phoenix-kohvile@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:Jõhvi Phoenix 3-1 Kohvile
+DESCRIPTION:Estonya Kupası
+LOCATION:Heino Lipp Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250801-kohvile-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:KOHVILE | Estonya Kupası | Son 64 turu | 🏟️ | Tartu Team Helm
+  🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250801-kohvile-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:Kohvile 0-4 Tartu Team Helm
+DESCRIPTION:Estonya Kupası
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260725-kohvile-rumori-calcio-tallinn-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:KOHVILE | Estonya Kupası | Son 64 turu | 🏟️ | Rumori Calcio T
@@ -17,7 +87,7 @@ DESCRIPTION:Estonya Kupası\nStadyum: Pärnu Rannastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260725-kohvile-rumori-calcio-tallinn@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Kohvile 1-4 Rumori Calcio Tallinn

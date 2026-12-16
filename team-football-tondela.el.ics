@@ -4,11 +4,187 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Tondela · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Liga Portugal 2\, Taça de Portugal.
-X-SPORTCAL-COMBINED:ligaportugal2,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Liga Portugal 2\, Supertaça\, Taça d
+ a Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:ligaportugal2,supertaca,tacadaliga,tacadeportugal
+BEGIN:VEVENT
+UID:tacadaliga-20140727-tondela-leixoes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140727
+DTEND;VALUE=DATE:20140728
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Πρώτ
+ ος γύρος - Όμιλος C | 🏟️ | Leixões 🇵🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140727-tondela-leixoes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140727T160000Z
+DTEND:20140727T174500Z
+SUMMARY:Tondela 1-0 Leixões
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140730-tondela-oriental-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140730
+DTEND;VALUE=DATE:20140731
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Πρώτ
+ ος γύρος - Όμιλος C | 🏟️ | Oriental 🇵🇹
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140730-tondela-oriental@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140730T180000Z
+DTEND:20140730T194500Z
+SUMMARY:Tondela 4-2 Oriental
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140803-olhanense-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140803
+DTEND;VALUE=DATE:20140804
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Πρώτ
+ ος γύρος - Όμιλος C | ✈️ | Olhanense 🇵🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio José Arcanjo\, Olhão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140803-olhanense-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140803T160000Z
+DTEND:20140803T174500Z
+SUMMARY:Olhanense 1-1 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio José Arcanjo\, Olhão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140820-santa-clara-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140820
+DTEND;VALUE=DATE:20140821
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Πρώτ
+ ος γύρος - Όμιλος C | ✈️ | Santa Clara 🇵🇹
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio de São Miguel\, Ponta Delg
+ ada\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140820-santa-clara-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140820T150000Z
+DTEND:20140820T164500Z
+SUMMARY:Santa Clara 2-1 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio de São Miguel\, Ponta Delgada\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20151010-tondela-nacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151010
+DTEND;VALUE=DATE:20151011
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Δεύτ
+ ερος γύρος | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20151010-tondela-nacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151010T150000Z
+DTEND:20151010T164500Z
+SUMMARY:Tondela 0-0 Nacional
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας\nNacional won 7
+ –6 on penalties.
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20161009-feirense-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161009
+DTEND;VALUE=DATE:20161010
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Δεύτ
+ ερος γύρος | ✈️ | Feirense 🇵🇹
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio Marcolino de Castro\, Santa
+  Maria da Feira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20161009-feirense-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161009T150000Z
+DTEND:20161009T164500Z
+SUMMARY:Feirense 3-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio Marcolino de Castro\, Santa Maria da Feira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170730-vitoria-de-setubal-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Δεύτ
+ ερος γύρος | ✈️ | Vitória de Setúbal 🇵🇹
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170730-vitoria-de-setubal-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170730T170000Z
+DTEND:20170730T184500Z
+SUMMARY:Vitória de Setúbal 1-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180806-vitoria-de-guimaraes-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180806
+DTEND;VALUE=DATE:20180807
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Δεύτ
+ ερος γύρος | ✈️ | Vitória de Guimarães 🇵🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio D. Afonso Henriques\, Guima
+ rães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180806-vitoria-de-guimaraes-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180806T190000Z
+DTEND:20180806T204500Z
+SUMMARY:Vitória de Guimarães 0-2 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180915-braga-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180915
+DTEND;VALUE=DATE:20180916
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Τρίτ
+ ος γύρος - Όμιλος B | ✈️ | Braga 🇵🇹
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180915-braga-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180915T193000Z
+DTEND:20180915T211500Z
+SUMMARY:Braga 2-1 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20181021-estoril-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181021
 DTEND;VALUE=DATE:20181022
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -18,7 +194,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20181021-estoril-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181021T140000Z
 DTEND:20181021T154500Z
 SUMMARY:Estoril 1-1 Tondela
@@ -27,8 +203,27 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nTondela won 4–3 on pen
 LOCATION:Estádio António Coimbra da Mota\, Estoril
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20181118-vitoria-de-setubal-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181118
+DTEND;VALUE=DATE:20181119
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Τρίτ
+ ος γύρος - Όμιλος B | ✈️ | Vitória de Setúbal 🇵🇹
+DESCRIPTION:Έναρξη: 12:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181118-vitoria-de-setubal-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181118T114500Z
+DTEND:20181118T133000Z
+SUMMARY:Vitória de Setúbal 1-2 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20181125-tondela-vale-formoso-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181125
 DTEND;VALUE=DATE:20181126
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τέταρτος 
@@ -38,7 +233,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20181125-tondela-vale-formoso@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181125T150000Z
 DTEND:20181125T164500Z
 SUMMARY:Tondela 7-0 Vale Formoso
@@ -47,7 +242,7 @@ LOCATION:Estádio João Cardoso\, Tondela
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20181218-leixoes-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181218
 DTEND;VALUE=DATE:20181219
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Πέμπτος γ
@@ -57,7 +252,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20181218-leixoes-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181218T200000Z
 DTEND:20181218T214500Z
 SUMMARY:Leixões 2-2 Tondela
@@ -66,8 +261,47 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nLeixões won 4–2 on pe
 LOCATION:Estádio do Mar\, Matosinhos
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20181228-tondela-nacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181228
+DTEND;VALUE=DATE:20181229
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Τρίτ
+ ος γύρος - Όμιλος B | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181228-tondela-nacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181228T190000Z
+DTEND:20181228T204500Z
+SUMMARY:Tondela 2-1 Nacional
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-penafiel-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190803
+DTEND;VALUE=DATE:20190804
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Δεύτ
+ ερος γύρος | ✈️ | Penafiel 🇵🇹
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio Municipal 25 de Abril\, Pen
+ afiel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-penafiel-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190803T150000Z
+DTEND:20190803T164500Z
+SUMMARY:Penafiel 1-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio Municipal 25 de Abril\, Penafiel
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20191019-feirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191019
 DTEND;VALUE=DATE:20191020
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -78,7 +312,7 @@ DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20191019-feirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191019T160000Z
 DTEND:20191019T174500Z
 SUMMARY:Feirense 3-0 Tondela
@@ -87,7 +321,7 @@ LOCATION:Estádio Marcolino de Castro\, Santa Maria da Feira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201122-felgueiras-1932-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201122
 DTEND;VALUE=DATE:20201123
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -97,7 +331,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201122-felgueiras-1932-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201122T110000Z
 DTEND:20201122T124500Z
 SUMMARY:Felgueiras 1932 0-1 Tondela
@@ -106,7 +340,7 @@ LOCATION:Estádio Dr. Machado de Matos\, Felgueiras
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201213-fc-porto-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201213
 DTEND;VALUE=DATE:20201214
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τέταρτος 
@@ -116,7 +350,7 @@ DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201213-fc-porto-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201213T183000Z
 DTEND:20201213T201500Z
 SUMMARY:FC Porto 2-1 Tondela
@@ -124,8 +358,27 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20210724-tondela-gil-vicente-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Πρώτ
+ ος γύρος | 🏟️ | Gil Vicente 🇵🇹
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20210724-tondela-gil-vicente@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T100000Z
+DTEND:20210724T114500Z
+SUMMARY:Tondela 0-1 Gil Vicente
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20211016-camacha-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211016
 DTEND;VALUE=DATE:20211017
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -135,7 +388,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211016-camacha-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211016T140000Z
 DTEND:20211016T154500Z
 SUMMARY:Camacha 1-2 Tondela
@@ -144,7 +397,7 @@ LOCATION:Campo Municipal da Nogueira\, Madeira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211122-tondela-leixoes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211122
 DTEND;VALUE=DATE:20211123
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τέταρτος 
@@ -154,7 +407,7 @@ DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211122-tondela-leixoes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211122T194500Z
 DTEND:20211122T213000Z
 SUMMARY:Tondela 3-1 Leixões
@@ -163,7 +416,7 @@ LOCATION:Estádio João Cardoso\, Tondela
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211221-tondela-estoril-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211221
 DTEND;VALUE=DATE:20211222
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Πέμπτος γ
@@ -173,7 +426,7 @@ DESCRIPTION:Έναρξη: 19:45 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211221-tondela-estoril@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211221T184500Z
 DTEND:20211221T203000Z
 SUMMARY:Tondela 3-1 Estoril
@@ -182,7 +435,7 @@ LOCATION:Estádio João Cardoso\, Tondela
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220112-rio-ave-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220112
 DTEND;VALUE=DATE:20220113
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Προημιτε
@@ -192,7 +445,7 @@ DESCRIPTION:Έναρξη: 19:45 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220112-rio-ave-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220112T184500Z
 DTEND:20220112T203000Z
 SUMMARY:Rio Ave 0-1 Tondela
@@ -201,7 +454,7 @@ LOCATION:Estádio dos Arcos\, Vila do Conde
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220303-tondela-mafra-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220303
 DTEND;VALUE=DATE:20220304
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Ημιτελικ
@@ -211,7 +464,7 @@ DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220303-tondela-mafra@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220303T201500Z
 DTEND:20220303T220000Z
 SUMMARY:Tondela 3-0 Mafra
@@ -220,7 +473,7 @@ LOCATION:Estádio João Cardoso\, Tondela
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220420-mafra-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220420
 DTEND;VALUE=DATE:20220421
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Ημιτελικ
@@ -230,7 +483,7 @@ DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220420-mafra-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220420T191500Z
 DTEND:20220420T210000Z
 SUMMARY:Mafra 1-1 Tondela
@@ -239,7 +492,7 @@ LOCATION:Estádio Municipal de Mafra\, Mafra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220522-fc-porto-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220522
 DTEND;VALUE=DATE:20220523
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τελικός | 
@@ -249,7 +502,7 @@ DESCRIPTION:Έναρξη: 18:15 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20220522-fc-porto-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220522T161500Z
 DTEND:20220522T180000Z
 SUMMARY:FC Porto 3-1 Tondela
@@ -257,8 +510,27 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 LOCATION:Estádio Nacional\, Oeiras
 END:VEVENT
 BEGIN:VEVENT
+UID:supertaca-20220730-fc-porto-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220730
+DTEND;VALUE=DATE:20220731
+SUMMARY:TONDELA | Σούπερ Καπ Πορτογαλίας | Τελικό
+ ς | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Έναρξη: 21:45 (Europe/Madrid) · Σούπερ Καπ Πο
+ ρτογαλίας\nΣτάδιο: Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20220730-fc-porto-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220730T194500Z
+DTEND:20220730T213000Z
+SUMMARY:FC Porto 3-0 Tondela
+DESCRIPTION:Σούπερ Καπ Πορτογαλίας
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20220806-cd-nacional-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220806
 DTEND;VALUE=DATE:20220807
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 1η | ✈️ | CD N
@@ -268,7 +540,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220806-cd-nacional-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220806T130000Z
 DTEND:20220806T144500Z
 SUMMARY:CD Nacional 0-1 Tondela
@@ -276,7 +548,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220812-tondela-benfica-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220812
 DTEND;VALUE=DATE:20220813
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 2η | 🏟️ | Ben
@@ -286,7 +558,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220812-tondela-benfica-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220812T170000Z
 DTEND:20220812T184500Z
 SUMMARY:Tondela 1-1 Benfica B
@@ -294,7 +566,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220819-tondela-sporting-covilha-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220819
 DTEND;VALUE=DATE:20220820
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 3η | 🏟️ | Spo
@@ -304,7 +576,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220819-tondela-sporting-covilha@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220819T170000Z
 DTEND:20220819T184500Z
 SUMMARY:Tondela 1-1 Sporting Covilhã
@@ -312,7 +584,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220827-academico-de-viseu-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220827
 DTEND;VALUE=DATE:20220828
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 4η | ✈️ | Acad
@@ -322,7 +594,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220827-academico-de-viseu-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220827T100000Z
 DTEND:20220827T114500Z
 SUMMARY:Académico de Viseu 2-2 Tondela
@@ -330,7 +602,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220905-tondela-estrela-amadora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220905
 DTEND;VALUE=DATE:20220906
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 5η | 🏟️ | Est
@@ -340,7 +612,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220905-tondela-estrela-amadora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220905T170000Z
 DTEND:20220905T184500Z
 SUMMARY:Tondela 1-1 Estrela Amadora
@@ -348,7 +620,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220911-uniao-torreense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220911
 DTEND;VALUE=DATE:20220912
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 6η | ✈️ | Uni
@@ -358,7 +630,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220911-uniao-torreense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220911T143000Z
 DTEND:20220911T161500Z
 SUMMARY:União Torreense 0-3 Tondela
@@ -366,7 +638,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220916-tondela-b-sad-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220916
 DTEND;VALUE=DATE:20220917
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 7η | 🏟️ | B-S
@@ -376,7 +648,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20220916-tondela-b-sad@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220916T170000Z
 DTEND:20220916T184500Z
 SUMMARY:Tondela 3-1 B-SAD
@@ -384,7 +656,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221002-academica-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Δεύτερος 
@@ -394,7 +666,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221002-academica-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221002T190000Z
 DTEND:20221002T204500Z
 SUMMARY:Académica 1-1 Tondela
@@ -404,7 +676,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221009-cd-mafra-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221009
 DTEND;VALUE=DATE:20221010
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 8η | ✈️ | CD M
@@ -414,7 +686,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221009-cd-mafra-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221009T143000Z
 DTEND:20221009T161500Z
 SUMMARY:CD Mafra 1-1 Tondela
@@ -422,7 +694,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221015-tondela-santa-clara-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221015
 DTEND;VALUE=DATE:20221016
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -432,7 +704,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221015-tondela-santa-clara@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221015T190000Z
 DTEND:20221015T204500Z
 SUMMARY:Tondela 2-0 Santa Clara
@@ -441,7 +713,7 @@ LOCATION:Estádio João Cardoso\, Tondela
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221019-tondela-ud-oliveirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221019
 DTEND;VALUE=DATE:20221020
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 9η | 🏟️ | UD 
@@ -451,7 +723,7 @@ DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221019-tondela-ud-oliveirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221019T193000Z
 DTEND:20221019T211500Z
 SUMMARY:Tondela 1-3 UD Oliveirense
@@ -459,7 +731,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221024-leixoes-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221024
 DTEND;VALUE=DATE:20221025
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 10η | ✈️ | Lei
@@ -469,7 +741,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221024-leixoes-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221024T170000Z
 DTEND:20221024T184500Z
 SUMMARY:Leixões 1-1 Tondela
@@ -477,7 +749,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221030-tondela-cd-trofense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221030
 DTEND;VALUE=DATE:20221031
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 11η | 🏟️ | CD
@@ -487,7 +759,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221030-tondela-cd-trofense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221030T180000Z
 DTEND:20221030T194500Z
 SUMMARY:Tondela 0-0 CD Trofense
@@ -495,7 +767,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221105-ud-vilafranquense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221105
 DTEND;VALUE=DATE:20221106
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 12η | ✈️ | UD 
@@ -505,7 +777,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221105-ud-vilafranquense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221105T140000Z
 DTEND:20221105T154500Z
 SUMMARY:UD Vilafranquense 1-1 Tondela
@@ -513,7 +785,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221109-cd-nacional-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221109
 DTEND;VALUE=DATE:20221110
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τέταρτος 
@@ -523,7 +795,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221109-cd-nacional-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221109T150000Z
 DTEND:20221109T164500Z
 SUMMARY:CD Nacional 1-0 Tondela
@@ -532,7 +804,7 @@ LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221114-tondela-moreirense-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221114
 DTEND;VALUE=DATE:20221115
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 13η | 🏟️ | Mo
@@ -542,15 +814,92 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221114-tondela-moreirense-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221114T180000Z
 DTEND:20221114T194500Z
 SUMMARY:Tondela 1-1 Moreirense FC
 DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20221119-tondela-estoril-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Φάση
+  ομίλων - Όμιλος H | 🏟️ | Estoril 🇵🇹
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221119-tondela-estoril@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221119T180000Z
+DTEND:20221119T194500Z
+SUMMARY:Tondela 0-0 Estoril
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221124-tondela-torreense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221124
+DTEND;VALUE=DATE:20221125
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Φάση
+  ομίλων - Όμιλος H | 🏟️ | Torreense 🇵🇹
+DESCRIPTION:Έναρξη: 21:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221124-tondela-torreense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221124T204500Z
+DTEND:20221124T223000Z
+SUMMARY:Tondela 1-1 Torreense
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221209-famalicao-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Φάση
+  ομίλων - Όμιλος H | ✈️ | Famalicão 🇵🇹
+DESCRIPTION:Έναρξη: 21:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio Municipal 22 de Junho\, Vil
+ a Nova de Famalicão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221209-famalicao-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221209T204500Z
+DTEND:20221209T223000Z
+SUMMARY:Famalicão 0-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221215-academico-de-viseu-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221215
+DTEND;VALUE=DATE:20221216
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Φάση
+  ομίλων - Όμιλος H | ✈️ | Académico de Viseu 🇵🇹
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221215-academico-de-viseu-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221215T200000Z
+DTEND:20221215T214500Z
+SUMMARY:Académico de Viseu 4-1 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20221223-feirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221223
 DTEND;VALUE=DATE:20221224
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 14η | ✈️ | Fei
@@ -560,7 +909,7 @@ DESCRIPTION:Έναρξη: 22:15 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20221223-feirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221223T211500Z
 DTEND:20221223T230000Z
 SUMMARY:Feirense 1-1 Tondela
@@ -568,7 +917,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230109-tondela-penafiel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230109
 DTEND;VALUE=DATE:20230110
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 15η | 🏟️ | Pe
@@ -578,7 +927,7 @@ DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230109-tondela-penafiel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230109T201500Z
 DTEND:20230109T220000Z
 SUMMARY:Tondela 0-1 Penafiel
@@ -586,7 +935,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230115-porto-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230115
 DTEND;VALUE=DATE:20230116
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 16η | ✈️ | Por
@@ -596,7 +945,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230115-porto-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230115T153000Z
 DTEND:20230115T171500Z
 SUMMARY:Porto B 1-1 Tondela
@@ -604,7 +953,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230122-tondela-farense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230122
 DTEND;VALUE=DATE:20230123
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 17η | 🏟️ | Fa
@@ -614,7 +963,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230122-tondela-farense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230122T140000Z
 DTEND:20230122T154500Z
 SUMMARY:Tondela 1-0 Farense
@@ -622,7 +971,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230129-tondela-cd-nacional-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230129
 DTEND;VALUE=DATE:20230130
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 18η | 🏟️ | CD
@@ -632,7 +981,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230129-tondela-cd-nacional@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230129T140000Z
 DTEND:20230129T154500Z
 SUMMARY:Tondela 1-0 CD Nacional
@@ -640,7 +989,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230205-benfica-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230205
 DTEND;VALUE=DATE:20230206
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 19η | ✈️ | Ben
@@ -650,7 +999,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230205-benfica-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230205T140000Z
 DTEND:20230205T154500Z
 SUMMARY:Benfica B 2-1 Tondela
@@ -658,7 +1007,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230211-sporting-covilha-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230211
 DTEND;VALUE=DATE:20230212
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 20η | ✈️ | Spo
@@ -668,7 +1017,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230211-sporting-covilha-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230211T153000Z
 DTEND:20230211T171500Z
 SUMMARY:Sporting Covilhã 1-0 Tondela
@@ -676,7 +1025,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230217-tondela-academico-de-viseu-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230217
 DTEND;VALUE=DATE:20230218
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 21η | 🏟️ | Ac
@@ -686,7 +1035,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230217-tondela-academico-de-viseu@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230217T180000Z
 DTEND:20230217T194500Z
 SUMMARY:Tondela 1-1 Académico de Viseu
@@ -694,7 +1043,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230226-estrela-amadora-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230226
 DTEND;VALUE=DATE:20230227
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 22η | ✈️ | Est
@@ -704,7 +1053,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230226-estrela-amadora-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230226T153000Z
 DTEND:20230226T171500Z
 SUMMARY:Estrela Amadora 0-0 Tondela
@@ -712,7 +1061,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230304-tondela-uniao-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230304
 DTEND;VALUE=DATE:20230305
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 23η | 🏟️ | Un
@@ -722,7 +1071,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230304-tondela-uniao-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230304T153000Z
 DTEND:20230304T171500Z
 SUMMARY:Tondela 1-1 União Torreense
@@ -730,7 +1079,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230312-b-sad-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230312
 DTEND;VALUE=DATE:20230313
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 24η | ✈️ | B-S
@@ -740,7 +1089,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230312-b-sad-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230312T153000Z
 DTEND:20230312T171500Z
 SUMMARY:B-SAD 0-2 Tondela
@@ -748,7 +1097,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230319-tondela-cd-mafra-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230319
 DTEND;VALUE=DATE:20230320
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 25η | 🏟️ | CD
@@ -758,7 +1107,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230319-tondela-cd-mafra@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230319T110000Z
 DTEND:20230319T124500Z
 SUMMARY:Tondela 1-2 CD Mafra
@@ -766,7 +1115,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230401-ud-oliveirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230401
 DTEND;VALUE=DATE:20230402
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 26η | ✈️ | UD 
@@ -776,7 +1125,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230401-ud-oliveirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230401T143000Z
 DTEND:20230401T161500Z
 SUMMARY:UD Oliveirense 0-0 Tondela
@@ -784,7 +1133,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230408-tondela-leixoes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230408
 DTEND;VALUE=DATE:20230409
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 27η | 🏟️ | Le
@@ -794,7 +1143,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230408-tondela-leixoes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230408T130000Z
 DTEND:20230408T144500Z
 SUMMARY:Tondela 2-3 Leixões
@@ -802,7 +1151,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230415-cd-trofense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230415
 DTEND;VALUE=DATE:20230416
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 28η | ✈️ | CD 
@@ -812,7 +1161,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230415-cd-trofense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230415T130000Z
 DTEND:20230415T144500Z
 SUMMARY:CD Trofense 1-2 Tondela
@@ -820,7 +1169,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230423-tondela-ud-vilafranquense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230423
 DTEND;VALUE=DATE:20230424
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 29η | 🏟️ | UD
@@ -830,7 +1179,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230423-tondela-ud-vilafranquense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230423T100000Z
 DTEND:20230423T114500Z
 SUMMARY:Tondela 1-0 UD Vilafranquense
@@ -838,7 +1187,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230429-moreirense-fc-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230429
 DTEND;VALUE=DATE:20230430
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 30η | ✈️ | Mor
@@ -848,7 +1197,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230429-moreirense-fc-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230429T130000Z
 DTEND:20230429T144500Z
 SUMMARY:Moreirense FC 2-1 Tondela
@@ -856,7 +1205,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230506-tondela-feirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230506
 DTEND;VALUE=DATE:20230507
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 31η | 🏟️ | Fe
@@ -866,7 +1215,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230506-tondela-feirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230506T143000Z
 DTEND:20230506T161500Z
 SUMMARY:Tondela 1-1 Feirense
@@ -874,7 +1223,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230514-penafiel-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230514
 DTEND;VALUE=DATE:20230515
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 32η | ✈️ | Pen
@@ -884,7 +1233,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230514-penafiel-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230514T130000Z
 DTEND:20230514T144500Z
 SUMMARY:Penafiel 1-0 Tondela
@@ -892,7 +1241,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230522-tondela-porto-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230522
 DTEND;VALUE=DATE:20230523
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 33η | 🏟️ | Po
@@ -902,7 +1251,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230522-tondela-porto-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230522T170000Z
 DTEND:20230522T184500Z
 SUMMARY:Tondela 0-1 Porto B
@@ -910,7 +1259,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230528-farense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230528
 DTEND;VALUE=DATE:20230529
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 34η | ✈️ | Far
@@ -920,15 +1269,36 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230528-farense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230528T170000Z
 DTEND:20230528T184500Z
 SUMMARY:Farense 3-1 Tondela
 DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20230729-santa-clara-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Πρώτ
+ ος γύρος | ✈️ | Santa Clara 🇵🇹
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio de São Miguel\, Ponta Delg
+ ada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230729-santa-clara-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230729T133000Z
+DTEND:20230729T151500Z
+SUMMARY:Santa Clara 0-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας\nTondela won 4
+ –2 on penalties.
+LOCATION:Estádio de São Miguel\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20230813-porto-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230813
 DTEND;VALUE=DATE:20230814
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 1η | ✈️ | Port
@@ -938,7 +1308,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230813-porto-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230813T100000Z
 DTEND:20230813T114500Z
 SUMMARY:Porto B 1-1 Tondela
@@ -946,7 +1316,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230819-tondela-academico-de-viseu-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230819
 DTEND;VALUE=DATE:20230820
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 2η | 🏟️ | Aca
@@ -956,7 +1326,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230819-tondela-academico-de-viseu@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230819T143000Z
 DTEND:20230819T161500Z
 SUMMARY:Tondela 2-2 Académico de Viseu
@@ -964,7 +1334,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230826-pacos-de-ferreira-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230826
 DTEND;VALUE=DATE:20230827
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 3η | ✈️ | Paç
@@ -974,7 +1344,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230826-pacos-de-ferreira-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230826T130000Z
 DTEND:20230826T144500Z
 SUMMARY:Paços de Ferreira 5-1 Tondela
@@ -982,7 +1352,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230901-tondela-os-belenenses-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230901
 DTEND;VALUE=DATE:20230902
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 4η | 🏟️ | Os 
@@ -992,15 +1362,35 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230901-tondela-os-belenenses@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230901T170000Z
 DTEND:20230901T184500Z
 SUMMARY:Tondela 0-1 Os Belenenses
 DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20230909-vitoria-de-guimaraes-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230909
+DTEND;VALUE=DATE:20230910
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Δεύτ
+ ερος γύρος | ✈️ | Vitória de Guimarães 🇵🇹
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio D. Afonso Henriques\, Guima
+ rães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230909-vitoria-de-guimaraes-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230909T193000Z
+DTEND:20230909T211500Z
+SUMMARY:Vitória de Guimarães 0-1 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20230916-tondela-cd-mafra-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230916
 DTEND;VALUE=DATE:20230917
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 5η | 🏟️ | CD 
@@ -1010,15 +1400,34 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20230916-tondela-cd-mafra@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230916T170000Z
 DTEND:20230916T184500Z
 SUMMARY:Tondela 2-1 CD Mafra
 DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20230927-farense-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Τρίτ
+ ος γύρος - Όμιλος C | ✈️ | Farense 🇵🇹
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio de São Luís\, Faro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230927-farense-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T180000Z
+DTEND:20230927T194500Z
+SUMMARY:Farense 1-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio de São Luís\, Faro
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20231001-uniao-de-leiria-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 6η | ✈️ | Uni
@@ -1028,7 +1437,7 @@ DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231001-uniao-de-leiria-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231001T193000Z
 DTEND:20231001T211500Z
 SUMMARY:União de Leiria 2-2 Tondela
@@ -1036,7 +1445,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231007-tondela-leixoes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 7η | 🏟️ | Lei
@@ -1046,7 +1455,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231007-tondela-leixoes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231007T130000Z
 DTEND:20231007T144500Z
 SUMMARY:Tondela 4-2 Leixões
@@ -1054,7 +1463,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231028-cs-maritimo-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231028
 DTEND;VALUE=DATE:20231029
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 8η | ✈️ | CS M
@@ -1064,7 +1473,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231028-cs-maritimo-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231028T143000Z
 DTEND:20231028T161500Z
 SUMMARY:CS Marítimo 2-2 Tondela
@@ -1072,7 +1481,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231105-tondela-uniao-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 9η | 🏟️ | Uni
@@ -1082,7 +1491,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231105-tondela-uniao-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231105T180000Z
 DTEND:20231105T194500Z
 SUMMARY:Tondela 1-2 União Torreense
@@ -1090,7 +1499,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231112-vilaverdense-fc-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 10η | ✈️ | Vil
@@ -1100,7 +1509,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231112-vilaverdense-fc-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231112T110000Z
 DTEND:20231112T124500Z
 SUMMARY:Vilaverdense FC 1-2 Tondela
@@ -1108,7 +1517,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231118-tondela-feirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231118
 DTEND;VALUE=DATE:20231119
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 11η | 🏟️ | Fe
@@ -1118,7 +1527,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231118-tondela-feirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231118T153000Z
 DTEND:20231118T171500Z
 SUMMARY:Tondela 2-0 Feirense
@@ -1126,7 +1535,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231203-penafiel-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231203
 DTEND;VALUE=DATE:20231204
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 12η | ✈️ | Pen
@@ -1136,7 +1545,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231203-penafiel-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231203T140000Z
 DTEND:20231203T154500Z
 SUMMARY:Penafiel 0-2 Tondela
@@ -1144,7 +1553,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231209-tondela-cd-santa-clara-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 13η | 🏟️ | CD
@@ -1154,7 +1563,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231209-tondela-cd-santa-clara@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231209T140000Z
 DTEND:20231209T154500Z
 SUMMARY:Tondela 2-3 CD Santa Clara
@@ -1162,7 +1571,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231217-benfica-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231217
 DTEND;VALUE=DATE:20231218
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 14η | ✈️ | Ben
@@ -1172,15 +1581,34 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231217-benfica-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231217T153000Z
 DTEND:20231217T171500Z
 SUMMARY:Benfica B 1-1 Tondela
 DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20231223-tondela-sporting-cp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231223
+DTEND;VALUE=DATE:20231224
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Τρίτ
+ ος γύρος - Όμιλος C | 🏟️ | Sporting CP 🇵🇹
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231223-tondela-sporting-cp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231223T180000Z
+DTEND:20231223T194500Z
+SUMMARY:Tondela 1-2 Sporting CP
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20231230-tondela-ud-oliveirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231230
 DTEND;VALUE=DATE:20231231
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 15η | 🏟️ | UD
@@ -1190,7 +1618,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20231230-tondela-ud-oliveirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231230T140000Z
 DTEND:20231230T154500Z
 SUMMARY:Tondela 1-0 UD Oliveirense
@@ -1198,7 +1626,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240106-cd-nacional-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240106
 DTEND;VALUE=DATE:20240107
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 16η | ✈️ | CD 
@@ -1208,7 +1636,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240106-cd-nacional-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240106T180000Z
 DTEND:20240106T194500Z
 SUMMARY:CD Nacional 1-1 Tondela
@@ -1216,7 +1644,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240114-tondela-avs-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 17η | 🏟️ | AV
@@ -1226,7 +1654,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240114-tondela-avs@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240114T140000Z
 DTEND:20240114T154500Z
 SUMMARY:Tondela 3-2 AVS
@@ -1234,7 +1662,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240121-tondela-porto-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240121
 DTEND;VALUE=DATE:20240122
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 18η | 🏟️ | Po
@@ -1244,7 +1672,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240121-tondela-porto-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240121T110000Z
 DTEND:20240121T124500Z
 SUMMARY:Tondela 0-0 Porto B
@@ -1252,7 +1680,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240130-academico-de-viseu-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240130
 DTEND;VALUE=DATE:20240131
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 19η | ✈️ | Aca
@@ -1262,7 +1690,7 @@ DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240130-academico-de-viseu-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240130T201500Z
 DTEND:20240130T220000Z
 SUMMARY:Académico de Viseu 1-1 Tondela
@@ -1270,7 +1698,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240205-tondela-pacos-de-ferreira-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240205
 DTEND;VALUE=DATE:20240206
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 20η | 🏟️ | Pa
@@ -1280,7 +1708,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240205-tondela-pacos-de-ferreira@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240205T180000Z
 DTEND:20240205T194500Z
 SUMMARY:Tondela 1-1 Paços de Ferreira
@@ -1288,7 +1716,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240211-os-belenenses-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 21η | ✈️ | Os 
@@ -1298,7 +1726,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240211-os-belenenses-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240211T153000Z
 DTEND:20240211T171500Z
 SUMMARY:Os Belenenses 0-0 Tondela
@@ -1306,7 +1734,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240217-cd-mafra-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240217
 DTEND;VALUE=DATE:20240218
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 22η | ✈️ | CD 
@@ -1316,7 +1744,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240217-cd-mafra-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240217T110000Z
 DTEND:20240217T124500Z
 SUMMARY:CD Mafra 1-3 Tondela
@@ -1324,7 +1752,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240224-tondela-uniao-de-leiria-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240224
 DTEND;VALUE=DATE:20240225
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 23η | 🏟️ | Un
@@ -1334,7 +1762,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240224-tondela-uniao-de-leiria@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240224T110000Z
 DTEND:20240224T124500Z
 SUMMARY:Tondela 1-1 União de Leiria
@@ -1342,7 +1770,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240303-leixoes-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 24η | ✈️ | Lei
@@ -1352,7 +1780,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240303-leixoes-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240303T153000Z
 DTEND:20240303T171500Z
 SUMMARY:Leixões 1-1 Tondela
@@ -1360,7 +1788,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240310-tondela-cs-maritimo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 25η | 🏟️ | CS
@@ -1370,7 +1798,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240310-tondela-cs-maritimo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240310T110000Z
 DTEND:20240310T124500Z
 SUMMARY:Tondela 0-3 CS Marítimo
@@ -1378,7 +1806,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240315-uniao-torreense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240315
 DTEND;VALUE=DATE:20240316
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 26η | ✈️ | Uni
@@ -1388,7 +1816,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240315-uniao-torreense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240315T180000Z
 DTEND:20240315T194500Z
 SUMMARY:União Torreense 0-1 Tondela
@@ -1396,7 +1824,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240329-tondela-vilaverdense-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240329
 DTEND;VALUE=DATE:20240330
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 27η | 🏟️ | Vi
@@ -1406,7 +1834,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240329-tondela-vilaverdense-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240329T153000Z
 DTEND:20240329T171500Z
 SUMMARY:Tondela 1-0 Vilaverdense FC
@@ -1414,7 +1842,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240406-feirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 28η | ✈️ | Fei
@@ -1424,7 +1852,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240406-feirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240406T143000Z
 DTEND:20240406T161500Z
 SUMMARY:Feirense 1-3 Tondela
@@ -1432,7 +1860,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240413-tondela-penafiel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 29η | 🏟️ | Pe
@@ -1442,7 +1870,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240413-tondela-penafiel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240413T143000Z
 DTEND:20240413T161500Z
 SUMMARY:Tondela 0-1 Penafiel
@@ -1450,7 +1878,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240420-cd-santa-clara-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 30η | ✈️ | CD 
@@ -1460,7 +1888,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240420-cd-santa-clara-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240420T143000Z
 DTEND:20240420T161500Z
 SUMMARY:CD Santa Clara 1-0 Tondela
@@ -1468,7 +1896,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240428-tondela-benfica-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 31η | 🏟️ | Be
@@ -1478,7 +1906,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240428-tondela-benfica-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240428T130000Z
 DTEND:20240428T144500Z
 SUMMARY:Tondela 1-1 Benfica B
@@ -1486,7 +1914,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240504-ud-oliveirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 32η | ✈️ | UD 
@@ -1496,7 +1924,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240504-ud-oliveirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240504T143000Z
 DTEND:20240504T161500Z
 SUMMARY:UD Oliveirense 2-1 Tondela
@@ -1504,7 +1932,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240512-tondela-cd-nacional-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 33η | 🏟️ | CD
@@ -1514,7 +1942,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240512-tondela-cd-nacional@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240512T100000Z
 DTEND:20240512T114500Z
 SUMMARY:Tondela 2-3 CD Nacional
@@ -1522,7 +1950,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240519-avs-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240519
 DTEND;VALUE=DATE:20240520
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 34η | ✈️ | AVS
@@ -1532,7 +1960,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240519-avs-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240519T100000Z
 DTEND:20240519T114500Z
 SUMMARY:AVS 0-1 Tondela
@@ -1540,7 +1968,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240810-cs-maritimo-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240810
 DTEND;VALUE=DATE:20240811
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 1η | ✈️ | CS M
@@ -1550,7 +1978,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240810-cs-maritimo-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240810T100000Z
 DTEND:20240810T114500Z
 SUMMARY:CS Marítimo 2-2 Tondela
@@ -1558,7 +1986,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240819-tondela-porto-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240819
 DTEND;VALUE=DATE:20240820
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 2η | 🏟️ | Por
@@ -1568,7 +1996,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240819-tondela-porto-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240819T170000Z
 DTEND:20240819T184500Z
 SUMMARY:Tondela 2-2 Porto B
@@ -1576,7 +2004,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240825-penafiel-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240825
 DTEND;VALUE=DATE:20240826
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 3η | ✈️ | Pena
@@ -1586,7 +2014,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240825-penafiel-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240825T130000Z
 DTEND:20240825T144500Z
 SUMMARY:Penafiel 2-2 Tondela
@@ -1594,7 +2022,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240831-tondela-fc-felgueiras-1932-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240831
 DTEND;VALUE=DATE:20240901
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 4η | 🏟️ | FC 
@@ -1604,7 +2032,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240831-tondela-fc-felgueiras-1932@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240831T130000Z
 DTEND:20240831T144500Z
 SUMMARY:Tondela 1-1 FC Felgueiras 1932
@@ -1612,7 +2040,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240915-cd-mafra-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240915
 DTEND;VALUE=DATE:20240916
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 5η | ✈️ | CD M
@@ -1622,7 +2050,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240915-cd-mafra-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240915T100000Z
 DTEND:20240915T114500Z
 SUMMARY:CD Mafra 0-4 Tondela
@@ -1630,7 +2058,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240922-marialvas-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240922
 DTEND;VALUE=DATE:20240923
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Δεύτερος 
@@ -1639,7 +2067,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240922-marialvas-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240922
 DTEND;VALUE=DATE:20240923
 SUMMARY:Marialvas 2-1 Tondela
@@ -1647,7 +2075,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240928-tondela-academico-de-viseu-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240928
 DTEND;VALUE=DATE:20240929
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 6η | 🏟️ | Aca
@@ -1657,7 +2085,7 @@ DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20240928-tondela-academico-de-viseu@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240928T193000Z
 DTEND:20240928T211500Z
 SUMMARY:Tondela 4-1 Académico de Viseu
@@ -1665,7 +2093,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241004-uniao-torreense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241004
 DTEND;VALUE=DATE:20241005
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 7η | ✈️ | Uni
@@ -1675,7 +2103,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241004-uniao-torreense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241004T170000Z
 DTEND:20241004T184500Z
 SUMMARY:União Torreense 0-2 Tondela
@@ -1683,7 +2111,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241012-tondela-leixoes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241012
 DTEND;VALUE=DATE:20241013
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 8η | 🏟️ | Lei
@@ -1693,7 +2121,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241012-tondela-leixoes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241012T100000Z
 DTEND:20241012T114500Z
 SUMMARY:Tondela 2-1 Leixões
@@ -1701,7 +2129,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241026-benfica-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241026
 DTEND;VALUE=DATE:20241027
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 9η | ✈️ | Benf
@@ -1711,7 +2139,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241026-benfica-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241026T170000Z
 DTEND:20241026T184500Z
 SUMMARY:Benfica B 1-3 Tondela
@@ -1719,7 +2147,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241104-tondela-ud-oliveirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241104
 DTEND;VALUE=DATE:20241105
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 10η | 🏟️ | UD
@@ -1729,7 +2157,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241104-tondela-ud-oliveirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241104T180000Z
 DTEND:20241104T194500Z
 SUMMARY:Tondela 2-0 UD Oliveirense
@@ -1737,7 +2165,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241109-feirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241109
 DTEND;VALUE=DATE:20241110
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 11η | ✈️ | Fei
@@ -1747,7 +2175,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241109-feirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241109T180000Z
 DTEND:20241109T194500Z
 SUMMARY:Feirense 1-1 Tondela
@@ -1755,7 +2183,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241201-tondela-pacos-de-ferreira-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 12η | 🏟️ | Pa
@@ -1765,7 +2193,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241201-tondela-pacos-de-ferreira@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241201T140000Z
 DTEND:20241201T154500Z
 SUMMARY:Tondela 2-1 Paços de Ferreira
@@ -1773,7 +2201,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241208-vizela-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241208
 DTEND;VALUE=DATE:20241209
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 13η | ✈️ | Viz
@@ -1783,7 +2211,7 @@ DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241208-vizela-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241208T203000Z
 DTEND:20241208T221500Z
 SUMMARY:Vizela 1-1 Tondela
@@ -1791,7 +2219,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241215-tondela-portimonense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241215
 DTEND;VALUE=DATE:20241216
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 14η | 🏟️ | Po
@@ -1801,7 +2229,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241215-tondela-portimonense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241215T140000Z
 DTEND:20241215T154500Z
 SUMMARY:Tondela 2-0 Portimonense
@@ -1809,7 +2237,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241221-chaves-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241221
 DTEND;VALUE=DATE:20241222
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 15η | ✈️ | Cha
@@ -1819,7 +2247,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20241221-chaves-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241221T153000Z
 DTEND:20241221T171500Z
 SUMMARY:Chaves 2-2 Tondela
@@ -1827,7 +2255,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250104-tondela-uniao-de-leiria-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250104
 DTEND;VALUE=DATE:20250105
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 17η | 🏟️ | Un
@@ -1837,7 +2265,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250104-tondela-uniao-de-leiria@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250104T180000Z
 DTEND:20250104T194500Z
 SUMMARY:Tondela 1-4 União de Leiria
@@ -1845,7 +2273,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250112-fc-alverca-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250112
 DTEND;VALUE=DATE:20250113
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 16η | ✈️ | FC 
@@ -1855,7 +2283,7 @@ DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250112-fc-alverca-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250112T203000Z
 DTEND:20250112T221500Z
 SUMMARY:FC Alverca 1-1 Tondela
@@ -1863,7 +2291,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250119-tondela-cs-maritimo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250119
 DTEND;VALUE=DATE:20250120
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 18η | 🏟️ | CS
@@ -1873,7 +2301,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250119-tondela-cs-maritimo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250119T153000Z
 DTEND:20250119T171500Z
 SUMMARY:Tondela 0-0 CS Marítimo
@@ -1881,7 +2309,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250126-porto-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250126
 DTEND;VALUE=DATE:20250127
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 19η | ✈️ | Por
@@ -1891,7 +2319,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250126-porto-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250126T153000Z
 DTEND:20250126T171500Z
 SUMMARY:Porto B 2-2 Tondela
@@ -1899,7 +2327,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250201-tondela-penafiel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 20η | 🏟️ | Pe
@@ -1909,7 +2337,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250201-tondela-penafiel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250201T140000Z
 DTEND:20250201T154500Z
 SUMMARY:Tondela 2-0 Penafiel
@@ -1917,7 +2345,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250208-fc-felgueiras-1932-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250208
 DTEND;VALUE=DATE:20250209
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 21η | ✈️ | FC 
@@ -1927,7 +2355,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250208-fc-felgueiras-1932-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250208T140000Z
 DTEND:20250208T154500Z
 SUMMARY:FC Felgueiras 1932 1-0 Tondela
@@ -1935,7 +2363,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250215-tondela-cd-mafra-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250215
 DTEND;VALUE=DATE:20250216
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 22η | 🏟️ | CD
@@ -1945,7 +2373,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250215-tondela-cd-mafra@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250215T153000Z
 DTEND:20250215T171500Z
 SUMMARY:Tondela 1-0 CD Mafra
@@ -1953,7 +2381,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250223-academico-de-viseu-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 23η | ✈️ | Aca
@@ -1963,7 +2391,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250223-academico-de-viseu-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250223T153000Z
 DTEND:20250223T171500Z
 SUMMARY:Académico de Viseu 1-1 Tondela
@@ -1971,7 +2399,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250301-tondela-uniao-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 24η | 🏟️ | Un
@@ -1981,7 +2409,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250301-tondela-uniao-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250301T153000Z
 DTEND:20250301T171500Z
 SUMMARY:Tondela 2-2 União Torreense
@@ -1989,7 +2417,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250310-leixoes-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250310
 DTEND;VALUE=DATE:20250311
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 25η | ✈️ | Lei
@@ -1999,7 +2427,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250310-leixoes-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250310T180000Z
 DTEND:20250310T194500Z
 SUMMARY:Leixões 0-1 Tondela
@@ -2007,7 +2435,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250316-tondela-benfica-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250316
 DTEND;VALUE=DATE:20250317
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 26η | 🏟️ | Be
@@ -2017,7 +2445,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250316-tondela-benfica-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250316T110000Z
 DTEND:20250316T124500Z
 SUMMARY:Tondela 2-1 Benfica B
@@ -2025,7 +2453,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250329-ud-oliveirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250329
 DTEND;VALUE=DATE:20250330
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 27η | ✈️ | UD 
@@ -2035,7 +2463,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250329-ud-oliveirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250329T110000Z
 DTEND:20250329T124500Z
 SUMMARY:UD Oliveirense 1-3 Tondela
@@ -2043,7 +2471,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250405-tondela-feirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250405
 DTEND;VALUE=DATE:20250406
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 28η | 🏟️ | Fe
@@ -2053,7 +2481,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250405-tondela-feirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250405T100000Z
 DTEND:20250405T114500Z
 SUMMARY:Tondela 2-1 Feirense
@@ -2061,7 +2489,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250413-pacos-de-ferreira-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 29η | ✈️ | Pa
@@ -2070,7 +2498,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250413-pacos-de-ferreira-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 SUMMARY:Paços de Ferreira 0-1 Tondela
@@ -2078,7 +2506,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250419-tondela-vizela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250419
 DTEND;VALUE=DATE:20250420
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 30η | 🏟️ | Vi
@@ -2087,7 +2515,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250419-tondela-vizela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250419
 DTEND;VALUE=DATE:20250420
 SUMMARY:Tondela 0-1 Vizela
@@ -2095,7 +2523,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250427-portimonense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 31η | ✈️ | Por
@@ -2104,7 +2532,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250427-portimonense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:Portimonense 2-2 Tondela
@@ -2112,7 +2540,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250504-tondela-chaves-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250504
 DTEND;VALUE=DATE:20250505
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 32η | 🏟️ | Ch
@@ -2121,7 +2549,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250504-tondela-chaves@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250504
 DTEND;VALUE=DATE:20250505
 SUMMARY:Tondela 2-1 Chaves
@@ -2129,7 +2557,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250511-tondela-fc-alverca-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 33η | 🏟️ | FC
@@ -2138,7 +2566,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250511-tondela-fc-alverca@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:Tondela 1-2 FC Alverca
@@ -2146,7 +2574,7 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250517-uniao-de-leiria-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250517
 DTEND;VALUE=DATE:20250518
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 34η | ✈️ | Uni
@@ -2155,15 +2583,34 @@ DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20250517-uniao-de-leiria-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250517
 DTEND;VALUE=DATE:20250518
 SUMMARY:União de Leiria 0-2 Tondela
 DESCRIPTION:Λίγκα Πορτογαλίας 2
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20251029-benfica-tondela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:TONDELA | Κύπελλο Λιγκ Πορτογαλίας | Προη
+ μιτελικοί | ✈️ | Benfica 🇵🇹
+DESCRIPTION:Έναρξη: 21:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Πορτογαλίας\nΣτάδιο: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20251029-benfica-tondela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T204500Z
+DTEND:20251029T223000Z
+SUMMARY:Benfica 3-0 Tondela
+DESCRIPTION:Κύπελλο Λιγκ Πορτογαλίας
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:ligaportugal2-20260808-tondela-amarante-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 1η | 🏟️ | Ama
@@ -2173,7 +2620,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260808-tondela-amarante@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T170000Z
 DTEND:20260808T184500Z
 SUMMARY:Tondela 2-1 Amarante
@@ -2182,7 +2629,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260816-leixoes-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 2η | ✈️ | Leix
@@ -2192,7 +2639,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260816-leixoes-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T143000Z
 DTEND:20260816T161500Z
 SUMMARY:Leixões 1-0 Tondela
@@ -2201,7 +2648,7 @@ LOCATION:Estádio do Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260821-tondela-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 3η | 🏟️ | Aca
@@ -2211,7 +2658,7 @@ DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260821-tondela-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T191500Z
 DTEND:20260821T210000Z
 SUMMARY:Tondela 0-2 Académica
@@ -2220,7 +2667,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260828-uniao-de-leiria-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 4η | ✈️ | Uni
@@ -2230,7 +2677,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260828-uniao-de-leiria-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260828T170000Z
 DTEND:20260828T184500Z
 SUMMARY:União de Leiria 2-0 Tondela
@@ -2239,7 +2686,7 @@ LOCATION:Estádio Dr. Magalhães Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-tondela-porto-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 5η | 🏟️ | Por
@@ -2249,7 +2696,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-tondela-porto-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T100000Z
 DTEND:20260905T114500Z
 SUMMARY:Tondela 3-0 Porto B
@@ -2258,7 +2705,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260912-portimonense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 6η | ✈️ | Port
@@ -2268,7 +2715,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260912-portimonense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T100000Z
 DTEND:20260912T114500Z
 SUMMARY:Portimonense 0-2 Tondela
@@ -2277,7 +2724,7 @@ LOCATION:Estádio Municipal de Portimão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260919-imortal-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Δεύτερος 
@@ -2287,7 +2734,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio M
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260919-imortal-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Imortal 1-5 Tondela
@@ -2296,7 +2743,7 @@ LOCATION:Estádio Municipal de Albufeira
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261010-tondela-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 7η | 🏟️ | Tor
@@ -2306,7 +2753,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261010-tondela-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T100000Z
 DTEND:20261010T114500Z
 SUMMARY:Tondela 1-0 Torreense
@@ -2315,7 +2762,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-tondela-alverca-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τρίτος γύ
@@ -2325,7 +2772,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio J
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-tondela-alverca@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Tondela 2-0 Alverca
@@ -2335,7 +2782,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261025-avs-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 8η | ✈️ | AVS 
@@ -2345,7 +2792,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261025-avs-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T110000Z
 DTEND:20261025T124500Z
 SUMMARY:AVS 2-1 Tondela
@@ -2354,7 +2801,7 @@ LOCATION:Estádio do CD Aves
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261101-tondela-felgueiras-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 9η | 🏟️ | Fel
@@ -2364,7 +2811,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261101-tondela-felgueiras@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261101T140000Z
 DTEND:20261101T154500Z
 SUMMARY:Tondela 3-2 Felgueiras
@@ -2373,7 +2820,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261108-sporting-b-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 10η | ✈️ | Spo
@@ -2383,7 +2830,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261108-sporting-b-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T180000Z
 DTEND:20261108T194500Z
 SUMMARY:Sporting B 1-1 Tondela
@@ -2392,7 +2839,7 @@ LOCATION:Estádio Aurélio Pereira
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261115-tondela-farense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 11η | 🏟️ | Fa
@@ -2402,7 +2849,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261115-tondela-farense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261115T110000Z
 DTEND:20261115T124500Z
 SUMMARY:Tondela 2-0 Farense
@@ -2411,7 +2858,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-avs-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Τέταρτος 
@@ -2421,7 +2868,7 @@ DESCRIPTION:Κύπελλο Πορτογαλίας\nΣτάδιο: Estádio d
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-avs-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:AVS 1-5 Tondela
@@ -2430,7 +2877,7 @@ LOCATION:Estádio do CD Aves
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261128-chaves-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 12η | ✈️ | Cha
@@ -2440,7 +2887,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261128-chaves-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T140000Z
 DTEND:20261128T154500Z
 SUMMARY:Chaves 1-1 Tondela
@@ -2449,7 +2896,7 @@ LOCATION:Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261205-tondela-penafiel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 13η | 🏟️ | Pe
@@ -2459,7 +2906,7 @@ DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261205-tondela-penafiel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T110000Z
 DTEND:20261205T124500Z
 SUMMARY:Tondela 1-1 Penafiel
@@ -2468,7 +2915,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261212-lusitania-de-lourosa-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 14η | ✈️ | Lus
@@ -2478,7 +2925,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261212-lusitania-de-lourosa-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T180000Z
 DTEND:20261212T194500Z
 SUMMARY:Lusitânia de Lourosa 4-0 Tondela
@@ -2487,7 +2934,7 @@ LOCATION:Estádio do Lusitânia de Lourosa FC
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:TONDELA | Κύπελλο Πορτογαλίας | Πέμπτος γ
@@ -2497,7 +2944,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Κύπελλο Πορτ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-benfica-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Benfica - Tondela · TBD
@@ -2508,7 +2955,7 @@ LOCATION:Estádio da Luz
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261223-tondela-benfica-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 15η | 🏟️ | Be
@@ -2518,7 +2965,7 @@ DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261223-tondela-benfica-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261223T201500Z
 DTEND:20261223T220000Z
 SUMMARY:Tondela - Benfica B
@@ -2527,7 +2974,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261230-feirense-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 16η | ✈️ | Fei
@@ -2537,7 +2984,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261230-feirense-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261230T180000Z
 DTEND:20261230T194500Z
 SUMMARY:Feirense - Tondela
@@ -2546,7 +2993,7 @@ LOCATION:Estádio Marcolino de Castro
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-tondela-vizela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:TONDELA | Λίγκα Πορτογαλίας 2 | 17η | 🏟️ | Vi
@@ -2556,7 +3003,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Λίγκα Πορτογ
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-tondela-vizela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Tondela - Vizela · TBD

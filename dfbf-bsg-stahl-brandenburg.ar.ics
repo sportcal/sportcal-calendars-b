@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BSG Stahl Brandenburg · كأس ألمانيا للسيدات
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20220821-bsg-stahl-brandenburg-viktoria-berlin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220821
+DTEND;VALUE=DATE:20220822
+SUMMARY:BSG STAHL BRANDENBURG | كأس ألمانيا للسيدات | ال
+ دور الأول | 🏟️ | Viktoria Berlin 🇩🇪
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس ألم
+ انيا للسيدات\nالملعب: Stadion am Quenz\, Brandenburg an d
+ er Havel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20220821-bsg-stahl-brandenburg-viktoria-berlin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220821T120000Z
+DTEND:20220821T134500Z
+SUMMARY:BSG Stahl Brandenburg 0-7 Viktoria Berlin
+DESCRIPTION:كأس ألمانيا للسيدات
+LOCATION:Stadion am Quenz\, Brandenburg an der Havel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240818-bsg-stahl-brandenburg-kieler-mtv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:BSG STAHL BRANDENBURG | كأس ألمانيا للسيدات | ال
+ دور الأول | 🏟️ | Kieler MTV 🇩🇪
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس ألم
+ انيا للسيدات\nالملعب: Stadion am Quenz\, Brandenburg an d
+ er Havel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240818-bsg-stahl-brandenburg-kieler-mtv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240818T140000Z
+DTEND:20240818T154500Z
+SUMMARY:BSG Stahl Brandenburg 1-5 Kieler MTV
+DESCRIPTION:كأس ألمانيا للسيدات
+LOCATION:Stadion am Quenz\, Brandenburg an der Havel
+END:VEVENT
+END:VCALENDAR

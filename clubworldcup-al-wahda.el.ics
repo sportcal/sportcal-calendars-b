@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Al-Wahda · Παγκόσμιο Κύπελλο Συλλόγων
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20101208-al-wahda-hekari-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101208
+DTEND;VALUE=DATE:20101209
+SUMMARY:AL-WAHDA | Παγκόσμιο Κύπελλο Συλλόγων | Pla
+ y-off for quarter-finals | 🏟️ | Hekari United
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Mohammed Bin Zayed Sta
+ dium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101208-al-wahda-hekari-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101208T160000Z
+DTEND:20101208T174500Z
+SUMMARY:Al-Wahda 3-0 Hekari United
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101211-al-wahda-seongnam-ilhwa-chunma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101211
+DTEND;VALUE=DATE:20101212
+SUMMARY:AL-WAHDA | Παγκόσμιο Κύπελλο Συλλόγων | Π
+ ροημιτελικοί | 🏟️ | Seongnam Ilhwa Chunma
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Zayed Sports City Stad
+ ium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101211-al-wahda-seongnam-ilhwa-chunma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101211T160000Z
+DTEND:20101211T174500Z
+SUMMARY:Al-Wahda 1-4 Seongnam Ilhwa Chunma
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101215
+DTEND;VALUE=DATE:20101216
+SUMMARY:AL-WAHDA | Παγκόσμιο Κύπελλο Συλλόγων | Mat
+ ch for fifth place | ✈️ | Pachuca
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Zayed Sports City Stad
+ ium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101215T140000Z
+DTEND:20101215T154500Z
+SUMMARY:Pachuca 2-2 Al-Wahda
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ\nPa
+ chuca won 4–2 on penalties.
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+END:VCALENDAR

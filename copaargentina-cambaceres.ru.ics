@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cambaceres · Кубок Аргентины
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131114-cambaceres-centro-espanol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131114
+DTEND;VALUE=DATE:20131115
+SUMMARY:CAMBACERES | Кубок Аргентины | Metropolitan Initial R
+ ound I | 🏟️ | Centro Español 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: 12 de Octubre\, 
+ Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131114-cambaceres-centro-espanol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131114
+DTEND;VALUE=DATE:20131115
+SUMMARY:Cambaceres 1-0 Centro Español
+DESCRIPTION:Кубок Аргентины
+LOCATION:12 de Octubre\, Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-cambaceres-argentino-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:CAMBACERES | Кубок Аргентины | Primera C/D Zone | 
+ 🏟️ | Argentino (M) 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: 12 de Octubre\, 
+ Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-cambaceres-argentino-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:Cambaceres 0-0 Argentino (M)
+DESCRIPTION:Кубок Аргентины\nCambaceres won 5–4 on penaltie
+ s.
+LOCATION:12 de Octubre\, Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131211-cambaceres-central-ballester-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:CAMBACERES | Кубок Аргентины | Primera C/D Zone | 
+ 🏟️ | Central Ballester 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: 12 de Octubre\, 
+ Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131211-cambaceres-central-ballester@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:Cambaceres 3-0 Central Ballester
+DESCRIPTION:Кубок Аргентины
+LOCATION:12 de Octubre\, Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140306-cambaceres-talleres-re-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140306
+DTEND;VALUE=DATE:20140307
+SUMMARY:CAMBACERES | Кубок Аргентины | Metropolitan Initial R
+ ound IV | 🏟️ | Talleres (RE) 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: 12 de Octubre\, 
+ Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140306-cambaceres-talleres-re@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140306
+DTEND;VALUE=DATE:20140307
+SUMMARY:Cambaceres 0-0 Talleres (RE)
+DESCRIPTION:Кубок Аргентины\nCambaceres won 4–1 on penaltie
+ s.
+LOCATION:12 de Octubre\, Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140320-juventud-unida-univ-cambaceres-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140320
+DTEND;VALUE=DATE:20140321
+SUMMARY:CAMBACERES | Кубок Аргентины | Final Round I | ✈️
+  | Juventud Unida Univ. 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: Estadio Provinci
+ al Juan Gilberto Funes\, La Punta\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140320-juventud-unida-univ-cambaceres@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140320
+DTEND;VALUE=DATE:20140321
+SUMMARY:Juventud Unida Univ. 0-0 Cambaceres
+DESCRIPTION:Кубок Аргентины\nJuventud Unida Univ. won 4–2 o
+ n penalties.
+LOCATION:Estadio Provincial Juan Gilberto Funes\, La Punta\, Pcia. de San L
+ uis
+END:VEVENT
+END:VCALENDAR

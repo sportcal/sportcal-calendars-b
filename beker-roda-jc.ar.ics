@@ -7,8 +7,179 @@ X-WR-CALNAME:Roda JC · كأس هولندا
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20160921-1-psv-eindhoven-roda-jc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:RODA JC | كأس هولندا | الدور الأول | ✈️ | PS
+ V 🇳🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20160921-1-psv-eindhoven-roda-jc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T163000Z
+DTEND:20160921T181500Z
+SUMMARY:PSV 4-0 Roda JC
+DESCRIPTION:كأس هولندا
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180925-dvs-33-ermelo-roda-jc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:RODA JC | كأس هولندا | الدور الأول | ✈️ | DV
+ S'33 Ermelo 🇳🇱
+DESCRIPTION:ضربة البداية: 19:45 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Sportpark DVS 33\, Ermelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180925-dvs-33-ermelo-roda-jc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T174500Z
+DTEND:20180925T193000Z
+SUMMARY:DVS'33 Ermelo 0-6 Roda JC
+DESCRIPTION:كأس هولندا
+LOCATION:Sportpark DVS 33\, Ermelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20181030-sv-urk-roda-jc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:RODA JC | كأس هولندا | الدور الثاني | ✈️ | 
+ SV Urk 🇳🇱
+DESCRIPTION:ضربة البداية: 19:45 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: De Vormt\, Urk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20181030-sv-urk-roda-jc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181030T184500Z
+DTEND:20181030T203000Z
+SUMMARY:SV Urk 0-1 Roda JC
+DESCRIPTION:كأس هولندا
+LOCATION:De Vormt\, Urk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20181219-roda-jc-ajax-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:RODA JC | كأس هولندا | دور الـ16 | 🏟️ | Ajax 
+ 🇳🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20181219-roda-jc-ajax@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T194500Z
+DTEND:20181219T213000Z
+SUMMARY:Roda JC 1-1 Ajax
+DESCRIPTION:كأس هولندا\nAjax won 4–2 on penalties.
+LOCATION:Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20211026-roda-jc-fc-den-bosch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:RODA JC | كأس هولندا | الدور الأول | 🏟️ | F
+ C Den Bosch 🇳🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20211026-roda-jc-fc-den-bosch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T180000Z
+DTEND:20211026T194500Z
+SUMMARY:Roda JC 2-1 FC Den Bosch
+DESCRIPTION:كأس هولندا
+LOCATION:Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20211215-1-go-ahead-eagles-roda-jc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211215
+DTEND;VALUE=DATE:20211216
+SUMMARY:RODA JC | كأس هولندا | الدور الثاني | ✈️ | 
+ Go Ahead Eagles 🇳🇱
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: De Adelaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20211215-1-go-ahead-eagles-roda-jc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211215T200000Z
+DTEND:20211215T214500Z
+SUMMARY:Go Ahead Eagles 2-0 Roda JC
+DESCRIPTION:كأس هولندا
+LOCATION:De Adelaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20221018-roda-jc-2-heracles-almelo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:RODA JC | كأس هولندا | الدور الأول | 🏟️ | H
+ eracles Almelo 🇳🇱
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20221018-roda-jc-2-heracles-almelo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T190000Z
+DTEND:20221018T204500Z
+SUMMARY:Roda JC 2-2 Heracles Almelo
+DESCRIPTION:كأس هولندا\nHeracles Almelo won 7–6 on penalties.
+LOCATION:Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20241030-rijnsburgse-boys-roda-jc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:RODA JC | كأس هولندا | الدور الأول | ✈️ | Ri
+ jnsburgse Boys 🇳🇱
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Sportpark Middelmors\, Rijnsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20241030-rijnsburgse-boys-roda-jc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T200000Z
+DTEND:20241030T214500Z
+SUMMARY:Rijnsburgse Boys 3-1 Roda JC
+DESCRIPTION:كأس هولندا
+LOCATION:Sportpark Middelmors\, Rijnsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20251217-roda-jc-1-go-ahead-eagles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY:RODA JC | كأس هولندا | الدور الثاني | 🏟️ |
+  Go Ahead Eagles 🇳🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس هول
+ ندا\nالملعب: Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20251217-roda-jc-1-go-ahead-eagles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251217T190000Z
+DTEND:20251217T204500Z
+SUMMARY:Roda JC 1-1 Go Ahead Eagles
+DESCRIPTION:كأس هولندا\nGo Ahead Eagles won 3–1 on penalties.
+LOCATION:Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20261027-roda-jc-2-de-graafschap-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:RODA JC | كأس هولندا | الدور الأول | 🏟️ | D
@@ -18,7 +189,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس هول
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261027-roda-jc-2-de-graafschap@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T190000Z
 DTEND:20261027T204500Z
 SUMMARY:Roda JC 1-0 De Graafschap
@@ -27,7 +198,7 @@ LOCATION:Parkstad Limburg Stadion\, Kerkrade
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261203-roda-jc-3-rkav-volendam-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RODA JC | كأس هولندا | الدور الثاني | 🏟️ |
@@ -37,7 +208,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس هول
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261203-roda-jc-3-rkav-volendam@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261203T190000Z
 DTEND:20261203T204500Z
 SUMMARY:Roda JC 2-2 RKAV Volendam

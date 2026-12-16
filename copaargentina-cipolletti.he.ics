@@ -1,0 +1,465 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cipolletti · קופה ארחנטינה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131120-deportivo-maipu-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131120
+DTEND;VALUE=DATE:20131121
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Torneo Argentino A Zone | 
+ ✈️ | Deportivo Maipú 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: Omar Sperdutti\, Mai
+ pú\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131120-deportivo-maipu-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131120
+DTEND;VALUE=DATE:20131121
+SUMMARY:Deportivo Maipú 0-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Omar Sperdutti\, Maipú\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140202-cipolletti-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Torneo Argentino A Zone | 
+ 🏟️ | CAI 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: La Visera de Cemento
+ \, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140202-cipolletti-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:Cipolletti 3-0 CAI
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140219-cipolletti-boca-rio-gallegos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Regional Initial Round III
+  | 🏟️ | Boca Río Gallegos 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: La Visera de Cemento
+ \, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140219-cipolletti-boca-rio-gallegos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:Cipolletti 1-1 Boca Río Gallegos
+DESCRIPTION:קופה ארחנטינה\nCipolletti won 5–4 on penalties.
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140402-villa-san-carlos-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140402
+DTEND;VALUE=DATE:20140403
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Final Round I | ✈️ | V
+ illa San Carlos 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: 20 de Octubre\, Tris
+ tán Suárez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140402-villa-san-carlos-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140402
+DTEND;VALUE=DATE:20140403
+SUMMARY:Villa San Carlos 1-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה\nCipolletti won 4–2 on penalties.
+LOCATION:20 de Octubre\, Tristán Suárez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140430-san-martin-sj-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140430
+DTEND;VALUE=DATE:20140501
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Final Round II | ✈️ | 
+ San Martín (SJ) 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: Estadio del Bicenten
+ ario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140430-san-martin-sj-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140430
+DTEND;VALUE=DATE:20140501
+SUMMARY:San Martín (SJ) 2-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-cipolletti-independiente-n-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round II | 🏟️ | Indep
+ endiente (N) 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:00 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-cipolletti-independiente-n@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141106T000000Z
+DTEND:20141106T014500Z
+SUMMARY:Cipolletti 0-0 Independiente (N)
+DESCRIPTION:קופה ארחנטינה\nIndependiente (N) won 4–2 on penal
+ ties.
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160131-sansinena-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160131
+DTEND;VALUE=DATE:20160201
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Regional Round - משחק 
+ ראשון | ✈️ | Sansinena 🇦🇷
+DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Luis Molina\, General Daniel Cerri\, Pcia. de 
+ Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160131-sansinena-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160131T203000Z
+DTEND:20160131T221500Z
+SUMMARY:Sansinena 1-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Luis Molina\, General Daniel Cerri\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160208-cipolletti-sansinena-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160208
+DTEND;VALUE=DATE:20160209
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Regional Round - משחק 
+ גומלין | 🏟️ | Sansinena 🇦🇷
+DESCRIPTION:שריקת פתיחה: 00:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160208-cipolletti-sansinena@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160207T233000Z
+DTEND:20160208T011500Z
+SUMMARY:Cipolletti 0-1 Sansinena
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170315-cipolletti-deportivo-madryn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Group A: Federal A - מש
+ חק ראשון | 🏟️ | Deportivo Madryn 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170315-cipolletti-deportivo-madryn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170315T003000Z
+DTEND:20170315T021500Z
+SUMMARY:Cipolletti 2-1 Deportivo Madryn
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170322-deportivo-madryn-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170322
+DTEND;VALUE=DATE:20170323
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Group A: Federal A - מש
+ חק גומלין | ✈️ | Deportivo Madryn 🇦🇷
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Coliseo del Golfo\, Puerto Madryn\, Pcia. de C
+ hubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170322-deportivo-madryn-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170322T190000Z
+DTEND:20170322T204500Z
+SUMMARY:Deportivo Madryn 2-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Coliseo del Golfo\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170815-san-lorenzo-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170815
+DTEND;VALUE=DATE:20170816
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | 1/32 גמר | ✈️ | San
+  Lorenzo 🇦🇷
+DESCRIPTION:שריקת פתיחה: 23:00 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Ciudad de Lanús\, Lanús\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170815-san-lorenzo-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170815T210000Z
+DTEND:20170815T224500Z
+SUMMARY:San Lorenzo 1-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה\nSan Lorenzo won 4–2 on penalties.
+LOCATION:Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180120-cipolletti-deportivo-roca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round I - משחק ראש
+ ון | 🏟️ | Deportivo Roca 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180120-cipolletti-deportivo-roca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T003000Z
+DTEND:20180120T021500Z
+SUMMARY:Cipolletti 1-0 Deportivo Roca
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180124-deportivo-roca-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180124
+DTEND;VALUE=DATE:20180125
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round I - משחק גומ
+ לין | ✈️ | Deportivo Roca 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Luis Maiolino\, General Roca\, Pcia. de Río N
+ egro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180124-deportivo-roca-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180124T003000Z
+DTEND:20180124T021500Z
+SUMMARY:Deportivo Roca 1-0 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Luis Maiolino\, General Roca\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180127-independiente-n-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180127
+DTEND;VALUE=DATE:20180128
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round II - משחק ראש
+ ון | ✈️ | Independiente (N) 🇦🇷
+DESCRIPTION:שריקת פתיחה: 21:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Chacra\, Neuquén\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180127-independiente-n-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180127T203000Z
+DTEND:20180127T221500Z
+SUMMARY:Independiente (N) 0-5 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Chacra\, Neuquén\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180131-cipolletti-independiente-n-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180131
+DTEND;VALUE=DATE:20180201
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round II - משחק גומ
+ לין | 🏟️ | Independiente (N) 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180131-cipolletti-independiente-n@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180131T003000Z
+DTEND:20180131T021500Z
+SUMMARY:Cipolletti 1-0 Independiente (N)
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180526-arsenal-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180526
+DTEND;VALUE=DATE:20180527
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | 1/32 גמר | ✈️ | Ars
+ enal 🇬🇧
+DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Coloso del Ruca Quimey\, Cutral Có\, Pcia. de
+  Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180526-arsenal-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180526T163000Z
+DTEND:20180526T181500Z
+SUMMARY:Arsenal 0-0 Cipolletti
+DESCRIPTION:קופה ארחנטינה\nCipolletti won 3–2 on penalties.
+LOCATION:Coloso del Ruca Quimey\, Cutral Có\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180819-cipolletti-almagro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180819
+DTEND;VALUE=DATE:20180820
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | 1/16 גמר | 🏟️ | Al
+ magro 🇦🇷
+DESCRIPTION:שריקת פתיחה: 20:10 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Coloso del Ruca Quimey\, Cutral Có\, Pcia. de
+  Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180819-cipolletti-almagro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180819T181000Z
+DTEND:20180819T195500Z
+SUMMARY:Cipolletti 0-2 Almagro
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Coloso del Ruca Quimey\, Cutral Có\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190117-deportivo-roca-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190117
+DTEND;VALUE=DATE:20190118
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round I - משחק ראש
+ ון | ✈️ | Deportivo Roca 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Luis Maiolino\, General Roca\, Pcia. de Río N
+ egro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190117-deportivo-roca-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190117T003000Z
+DTEND:20190117T021500Z
+SUMMARY:Deportivo Roca 3-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Luis Maiolino\, General Roca\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190121-cipolletti-deportivo-roca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190121
+DTEND;VALUE=DATE:20190122
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round I - משחק גומ
+ לין | 🏟️ | Deportivo Roca 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190121-cipolletti-deportivo-roca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190121T003000Z
+DTEND:20190121T021500Z
+SUMMARY:Cipolletti 0-2 Deportivo Roca
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20200124-cipolletti-ferro-carril-oeste-gp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200124
+DTEND;VALUE=DATE:20200125
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round I - משחק ראש
+ ון | 🏟️ | Ferro Carril Oeste (GP) 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: La Visera de Cemento\, Cipolletti\, Pcia. de R
+ ío Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20200124-cipolletti-ferro-carril-oeste-gp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200124T003000Z
+DTEND:20200124T021500Z
+SUMMARY:Cipolletti 0-0 Ferro Carril Oeste (GP)
+DESCRIPTION:קופה ארחנטינה
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20200201-ferro-carril-oeste-gp-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200201
+DTEND;VALUE=DATE:20200202
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | Round I - משחק גומ
+ לין | ✈️ | Ferro Carril Oeste (GP) 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:30 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: El Coloso de Barrio Talleres\, General Pico\, 
+ Pcia. de La Pampa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20200201-ferro-carril-oeste-gp-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200201T003000Z
+DTEND:20200201T021500Z
+SUMMARY:Ferro Carril Oeste (GP) 1-1 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:El Coloso de Barrio Talleres\, General Pico\, Pcia. de La Pampa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210115-colon-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210115
+DTEND;VALUE=DATE:20210116
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | 1/32 גמר | ✈️ | Col
+ ón 🇦🇷
+DESCRIPTION:שריקת פתיחה: 01:10 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Presbítero Bartolomé Grella\, Paraná\, Pcia
+ . de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210115-colon-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210115T001000Z
+DTEND:20210115T015500Z
+SUMMARY:Colón 1-0 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Presbítero Bartolomé Grella\, Paraná\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220301-velez-sarsfield-cipolletti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:CIPOLLETTI | קופה ארחנטינה | 1/32 גמר | ✈️ | Vé
+ lez Sarsfield 🇦🇷
+DESCRIPTION:שריקת פתיחה: 23:10 (Europe/Madrid) · קופה ארח
+ נטינה\nאצטדיון: Ciudad de Lanús – Néstor Díaz Pérez\, La
+ nús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220301-velez-sarsfield-cipolletti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220301T221000Z
+DTEND:20220301T235500Z
+SUMMARY:Vélez Sarsfield 5-0 Cipolletti
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Ciudad de Lanús – Néstor Díaz Pérez\, Lanús\, Pcia. de Buen
+ os Aires
+END:VEVENT
+END:VCALENDAR

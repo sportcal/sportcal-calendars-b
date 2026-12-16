@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kashiwa Reysol · Klub-VM
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20111208-kashiwa-reysol-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111208
+DTEND;VALUE=DATE:20111209
+SUMMARY:KASHIWA REYSOL | Klub-VM | Play-off for quarter-finals | 🏟️ | 
+ Auckland City
+DESCRIPTION:Kampstart: 11:45 (Europe/Madrid) · FIFA Klub-VM\nStadion: Toyo
+ ta Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111208-kashiwa-reysol-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111208T104500Z
+DTEND:20111208T123000Z
+SUMMARY:Kashiwa Reysol 2-0 Auckland City
+DESCRIPTION:FIFA Klub-VM
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111211-kashiwa-reysol-monterrey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111211
+DTEND;VALUE=DATE:20111212
+SUMMARY:KASHIWA REYSOL | Klub-VM | Kvartfinaler | 🏟️ | Monterrey
+DESCRIPTION:Kampstart: 11:30 (Europe/Madrid) · FIFA Klub-VM\nStadion: Toyo
+ ta Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111211-kashiwa-reysol-monterrey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111211T103000Z
+DTEND:20111211T121500Z
+SUMMARY:Kashiwa Reysol 1-1 Monterrey
+DESCRIPTION:FIFA Klub-VM\nKashiwa Reysol won 4–3 on penalties.
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111214-kashiwa-reysol-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111214
+DTEND;VALUE=DATE:20111215
+SUMMARY:KASHIWA REYSOL | Klub-VM | Semifinaler | 🏟️ | Santos
+DESCRIPTION:Kampstart: 11:30 (Europe/Madrid) · FIFA Klub-VM\nStadion: Toyo
+ ta Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111214-kashiwa-reysol-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111214T103000Z
+DTEND:20111214T121500Z
+SUMMARY:Kashiwa Reysol 1-3 Santos
+DESCRIPTION:FIFA Klub-VM
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111218-kashiwa-reysol-al-sadd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111218
+DTEND;VALUE=DATE:20111219
+SUMMARY:KASHIWA REYSOL | Klub-VM | Match for third place | 🏟️ | Al-Sad
+ d
+DESCRIPTION:Kampstart: 08:30 (Europe/Madrid) · FIFA Klub-VM\nStadion: Inte
+ rnational Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111218-kashiwa-reysol-al-sadd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111218T073000Z
+DTEND:20111218T091500Z
+SUMMARY:Kashiwa Reysol 0-0 Al-Sadd
+DESCRIPTION:FIFA Klub-VM\nAl-Sadd won 5–3 on penalties.
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+END:VCALENDAR

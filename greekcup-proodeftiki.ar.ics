@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proodeftiki · كأس اليونان
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20111122-proodeftiki-anagennisi-giannitsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111122
+DTEND;VALUE=DATE:20111123
+SUMMARY:PROODEFTIKI | كأس اليونان | الدور الثاني | 
+ 🏟️ | Anagennisi Giannitsa 🇬🇷
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Nikaia Municipal Gymnasium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111122-proodeftiki-anagennisi-giannitsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111122T120000Z
+DTEND:20111122T134500Z
+SUMMARY:Proodeftiki 1-0 Anagennisi Giannitsa
+DESCRIPTION:كأس اليونان
+LOCATION:Nikaia Municipal Gymnasium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111221-proodeftiki-asteras-tripolis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:PROODEFTIKI | كأس اليونان | دور الـ32 | 🏟️ | A
+ steras Tripolis 🇬🇷
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Nikaia Municipal Gymnasium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111221-proodeftiki-asteras-tripolis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111221T120000Z
+DTEND:20111221T134500Z
+SUMMARY:Proodeftiki 0-5 Asteras Tripolis
+DESCRIPTION:كأس اليونان
+LOCATION:Nikaia Municipal Gymnasium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-proodeftiki-iraklis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:PROODEFTIKI | كأس اليونان | الدور الأول | 🏟
+ ️ | Iraklis 🇬🇷
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Proodeftiki Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-proodeftiki-iraklis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T120000Z
+DTEND:20121024T134500Z
+SUMMARY:Proodeftiki 1-0 Iraklis
+DESCRIPTION:كأس اليونان
+LOCATION:Proodeftiki Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121129-panathinaikos-proodeftiki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121129
+DTEND;VALUE=DATE:20121130
+SUMMARY:PROODEFTIKI | كأس اليونان | دور الـ32 | ✈️ | Pa
+ nathinaikos 🇬🇷
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121129-panathinaikos-proodeftiki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121129T163000Z
+DTEND:20121129T181500Z
+SUMMARY:Panathinaikos 4-0 Proodeftiki
+DESCRIPTION:كأس اليونان
+LOCATION:Olympic Stadium\, Marousi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121219-proodeftiki-panathinaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121219
+DTEND;VALUE=DATE:20121220
+SUMMARY:PROODEFTIKI | كأس اليونان | دور الـ32 | 🏟️ | P
+ anathinaikos 🇬🇷
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Proodeftiki Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121219-proodeftiki-panathinaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121219T120000Z
+DTEND:20121219T134500Z
+SUMMARY:Proodeftiki 1-2 Panathinaikos
+DESCRIPTION:كأس اليونان
+LOCATION:Proodeftiki Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-proodeftiki-santorini-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:PROODEFTIKI | كأس اليونان | Qualifying rounds | 🏟️ |
+  Santorini 🇬🇷
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Nikaia Municipal Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-proodeftiki-santorini@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Proodeftiki 2-0 Santorini
+DESCRIPTION:كأس اليونان
+LOCATION:Nikaia Municipal Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-proodeftiki-aris-skala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:PROODEFTIKI | كأس اليونان | Qualifying rounds | 🏟️ |
+  Aris Skala 🇬🇷
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Nikaia Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-proodeftiki-aris-skala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210912T130000Z
+DTEND:20210912T144500Z
+SUMMARY:Proodeftiki 2-1 Aris Skala
+DESCRIPTION:كأس اليونان
+LOCATION:Nikaia Stadium\, Nikaia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210925-ethnikos-piraeus-proodeftiki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:PROODEFTIKI | كأس اليونان | Qualifying rounds | ✈️ | 
+ Ethnikos Piraeus 🇬🇷
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210925-ethnikos-piraeus-proodeftiki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210925T130000Z
+DTEND:20210925T144500Z
+SUMMARY:Ethnikos Piraeus 2-2 Proodeftiki
+DESCRIPTION:كأس اليونان\nProodeftiki won 4–2 on penalties.
+LOCATION:Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20211006-proodeftiki-xanthi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211006
+DTEND;VALUE=DATE:20211007
+SUMMARY:PROODEFTIKI | كأس اليونان | Qualifying rounds | 🏟️ |
+  Xanthi 🇬🇷
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Keratsini Municipal Stadium\, Keratsini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20211006-proodeftiki-xanthi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211006T130000Z
+DTEND:20211006T144500Z
+SUMMARY:Proodeftiki 0-2 Xanthi
+DESCRIPTION:كأس اليونان
+LOCATION:Keratsini Municipal Stadium\, Keratsini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220928-kalamata-proodeftiki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:PROODEFTIKI | كأس اليونان | Qualifying rounds | ✈️ | 
+ Kalamata 🇬🇷
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الي
+ ونان\nالملعب: Kalamata Municipal Stadium\, Kalamata
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220928-kalamata-proodeftiki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T130000Z
+DTEND:20220928T144500Z
+SUMMARY:Kalamata 1-0 Proodeftiki
+DESCRIPTION:كأس اليونان
+LOCATION:Kalamata Municipal Stadium\, Kalamata
+END:VEVENT
+END:VCALENDAR

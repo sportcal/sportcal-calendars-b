@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CAI · Кубок Аргентины
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110914-cai-huracan-cr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:CAI | Кубок Аргентины | Третий раунд | 
+ 🏟️ | Huracán (CR) 🇦🇷
+DESCRIPTION:Кубок Аргентины
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-cai-huracan-cr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:CAI 1-1 Huracán (CR)
+DESCRIPTION:Кубок Аргентины\nHuracán (CR) won 5–3 on penal
+ ties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-cai-deportivo-madryn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:CAI | Кубок Аргентины | Третий раунд | 
+ 🏟️ | Deportivo Madryn 🇦🇷
+DESCRIPTION:Кубок Аргентины
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-cai-deportivo-madryn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:CAI 5-2 Deportivo Madryn
+DESCRIPTION:Кубок Аргентины
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-guillermo-brown-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:CAI | Кубок Аргентины | Torneo Argentino A Zone | ✈
+ ️ | Guillermo Brown 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: Raúl Conti\, Pu
+ erto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-guillermo-brown-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Guillermo Brown 1-2 CAI
+DESCRIPTION:Кубок Аргентины
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140202-cipolletti-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:CAI | Кубок Аргентины | Torneo Argentino A Zone | ✈
+ ️ | Cipolletti 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: La Visera de Cem
+ ento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140202-cipolletti-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:Cipolletti 3-0 CAI
+DESCRIPTION:Кубок Аргентины
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-cai-cruz-del-sur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:CAI | Кубок Аргентины | Round I | 🏟️ | Cruz del 
+ Sur 🇦🇷
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: Municipal de Comodoro Rivadavia\, Comodoro Rivadav
+ ia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-cai-cruz-del-sur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T190000Z
+DTEND:20141022T204500Z
+SUMMARY:CAI 5-2 Cruz del Sur
+DESCRIPTION:Кубок Аргентины
+LOCATION:Municipal de Comodoro Rivadavia\, Comodoro Rivadavia\, Pcia. de Ch
+ ubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-guillermo-brown-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141105
+DTEND;VALUE=DATE:20141106
+SUMMARY:CAI | Кубок Аргентины | Round II | ✈️ | Guillermo
+  Brown 🇦🇷
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-guillermo-brown-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141105T180000Z
+DTEND:20141105T194500Z
+SUMMARY:Guillermo Brown 0-1 CAI
+DESCRIPTION:Кубок Аргентины
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141211-cai-liniers-bb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:CAI | Кубок Аргентины | Regional Final Stage | 🏟
+ ️ | Liniers (BB) 🇦🇷
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: Municipal de Comodoro Rivadavia\, Comodoro Rivadav
+ ia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141211-cai-liniers-bb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141211T200000Z
+DTEND:20141211T214500Z
+SUMMARY:CAI 0-2 Liniers (BB)
+DESCRIPTION:Кубок Аргентины
+LOCATION:Municipal de Comodoro Rivadavia\, Comodoro Rivadavia\, Pcia. de Ch
+ ubut
+END:VEVENT
+END:VCALENDAR

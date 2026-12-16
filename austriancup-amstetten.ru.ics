@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Amstetten · Кубок Австрии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100916-amstetten-rheindorf-altach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100916
+DTEND;VALUE=DATE:20100917
+SUMMARY:AMSTETTEN | Кубок Австрии | Второй раунд | 
+ 🏟️ | Rheindorf Altach 🇦🇹
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100916-amstetten-rheindorf-altach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100916
+DTEND;VALUE=DATE:20100917
+SUMMARY:Amstetten 0-2 Rheindorf Altach
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110722-amstetten-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:AMSTETTEN | Кубок Австрии | Предварительн
+ ый раунд | 🏟️ | Horn 🇦🇹
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110722-amstetten-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:Amstetten 2-0 Horn
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-amstetten-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:AMSTETTEN | Кубок Австрии | Первый раунд | 
+ 🏟️ | Schwaz 🇦🇹
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-amstetten-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:Amstetten 4-1 Schwaz
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110920-amstetten-fc-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:AMSTETTEN | Кубок Австрии | Второй раунд | 
+ 🏟️ | FC Lustenau 🇦🇹
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110920-amstetten-fc-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:Amstetten 2-4 FC Lustenau
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-amstetten-schwechat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:AMSTETTEN | Кубок Австрии | Первый раунд | 
+ 🏟️ | Schwechat 🇦🇹
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-amstetten-schwechat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:Amstetten 0-1 Schwechat
+DESCRIPTION:Кубок Австрии
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-amstetten-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140711
+DTEND;VALUE=DATE:20140712
+SUMMARY:AMSTETTEN | Кубок Австрии | Первый раунд | 
+ 🏟️ | Rapid Wien 🇦🇹
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Кубок Австри
+ и\nСтадион: Ertl Glas-Stadion\, Amstetten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-amstetten-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140711T183000Z
+DTEND:20140711T201500Z
+SUMMARY:Amstetten 0-1 Rapid Wien
+DESCRIPTION:Кубок Австрии
+LOCATION:Ertl Glas-Stadion\, Amstetten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180720-deutschlandsberger-a-amstetten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180720
+DTEND;VALUE=DATE:20180721
+SUMMARY:AMSTETTEN | Кубок Австрии | Первый раунд | 
+ ✈️ | Deutschlandsberger (A) 🇦🇹
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Кубок Австри
+ и\nСтадион: Koralmstadion\, Deutschlandsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180720-deutschlandsberger-a-amstetten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180720T180000Z
+DTEND:20180720T194500Z
+SUMMARY:Deutschlandsberger (A) 4-2 Amstetten
+DESCRIPTION:Кубок Австрии
+LOCATION:Koralmstadion\, Deutschlandsberg
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,43 @@ X-WR-CALNAME:Wakehurst · Northern Ireland Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20121208-larne-wakehurst-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:WAKEHURST | Northern Ireland Kupası | Dördüncü tur | ✈️ | L
+ arne 🇬🇧
+DESCRIPTION:Northern Ireland Kupası\nStadyum: Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-larne-wakehurst@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Larne 3-2 Wakehurst
+DESCRIPTION:Northern Ireland Kupası
+LOCATION:Inver Park\, Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-chimney-corner-wakehurst-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:WAKEHURST | Northern Ireland Kupası | Dördüncü tur | ✈️ | C
+ himney Corner 🇬🇧
+DESCRIPTION:Northern Ireland Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-chimney-corner-wakehurst@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Chimney Corner 3-0 Wakehurst
+DESCRIPTION:Northern Ireland Kupası
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:WAKEHURST | Northern Ireland Kupası | Birinci tur | ✈️ | Green
@@ -17,7 +52,7 @@ DESCRIPTION:Saat onay bekliyor · Northern Ireland Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Greenisland - Wakehurst · TBD

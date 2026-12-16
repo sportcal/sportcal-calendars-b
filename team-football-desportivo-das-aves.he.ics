@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Desportivo das Aves · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Supertaça\, Taça da Liga\, Taça de 
+ Portugal.
+X-SPORTCAL-COMBINED:supertaca,tacadaliga,tacadeportugal
+BEGIN:VEVENT
+UID:tacadaliga-20140727-atletico-cp-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140727
+DTEND;VALUE=DATE:20140728
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב ראשון - בית D | ✈️ | Atlético CP 🇵🇹
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio da Tapadinha\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140727-atletico-cp-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140727T160000Z
+DTEND:20140727T174500Z
+SUMMARY:Atlético CP 0-0 Desportivo das Aves
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio da Tapadinha\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140803-desportivo-das-aves-beira-mar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140803
+DTEND;VALUE=DATE:20140804
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב ראשון - בית D | 🏟️ | Beira-Mar 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio do CD das Aves\, Vila da
+ s Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140803-desportivo-das-aves-beira-mar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140803T150000Z
+DTEND:20140803T164500Z
+SUMMARY:Desportivo das Aves 1-0 Beira-Mar
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio do CD das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140813-feirense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב ראשון - בית D | ✈️ | Feirense 🇵🇹
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio Marcolino de Castro\, Sa
+ nta Maria da Feira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140813-feirense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140813T160000Z
+DTEND:20140813T174500Z
+SUMMARY:Feirense 1-1 Desportivo das Aves
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio Marcolino de Castro\, Santa Maria da Feira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140820-desportivo-das-aves-trofense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140820
+DTEND;VALUE=DATE:20140821
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב ראשון - בית D | 🏟️ | Trofense 🇵🇹
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio do CD das Aves\, Vila da
+ s Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20140820-desportivo-das-aves-trofense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140820T160000Z
+DTEND:20140820T174500Z
+SUMMARY:Desportivo das Aves 0-1 Trofense
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio do CD das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20150802-portimonense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב ראשון | ✈️ | Portimonense 🇵🇹
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio Municipal de Portimão\,
+  Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20150802-portimonense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150802T160000Z
+DTEND:20150802T174500Z
+SUMMARY:Portimonense 3-0 Desportivo das Aves
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20160731-desportivo-das-aves-sporting-da-covilha-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160731
+DTEND;VALUE=DATE:20160801
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב ראשון | 🏟️ | Sporting da Covilhã 🇵🇹
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio do CD Aves\, Vila das Av
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20160731-desportivo-das-aves-sporting-da-covilha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160731T160000Z
+DTEND:20160731T174500Z
+SUMMARY:Desportivo das Aves 1-1 Sporting da Covilhã
+DESCRIPTION:גביע הליגה הפורטוגלי\nSporting da Covilhã wo
+ n 5–4 on penalties.
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170730-moreirense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב שני | ✈️ | Moreirense 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Parque de Jogos Comendador Joaqui
+ m de Almeida Freitas\, Moreira de Cónegos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170730-moreirense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170730T150000Z
+DTEND:20170730T164500Z
+SUMMARY:Moreirense 1-0 Desportivo das Aves
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Parque de Jogos Comendador Joaquim de Almeida Freitas\, Moreira de
+  Cónegos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180728-desportivo-das-aves-santa-clara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180728
+DTEND;VALUE=DATE:20180729
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב שני | 🏟️ | Santa Clara 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio do CD Aves\, Vila das Av
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180728-desportivo-das-aves-santa-clara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T140000Z
+DTEND:20180728T154500Z
+SUMMARY:Desportivo das Aves 2-2 Santa Clara
+DESCRIPTION:גביע הליגה הפורטוגלי\nDesportivo das Aves won
+  8–7 on penalties.
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20180804-fc-porto-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180804
+DTEND;VALUE=DATE:20180805
+SUMMARY:DESPORTIVO DAS AVES | סופר קאפ פורטוגלי | גמר | 
+ ✈️ | FC Porto 🇵🇹
+DESCRIPTION:שריקת פתיחה: 21:45 (Europe/Madrid) · סופר קאפ
+  פורטוגלי\nאצטדיון: Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20180804-fc-porto-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180804T194500Z
+DTEND:20180804T213000Z
+SUMMARY:FC Porto 3-1 Desportivo das Aves
+DESCRIPTION:סופר קאפ פורטוגלי
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180915-pacos-de-ferreira-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180915
+DTEND;VALUE=DATE:20180916
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב שלישי - בית A | ✈️ | Paços de Ferreira 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:30 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio Capital do Móvel\, Paç
+ os de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180915-pacos-de-ferreira-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180915T143000Z
+DTEND:20180915T161500Z
+SUMMARY:Paços de Ferreira 0-0 Desportivo das Aves
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio Capital do Móvel\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181013-desportivo-das-aves-rio-ave-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181013
+DTEND;VALUE=DATE:20181014
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב שלישי - בית A | 🏟️ | Rio Ave 🇵🇹
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio do CD Aves\, Vila das Av
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181013-desportivo-das-aves-rio-ave@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181013T140000Z
+DTEND:20181013T154500Z
+SUMMARY:Desportivo das Aves 3-0 Rio Ave
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-sacavenense-desportivo-das-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:DESPORTIVO DAS AVES | גביע פורטוגל | סיבוב שליש
+ י | ✈️ | Sacavenense 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Campo do Sacavenense\, Sacavém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-sacavenense-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181021T150000Z
+DTEND:20181021T164500Z
+SUMMARY:Sacavenense 1-3 Desportivo das Aves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Campo do Sacavenense\, Sacavém
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181124-cova-da-piedade-desportivo-das-aves-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:DESPORTIVO DAS AVES | גביע פורטוגל | סיבוב רביע
+ י | ✈️ | Cova da Piedade 🇵🇹
+DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio Municipal José Martins Vieira\, Cova d
+ a Piedade
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181124-cova-da-piedade-desportivo-das-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T143000Z
+DTEND:20181124T161500Z
+SUMMARY:Cova da Piedade 0-3 Desportivo das Aves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio Municipal José Martins Vieira\, Cova da Piedade
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181219-desportivo-das-aves-chaves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:DESPORTIVO DAS AVES | גביע פורטוגל | סיבוב חמיש
+ י | 🏟️ | Chaves 🇵🇹
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181219-desportivo-das-aves-chaves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T160000Z
+DTEND:20181219T174500Z
+SUMMARY:Desportivo das Aves 2-0 Chaves
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181228-desportivo-das-aves-benfica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181228
+DTEND;VALUE=DATE:20181229
+SUMMARY:DESPORTIVO DAS AVES | גביע הליגה הפורטוגלי | סי
+ בוב שלישי - בית A | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:שריקת פתיחה: 22:15 (Europe/Madrid) · גביע הלי
+ גה הפורטוגלי\nאצטדיון: Estádio do CD Aves\, Vila das Av
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20181228-desportivo-das-aves-benfica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181228T211500Z
+DTEND:20181228T230000Z
+SUMMARY:Desportivo das Aves 1-1 Benfica
+DESCRIPTION:גביע הליגה הפורטוגלי
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190115-desportivo-das-aves-sporting-braga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190115
+DTEND;VALUE=DATE:20190116
+SUMMARY:DESPORTIVO DAS AVES | גביע פורטוגל | רבעי גמר | 
+ 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · גביע פור
+ טוגל\nאצטדיון: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190115-desportivo-das-aves-sporting-braga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190115T180000Z
+DTEND:20190115T194500Z
+SUMMARY:Desportivo das Aves 1-2 Sporting Braga
+DESCRIPTION:גביע פורטוגל
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+END:VCALENDAR

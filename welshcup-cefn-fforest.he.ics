@@ -7,8 +7,60 @@ X-WR-CALNAME:Cefn Fforest · גביע Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20230729-cefn-fforest-coed-eva-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:CEFN FFOREST | גביע Wales | South East | 🏟️ | Coed Eva Ath
+ letic 🇬🇧
+DESCRIPTION:גביע Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-cefn-fforest-coed-eva-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Cefn Fforest 2-0 Coed Eva Athletic
+DESCRIPTION:גביע Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-cefn-fforest-afc-whitchurch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:CEFN FFOREST | גביע Wales | South East | 🏟️ | AFC Whitchur
+ ch 🇬🇧
+DESCRIPTION:גביע Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-cefn-fforest-afc-whitchurch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Cefn Fforest 8-0 AFC Whitchurch
+DESCRIPTION:גביע Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230916-cardiff-airport-cefn-fforest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:CEFN FFOREST | גביע Wales | South East | ✈️ | Cardiff Airpo
+ rt 🇬🇧
+DESCRIPTION:גביע Wales\nאצטדיון: Jenner Park\, [[Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230916-cardiff-airport-cefn-fforest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Cardiff Airport 3-1 Cefn Fforest
+DESCRIPTION:גביע Wales
+LOCATION:Jenner Park\, [[Barry
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-cefn-fforest-llantwit-fardre-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:CEFN FFOREST | גביע Wales | סיבוב מוקדמות ראשו
@@ -17,7 +69,7 @@ DESCRIPTION:גביע Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-cefn-fforest-llantwit-fardre@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Cefn Fforest 1-2 Llantwit Fardre

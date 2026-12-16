@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jarota Jarocin · Кубок Польши
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20100721-arka-nowa-sol-jarota-jarocin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Extra Preliminary round 
+ | ✈️ | Arka Nowa Sól 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100721-arka-nowa-sol-jarota-jarocin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:Arka Nowa Sól 0-3 Jarota Jarocin
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100804-jarota-jarocin-nielba-wagrowiec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Предваритель
+ ный раунд | 🏟️ | Nielba Wągrowiec 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100804-jarota-jarocin-nielba-wagrowiec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:Jarota Jarocin 1-0 Nielba Wągrowiec
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100824-jarota-jarocin-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100824
+DTEND;VALUE=DATE:20100825
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Раунд 1 | 🏟️ |
+  Flota Świnoujście 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100824-jarota-jarocin-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100824
+DTEND;VALUE=DATE:20100825
+SUMMARY:Jarota Jarocin 1-1 Flota Świnoujście
+DESCRIPTION:Кубок Польши\nFlota Świnoujście won 5–4 on penal
+ ties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110817-jarota-jarocin-dolcan-zabki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Раунд 1 | 🏟️ |
+  Dolcan Ząbki 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110817-jarota-jarocin-dolcan-zabki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:Jarota Jarocin 0-1 Dolcan Ząbki
+DESCRIPTION:Кубок Польши\nПосле дополнительно
+ го времени.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120718-chojniczanka-chojnice-jarota-jarocin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Extra preliminary round 
+ | ✈️ | Chojniczanka Chojnice 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120718-chojniczanka-chojnice-jarota-jarocin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:Chojniczanka Chojnice 2-2 Jarota Jarocin
+DESCRIPTION:Кубок Польши\nChojniczanka Chojnice won 5–4 on pen
+ alties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-ursus-warszawa-jarota-jarocin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Extra preliminary round 
+ | ✈️ | Ursus Warszawa 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-ursus-warszawa-jarota-jarocin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:Ursus Warszawa 2-0 Jarota Jarocin
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-motor-lublin-jarota-jarocin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:JAROTA JAROCIN | Кубок Польши | Первый предв
+ арительный раунд | ✈️ | Motor Lublin 🇵🇱
+DESCRIPTION:Кубок Польши
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-motor-lublin-jarota-jarocin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:Motor Lublin 5-0 Jarota Jarocin
+DESCRIPTION:Кубок Польши
+END:VEVENT
+END:VCALENDAR

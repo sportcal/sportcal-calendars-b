@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leyton Orient · Kadınlar FA Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20161204-tottenham-hotspur-leyton-orient-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:LEYTON | Kadınlar FA Kupası | First round proper | ✈️ | Totte
+ nham Hotspur 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Theobalds Lane\, Cheshunt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-tottenham-hotspur-leyton-orient@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Tottenham Hotspur 1-0 Leyton Orient
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Theobalds Lane\, Cheshunt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-ipswich-town-leyton-orient-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:LEYTON | Kadınlar FA Kupası | First round proper | ✈️ | Ipswi
+ ch Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Dellwood Avenue\, Felixstowe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-ipswich-town-leyton-orient@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Ipswich Town 4-2 Leyton Orient
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Dellwood Avenue\, Felixstowe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191117-cheltenham-town-leyton-orient-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191117
+DTEND;VALUE=DATE:20191118
+SUMMARY:LEYTON | Kadınlar FA Kupası | First round proper | ✈️ | Chelt
+ enham Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191117-cheltenham-town-leyton-orient@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191117
+DTEND;VALUE=DATE:20191118
+SUMMARY:Cheltenham Town 0-1 Leyton Orient
+DESCRIPTION:Kadınlar FA Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191208-portsmouth-fc-leyton-orient-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191208
+DTEND;VALUE=DATE:20191209
+SUMMARY:LEYTON | Kadınlar FA Kupası | Second round proper | ✈️ | Port
+ smouth FC 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Kendall Stadium\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191208-portsmouth-fc-leyton-orient@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191208
+DTEND;VALUE=DATE:20191209
+SUMMARY:Portsmouth FC 6-1 Leyton Orient
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Kendall Stadium\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201213-leyton-orient-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201213
+DTEND;VALUE=DATE:20201214
+SUMMARY:LEYTON | Kadınlar FA Kupası | First round proper | 🏟️ | Acto
+ nians 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Hornchurch Stadium\, Upminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201213-leyton-orient-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201213
+DTEND;VALUE=DATE:20201214
+SUMMARY:Leyton Orient 2-1 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Hornchurch Stadium\, Upminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-hounslow-leyton-orient-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:LEYTON | Kadınlar FA Kupası | Second round proper | ✈️ | Houn
+ slow 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: The Tithe Farm Social Club\, Ray
+ ners Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-hounslow-leyton-orient@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Hounslow 0-4 Leyton Orient
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:The Tithe Farm Social Club\, Rayners Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210411-leyton-orient-chichester-selsey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:LEYTON | Kadınlar FA Kupası | Third round proper | 🏟️ | Chic
+ hester & Selsey 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210411-leyton-orient-chichester-selsey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:Leyton Orient 1-2 Chichester & Selsey
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-farnham-town-leyton-orient-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:LEYTON | Kadınlar FA Kupası | First round proper | ✈️ | Farnh
+ am Town 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Kadınlar FA Kupası\nStadyu
+ m: The Memorial Ground\, Farnham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-farnham-town-leyton-orient@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Farnham Town 0-8 Leyton Orient
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:The Memorial Ground\, Farnham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-leyton-orient-afc-bournemouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:LEYTON | Kadınlar FA Kupası | Second round proper | 🏟️ | AFC
+  Bournemouth 🇬🇧
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kadınlar FA Kupası\nStadyu
+ m: Theobalds Lane\, Cheshunt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-leyton-orient-afc-bournemouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T130000Z
+DTEND:20251123T144500Z
+SUMMARY:Leyton Orient 1-7 AFC Bournemouth
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Theobalds Lane\, Cheshunt
+END:VEVENT
+END:VCALENDAR

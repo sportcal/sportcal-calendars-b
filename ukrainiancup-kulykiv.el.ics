@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kulykiv · Κύπελλο Ουκρανίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20240803-kulykiv-nyva-vinnytsia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240803
+DTEND;VALUE=DATE:20240804
+SUMMARY:KULYKIV | Κύπελλο Ουκρανίας | First preliminary rou
+ nd (1/64) | 🏟️ | Nyva Vinnytsia 🇺🇦
+DESCRIPTION:Κύπελλο Ουκρανίας\nΣτάδιο: Arena Kulykiv\
+ , Kulykiv\, Lviv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240803-kulykiv-nyva-vinnytsia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240803
+DTEND;VALUE=DATE:20240804
+SUMMARY:Kulykiv 0-0 Nyva Vinnytsia
+DESCRIPTION:Κύπελλο Ουκρανίας\nKulykiv won 4–2 on penalti
+ es.
+LOCATION:Arena Kulykiv\, Kulykiv\, Lviv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240812-probiy-horodenka-kulykiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240812
+DTEND;VALUE=DATE:20240813
+SUMMARY:KULYKIV | Κύπελλο Ουκρανίας | Second preliminary ro
+ und (1/32) | ✈️ | Probiy Horodenka 🇺🇦
+DESCRIPTION:Έναρξη: 11:00 (Europe/Madrid) · Κύπελλο Ουκρ
+ ανίας\nΣτάδιο: Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240812-probiy-horodenka-kulykiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240812T090000Z
+DTEND:20240812T104500Z
+SUMMARY:Probiy Horodenka 2-2 Kulykiv
+DESCRIPTION:Κύπελλο Ουκρανίας\nProbiy Horodenka won 4–3 o
+ n penalties.
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+END:VCALENDAR

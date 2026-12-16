@@ -7,8 +7,365 @@ X-WR-CALNAME:Samsunspor · Türkiye Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20170920-samsunspor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Üçüncü tur | 🏟️ | Ankara D
+ emirspor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-samsunspor-ankara-demirspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Samsunspor 3-3 Ankara Demirspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-diyarbekirspor-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Üçüncü tur | ✈️ | Diyarbeki
+ rspor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-diyarbekirspor-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Diyarbekirspor 1-0 Samsunspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-samsunspor-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Üçüncü tur | 🏟️ | Muğlasp
+ or 🇹🇷
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: Y
+ eni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-samsunspor-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201105T100000Z
+DTEND:20201105T114500Z
+SUMMARY:Samsunspor 1-3 Muğlaspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-samsunspor-1922-konyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Üçüncü tur | 🏟️ | 1922 Kon
+ yaspor 🇹🇷
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: Y
+ eni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-samsunspor-1922-konyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T150000Z
+DTEND:20211026T164500Z
+SUMMARY:Samsunspor 2-1 1922 Konyaspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-samsunspor-usakspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Dördüncü tur | 🏟️ | Uşaksp
+ or 🇹🇷
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: Y
+ eni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-samsunspor-usakspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T110000Z
+DTEND:20211201T124500Z
+SUMMARY:Samsunspor 4-0 Uşakspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211229-goztepe-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211229
+DTEND;VALUE=DATE:20211230
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Beşinci tur | ✈️ | Göztepe 
+ 🇹🇷
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: G
+ ürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211229-goztepe-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211229T153000Z
+DTEND:20211229T171500Z
+SUMMARY:Göztepe 1-0 Samsunspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Gürsel Aksel\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-samsunspor-mus-1984-musspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Üçüncü tur | 🏟️ | Muş 198
+ 4 Muşspor 🇹🇷
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-samsunspor-mus-1984-musspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T140000Z
+DTEND:20221019T154500Z
+SUMMARY:Samsunspor 3-0 Muş 1984 Muşspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-samsunspor-adanaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Dördüncü tur | 🏟️ | Adanasp
+ or 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-samsunspor-adanaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T120000Z
+DTEND:20221109T134500Z
+SUMMARY:Samsunspor 4-0 Adanaspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221221-trabzonspor-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221221
+DTEND;VALUE=DATE:20221222
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Beşinci tur | ✈️ | Trabzonspor
+  🇹🇷
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: 
+ Şenol Güneş\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221221-trabzonspor-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221221T160000Z
+DTEND:20221221T174500Z
+SUMMARY:Trabzonspor 3-0 Samsunspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Şenol Güneş\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231205-samsunspor-tokat-bld-plevnespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231205
+DTEND;VALUE=DATE:20231206
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Dördüncü tur | 🏟️ | Tokat B
+ ld Plevnespor 🇹🇷
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: Y
+ eni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231205-samsunspor-tokat-bld-plevnespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231205T160000Z
+DTEND:20231205T174500Z
+SUMMARY:Samsunspor 3-0 Tokat Bld Plevnespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240117-alanyaspor-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240117
+DTEND;VALUE=DATE:20240118
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Beşinci tur | ✈️ | Alanyaspor 
+ 🇹🇷
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: A
+ lanya Oba\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240117-alanyaspor-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240117T140000Z
+DTEND:20240117T154500Z
+SUMMARY:Alanyaspor 1-3 Samsunspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Alanya Oba\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240206-fatih-karagumruk-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Son 16 turu | ✈️ | Fatih Karag
+ ümrük 🇹🇷
+DESCRIPTION:Başlama: 12:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: A
+ tatürk Olimpiyat\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240206-fatih-karagumruk-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240206T113000Z
+DTEND:20240206T131500Z
+SUMMARY:Fatih Karagümrük 2-1 Samsunspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Atatürk Olimpiyat\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-bayburt-ozel-idarespor-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Üçüncü tur | ✈️ | Bayburt 
+ Özel İdarespor 🇹🇷
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: B
+ ayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-bayburt-ozel-idarespor-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T100000Z
+DTEND:20241031T114500Z
+SUMMARY:Bayburt Özel İdarespor 0-0 Samsunspor
+DESCRIPTION:Türkiye Kupası\nSamsunspor won 4–2 on penalties.
+LOCATION:Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241203-samsunspor-52-orduspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Dördüncü tur | 🏟️ | 52 Ordu
+ spor 🇹🇷
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: S
+ amsun Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241203-samsunspor-52-orduspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241203T173000Z
+DTEND:20241203T191500Z
+SUMMARY:Samsunspor 2-4 52 Orduspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Samsun Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251224-samsunspor-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Groups - B Grubu | 🏟️ | Eyüps
+ por 🇹🇷
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: S
+ amsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251224-samsunspor-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251224T173000Z
+DTEND:20251224T191500Z
+SUMMARY:Samsunspor 2-1 Eyüpspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260114-aliaga-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Groups - B Grubu | ✈️ | Aliağa
+  🇹🇷
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: A
+ liağa Atatürk Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260114-aliaga-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260114T100000Z
+DTEND:20260114T114500Z
+SUMMARY:Aliağa 2-6 Samsunspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Aliağa Atatürk Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260203-samsunspor-bodrum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Groups - B Grubu | 🏟️ | Bodrum
+  🇹🇷
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: S
+ amsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260203-samsunspor-bodrum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260203T123000Z
+DTEND:20260203T141500Z
+SUMMARY:Samsunspor 2-0 Bodrum
+DESCRIPTION:Türkiye Kupası
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260305-antalyaspor-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Groups - B Grubu | ✈️ | Antalya
+ spor 🇹🇷
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: A
+ ntalya Stadium\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260305-antalyaspor-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260305T173000Z
+DTEND:20260305T191500Z
+SUMMARY:Antalyaspor 0-2 Samsunspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Antalya Stadium\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260423-samsunspor-trabzonspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:SAMSUNSPOR | Türkiye Kupası | Çeyrek finaller | 🏟️ | Trabzo
+ nspor 🇹🇷
+DESCRIPTION:Başlama: 17:45 (Europe/Madrid) · Türkiye Kupası\nStadyum: S
+ amsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260423-samsunspor-trabzonspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260423T154500Z
+DTEND:20260423T173000Z
+SUMMARY:Samsunspor 0-0 Trabzonspor
+DESCRIPTION:Türkiye Kupası\nTrabzonspor won 3–1 on penalties.
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261202-eskisehir-anadolu-samsunspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:SAMSUNSPOR | Türkiye Kupası | Dördüncü tur | ✈️ | Eskişeh
@@ -18,7 +375,7 @@ DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: O
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-eskisehir-anadolu-samsunspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T110000Z
 DTEND:20261202T124500Z
 SUMMARY:Eskişehir Anadolu 0-3 Samsunspor
@@ -27,7 +384,7 @@ LOCATION:Osmangazi Üniversitesi\, Eskisehir
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-sivasspor-samsunspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:SAMSUNSPOR | Türkiye Kupası | Beşinci tur | ✈️ | Sivasspor 
@@ -37,7 +394,7 @@ DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: B
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261223-sivasspor-samsunspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261223T120000Z
 DTEND:20261223T134500Z
 SUMMARY:Sivasspor - Samsunspor

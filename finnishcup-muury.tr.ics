@@ -7,8 +7,65 @@ X-WR-CALNAME:MuurY · Finlandiya Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20240302-nousu-muury-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:MUURY | Finlandiya Kupası | Ronda 0 - Grup 7 | ✈️ | Nousu 🇫
+ 🇮
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-nousu-muury@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240302T180000Z
+DTEND:20240302T194500Z
+SUMMARY:Nousu 2-2 MuurY
+DESCRIPTION:Finlandiya Kupası\nMuurY won 5–3 on penalties.
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-muury-fc-soho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:MUURY | Finlandiya Kupası | 1. tur - Grup 7 | 🏟️ | FC Soho 
+ 🇫🇮
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-muury-fc-soho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240316T110000Z
+DTEND:20240316T124500Z
+SUMMARY:MuurY 7-0 FC Soho
+DESCRIPTION:Finlandiya Kupası
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240323-muury-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:MUURY | Finlandiya Kupası | 2. tur - Grup 6 | 🏟️ | Rangers 
+ 🇫🇮
+DESCRIPTION:Başlama: 19:45 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240323-muury-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240323T184500Z
+DTEND:20240323T203000Z
+SUMMARY:MuurY 1-3 Rangers
+DESCRIPTION:Finlandiya Kupası
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260315-muury-pops-78-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 SUMMARY:MUURY | Finlandiya Kupası | Group 7 (Central Finland\, South Savo\
@@ -18,7 +75,7 @@ DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260315-muury-pops-78@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260315T120000Z
 DTEND:20260315T134500Z
 SUMMARY:MuurY 4-1 PoPS-78
@@ -27,7 +84,7 @@ LOCATION:Leppäveden LP Ylipainehalli\, Leppävesi
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260403-muury-jippo-j-punamusta-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:MUURY | Finlandiya Kupası | 2. tur - Grup 5 | 🏟️ | JIPPO-j/Pu
@@ -37,7 +94,7 @@ DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260403-muury-jippo-j-punamusta@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260403T150000Z
 DTEND:20260403T164500Z
 SUMMARY:MuurY 1-4 JIPPO-j/PunaMusta

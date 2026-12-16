@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jiangsu Sainty · جام حذفی انگلیس
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20110504-jiangsu-sainty-tianjin-songjiang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110504
+DTEND;VALUE=DATE:20110505
+SUMMARY:JIANGSU SAINTY | جام حذفی انگلیس | دور اول | 
+ 🏟️ | Tianjin Songjiang 🇨🇳
+DESCRIPTION:شروع: 13:30 (Europe/Madrid) · جام حذفی چین\nور
+ زشگاه: Olympic Sports Center\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20110504-jiangsu-sainty-tianjin-songjiang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110504T113000Z
+DTEND:20110504T131500Z
+SUMMARY:Jiangsu Sainty 0-0 Tianjin Songjiang
+DESCRIPTION:جام حذفی چین\nTianjin Songjiang won 4–3 on penaltie
+ s.
+LOCATION:Olympic Sports Center\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130627-jiangsu-sainty-chengdu-blades-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130627
+DTEND;VALUE=DATE:20130628
+SUMMARY:JIANGSU SAINTY | جام حذفی انگلیس | دور سوم | 
+ 🏟️ | Chengdu Blades 🇨🇳
+DESCRIPTION:شروع: 13:40 (Europe/Madrid) · جام حذفی چین\nور
+ زشگاه: Nanjing Olympic Sports Center\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130627-jiangsu-sainty-chengdu-blades@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130627T114000Z
+DTEND:20130627T132500Z
+SUMMARY:Jiangsu Sainty 1-1 Chengdu Blades
+DESCRIPTION:جام حذفی چین\nChengdu Blades won 5–4 on penalties.
+LOCATION:Nanjing Olympic Sports Center\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-jiangsu-sainty-guangzhou-r-f-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130710
+DTEND;VALUE=DATE:20130711
+SUMMARY:JIANGSU SAINTY | جام حذفی انگلیس | دور چهارم |
+  🏟️ | Guangzhou R&F 🇨🇳
+DESCRIPTION:شروع: 13:40 (Europe/Madrid) · جام حذفی چین\nور
+ زشگاه: Nanjing Olympic Sports Center\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-jiangsu-sainty-guangzhou-r-f@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130710T114000Z
+DTEND:20130710T132500Z
+SUMMARY:Jiangsu Sainty 4-1 Guangzhou R&F
+DESCRIPTION:جام حذفی چین
+LOCATION:Nanjing Olympic Sports Center\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130807-jiangsu-sainty-dalian-aerbin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130807
+DTEND;VALUE=DATE:20130808
+SUMMARY:JIANGSU SAINTY | جام حذفی انگلیس | یک‌چهارم 
+ نهایی | 🏟️ | Dalian Aerbin 🇨🇳
+DESCRIPTION:شروع: 13:40 (Europe/Madrid) · جام حذفی چین\nور
+ زشگاه: Zhenjiang Sports and Exhibition Center\, Zhenjiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130807-jiangsu-sainty-dalian-aerbin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130807T114000Z
+DTEND:20130807T132500Z
+SUMMARY:Jiangsu Sainty 1-2 Dalian Aerbin
+DESCRIPTION:جام حذفی چین
+LOCATION:Zhenjiang Sports and Exhibition Center\, Zhenjiang
+END:VEVENT
+END:VCALENDAR

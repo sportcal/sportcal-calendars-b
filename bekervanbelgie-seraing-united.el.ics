@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seraing United · Κύπελλο Βελγίου
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-antwerp-seraing-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SERAING UNITED | Κύπελλο Βελγίου | Πέμπτος γ
+ ύρος | ✈️ | Antwerp 🇧🇪
+DESCRIPTION:Κύπελλο Βελγίου\nΣτάδιο: Bosuilstadion\, De
+ urne
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-antwerp-seraing-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Antwerp 2-1 Seraing United
+DESCRIPTION:Κύπελλο Βελγίου
+LOCATION:Bosuilstadion\, Deurne
+END:VEVENT
+END:VCALENDAR

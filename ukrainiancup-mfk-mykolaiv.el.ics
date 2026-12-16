@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MFK Mykolaiv · Κύπελλο Ουκρανίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20100818-karpaty-yaremche-mfk-mykolaiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100818
+DTEND;VALUE=DATE:20100819
+SUMMARY:MFK MYKOLAIV | Κύπελλο Ουκρανίας | Δεύτερος
+  προκριματικός γύρος | ✈️ | Karpaty Yaremche 🇺
+ 🇦
+DESCRIPTION:Κύπελλο Ουκρανίας\nΣτάδιο: Karpaty\, Yare
+ mche\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100818-karpaty-yaremche-mfk-mykolaiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100818
+DTEND;VALUE=DATE:20100819
+SUMMARY:Karpaty Yaremche 1-0 MFK Mykolaiv
+DESCRIPTION:Κύπελλο Ουκρανίας
+LOCATION:Karpaty\, Yaremche\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-mfk-mykolaiv-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:MFK MYKOLAIV | Κύπελλο Ουκρανίας | Φάση των 
+ 32 | 🏟️ | Vorskla Poltava 🇺🇦
+DESCRIPTION:Κύπελλο Ουκρανίας\nΣτάδιο: Tsentralnyi\, 
+ Mykolaiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-mfk-mykolaiv-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:MFK Mykolaiv 0-2 Vorskla Poltava
+DESCRIPTION:Κύπελλο Ουκρανίας
+LOCATION:Tsentralnyi\, Mykolaiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120822-kremin-kremenchuk-mfk-mykolaiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120822
+DTEND;VALUE=DATE:20120823
+SUMMARY:MFK MYKOLAIV | Κύπελλο Ουκρανίας | Second Prelimina
+ ry Round (1/32) | ✈️ | Kremin Kremenchuk 🇺🇦
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ουκρ
+ ανίας\nΣτάδιο: Kremin Arena\, Kremenchuk\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120822-kremin-kremenchuk-mfk-mykolaiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120822T140000Z
+DTEND:20120822T154500Z
+SUMMARY:Kremin Kremenchuk 2-1 MFK Mykolaiv
+DESCRIPTION:Κύπελλο Ουκρανίας
+LOCATION:Kremin Arena\, Kremenchuk\, Poltava Oblast
+END:VEVENT
+END:VCALENDAR

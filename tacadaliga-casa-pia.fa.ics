@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Casa Pia · جام لیگ پرتغال
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadaliga-20190728-casa-pia-vilafranquense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190728
+DTEND;VALUE=DATE:20190729
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور اول | 🏟️ | V
+ ilafranquense 🇵🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Parque Municipal de Mafra\, Mafra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190728-casa-pia-vilafranquense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190728T150000Z
+DTEND:20190728T164500Z
+SUMMARY:Casa Pia 0-0 Vilafranquense
+DESCRIPTION:جام لیگ پرتغال\nCasa Pia won 4–1 on penalties.
+LOCATION:Parque Municipal de Mafra\, Mafra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-casa-pia-boavista-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190803
+DTEND;VALUE=DATE:20190804
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور دوم | 🏟️ | B
+ oavista 🇵🇹
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Parque Municipal de Mafra\, Mafra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-casa-pia-boavista@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190803T150000Z
+DTEND:20190803T164500Z
+SUMMARY:Casa Pia 2-0 Boavista
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Parque Municipal de Mafra\, Mafra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20191116-casa-pia-chaves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور سوم - گروه D 
+ | 🏟️ | Chaves 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20191116-casa-pia-chaves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191116T150000Z
+DTEND:20191116T164500Z
+SUMMARY:Casa Pia 0-1 Chaves
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20191205-casa-pia-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191205
+DTEND;VALUE=DATE:20191206
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور سوم - گروه D 
+ | 🏟️ | Porto 🇵🇹
+DESCRIPTION:شروع: 21:15 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20191205-casa-pia-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191205T201500Z
+DTEND:20191205T220000Z
+SUMMARY:Casa Pia 0-3 Porto
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20191222-santa-clara-casa-pia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191222
+DTEND;VALUE=DATE:20191223
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور سوم - گروه D 
+ | ✈️ | Santa Clara 🇵🇹
+DESCRIPTION:جام لیگ پرتغال\nورزشگاه: Estádio de São Mi
+ guel\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20191222-santa-clara-casa-pia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191222
+DTEND;VALUE=DATE:20191223
+SUMMARY:Santa Clara 1-2 Casa Pia
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio de São Miguel\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20210724-academico-de-viseu-casa-pia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور اول | ✈️ | Ac
+ adémico de Viseu 🇵🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20210724-academico-de-viseu-casa-pia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T160000Z
+DTEND:20210724T174500Z
+SUMMARY:Académico de Viseu 1-4 Casa Pia
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20210801-casa-pia-vitoria-de-guimaraes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور دوم | 🏟️ | V
+ itória de Guimarães 🇵🇹
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20210801-casa-pia-vitoria-de-guimaraes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T170000Z
+DTEND:20210801T184500Z
+SUMMARY:Casa Pia 0-1 Vitória de Guimarães
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221120-pacos-de-ferreira-casa-pia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:CASA PIA | جام لیگ پرتغال | مرحله گروهی - گ
+ روه D | ✈️ | Paços de Ferreira 🇵🇹
+DESCRIPTION:شروع: 21:15 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio da Mata Real\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221120-pacos-de-ferreira-casa-pia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221120T201500Z
+DTEND:20221120T220000Z
+SUMMARY:Paços de Ferreira 1-1 Casa Pia
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio da Mata Real\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221203-casa-pia-braga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:CASA PIA | جام لیگ پرتغال | مرحله گروهی - گ
+ روه D | 🏟️ | Braga 🇵🇹
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Nacional\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221203-casa-pia-braga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221203T170000Z
+DTEND:20221203T184500Z
+SUMMARY:Casa Pia 0-1 Braga
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Nacional\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221211-casa-pia-trofense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:CASA PIA | جام لیگ پرتغال | مرحله گروهی - گ
+ روه D | 🏟️ | Trofense 🇵🇹
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Nacional\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20221211-casa-pia-trofense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221211T150000Z
+DTEND:20221211T164500Z
+SUMMARY:Casa Pia 1-0 Trofense
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Nacional\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230723-lank-vilaverdense-casa-pia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230723
+DTEND;VALUE=DATE:20230724
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور اول | ✈️ | L
+ änk Vilaverdense 🇵🇹
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio da Capital do Móvel\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230723-lank-vilaverdense-casa-pia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230723T170000Z
+DTEND:20230723T184500Z
+SUMMARY:Länk Vilaverdense 0-2 Casa Pia
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio da Capital do Móvel\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230730-torreense-casa-pia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور دوم | ✈️ | To
+ rreense 🇵🇹
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230730-torreense-casa-pia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230730T170000Z
+DTEND:20230730T184500Z
+SUMMARY:Torreense 0-2 Casa Pia
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Manuel Marques\, Torres Vedras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230928-casa-pia-nacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230928
+DTEND;VALUE=DATE:20230929
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور سوم - گروه A 
+ | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:شروع: 21:15 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230928-casa-pia-nacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230928T191500Z
+DTEND:20230928T210000Z
+SUMMARY:Casa Pia 2-1 Nacional
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Pina Manique\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231101-braga-casa-pia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:CASA PIA | جام لیگ پرتغال | دور سوم - گروه A 
+ | ✈️ | Braga 🇵🇹
+DESCRIPTION:شروع: 21:15 (Europe/Madrid) · جام لیگ پرتغال\n
+ ورزشگاه: Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231101-braga-casa-pia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T201500Z
+DTEND:20231101T220000Z
+SUMMARY:Braga 1-1 Casa Pia
+DESCRIPTION:جام لیگ پرتغال
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+END:VCALENDAR

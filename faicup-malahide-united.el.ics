@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malahide United · Κύπελλο Ιρλανδία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20120331-malahide-united-college-corinthians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Πρώτος γ
+ ύρος | 🏟️ | College Corinthians 🇮🇪
+DESCRIPTION:Κύπελλο Ιρλανδία\nΣτάδιο: Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120331-malahide-united-college-corinthians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:Malahide United 2-1 College Corinthians
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-blarney-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Δεύτερο
+ ς γύρος | ✈️ | Blarney United 🇮🇪
+DESCRIPTION:Κύπελλο Ιρλανδία\nΣτάδιο: O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-blarney-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Blarney United 1-4 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-malahide-united-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Τρίτος γ
+ ύρος | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:Κύπελλο Ιρλανδία\nΣτάδιο: Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120824-malahide-united-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120824
+DTEND;VALUE=DATE:20120825
+SUMMARY:Malahide United 0-4 Dundalk
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:Gannon Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-derry-city-f-c-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Τρίτος γ
+ ύρος | ✈️ | Derry City F.C. 🇮🇪
+DESCRIPTION:Κύπελλο Ιρλανδία\nΣτάδιο: Brandywell Stadi
+ um\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-derry-city-f-c-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Derry City F.C. 3-0 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150425-malahide-united-tolka-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Πρώτος γ
+ ύρος | 🏟️ | Tolka Rovers 🇮🇪
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150425-malahide-united-tolka-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150425T184500Z
+DTEND:20150425T203000Z
+SUMMARY:Malahide United 2-1 Tolka Rovers
+DESCRIPTION:Κύπελλο Ιρλανδία
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-mayfield-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150601
+DTEND;VALUE=DATE:20150602
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Δεύτερο
+ ς γύρος | ✈️ | Mayfield United 🇮🇪
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-mayfield-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150601T130000Z
+DTEND:20150601T144500Z
+SUMMARY:Mayfield United 1-3 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-ucc-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190420
+DTEND;VALUE=DATE:20190421
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Γύρος πρ
+ όκρισης | ✈️ | UCC 🇮🇪
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία\nΣτάδιο: The Farm\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-ucc-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190420T140000Z
+DTEND:20190420T154500Z
+SUMMARY:UCC 0-2 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:The Farm\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-crumlin-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Πρώτος γ
+ ύρος | ✈️ | Crumlin United 🇮🇪
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία\nΣτάδιο: Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-crumlin-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190810T170000Z
+DTEND:20190810T184500Z
+SUMMARY:Crumlin United 3-1 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-maynooth-university-town-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Πρώτος γ
+ ύρος | ✈️ | Maynooth University Town 🇮🇪
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία\nΣτάδιο: NUI Maynooth Astro\, Maynooth\, County Kildare
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210723-maynooth-university-town-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210723T190000Z
+DTEND:20210723T204500Z
+SUMMARY:Maynooth University Town 4-0 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:NUI Maynooth Astro\, Maynooth\, County Kildare
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-salthill-devon-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Πρώτος γ
+ ύρος | ✈️ | Salthill Devon 🇮🇪
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία\nΣτάδιο: Drom Soccer Park\, Drom East\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220731-salthill-devon-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220731T130000Z
+DTEND:20220731T144500Z
+SUMMARY:Salthill Devon 2-2 Malahide United
+DESCRIPTION:Κύπελλο Ιρλανδία\nMalahide United won 6–5 on p
+ enalties.
+LOCATION:Drom Soccer Park\, Drom East\, County Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220827-malahide-united-waterford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:MALAHIDE UNITED | Κύπελλο Ιρλανδία | Δεύτερο
+ ς γύρος | 🏟️ | Waterford 🇮🇪
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Ιρλα
+ νδία\nΣτάδιο: Gannon Park\, Malahide\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220827-malahide-united-waterford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T160000Z
+DTEND:20220827T174500Z
+SUMMARY:Malahide United 0-6 Waterford
+DESCRIPTION:Κύπελλο Ιρλανδία
+LOCATION:Gannon Park\, Malahide\, County Dublin
+END:VEVENT
+END:VCALENDAR

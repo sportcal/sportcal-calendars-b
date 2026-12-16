@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Durham Cestria · كأس الاتحاد الإنجليزي ل
+ لسيدات
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20191110-durham-cestria-chester-le-street-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | First round proper | 🏟️ | Chester Le Street Town 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Durham University\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191110-durham-cestria-chester-le-street-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:Durham Cestria 1-3 Chester Le Street Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Durham University\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-burnley-fc-durham-cestria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | First round proper | ✈️ | Burnley FC 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: [County Ground\, Leyland
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-burnley-fc-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Burnley FC 2-0 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:[County Ground\, Leyland
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-norton-stockton-ancients-durham-cestria-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | First round proper | ✈️ | Norton & Stockton Ancients 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Norton Sports Complex\, Stockton-on-Tees
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-norton-stockton-ancients-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Norton & Stockton Ancients 1-4 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Norton Sports Complex\, Stockton-on-Tees
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-huddersfield-town-durham-cestria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | Second round proper | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Stafflex Arena\, Shelley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-huddersfield-town-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Huddersfield Town 3-0 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Stafflex Arena\, Shelley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-afc-fylde-durham-cestria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | First round proper | ✈️ | AFC Fylde 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Kellamergh Park\, Warton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-afc-fylde-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:AFC Fylde 0-1 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Kellamergh Park\, Warton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-liverpool-feds-durham-cestria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | Second round proper | ✈️ | Liverpool Feds 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Jericho Lane\, Aigburth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-liverpool-feds-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Liverpool Feds 0-1 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Jericho Lane\, Aigburth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-sunderland-durham-cestria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | Third round proper | ✈️ | Sunderland 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Eppleton Colliery Welfare Ground\, Hetton-le-Hole
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-sunderland-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:Sunderland 7-0 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Eppleton Colliery Welfare Ground\, Hetton-le-Hole
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-durham-cestria-norton-stockton-ancients-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | First round proper | 🏟️ | Norton & Stockton Ancients 🇬
+ 🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: Maiden Castle sp
+ orts centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-durham-cestria-norton-stockton-ancients@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Durham Cestria 4-0 Norton & Stockton Ancients
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Maiden Castle sports centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-durham-cestria-chester-le-street-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | Second round proper | 🏟️ | Chester-Le-Street Town 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: Maiden Castle sp
+ orts centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-durham-cestria-chester-le-street-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T140000Z
+DTEND:20241124T154500Z
+SUMMARY:Durham Cestria 1-1 Chester-Le-Street Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nCheste
+ r-Le-Street Town won 4–3 on penalties.
+LOCATION:Maiden Castle sports centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-durham-cestria-dronfield-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | First round proper | 🏟️ | Dronfield Town 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: Maiden Castle Sp
+ orts Centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-durham-cestria-dronfield-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Durham Cestria 6-1 Dronfield Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Maiden Castle Sports Centre\, Durham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-mancunian-unity-durham-cestria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:DURHAM CESTRIA | كأس الاتحاد الإنجليزي للسي
+ دات | Second round proper | ✈️ | Mancunian Unity 🇬🇧
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: Andrew Street\, 
+ Chadderton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-mancunian-unity-durham-cestria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T130000Z
+DTEND:20251123T144500Z
+SUMMARY:Mancunian Unity 2-1 Durham Cestria
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Andrew Street\, Chadderton
+END:VEVENT
+END:VCALENDAR

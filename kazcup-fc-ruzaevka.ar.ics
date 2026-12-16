@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Ruzaevka · كأس كازاخستان
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20180322-cska-almaty-fc-ruzaevka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180322
+DTEND;VALUE=DATE:20180323
+SUMMARY:FC RUZAEVKA | كأس كازاخستان | Grup stages - المجم
+ وعة B | ✈️ | CSKA Almaty 🇰🇿
+DESCRIPTION:ضربة البداية: 10:00 (Europe/Madrid) · كأس كاز
+ اخستان\nالملعب: Central Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180322-cska-almaty-fc-ruzaevka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180322T090000Z
+DTEND:20180322T104500Z
+SUMMARY:CSKA Almaty 2-2 FC Ruzaevka
+DESCRIPTION:كأس كازاخستان
+LOCATION:Central Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180325-fc-ruzaevka-makhtaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180325
+DTEND;VALUE=DATE:20180326
+SUMMARY:FC RUZAEVKA | كأس كازاخستان | Grup stages - المجم
+ وعة B | 🏟️ | Makhtaaral 🇰🇿
+DESCRIPTION:ضربة البداية: 11:00 (Europe/Madrid) · كأس كاز
+ اخستان\nالملعب: Kazhymukan Munaitpasov Stadium\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180325-fc-ruzaevka-makhtaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180325T090000Z
+DTEND:20180325T104500Z
+SUMMARY:FC Ruzaevka 1-7 Makhtaaral
+DESCRIPTION:كأس كازاخستان
+LOCATION:Kazhymukan Munaitpasov Stadium\, Astana
+END:VEVENT
+END:VCALENDAR

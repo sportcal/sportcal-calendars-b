@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The New Saints · Kadınlar FA Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20131201-the-new-saints-sandiacre-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:TNS | Kadınlar FA Kupası | First round proper | 🏟️ | Sandiac
+ re Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-the-new-saints-sandiacre-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:The New Saints 4-0 Sandiacre Town
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-the-new-saints-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:TNS | Kadınlar FA Kupası | Second round proper | 🏟️ | Stoke 
+ City 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-the-new-saints-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:The New Saints 0-7 Stoke City
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-the-new-saints-loughborough-foxes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:TNS | Kadınlar FA Kupası | First round proper | 🏟️ | Loughbo
+ rough Foxes 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-the-new-saints-loughborough-foxes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:The New Saints 5-2 Loughborough Foxes
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-the-new-saints-derby-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:TNS | Kadınlar FA Kupası | Second round proper | 🏟️ | Derby 
+ County 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-the-new-saints-derby-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:The New Saints 3-5 Derby County
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-bedworth-united-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:TNS | Kadınlar FA Kupası | First round proper | ✈️ | Bedworth
+  United 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: The Oval\, Bedworth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-bedworth-united-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Bedworth United 0-2 The New Saints
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:The Oval\, Bedworth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-sporting-khalsa-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:TNS | Kadınlar FA Kupası | Second round proper | ✈️ | Sportin
+ g Khalsa 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: University of Wolverhampton\, Wo
+ lverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-sporting-khalsa-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Sporting Khalsa 2-2 The New Saints
+DESCRIPTION:Kadınlar FA Kupası\nThe New Saints won 4–1 on penalties.
+LOCATION:University of Wolverhampton\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-newcastle-united-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:TNS | Kadınlar FA Kupası | Third round proper | ✈️ | Newcastl
+ e United 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Newcastle University\, Newcastle
+  upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-newcastle-united-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:Newcastle United 1-2 The New Saints
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Newcastle University\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180204-the-new-saints-chichester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180204
+DTEND;VALUE=DATE:20180205
+SUMMARY:TNS | Kadınlar FA Kupası | Fourth round proper | 🏟️ | Chiche
+ ster City 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180204-the-new-saints-chichester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180204
+DTEND;VALUE=DATE:20180205
+SUMMARY:The New Saints 1-1 Chichester City
+DESCRIPTION:Kadınlar FA Kupası\nChichester City won 5–4 on penalties.
+LOCATION:Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191110-the-new-saints-chorley-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:TNS | Kadınlar FA Kupası | First round proper | 🏟️ | Chorley
+  🇬🇧
+DESCRIPTION:Kadınlar FA Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191110-the-new-saints-chorley@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:The New Saints 0-4 Chorley
+DESCRIPTION:Kadınlar FA Kupası
+END:VEVENT
+END:VCALENDAR

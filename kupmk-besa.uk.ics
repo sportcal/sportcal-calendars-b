@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Besa · Кубок Північна Македонія
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20240918-ohrid-besa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:BESA | Кубок Північна Македонія | Перши
+ й раунд | ✈️ | Ohrid 🇲🇰
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Півні
+ чна Македонія\nСтадіон: SRC Biljanini Izvori\, Ohrid
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20240918-ohrid-besa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240918T130000Z
+DTEND:20240918T144500Z
+SUMMARY:Ohrid 1-5 Besa
+DESCRIPTION:Кубок Північна Македонія
+LOCATION:SRC Biljanini Izvori\, Ohrid
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20241023-ap-brera-besa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241023
+DTEND;VALUE=DATE:20241024
+SUMMARY:BESA | Кубок Північна Македонія | Други
+ й раунд | ✈️ | AP Brera 🇲🇰
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Півні
+ чна Македонія\nСтадіон: Stadion Blagoj Istatov\, Strumi
+ ca
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20241023-ap-brera-besa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241023T120000Z
+DTEND:20241023T134500Z
+SUMMARY:AP Brera 2-0 Besa
+DESCRIPTION:Кубок Північна Македонія
+LOCATION:Stadion Blagoj Istatov\, Strumica
+END:VEVENT
+END:VCALENDAR

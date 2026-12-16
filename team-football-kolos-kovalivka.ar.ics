@@ -7,8 +7,160 @@ X-WR-CALNAME:Kolos Kovalivka · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Ukrainian Cup\, UPL.
 X-SPORTCAL-COMBINED:ukrainiancup,uplua
 BEGIN:VEVENT
+UID:ukrainiancup-20150722-kolos-kovalivka-fc-sumy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150722
+DTEND;VALUE=DATE:20150723
+SUMMARY:KOLOS | كأس أوكرانيا | Preliminary round (1/32) | 🏟
+ ️ | FC Sumy 🇺🇦
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150722-kolos-kovalivka-fc-sumy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150722T150000Z
+DTEND:20150722T164500Z
+SUMMARY:Kolos Kovalivka 1-3 FC Sumy
+DESCRIPTION:كأس أوكرانيا
+LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160810-kolos-kovalivka-veres-rivne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:KOLOS | كأس أوكرانيا | Second Preliminary round (1/32) |
+  🏟️ | Veres Rivne 🇺🇦
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160810-kolos-kovalivka-veres-rivne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160810T150000Z
+DTEND:20160810T164500Z
+SUMMARY:Kolos Kovalivka 1-2 Veres Rivne
+DESCRIPTION:كأس أوكرانيا
+LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170726-kolos-kovalivka-cherkaskyi-dnipro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170726
+DTEND;VALUE=DATE:20170727
+SUMMARY:KOLOS | كأس أوكرانيا | Second Preliminary round (1/32) |
+  🏟️ | Cherkaskyi Dnipro 🇺🇦
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170726-kolos-kovalivka-cherkaskyi-dnipro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170726T150000Z
+DTEND:20170726T164500Z
+SUMMARY:Kolos Kovalivka 3-2 Cherkaskyi Dnipro
+DESCRIPTION:كأس أوكرانيا
+LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-kolos-kovalivka-fc-mariupol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:KOLOS | كأس أوكرانيا | دور الـ32 | 🏟️ | FC Ma
+ riupol 🇺🇦
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-kolos-kovalivka-fc-mariupol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T130000Z
+DTEND:20170920T144500Z
+SUMMARY:Kolos Kovalivka 1-2 FC Mariupol
+DESCRIPTION:كأس أوكرانيا
+LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180822-inhulets-petrove-kolos-kovalivka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:KOLOS | كأس أوكرانيا | Second Preliminary round (1/32) |
+  ✈️ | Inhulets Petrove 🇺🇦
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Inhulets\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180822-inhulets-petrove-kolos-kovalivka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180822T160000Z
+DTEND:20180822T174500Z
+SUMMARY:Inhulets Petrove 1-0 Kolos Kovalivka
+DESCRIPTION:كأس أوكرانيا
+LOCATION:Inhulets\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20191030-kolos-kovalivka-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:KOLOS | كأس أوكرانيا | Round of 16 (1/8 finals) | 🏟
+ ️ | Vorskla Poltava 🇺🇦
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Obolon Arena\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20191030-kolos-kovalivka-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191030T150000Z
+DTEND:20191030T164500Z
+SUMMARY:Kolos Kovalivka 0-1 Vorskla Poltava
+DESCRIPTION:كأس أوكرانيا
+LOCATION:Obolon Arena\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-kolos-kovalivka-obolon-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:KOLOS | كأس أوكرانيا | Third preliminary round (1/16) | 
+ 🏟️ | Obolon Kyiv 🇺🇦
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-kolos-kovalivka-obolon-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T140000Z
+DTEND:20240821T154500Z
+SUMMARY:Kolos Kovalivka 0-0 Obolon Kyiv
+DESCRIPTION:كأس أوكرانيا\nObolon Kyiv won 5–4 on penalties.
+LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250822-lokomotyv-kyiv-kolos-kovalivka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:KOLOS | كأس أوكرانيا | دور الـ64 | ✈️ | Lokomo
+ tyv Kyiv 🇺🇦
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كأس أوك
+ رانيا\nالملعب: imeni Bannikova\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250822-lokomotyv-kyiv-kolos-kovalivka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250822T143000Z
+DTEND:20250822T161500Z
+SUMMARY:Lokomotyv Kyiv 2-2 Kolos Kovalivka
+DESCRIPTION:كأس أوكرانيا\nLokomotyv Kyiv won 4–2 on penalties.
+LOCATION:imeni Bannikova\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
 UID:uplua-20260731-zorya-luhansk-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:KOLOS | الدوري الأوكراني | ج1 | ✈️ | Zorya Luha
@@ -18,7 +170,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: D
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260731-zorya-luhansk-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Zorya Luhansk 2-0 Kolos Kovalivka
@@ -27,7 +179,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260816-dynamo-kyiv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:KOLOS | الدوري الأوكراني | ج3 | ✈️ | Dynamo Kyi
@@ -37,7 +189,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: O
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260816-dynamo-kyiv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Dynamo Kyiv 2-1 Kolos Kovalivka
@@ -46,7 +198,7 @@ LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-ucsa-tarasivka-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KOLOS | كأس أوكرانيا | دور الـ64 | ✈️ | UCSA T
@@ -56,7 +208,7 @@ DESCRIPTION:ضربة البداية: 11:00 (Europe/Madrid) · كأس أوك
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-ucsa-tarasivka-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T090000Z
 DTEND:20260822T104500Z
 SUMMARY:UCSA Tarasivka 0-3 Kolos Kovalivka
@@ -65,7 +217,7 @@ LOCATION:Yuvileinyi\, Bucha\, Kyiv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260828-kolos-kovalivka-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:KOLOS | الدوري الأوكراني | ج4 | 🏟️ | Obolon Ky
@@ -75,7 +227,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: K
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260828-kolos-kovalivka-obolon-kyiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Kolos Kovalivka 0-0 Obolon Kyiv
@@ -84,7 +236,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-kryvbas-kryvyi-rih-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KOLOS | الدوري الأوكراني | ج5 | ✈️ | Kryvbas Kr
@@ -94,7 +246,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: H
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-kryvbas-kryvyi-rih-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Kryvbas Kryvyi Rih 2-2 Kolos Kovalivka
@@ -103,7 +255,7 @@ LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:KOLOS | الدوري الأوكراني | ج6 | 🏟️ | Karpaty L
@@ -113,7 +265,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: K
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Kolos Kovalivka 0-2 Karpaty Lviv
@@ -122,7 +274,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:KOLOS | كأس أوكرانيا | دور الـ32 | 🏟️ | Karpa
@@ -132,7 +284,7 @@ DESCRIPTION:ضربة البداية: 11:00 (Europe/Madrid) · كأس أوك
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T090000Z
 DTEND:20260916T104500Z
 SUMMARY:Kolos Kovalivka 2-3 Karpaty Lviv
@@ -141,7 +293,7 @@ LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-kudrivka-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KOLOS | الدوري الأوكراني | ج7 | ✈️ | Kudrivka 
@@ -150,7 +302,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-kudrivka-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kudrivka 2-3 Kolos Kovalivka
@@ -159,7 +311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261010-kolos-kovalivka-epitsentr-kamianets-podilskyi-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:KOLOS | الدوري الأوكراني | ج8 | 🏟️ | Epitsentr
@@ -169,7 +321,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: K
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261010-kolos-kovalivka-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Kolos Kovalivka 3-1 Epitsentr Kamianets-Podilskyi
@@ -178,7 +330,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261017-shakhtar-donetsk-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:KOLOS | الدوري الأوكراني | ج9 | ✈️ | Shakhtar D
@@ -188,7 +340,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: A
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261017-shakhtar-donetsk-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Shakhtar Donetsk 2-1 Kolos Kovalivka
@@ -197,7 +349,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-veres-rivne-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:KOLOS | الدوري الأوكراني | ج10 | ✈️ | Veres Riv
@@ -207,7 +359,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: A
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-veres-rivne-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Veres Rivne 0-2 Kolos Kovalivka
@@ -216,7 +368,7 @@ LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261108-bukovyna-chernivtsi-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KOLOS | الدوري الأوكراني | ج12 | ✈️ | Bukovyna 
@@ -226,7 +378,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: B
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261108-bukovyna-chernivtsi-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Bukovyna Chernivtsi 1-1 Kolos Kovalivka
@@ -235,7 +387,7 @@ LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-kolos-kovalivka-kharkiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:KOLOS | الدوري الأوكراني | ج13 | 🏟️ | Kharkiv 
@@ -245,7 +397,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: K
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-kolos-kovalivka-kharkiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Kolos Kovalivka 2-1 Kharkiv
@@ -254,7 +406,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261127-livyi-bereh-kyiv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:KOLOS | الدوري الأوكراني | ج14 | ✈️ | Livyi Ber
@@ -264,7 +416,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: A
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261127-livyi-bereh-kyiv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Livyi Bereh Kyiv 1-0 Kolos Kovalivka
@@ -273,7 +425,7 @@ LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-lnz-cherkasy-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:KOLOS | الدوري الأوكراني | ج15 | ✈️ | LNZ Cherk
@@ -283,7 +435,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: C
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-lnz-cherkasy-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LNZ Cherkasy 4-0 Kolos Kovalivka
@@ -292,7 +444,7 @@ LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kolos-kovalivka-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:KOLOS | الدوري الأوكراني | ج11 | 🏟️ | Polissya
@@ -302,7 +454,7 @@ DESCRIPTION:الدوري الأوكراني الممتاز\nالملعب: K
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kolos-kovalivka-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Kolos Kovalivka 1-2 Polissya Zhytomyr
@@ -311,7 +463,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-kolos-kovalivka-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KOLOS | الدوري الأوكراني | ج16 | 🏟️ | Zorya Lu
@@ -321,7 +473,7 @@ DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-kolos-kovalivka-zorya-luhansk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T110000Z
 DTEND:20261213T124500Z
 SUMMARY:Kolos Kovalivka 0-2 Zorya Luhansk
@@ -330,7 +482,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kolos-kovalivka-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:KOLOS | الدوري الأوكراني | ج17 | 🏟️ | Chornomo
@@ -340,7 +492,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kolos-kovalivka-chornomorets-odesa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kolos Kovalivka - Chornomorets Odesa · TBD
@@ -350,7 +502,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-kolos-kovalivka-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:KOLOS | الدوري الأوكراني | ج18 | 🏟️ | Dynamo K
@@ -360,7 +512,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-kolos-kovalivka-dynamo-kyiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Kolos Kovalivka - Dynamo Kyiv · TBD
@@ -370,7 +522,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-obolon-kyiv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:KOLOS | الدوري الأوكراني | ج19 | ✈️ | Obolon Ky
@@ -380,7 +532,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-obolon-kyiv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Obolon Kyiv - Kolos Kovalivka · TBD
@@ -390,7 +542,7 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kolos-kovalivka-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KOLOS | الدوري الأوكراني | ج20 | 🏟️ | Kryvbas 
@@ -400,7 +552,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kolos-kovalivka-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Kolos Kovalivka - Kryvbas Kryvyi Rih · TBD
@@ -410,7 +562,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:KOLOS | الدوري الأوكراني | ج21 | ✈️ | Karpaty L
@@ -420,7 +572,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Karpaty Lviv - Kolos Kovalivka · TBD
@@ -430,7 +582,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kolos-kovalivka-kudrivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:KOLOS | الدوري الأوكراني | ج22 | 🏟️ | Kudrivka
@@ -440,7 +592,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kolos-kovalivka-kudrivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Kolos Kovalivka - Kudrivka · TBD
@@ -451,7 +603,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-epitsentr-kamianets-podilskyi-kolos-kovalivka-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:KOLOS | الدوري الأوكراني | ج23 | ✈️ | Epitsentr
@@ -461,7 +613,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-epitsentr-kamianets-podilskyi-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Epitsentr Kamianets-Podilskyi - Kolos Kovalivka · TBD
@@ -471,7 +623,7 @@ LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-kolos-kovalivka-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KOLOS | الدوري الأوكراني | ج24 | 🏟️ | Shakhtar
@@ -481,7 +633,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-kolos-kovalivka-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Kolos Kovalivka - Shakhtar Donetsk · TBD
@@ -491,7 +643,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-kolos-kovalivka-veres-rivne-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:KOLOS | الدوري الأوكراني | ج25 | 🏟️ | Veres Ri
@@ -501,7 +653,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-kolos-kovalivka-veres-rivne@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Kolos Kovalivka - Veres Rivne · TBD
@@ -511,7 +663,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-polissya-zhytomyr-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:KOLOS | الدوري الأوكراني | ج26 | ✈️ | Polissya 
@@ -521,7 +673,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-polissya-zhytomyr-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Polissya Zhytomyr - Kolos Kovalivka · TBD
@@ -531,7 +683,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-kolos-kovalivka-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:KOLOS | الدوري الأوكراني | ج27 | 🏟️ | Bukovyna
@@ -541,7 +693,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-kolos-kovalivka-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Kolos Kovalivka - Bukovyna Chernivtsi · TBD
@@ -551,7 +703,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-kharkiv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:KOLOS | الدوري الأوكراني | ج28 | ✈️ | Kharkiv 
@@ -561,7 +713,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-kharkiv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Kharkiv - Kolos Kovalivka · TBD
@@ -571,7 +723,7 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-kolos-kovalivka-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:KOLOS | الدوري الأوكراني | ج29 | 🏟️ | Livyi Be
@@ -581,7 +733,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-kolos-kovalivka-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Kolos Kovalivka - Livyi Bereh Kyiv · TBD
@@ -591,7 +743,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kolos-kovalivka-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:KOLOS | الدوري الأوكراني | ج30 | 🏟️ | LNZ Cher
@@ -601,7 +753,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kolos-kovalivka-lnz-cherkasy@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Kolos Kovalivka - LNZ Cherkasy · TBD

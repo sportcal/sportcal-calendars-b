@@ -3,12 +3,800 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Atyrau · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Premier League.
-X-SPORTCAL-COMBINED:kazcup,premierleaguekz
+X-WR-CALNAME:FC Atyrau · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Kazakhstan Super Cup\
+ , Premier League.
+X-SPORTCAL-COMBINED:kazcup,kazsupercup,premierleaguekz
+BEGIN:VEVENT
+UID:kazsupercup-20100314-fc-aktobe-fc-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100314
+DTEND;VALUE=DATE:20100315
+SUMMARY:FC ATYRAU | Kasakhstans superpokal | Finale | ✈️ | FC Aktobe 
+ 🇰🇿
+DESCRIPTION:Kasakhstans superpokal\nStadion: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20100314-fc-aktobe-fc-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100314
+DTEND;VALUE=DATE:20100315
+SUMMARY:FC Aktobe 2-0 FC Atyrau
+DESCRIPTION:Kasakhstans superpokal
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-bolat-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:ATYRAU | Kasakhstans pokal | Første runde | ✈️ | Bolat 🇰
+ 🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Metallurg Stadium\, Temirtau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-bolat-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T110000Z
+DTEND:20140423T124500Z
+SUMMARY:Bolat 0-2 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Metallurg Stadium\, Temirtau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-vostok-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140514
+DTEND;VALUE=DATE:20140515
+SUMMARY:ATYRAU | Kasakhstans pokal | Anden runde | ✈️ | Vostok 🇰🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Vostok Stadium\, Oskemen
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-vostok-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140514T110000Z
+DTEND:20140514T124500Z
+SUMMARY:Vostok 1-2 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Vostok Stadium\, Oskemen
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140618-atyrau-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140618
+DTEND;VALUE=DATE:20140619
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | 🏟️ | Kairat 🇰
+ 🇿
+DESCRIPTION:Kampstart: 15:30 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140618-atyrau-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140618T133000Z
+DTEND:20140618T151500Z
+SUMMARY:Atyrau 1-3 Kairat
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150429-atyrau-zhetysu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:ATYRAU | Kasakhstans pokal | Anden runde | 🏟️ | Zhetysu 🇰
+ 🇿
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150429-atyrau-zhetysu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150429T120000Z
+DTEND:20150429T134500Z
+SUMMARY:Atyrau 0-1 Zhetysu
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-atyrau-altai-semey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:ATYRAU | Kasakhstans pokal | Last 16 | 🏟️ | Altai Semey 🇰
+ 🇿
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-atyrau-altai-semey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T100000Z
+DTEND:20160427T114500Z
+SUMMARY:Atyrau 1-0 Altai Semey
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160525-atyrau-ordabasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | 🏟️ | Ordabasy 🇰
+ 🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160525-atyrau-ordabasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T130000Z
+DTEND:20160525T144500Z
+SUMMARY:Atyrau 1-1 Ordabasy
+DESCRIPTION:Kasakhstans pokal\nAtyrau won 4–1 on penalties.
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160921-kairat-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | ✈️ | Kairat 🇰🇿
+DESCRIPTION:Kampstart: 15:30 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160921-kairat-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T133000Z
+DTEND:20160921T151500Z
+SUMMARY:Kairat 1-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20161105-atyrau-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | 🏟️ | Kairat 🇰
+ 🇿
+DESCRIPTION:Kampstart: 10:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20161105-atyrau-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161105T090000Z
+DTEND:20161105T104500Z
+SUMMARY:Atyrau 0-3 Kairat
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-kyran-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:ATYRAU | Kasakhstans pokal | Last 16 | ✈️ | Kyran 🇰🇿
+DESCRIPTION:Kampstart: 10:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Lokomotive Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-kyran-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170419T080000Z
+DTEND:20170419T094500Z
+SUMMARY:Kyran 1-2 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Lokomotive Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170510-atyrau-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170510
+DTEND;VALUE=DATE:20170511
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | 🏟️ | Aktobe 🇰
+ 🇿
+DESCRIPTION:Kampstart: 14:30 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170510-atyrau-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170510T123000Z
+DTEND:20170510T141500Z
+SUMMARY:Atyrau 1-0 Aktobe
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170524-shakhter-karagandy-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | ✈️ | Shakhter Karaga
+ ndy 🇰🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Metallurg Stadium\, Temirtau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170524-shakhter-karagandy-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T110000Z
+DTEND:20170524T124500Z
+SUMMARY:Shakhter Karagandy 1-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Metallurg Stadium\, Temirtau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170621-atyrau-shakhter-karagandy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170621
+DTEND;VALUE=DATE:20170622
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | 🏟️ | Shakhter Karag
+ andy 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170621-atyrau-shakhter-karagandy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170621T130000Z
+DTEND:20170621T144500Z
+SUMMARY:Atyrau 3-0 Shakhter Karagandy
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20171014-kairat-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171014
+DTEND;VALUE=DATE:20171015
+SUMMARY:ATYRAU | Kasakhstans pokal | Finale | ✈️ | Kairat 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20171014-kairat-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171014T130000Z
+DTEND:20171014T144500Z
+SUMMARY:Kairat 1-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-akzhayik-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ATYRAU | Kasakhstans pokal | Last 16 | ✈️ | Akzhayik 🇰🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-akzhayik-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T110000Z
+DTEND:20180418T124500Z
+SUMMARY:Akzhayik 0-1 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180523-atyrau-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180523
+DTEND;VALUE=DATE:20180524
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | 🏟️ | Tobol 🇰
+ 🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180523-atyrau-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180523T130000Z
+DTEND:20180523T144500Z
+SUMMARY:Atyrau 2-1 Tobol
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180614-shakhter-karagandy-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180614
+DTEND;VALUE=DATE:20180615
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | ✈️ | Shakhter Karaga
+ ndy 🇰🇿
+DESCRIPTION:Kampstart: 14:30 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Shakhter Stadium\, Karaganda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180614-shakhter-karagandy-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180614T123000Z
+DTEND:20180614T141500Z
+SUMMARY:Shakhter Karagandy 0-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Shakhter Stadium\, Karaganda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180627-atyrau-shakhter-karagandy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180627
+DTEND;VALUE=DATE:20180628
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | 🏟️ | Shakhter Karag
+ andy 🇰🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180627-atyrau-shakhter-karagandy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180627T140000Z
+DTEND:20180627T154500Z
+SUMMARY:Atyrau 3-1 Shakhter Karagandy
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20181124-atyrau-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:ATYRAU | Kasakhstans pokal | Finale | 🏟️ | Kairat 🇰🇿
+DESCRIPTION:Kampstart: 10:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20181124-atyrau-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T090000Z
+DTEND:20181124T104500Z
+SUMMARY:Atyrau 0-1 Kairat
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-atyrau-zhetysu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:ATYRAU | Kasakhstans pokal | Last 16 | 🏟️ | Zhetysu 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-atyrau-zhetysu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190410T130000Z
+DTEND:20190410T144500Z
+SUMMARY:Atyrau 1-0 Zhetysu
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190508-altai-semey-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | ✈️ | Altai Semey 
+ 🇰🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Spartak Stadium\, Semey
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190508-altai-semey-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190508T090000Z
+DTEND:20190508T104500Z
+SUMMARY:Altai Semey 1-1 Atyrau
+DESCRIPTION:Kasakhstans pokal\nAtyrau won 3–1 on penalties.
+LOCATION:Spartak Stadium\, Semey
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190522-ordabasy-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | ✈️ | Ordabasy 🇰
+ 🇿
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190522-ordabasy-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T120000Z
+DTEND:20190522T134500Z
+SUMMARY:Ordabasy 1-1 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190619-atyrau-ordabasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | 🏟️ | Ordabasy 🇰
+ 🇿
+DESCRIPTION:Kampstart: 15:30 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190619-atyrau-ordabasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T133000Z
+DTEND:20190619T151500Z
+SUMMARY:Atyrau 0-0 Ordabasy
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20191006-atyrau-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191006
+DTEND;VALUE=DATE:20191007
+SUMMARY:ATYRAU | Kasakhstans pokal | Finale | 🏟️ | Kaisar 🇰🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20191006-atyrau-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191006T090000Z
+DTEND:20191006T104500Z
+SUMMARY:Atyrau 1-2 Kaisar
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210711-atyrau-makhtaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210711
+DTEND;VALUE=DATE:20210712
+SUMMARY:ATYRAU | Kasakhstans pokal | Grup stages - Gruppe B | 🏟️ | Mak
+ htaaral 🇰🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210711-atyrau-makhtaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210711T140000Z
+DTEND:20210711T154500Z
+SUMMARY:Atyrau 2-2 Makhtaaral
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210716-tobol-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:ATYRAU | Kasakhstans pokal | Grup stages - Gruppe B | ✈️ | Tobo
+ l 🇰🇿
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210716-tobol-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T150000Z
+DTEND:20210716T164500Z
+SUMMARY:Tobol 2-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210724-atyrau-taraz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:ATYRAU | Kasakhstans pokal | Grup stages - Gruppe B | 🏟️ | Tar
+ az 🇰🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210724-atyrau-taraz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T140000Z
+DTEND:20210724T154500Z
+SUMMARY:Atyrau 1-2 Taraz
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210730-taraz-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210730
+DTEND;VALUE=DATE:20210731
+SUMMARY:ATYRAU | Kasakhstans pokal | Grup stages - Gruppe B | ✈️ | Tara
+ z 🇰🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210730-taraz-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210730T140000Z
+DTEND:20210730T154500Z
+SUMMARY:Taraz 1-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210807-makhtaaral-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:ATYRAU | Kasakhstans pokal | Grup stages - Gruppe B | ✈️ | Makh
+ taaral 🇰🇿
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Alpamys Batyr Stadium\, Atakent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210807-makhtaaral-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210807T120000Z
+DTEND:20210807T134500Z
+SUMMARY:Makhtaaral 1-1 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Alpamys Batyr Stadium\, Atakent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210815-atyrau-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210815
+DTEND;VALUE=DATE:20210816
+SUMMARY:ATYRAU | Kasakhstans pokal | Grup stages - Gruppe B | 🏟️ | Tob
+ ol 🇰🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210815-atyrau-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210815T140000Z
+DTEND:20210815T154500Z
+SUMMARY:Atyrau 1-3 Tobol
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220708-aksu-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:ATYRAU | Kasakhstans pokal | Gruppespil - Gruppe A | ✈️ | Aksu 
+ 🇰🇿
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220708-aksu-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220708T150000Z
+DTEND:20220708T164500Z
+SUMMARY:Aksu 0-1 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220715-atyrau-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220715
+DTEND;VALUE=DATE:20220716
+SUMMARY:ATYRAU | Kasakhstans pokal | Gruppespil - Gruppe A | 🏟️ | Kair
+ at 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220715-atyrau-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220715T130000Z
+DTEND:20220715T144500Z
+SUMMARY:Atyrau 2-3 Kairat
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220722-atyrau-ordabasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220722
+DTEND;VALUE=DATE:20220723
+SUMMARY:ATYRAU | Kasakhstans pokal | Gruppespil - Gruppe A | 🏟️ | Orda
+ basy 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220722-atyrau-ordabasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220722T130000Z
+DTEND:20220722T144500Z
+SUMMARY:Atyrau 1-4 Ordabasy
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220729-ordabasy-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:ATYRAU | Kasakhstans pokal | Gruppespil - Gruppe A | ✈️ | Ordab
+ asy 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220729-ordabasy-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220729T130000Z
+DTEND:20220729T144500Z
+SUMMARY:Ordabasy 1-2 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220806-atyrau-aksu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220806
+DTEND;VALUE=DATE:20220807
+SUMMARY:ATYRAU | Kasakhstans pokal | Gruppespil - Gruppe A | 🏟️ | Aksu
+  🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220806-atyrau-aksu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220806T130000Z
+DTEND:20220806T144500Z
+SUMMARY:Atyrau 0-0 Aksu
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220813-kairat-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220813
+DTEND;VALUE=DATE:20220814
+SUMMARY:ATYRAU | Kasakhstans pokal | Gruppespil - Gruppe A | ✈️ | Kaira
+ t 🇰🇿
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220813-kairat-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220813T150000Z
+DTEND:20220813T164500Z
+SUMMARY:Kairat 3-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-aktobe-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:ATYRAU | Kasakhstans pokal | Ottendedelsfinale | ✈️ | Aktobe 
+ 🇰🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-aktobe-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230419T110000Z
+DTEND:20230419T124500Z
+SUMMARY:Aktobe 2-2 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230429-atyrau-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:ATYRAU | Kasakhstans pokal | Ottendedelsfinale | 🏟️ | Aktobe 
+ 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230429-atyrau-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230429T130000Z
+DTEND:20230429T144500Z
+SUMMARY:Atyrau 0-0 Aktobe
+DESCRIPTION:Kasakhstans pokal\nAtyrau won 9–8 on penalties.
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230517-kairat-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | ✈️ | Kairat 🇰
+ 🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230517-kairat-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230517T130000Z
+DTEND:20230517T144500Z
+SUMMARY:Kairat 1-1 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230607-atyrau-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:ATYRAU | Kasakhstans pokal | Kvartfinaler | 🏟️ | Kairat 🇰
+ 🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230607-atyrau-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T130000Z
+DTEND:20230607T144500Z
+SUMMARY:Atyrau 2-1 Kairat
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230628-tobol-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | ✈️ | Tobol 🇰🇿
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230628-tobol-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T150000Z
+DTEND:20230628T164500Z
+SUMMARY:Tobol 1-0 Atyrau
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230708-atyrau-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230708
+DTEND;VALUE=DATE:20230709
+SUMMARY:ATYRAU | Kasakhstans pokal | Semifinaler | 🏟️ | Tobol 🇰🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230708-atyrau-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230708T130000Z
+DTEND:20230708T144500Z
+SUMMARY:Atyrau 0-1 Tobol
+DESCRIPTION:Kasakhstans pokal
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-atyrau-ulytau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:ATYRAU | Belaruss Premier League | S1 | 🏟️ | Ulytau 🇰🇿
@@ -16,7 +804,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-atyrau-ulytau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:Atyrau 0-0 Ulytau
@@ -25,7 +813,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-irtysh-pavlodar-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:ATYRAU | Belaruss Premier League | S2 | ✈️ | Irtysh Pavlodar 
@@ -34,7 +822,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-irtysh-pavlodar-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Irtysh Pavlodar 1-1 Atyrau
@@ -43,7 +831,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-atyrau-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:ATYRAU | Belaruss Premier League | S3 | 🏟️ | Zhenis 🇰🇿
@@ -51,7 +839,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-atyrau-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Atyrau 0-0 Zhenis
@@ -60,7 +848,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-ordabasy-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:ATYRAU | Belaruss Premier League | S4 | ✈️ | Ordabasy 🇰🇿
@@ -69,7 +857,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Kazhymukan Munaitpasov Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-ordabasy-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Ordabasy 1-1 Atyrau
@@ -78,7 +866,7 @@ LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-zhas-kyran-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:ATYRAU | Kasakhstans pokal | Første runde | ✈️ | Zhas Kyran 
@@ -88,7 +876,7 @@ DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-zhas-kyran-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260408T090000Z
 DTEND:20260408T104500Z
 SUMMARY:Zhas Kyran 0-4 Atyrau
@@ -97,7 +885,7 @@ LOCATION:Zhas Kyran Stadium\, Almaty
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-atyrau-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:ATYRAU | Belaruss Premier League | S5 | 🏟️ | Kaisar 🇰🇿
@@ -105,7 +893,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-atyrau-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Atyrau 2-0 Kaisar
@@ -114,7 +902,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-atyrau-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:ATYRAU | Belaruss Premier League | S6 | 🏟️ | Kyzylzhar 🇰
@@ -123,7 +911,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-atyrau-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:Atyrau 0-1 Kyzylzhar
@@ -132,7 +920,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260426-astana-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:ATYRAU | Belaruss Premier League | S7 | ✈️ | Astana 🇰🇿
@@ -140,7 +928,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260426-astana-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Astana 2-1 Atyrau
@@ -149,7 +937,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-atyrau-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:ATYRAU | Kasakhstans pokal | Anden runde | 🏟️ | Zhetysu 🇰
@@ -159,7 +947,7 @@ DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Kasakhstans pokal\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-atyrau-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260429T110000Z
 DTEND:20260429T124500Z
 SUMMARY:Atyrau 0-2 Zhetysu
@@ -168,7 +956,7 @@ LOCATION:Munaishy Stadium\, Atyrau
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-atyrau-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:ATYRAU | Belaruss Premier League | S8 | 🏟️ | Altai 🇰🇿
@@ -176,7 +964,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-atyrau-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Atyrau 1-0 Altai
@@ -185,7 +973,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-okzhetpes-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:ATYRAU | Belaruss Premier League | S9 | ✈️ | Okzhetpes 🇰🇿
@@ -193,7 +981,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-okzhetpes-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Okzhetpes 0-0 Atyrau
@@ -202,7 +990,7 @@ LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-aktobe-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:ATYRAU | Belaruss Premier League | S21 | ✈️ | Aktobe 🇰🇿
@@ -210,7 +998,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-aktobe-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Aktobe 1-1 Atyrau
@@ -219,7 +1007,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-zhetysu-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:ATYRAU | Belaruss Premier League | S11 | ✈️ | Zhetysu 🇰🇿
@@ -227,7 +1015,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-zhetysu-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Zhetysu 0-0 Atyrau
@@ -235,7 +1023,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-atyrau-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:ATYRAU | Belaruss Premier League | S12 | 🏟️ | Tobol 🇰🇿
@@ -243,7 +1031,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-atyrau-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:Atyrau 1-1 Tobol
@@ -252,7 +1040,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260613-kairat-almaty-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:ATYRAU | Belaruss Premier League | S13 | ✈️ | Kairat Almaty 
@@ -261,7 +1049,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260613-kairat-almaty-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Kairat Almaty 1-1 Atyrau
@@ -270,7 +1058,7 @@ LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-yelimay-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:ATYRAU | Belaruss Premier League | S17 | ✈️ | Yelimay 🇰🇿
@@ -278,7 +1066,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-yelimay-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Yelimay 1-2 Atyrau
@@ -286,7 +1074,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260627-kaspiy-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:ATYRAU | Belaruss Premier League | S15 | ✈️ | Kaspiy 🇰🇿
@@ -294,7 +1082,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260627-kaspiy-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Kaspiy 2-0 Atyrau
@@ -302,7 +1090,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-atyrau-kaspiy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:ATYRAU | Belaruss Premier League | S16 | 🏟️ | Kaspiy 🇰🇿
@@ -310,7 +1098,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260705-atyrau-kaspiy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Atyrau 1-2 Kaspiy
@@ -319,7 +1107,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-atyrau-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:ATYRAU | Belaruss Premier League | S18 | 🏟️ | Kairat Almaty 
@@ -328,7 +1116,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-atyrau-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:Atyrau 1-3 Kairat Almaty
@@ -337,7 +1125,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-tobol-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:ATYRAU | Belaruss Premier League | S19 | ✈️ | Tobol 🇰🇿
@@ -345,7 +1133,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-tobol-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Tobol 1-0 Atyrau
@@ -353,7 +1141,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260801-atyrau-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:ATYRAU | Belaruss Premier League | S20 | 🏟️ | Zhetysu 🇰🇿
@@ -361,7 +1149,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260801-atyrau-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Atyrau 1-1 Zhetysu
@@ -370,7 +1158,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260809-atyrau-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ATYRAU | Belaruss Premier League | S10 | 🏟️ | Aktobe 🇰🇿
@@ -378,7 +1166,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260809-atyrau-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Atyrau 1-1 Aktobe
@@ -387,7 +1175,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-atyrau-okzhetpes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:ATYRAU | Belaruss Premier League | S22 | 🏟️ | Okzhetpes 🇰
@@ -396,7 +1184,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-atyrau-okzhetpes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Atyrau 0-2 Okzhetpes
@@ -405,7 +1193,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-atyrau-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ATYRAU | Belaruss Premier League | S24 | 🏟️ | Astana 🇰🇿
@@ -413,7 +1201,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-atyrau-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Atyrau 2-3 Astana
@@ -422,7 +1210,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-kyzylzhar-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ATYRAU | Belaruss Premier League | S25 | ✈️ | Kyzylzhar 🇰
@@ -431,7 +1219,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260905-kyzylzhar-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Kyzylzhar 0-1 Atyrau
@@ -439,7 +1227,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-kaisar-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ATYRAU | Belaruss Premier League | S26 | ✈️ | Kaisar 🇰🇿
@@ -447,7 +1235,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-kaisar-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Kaisar 1-0 Atyrau
@@ -456,7 +1244,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-atyrau-ordabasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:ATYRAU | Belaruss Premier League | S27 | 🏟️ | Ordabasy 🇰
@@ -465,7 +1253,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-atyrau-ordabasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Atyrau 0-3 Ordabasy
@@ -474,7 +1262,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-zhenis-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ATYRAU | Belaruss Premier League | S28 | ✈️ | Zhenis 🇰🇿
@@ -482,7 +1270,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-zhenis-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Zhenis 1-2 Atyrau
@@ -491,7 +1279,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261014-atyrau-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:ATYRAU | Belaruss Premier League | S14 | 🏟️ | Yelimay 🇰🇿
@@ -499,7 +1287,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261014-atyrau-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Atyrau 1-2 Yelimay
@@ -508,7 +1296,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261018-altai-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ATYRAU | Belaruss Premier League | S23 | ✈️ | Altai 🇰🇿
@@ -516,7 +1304,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261018-altai-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Altai 1-1 Atyrau
@@ -525,7 +1313,7 @@ LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-atyrau-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ATYRAU | Belaruss Premier League | S29 | 🏟️ | Irtysh Pavlodar 
@@ -534,7 +1322,7 @@ DESCRIPTION:Kasakhstans Premier League\nStadion: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-atyrau-irtysh-pavlodar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Atyrau 2-3 Irtysh Pavlodar
@@ -543,7 +1331,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-ulytau-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ATYRAU | Belaruss Premier League | S30 | ✈️ | Ulytau 🇰🇿
@@ -551,7 +1339,7 @@ DESCRIPTION:Kasakhstans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-ulytau-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Ulytau 0-3 Atyrau

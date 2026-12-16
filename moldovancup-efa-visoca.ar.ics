@@ -7,8 +7,179 @@ X-WR-CALNAME:EFA Visoca · كأس مولدوفا
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:moldovancup-20210817-efa-visoca-arf-ocnita-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210817
+DTEND;VALUE=DATE:20210818
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور التمهيدي | 
+ 🏟️ | ARF Ocnița 🇲🇩
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Izvoare Stadium\, Izvoare
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210817-efa-visoca-arf-ocnita@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210817T143000Z
+DTEND:20210817T161500Z
+SUMMARY:EFA Visoca 1-2 ARF Ocnița
+DESCRIPTION:كأس مولدوفا
+LOCATION:Izvoare Stadium\, Izvoare
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-efa-visoca-floresti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور الأول | 🏟
+ ️ | Florești 🇲🇩
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Visoca Stadium\, Visoca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-efa-visoca-floresti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T140000Z
+DTEND:20220830T154500Z
+SUMMARY:EFA Visoca 0-1 Florești
+DESCRIPTION:كأس مولدوفا
+LOCATION:Visoca Stadium\, Visoca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230816-fc-visoca-efa-visoca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230816
+DTEND;VALUE=DATE:20230817
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور التمهيدي | 
+ ✈️ | FC Visoca 🇲🇩
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Visoca Stadium\, Visoca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230816-fc-visoca-efa-visoca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230816T143000Z
+DTEND:20230816T161500Z
+SUMMARY:FC Visoca 1-0 EFA Visoca
+DESCRIPTION:كأس مولدوفا
+LOCATION:Visoca Stadium\, Visoca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-efa-visoca-speranta-drochia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور الأول | 🏟
+ ️ | Speranța Drochia 🇲🇩
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Visoca Stadium\, Visoca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-efa-visoca-speranta-drochia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T120000Z
+DTEND:20240924T134500Z
+SUMMARY:EFA Visoca 4-2 Speranța Drochia
+DESCRIPTION:كأس مولدوفا
+LOCATION:Visoca Stadium\, Visoca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20241022-real-succes-efa-visoca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241022
+DTEND;VALUE=DATE:20241023
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور الثاني | ✈
+ ️ | Real Succes 🇲🇩
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Real Succes\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20241022-real-succes-efa-visoca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241022T110000Z
+DTEND:20241022T124500Z
+SUMMARY:Real Succes 0-7 EFA Visoca
+DESCRIPTION:كأس مولدوفا
+LOCATION:Real Succes\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250301-zimbru-chisinau-efa-visoca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:EFA VISOCA | كأس مولدوفا | دور الـ16 | ✈️ | Zim
+ bru Chișinău 🇲🇩
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: CPTF Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250301-zimbru-chisinau-efa-visoca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250301T110000Z
+DTEND:20250301T124500Z
+SUMMARY:Zimbru Chișinău 5-3 EFA Visoca
+DESCRIPTION:كأس مولدوفا
+LOCATION:CPTF Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250903-efa-visoca-tarigrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور التمهيدي ا
+ لأول | 🏟️ | Țarigrad 🇲🇩
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Cricova Stadium\, Cricova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250903-efa-visoca-tarigrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T133000Z
+DTEND:20250903T151500Z
+SUMMARY:EFA Visoca 9-0 Țarigrad
+DESCRIPTION:كأس مولدوفا
+LOCATION:Cricova Stadium\, Cricova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-vulturii-cutezatori-efa-visoca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور التمهيدي ا
+ لثاني | ✈️ | Vulturii Cutezători 🇲🇩
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Sîngerei Stadium\, Sîngerei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-vulturii-cutezatori-efa-visoca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T130000Z
+DTEND:20250917T144500Z
+SUMMARY:Vulturii Cutezători 2-3 EFA Visoca
+DESCRIPTION:كأس مولدوفا
+LOCATION:Sîngerei Stadium\, Sîngerei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250930-floresti-efa-visoca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:EFA VISOCA | كأس مولدوفا | الدور التمهيدي ا
+ لثالث | ✈️ | Florești 🇲🇩
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس مول
+ دوفا\nالملعب: Bender Stadium\, Bender
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250930-floresti-efa-visoca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250930T120000Z
+DTEND:20250930T134500Z
+SUMMARY:Florești 6-0 EFA Visoca
+DESCRIPTION:كأس مولدوفا
+LOCATION:Bender Stadium\, Bender
+END:VEVENT
+BEGIN:VEVENT
 UID:moldovancup-20260819-congaz-efa-visoca-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:EFA VISOCA | كأس مولدوفا | الدور التمهيدي ا
@@ -18,7 +189,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس مول
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260819-congaz-efa-visoca@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260819T140000Z
 DTEND:20260819T154500Z
 SUMMARY:Congaz 6-3 EFA Visoca

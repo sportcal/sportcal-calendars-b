@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Altınordu · Türkiye Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170920-alt-nordu-sultanbeyli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ALTINORDU | Türkiye Kupası | Üçüncü tur | 🏟️ | Sultanbey
+ li Belediyespor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-alt-nordu-sultanbeyli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Altınordu 1-0 Sultanbeyli Belediyespor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-alt-nordu-karsspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:ALTINORDU | Türkiye Kupası | Dördüncü tur | 🏟️ | Karsspor
+  🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-alt-nordu-karsspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:Altınordu 0-1 Karsspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-pendikspor-alt-nordu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:ALTINORDU | Türkiye Kupası | Üçüncü tur | ✈️ | Pendikspor
+  🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-pendikspor-alt-nordu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Pendikspor 2-1 Altınordu
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-alt-nordu-fethiyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:ALTINORDU | Türkiye Kupası | Üçüncü tur | 🏟️ | Fethiyesp
+ or 🇹🇷
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: B
+ ornova Aziz Kocaoğlu\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-alt-nordu-fethiyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T123000Z
+DTEND:20201104T141500Z
+SUMMARY:Altınordu 2-1 Fethiyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Bornova Aziz Kocaoğlu\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201217-konyaspor-alt-nordu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:ALTINORDU | Türkiye Kupası | Beşinci tur | ✈️ | Konyaspor 
+ 🇹🇷
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: M
+ edaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201217-konyaspor-alt-nordu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201217T100000Z
+DTEND:20201217T114500Z
+SUMMARY:Konyaspor 3-1 Altınordu
+DESCRIPTION:Türkiye Kupası
+LOCATION:Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211028-alt-nordu-buyukcekmece-tepecikspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211028
+DTEND;VALUE=DATE:20211029
+SUMMARY:ALTINORDU | Türkiye Kupası | Üçüncü tur | 🏟️ | Büyükç
+ ekmece Tepecikspor 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: B
+ ornova Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211028-alt-nordu-buyukcekmece-tepecikspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211028T110000Z
+DTEND:20211028T124500Z
+SUMMARY:Altınordu 5-3 Büyükçekmece Tepecikspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Bornova Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-alt-nordu-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:ALTINORDU | Türkiye Kupası | Dördüncü tur | 🏟️ | 68 Aksar
+ ay Belediyespor 🇹🇷
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: B
+ ornova Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-alt-nordu-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T110000Z
+DTEND:20211201T124500Z
+SUMMARY:Altınordu 1-3 68 Aksaray Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Bornova Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-alt-nordu-sapanca-genclikspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:ALTINORDU | Türkiye Kupası | Üçüncü tur | 🏟️ | Sapanca G
+ ençlikspor 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-alt-nordu-sapanca-genclikspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T110000Z
+DTEND:20221019T124500Z
+SUMMARY:Altınordu 5-0 Sapanca Gençlikspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-alt-nordu-bodrumspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:ALTINORDU | Türkiye Kupası | Dördüncü tur | 🏟️ | Bodrumsp
+ or 🇹🇷
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-alt-nordu-bodrumspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T110000Z
+DTEND:20221109T124500Z
+SUMMARY:Altınordu 0-1 Bodrumspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-alt-nordu-burdur-maku-spor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:ALTINORDU | Türkiye Kupası | Ikinci tur | 🏟️ | Burdur MAKÜ 
+ Spor 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: H
+ amdi Tüzün\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-alt-nordu-burdur-maku-spor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231011T110000Z
+DTEND:20231011T124500Z
+SUMMARY:Altınordu 0-1 Burdur MAKÜ Spor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Hamdi Tüzün\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-kucukcekmece-sinopspor-alt-nordu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:ALTINORDU | Türkiye Kupası | Ikinci tur | ✈️ | Küçükçekme
+ ce Sinopspor 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: 
+ İBB 100. Yıl\, Sinop
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-kucukcekmece-sinopspor-alt-nordu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Küçükçekmece Sinopspor 7-3 Altınordu
+DESCRIPTION:Türkiye Kupası
+LOCATION:İBB 100. Yıl\, Sinop
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-belediye-kutahyaspor-alt-nordu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ALTINORDU | Türkiye Kupası | Ikinci tur | ✈️ | Belediye Küta
+ hyaspor 🇹🇷
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: D
+ umlupınar Stadium\, Kütahya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-belediye-kutahyaspor-alt-nordu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T120000Z
+DTEND:20250917T134500Z
+SUMMARY:Belediye Kütahyaspor 3-1 Altınordu
+DESCRIPTION:Türkiye Kupası
+LOCATION:Dumlupınar Stadium\, Kütahya
+END:VEVENT
+END:VCALENDAR

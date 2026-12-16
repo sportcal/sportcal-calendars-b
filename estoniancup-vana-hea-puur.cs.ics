@@ -7,8 +7,61 @@ X-WR-CALNAME:Vana Hea Puur · Pohár Estonsko
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20230622-tallinna-kalev-vana-hea-puur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:VANA HEA PUUR | Pohár Estonsko | První kolo | ✈️ | Tallinna K
+ alev 🇪🇪
+DESCRIPTION:Pohár Estonsko\nStadion: Unibet Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230622-tallinna-kalev-vana-hea-puur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:Tallinna Kalev 20-0 Vana Hea Puur
+DESCRIPTION:Pohár Estonsko
+LOCATION:Unibet Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240612-vastseliina-vana-hea-puur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240612
+DTEND;VALUE=DATE:20240613
+SUMMARY:VANA HEA PUUR | Pohár Estonsko | První kolo | ✈️ | Vastseliin
+ a 🇪🇪
+DESCRIPTION:Pohár Estonsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240612-vastseliina-vana-hea-puur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240612
+DTEND;VALUE=DATE:20240613
+SUMMARY:Vastseliina 5-0 Vana Hea Puur
+DESCRIPTION:Pohár Estonsko
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250611-tallinna-kalev-u21-vana-hea-puur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250611
+DTEND;VALUE=DATE:20250612
+SUMMARY:VANA HEA PUUR | Pohár Estonsko | První kolo | ✈️ | Tallinna K
+ alev U21 🇪🇪
+DESCRIPTION:Pohár Estonsko\nStadion: Kalevi Keskstaadioni kunstmuruväljak
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250611-tallinna-kalev-u21-vana-hea-puur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250611
+DTEND;VALUE=DATE:20250612
+SUMMARY:Tallinna Kalev U21 6-0 Vana Hea Puur
+DESCRIPTION:Pohár Estonsko
+LOCATION:Kalevi Keskstaadioni kunstmuruväljak
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260610-narva-trans-vana-hea-puur-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:VANA HEA PUUR | Pohár Estonsko | První kolo | ✈️ | Narva Tran
@@ -17,7 +70,7 @@ DESCRIPTION:Pohár Estonsko\nStadion: Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260610-narva-trans-vana-hea-puur@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:Narva Trans 10-0 Vana Hea Puur

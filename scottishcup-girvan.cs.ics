@@ -7,8 +7,383 @@ X-WR-CALNAME:Girvan · Skotský pohár
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20110924-vale-of-leithen-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110924
+DTEND;VALUE=DATE:20110925
+SUMMARY:GIRVAN | Skotský pohár | První kolo | ✈️ | Vale of Leithen 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Vict
+ oria Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20110924-vale-of-leithen-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110924T140000Z
+DTEND:20110924T154500Z
+SUMMARY:Vale of Leithen 1-0 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Victoria Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120825-bonnyrigg-rose-athletic-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:GIRVAN | Skotský pohár | První kolo | ✈️ | Bonnyrigg Rose At
+ hletic 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: New 
+ Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120825-bonnyrigg-rose-athletic-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120825T140000Z
+DTEND:20120825T154500Z
+SUMMARY:Bonnyrigg Rose Athletic 2-1 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130914-girvan-auchinleck-talbot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130914
+DTEND;VALUE=DATE:20130915
+SUMMARY:GIRVAN | Skotský pohár | První kolo | 🏟️ | Auchinleck Talbo
+ t 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Hami
+ lton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130914-girvan-auchinleck-talbot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130914T140000Z
+DTEND:20130914T154500Z
+SUMMARY:Girvan 1-5 Auchinleck Talbot
+DESCRIPTION:Skotský pohár
+LOCATION:Hamilton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140913-whitehill-welfare-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140913
+DTEND;VALUE=DATE:20140914
+SUMMARY:GIRVAN | Skotský pohár | První kolo | ✈️ | Whitehill Welfare
+  🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140913-whitehill-welfare-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140913T140000Z
+DTEND:20140913T154500Z
+SUMMARY:Whitehill Welfare 3-1 Girvan
+DESCRIPTION:Skotský pohár
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150815-harestanes-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150815
+DTEND;VALUE=DATE:20150816
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | ✈️ | Harestanes
+  🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dunc
+ ansfield Park\,\, Kilsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150815-harestanes-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150815T140000Z
+DTEND:20150815T154500Z
+SUMMARY:Harestanes 0-3 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Duncansfield Park\,\, Kilsyth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150905-lothian-thistle-hutchison-vale-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150905
+DTEND;VALUE=DATE:20150906
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | ✈️ | Lothian Th
+ istle Hutchison Vale 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Saug
+ hton Enclosure\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150905-lothian-thistle-hutchison-vale-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150905T140000Z
+DTEND:20150905T154500Z
+SUMMARY:Lothian Thistle Hutchison Vale 2-2 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Saughton Enclosure\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150912-girvan-lothian-thistle-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150912
+DTEND;VALUE=DATE:20150913
+SUMMARY:GIRVAN | Skotský pohár | Replay | 🏟️ | Lothian Thistle Hutch
+ ison Vale 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Hami
+ lton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150912-girvan-lothian-thistle-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150912T140000Z
+DTEND:20150912T154500Z
+SUMMARY:Girvan 2-5 Lothian Thistle Hutchison Vale
+DESCRIPTION:Skotský pohár
+LOCATION:Hamilton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160903-colville-park-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160903
+DTEND;VALUE=DATE:20160904
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | ✈️ | Colville P
+ ark 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: New 
+ Tinto Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160903-colville-park-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160903T140000Z
+DTEND:20160903T154500Z
+SUMMARY:Colville Park 0-1 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:New Tinto Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160924-girvan-huntly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160924
+DTEND;VALUE=DATE:20160925
+SUMMARY:GIRVAN | Skotský pohár | První kolo | 🏟️ | Huntly 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Hami
+ lton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160924-girvan-huntly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160924T140000Z
+DTEND:20160924T154500Z
+SUMMARY:Girvan 1-2 Huntly
+DESCRIPTION:Skotský pohár
+LOCATION:Hamilton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170902-st-cuthbert-wanderers-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170902
+DTEND;VALUE=DATE:20170903
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | ✈️ | St Cuthber
+ t Wanderers 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: St M
+ ary's Park\, Kirkcudbright
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170902-st-cuthbert-wanderers-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170902T140000Z
+DTEND:20170902T154500Z
+SUMMARY:St Cuthbert Wanderers 3-5 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:St Mary's Park\, Kirkcudbright
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170923-brora-rangers-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170923
+DTEND;VALUE=DATE:20170924
+SUMMARY:GIRVAN | Skotský pohár | První kolo | ✈️ | Brora Rangers 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dudg
+ eon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170923-brora-rangers-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170923T140000Z
+DTEND:20170923T154500Z
+SUMMARY:Brora Rangers 5-0 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180901-girvan-burntisland-shipyard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180901
+DTEND;VALUE=DATE:20180902
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | 🏟️ | Burntisla
+ nd Shipyard 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Hami
+ lton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180901-girvan-burntisland-shipyard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180901T140000Z
+DTEND:20180901T154500Z
+SUMMARY:Girvan 0-1 Burntisland Shipyard
+DESCRIPTION:Skotský pohár
+LOCATION:Hamilton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190810-st-cuthbert-wanderers-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | ✈️ | St Cuthber
+ t Wanderers 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: St M
+ ary's Park\, Kirkcudbright
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190810-st-cuthbert-wanderers-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190810T140000Z
+DTEND:20190810T154500Z
+SUMMARY:St Cuthbert Wanderers 1-7 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:St Mary's Park\, Kirkcudbright
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190831-girvan-broxburn-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190831
+DTEND;VALUE=DATE:20190901
+SUMMARY:GIRVAN | Skotský pohár | Preliminary rounds | 🏟️ | Broxburn 
+ Athletic 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Hami
+ lton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190831-girvan-broxburn-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190831T140000Z
+DTEND:20190831T154500Z
+SUMMARY:Girvan 0-1 Broxburn Athletic
+DESCRIPTION:Skotský pohár
+LOCATION:Hamilton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210828-tynecastle-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210828
+DTEND;VALUE=DATE:20210829
+SUMMARY:GIRVAN | Skotský pohár | Předkolo | ✈️ | Tynecastle 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Megg
+ etland Sports Complex\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210828-tynecastle-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210828T140000Z
+DTEND:20210828T154500Z
+SUMMARY:Tynecastle 4-2 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Meggetland Sports Complex\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-pollok-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:GIRVAN | Skotský pohár | Předkolo | ✈️ | Pollok 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Newl
+ andsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-pollok-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T140000Z
+DTEND:20220827T154500Z
+SUMMARY:Pollok 6-0 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-cumnock-juniors-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:GIRVAN | Skotský pohár | Druhé předkolo | ✈️ | Cumnock Juni
+ ors 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Town
+ head Park\, Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-cumnock-juniors-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T140000Z
+DTEND:20230902T154500Z
+SUMMARY:Cumnock Juniors 1-0 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Townhead Park\, Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-girvan-st-cuthbert-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:GIRVAN | Skotský pohár | Druhé předkolo | 🏟️ | St Cuthbert
+  Wanderers 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Hami
+ lton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-girvan-st-cuthbert-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T140000Z
+DTEND:20240831T154500Z
+SUMMARY:Girvan 9-0 St Cuthbert Wanderers
+DESCRIPTION:Skotský pohár
+LOCATION:Hamilton Park\, Girvan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-clydebank-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+SUMMARY:GIRVAN | Skotský pohár | První kolo | ✈️ | Clydebank 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Holm
+  Park\, Clydebank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-clydebank-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240928T140000Z
+DTEND:20240928T154500Z
+SUMMARY:Clydebank 3-1 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:Holm Park\, Clydebank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-bonnyton-thistle-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:GIRVAN | Skotský pohár | Druhé předkolo | ✈️ | Bonnyton Thi
+ stle 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: The 
+ Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-bonnyton-thistle-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250830T140000Z
+DTEND:20250830T154500Z
+SUMMARY:Bonnyton Thistle 2-1 Girvan
+DESCRIPTION:Skotský pohár
+LOCATION:The Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20260822-whitehill-welfare-girvan-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:GIRVAN | Skotský pohár | Druhé předkolo | ✈️ | Whitehill We
@@ -18,7 +393,7 @@ DESCRIPTION:Výkop: 15:30 (Europe/Madrid) · Skotský pohár\nStadion: Ferg
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260822-whitehill-welfare-girvan@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T133000Z
 DTEND:20260822T151500Z
 SUMMARY:Whitehill Welfare 2-1 Girvan

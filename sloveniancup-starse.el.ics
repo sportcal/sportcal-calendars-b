@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Starše · Κύπελλο Σλοβενίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-koroska-dravograd-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:STARŠE | Κύπελλο Σλοβενίας | MNZ Maribor | ✈️ 
+ | Koroška Dravograd 🇸🇮
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Σλοβ
+ ενίας\nΣτάδιο: Dravograd Sports Centre\, Dravograd
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-koroska-dravograd-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Koroška Dravograd 2-1 Starše
+DESCRIPTION:Κύπελλο Σλοβενίας
+LOCATION:Dravograd Sports Centre\, Dravograd
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-starse-korotan-prevalje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:STARŠE | Κύπελλο Σλοβενίας | Προκριματι
+ κός γύρος | 🏟️ | Korotan Prevalje 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-starse-korotan-prevalje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Starše 1-0 Korotan Prevalje
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-peca-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:STARŠE | Κύπελλο Σλοβενίας | Πρώτος γύρο
+ ς | ✈️ | Peca 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-peca-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Peca 0-1 Starše
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-starse-fuzinar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:STARŠE | Κύπελλο Σλοβενίας | Δεύτερος γύ
+ ρος | 🏟️ | Fužinar 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-starse-fuzinar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Starše 2-4 Fužinar
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-pesnica-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:STARŠE | Κύπελλο Σλοβενίας | Πρώτος γύρο
+ ς | ✈️ | Pesnica 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-pesnica-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:Pesnica 2-2 Starše
+DESCRIPTION:Κύπελλο Σλοβενίας\nPesnica won 4–3 on penalti
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-lenart-starse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:STARŠE | Κύπελλο Σλοβενίας | MNZ Maribor | ✈️ 
+ | Lenart 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-lenart-starse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:Lenart 1-1 Starše
+DESCRIPTION:Κύπελλο Σλοβενίας\nLenart won 4–3 on penaltie
+ s.
+END:VEVENT
+END:VCALENDAR

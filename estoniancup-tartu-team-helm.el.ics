@@ -7,8 +7,172 @@ X-WR-CALNAME:Tartu Team Helm · Κύπελλο Εσθονία
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20210711-fc-elva-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210711
+DTEND;VALUE=DATE:20210712
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | First round (1/64
+ ) | ✈️ | FC Elva 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Elva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210711-fc-elva-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210711
+DTEND;VALUE=DATE:20210712
+SUMMARY:FC Elva 3-0 Tartu Team Helm
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Elva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220705-marjamaa-kompanii-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220705
+DTEND;VALUE=DATE:20220706
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Second round (1/3
+ 2) | ✈️ | Märjamaa Kompanii 🇪🇪
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Εσθο
+ νία\nΣτάδιο: Märjamaa Gümnaasiumi staadion\, Märjamaa
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220705-marjamaa-kompanii-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220705T160000Z
+DTEND:20220705T174500Z
+SUMMARY:Märjamaa Kompanii 0-7 Tartu Team Helm
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Märjamaa Gümnaasiumi staadion\, Märjamaa
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220825-tartu-team-helm-rakvere-jk-tarvas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220825
+DTEND;VALUE=DATE:20220826
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Third round (1/16
+ ) | 🏟️ | Rakvere JK Tarvas 🇪🇪
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κύπελλο Εσθο
+ νία\nΣτάδιο: Tartu Sepa jalgpallikeskuse kunstmuruväljak\, Tartu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220825-tartu-team-helm-rakvere-jk-tarvas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220825T163000Z
+DTEND:20220825T181500Z
+SUMMARY:Tartu Team Helm 1-4 Rakvere JK Tarvas
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Tartu Sepa jalgpallikeskuse kunstmuruväljak\, Tartu
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230729-tartu-team-helm-parnu-jalgpalliklubi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 6
+ 4 | 🏟️ | Pärnu Jalgpalliklubi 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230729-tartu-team-helm-parnu-jalgpalliklubi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Tartu Team Helm 2-0 Pärnu Jalgpalliklubi
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230830-tartu-team-helm-tallinna-kalev-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230830
+DTEND;VALUE=DATE:20230831
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 3
+ 2 | 🏟️ | Tallinna Kalev U21 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230830-tartu-team-helm-tallinna-kalev-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230830
+DTEND;VALUE=DATE:20230831
+SUMMARY:Tartu Team Helm 3-7 Tallinna Kalev U21
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240807-loo-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240808
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 6
+ 4 | ✈️ | Loo 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240807-loo-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240808
+SUMMARY:Loo 2-4 Tartu Team Helm
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240828-tartu-team-helm-elva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 3
+ 2 | 🏟️ | Elva 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240828-tartu-team-helm-elva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Tartu Team Helm 1-5 Elva
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250801-kohvile-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 6
+ 4 | ✈️ | Kohvile 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Pärnu Rannastaadi
+ on
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250801-kohvile-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:Kohvile 0-4 Tartu Team Helm
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250820-flora-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 3
+ 2 | ✈️ | Flora 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250820-flora-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:Flora 14-0 Tartu Team Helm
+DESCRIPTION:Κύπελλο Εσθονία
+LOCATION:Sportland Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260618-tartu-team-helm-deliirium-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Πρώτος γύ
@@ -17,7 +181,7 @@ DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Amahoro Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260618-tartu-team-helm-deliirium@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:Tartu Team Helm 30-0 Deliirium
@@ -26,7 +190,7 @@ LOCATION:Amahoro Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260723-parnu-poseidon-tartu-team-helm-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:TARTU TEAM HELM | Κύπελλο Εσθονία | Φάση των 6
@@ -36,7 +200,7 @@ DESCRIPTION:Κύπελλο Εσθονία\nΣτάδιο: Pärnu kunstmurust
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260723-parnu-poseidon-tartu-team-helm@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:Pärnu Poseidon 2-2 Tartu Team Helm

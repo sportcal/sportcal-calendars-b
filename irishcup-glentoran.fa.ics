@@ -7,8 +7,358 @@ X-WR-CALNAME:Glentoran · جام Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20130112-killymoon-rangers-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:GLENTORAN | جام Northern Ireland | دور پنجم | ✈️ | Ki
+ llymoon Rangers 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: Mid Ulster Sports Aren
+ a\, Cookstown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-killymoon-rangers-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:Killymoon Rangers 1-4 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Mid Ulster Sports Arena\, Cookstown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130209-bangor-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130209
+DTEND;VALUE=DATE:20130210
+SUMMARY:GLENTORAN | جام Northern Ireland | دور ششم | ✈️ | Bang
+ or 🇬🇧
+DESCRIPTION:جام Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130209-bangor-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130209
+DTEND;VALUE=DATE:20130210
+SUMMARY:Bangor 2-5 Glentoran
+DESCRIPTION:جام Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130302-knockbreda-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:GLENTORAN | جام Northern Ireland | یک‌چهارم نهایی 
+ | ✈️ | Knockbreda 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: Breda Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130302-knockbreda-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130302T150000Z
+DTEND:20130302T164500Z
+SUMMARY:Knockbreda 1-3 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Breda Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130406-portadown-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:GLENTORAN | جام Northern Ireland | نیمه‌نهایی | ✈
+ ️ | Portadown 🇬🇧
+DESCRIPTION:شروع: 13:30 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130406-portadown-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130406T113000Z
+DTEND:20130406T131500Z
+SUMMARY:Portadown 0-1 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130504-cliftonville-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:GLENTORAN | جام Northern Ireland | فینال | ✈️ | Clifton
+ ville 🇬🇧
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130504-cliftonville-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130504T133000Z
+DTEND:20130504T151500Z
+SUMMARY:Cliftonville 1-3 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-portadown-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140111
+DTEND;VALUE=DATE:20140112
+SUMMARY:GLENTORAN | جام Northern Ireland | دور پنجم | ✈️ | Po
+ rtadown 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-portadown-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140111T150000Z
+DTEND:20140111T164500Z
+SUMMARY:Portadown 1-3 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140208-armagh-city-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140208
+DTEND;VALUE=DATE:20140209
+SUMMARY:GLENTORAN | جام Northern Ireland | دور ششم | ✈️ | Arma
+ gh City 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: Holm Park\, Armagh
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140208-armagh-city-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140208T150000Z
+DTEND:20140208T164500Z
+SUMMARY:Armagh City 1-1 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Holm Park\, Armagh
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140301-glentoran-armagh-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140301
+DTEND;VALUE=DATE:20140302
+SUMMARY:GLENTORAN | جام Northern Ireland | Replays | 🏟️ | Armagh Ci
+ ty 🇬🇧
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140301-glentoran-armagh-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140301T150000Z
+DTEND:20140301T164500Z
+SUMMARY:Glentoran 2-1 Armagh City
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140310-glentoran-glenavon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140310
+DTEND;VALUE=DATE:20140311
+SUMMARY:GLENTORAN | جام Northern Ireland | یک‌چهارم نهایی 
+ | 🏟️ | Glenavon 🇬🇧
+DESCRIPTION:شروع: 20:50 (Europe/Madrid) · جام Northern Ireland\nو
+ رزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140310-glentoran-glenavon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140310T195000Z
+DTEND:20140310T213500Z
+SUMMARY:Glentoran 1-2 Glenavon
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-glentoran-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:GLENTORAN | جام Northern Ireland | دور پنجم | 🏟️ | A
+ nnagh United 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-glentoran-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:Glentoran 1-0 Annagh United
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240202-ballymacash-rangers-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240202
+DTEND;VALUE=DATE:20240203
+SUMMARY:GLENTORAN | جام Northern Ireland | دور ششم | ✈️ | Ball
+ ymacash Rangers 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Bluebell Stadium L
+ isburn\, County Antrim
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240202-ballymacash-rangers-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240202
+DTEND;VALUE=DATE:20240203
+SUMMARY:Ballymacash Rangers 1-6 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Bluebell Stadium Lisburn\, County Antrim
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240302-glentoran-ballyclare-comrades-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:GLENTORAN | جام Northern Ireland | یک‌چهارم نهایی 
+ | 🏟️ | Ballyclare Comrades 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240302-glentoran-ballyclare-comrades@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:Glentoran 2-0 Ballyclare Comrades
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240329-glentoran-linfield-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240329
+DTEND;VALUE=DATE:20240330
+SUMMARY:GLENTORAN | جام Northern Ireland | نیمه‌نهایی | 🏟
+ ️ | Linfield 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240329-glentoran-linfield@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240329
+DTEND;VALUE=DATE:20240330
+SUMMARY:Glentoran 1-3 Linfield
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250103-harland-wolff-welders-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250103
+DTEND;VALUE=DATE:20250104
+SUMMARY:GLENTORAN | جام Northern Ireland | دور پنجم | ✈️ | Ha
+ rland & Wolff Welders 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: Blanchflower Park\, Be
+ lfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250103-harland-wolff-welders-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250103
+DTEND;VALUE=DATE:20250104
+SUMMARY:Harland & Wolff Welders 2-4 Glentoran
+DESCRIPTION:جام Northern Ireland
+LOCATION:Blanchflower Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250131-glentoran-linfield-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:GLENTORAN | جام Northern Ireland | دور ششم | 🏟️ | Lin
+ field 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250131-glentoran-linfield@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:Glentoran 2-1 Linfield
+DESCRIPTION:جام Northern Ireland\nپس از وقت اضافه.
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250228-bangor-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:GLENTORAN | جام Northern Ireland | یک‌چهارم نهایی 
+ | ✈️ | Bangor 🇬🇧
+DESCRIPTION:جام Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250228-bangor-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:Bangor 3-1 Glentoran
+DESCRIPTION:جام Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260120-glentoran-strabane-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:GLENTORAN | جام Northern Ireland | دور پنجم | 🏟️ | S
+ trabane Athletic 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260120-glentoran-strabane-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:Glentoran 4-0 Strabane Athletic
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260217-glentoran-drumaness-mills-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:GLENTORAN | جام Northern Ireland | دور ششم | 🏟️ | Dru
+ maness Mills (NL) 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260217-glentoran-drumaness-mills-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:Glentoran 5-0 Drumaness Mills (NL)
+DESCRIPTION:جام Northern Ireland
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260306-glentoran-larne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:GLENTORAN | جام Northern Ireland | یک‌چهارم نهایی 
+ | 🏟️ | Larne 🇬🇧
+DESCRIPTION:جام Northern Ireland\nورزشگاه: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260306-glentoran-larne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:Glentoran 1-1 Larne
+DESCRIPTION:جام Northern Ireland\nLarne won 3–0 on penalties.
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20270109-glentoran-ards-rangers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:GLENTORAN | جام Northern Ireland | دور ششم | 🏟️ | Ard
@@ -18,7 +368,7 @@ DESCRIPTION:زمان در انتظار تأیید · جام Northern Irelan
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-glentoran-ards-rangers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Glentoran - Ards Rangers · TBD

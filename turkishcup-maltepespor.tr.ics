@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maltepespor · Türkiye Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20180829-maltepespor-beylerbeyi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:MALTEPESPOR | Türkiye Kupası | Birinci tur | 🏟️ | Beylerbeyi
+  🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180829-maltepespor-beylerbeyi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:Maltepespor 1-0 Beylerbeyi
+DESCRIPTION:Türkiye Kupası\nUzatmaların ardından.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-maltepespor-sultanbeyli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:MALTEPESPOR | Türkiye Kupası | Ikinci tur | 🏟️ | Sultanbeyli
+  Belediyespor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-maltepespor-sultanbeyli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:Maltepespor 1-1 Sultanbeyli Belediyespor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-maltepespor-menemen-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:MALTEPESPOR | Türkiye Kupası | Üçüncü tur | 🏟️ | Menemen
+  Belediyespor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-maltepespor-menemen-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Maltepespor 1-2 Menemen Belediyespor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+END:VCALENDAR

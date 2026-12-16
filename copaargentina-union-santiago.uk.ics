@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unión Santiago · Кубок Аргентини
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131113-mitre-sde-union-santiago-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:UNIÓN SANTIAGO | Кубок Аргентини | Regional Prelimin
+ ary Round II | ✈️ | Mitre (SdE) 🇦🇷
+DESCRIPTION:Кубок Аргентини\nСтадіон: Doctores José y
+  Antonio Castiglione\, Stgo. del Estero\, Pcia. de Stgo. del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-mitre-sde-union-santiago@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Mitre (SdE) 1-0 Unión Santiago
+DESCRIPTION:Кубок Аргентини
+LOCATION:Doctores José y Antonio Castiglione\, Stgo. del Estero\, Pcia. de
+  Stgo. del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-union-santiago-atletico-concepcion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:UNIÓN SANTIAGO | Кубок Аргентини | Round II | 🏟
+ ️ | Atlético Concepción 🇦🇷
+DESCRIPTION:Початок: 02:00 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Unión Santiago\, Santiago del Estero\, Pcia. de
+  Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-union-santiago-atletico-concepcion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141106T010000Z
+DTEND:20141106T024500Z
+SUMMARY:Unión Santiago 1-1 Atlético Concepción
+DESCRIPTION:Кубок Аргентини\nAtlético Concepción won 6–5 
+ on penalties.
+LOCATION:Unión Santiago\, Santiago del Estero\, Pcia. de Santiago del Este
+ ro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160201-union-santiago-union-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160201
+DTEND;VALUE=DATE:20160202
+SUMMARY:UNIÓN SANTIAGO | Кубок Аргентини | Regional Round - 
+ Перший матч | 🏟️ | Unión (S) 🇦🇷
+DESCRIPTION:Початок: 01:00 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Unión Santiago\, Santiago del Estero\, Pcia. de
+  Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160201-union-santiago-union-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160201T000000Z
+DTEND:20160201T014500Z
+SUMMARY:Unión Santiago 0-1 Unión (S)
+DESCRIPTION:Кубок Аргентини
+LOCATION:Unión Santiago\, Santiago del Estero\, Pcia. de Santiago del Este
+ ro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160206-union-s-union-santiago-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160206
+DTEND;VALUE=DATE:20160207
+SUMMARY:UNIÓN SANTIAGO | Кубок Аргентини | Regional Round - 
+ Матч-відповідь | ✈️ | Unión (S) 🇦🇷
+DESCRIPTION:Початок: 01:15 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: La Fortaleza\, Sunchales\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160206-union-s-union-santiago@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160206T001500Z
+DTEND:20160206T020000Z
+SUMMARY:Unión (S) 2-1 Unión Santiago
+DESCRIPTION:Кубок Аргентини
+LOCATION:La Fortaleza\, Sunchales\, Pcia. de Santa Fe
+END:VEVENT
+END:VCALENDAR

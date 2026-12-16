@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chernomorets Pomorie · גביע בולגריה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101027-chernomorets-pomorie-nesebar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:CHERNOMORETS POMORIE | גביע בולגריה | סיבוב ראש
+ ון | 🏟️ | Nesebar 🇧🇬
+DESCRIPTION:שריקת פתיחה: 13:00 (Europe/Madrid) · גביע בול
+ גריה\nאצטדיון: Pomorie\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101027-chernomorets-pomorie-nesebar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T110000Z
+DTEND:20101027T124500Z
+SUMMARY:Chernomorets Pomorie 0-0 Nesebar
+DESCRIPTION:גביע בולגריה\nChernomorets Pomorie won 3–2 on pena
+ lties.
+LOCATION:Pomorie\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-topolite-chernomorets-pomorie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:CHERNOMORETS POMORIE | גביע בולגריה | סיבוב שני 
+ | ✈️ | Topolite 🇧🇬
+DESCRIPTION:שריקת פתיחה: 12:30 (Europe/Madrid) · גביע בול
+ גריה\nאצטדיון: Topoli\, Topoli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-topolite-chernomorets-pomorie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Topolite 0-1 Chernomorets Pomorie
+DESCRIPTION:גביע בולגריה
+LOCATION:Topoli\, Topoli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101204-chernomorets-pomorie-litex-lovech-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:CHERNOMORETS POMORIE | גביע בולגריה | סיבוב שלי
+ שי | 🏟️ | Litex Lovech 🇧🇬
+DESCRIPTION:שריקת פתיחה: 12:00 (Europe/Madrid) · גביע בול
+ גריה\nאצטדיון: Pomorie Stadium\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101204-chernomorets-pomorie-litex-lovech@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101204T110000Z
+DTEND:20101204T124500Z
+SUMMARY:Chernomorets Pomorie 0-2 Litex Lovech
+DESCRIPTION:גביע בולגריה
+LOCATION:Pomorie Stadium\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111020-sportist-svoge-chernomorets-pomorie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:CHERNOMORETS POMORIE | גביע בולגריה | סיבוב ראש
+ ון | ✈️ | Sportist Svoge 🇧🇬
+DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · גביע בול
+ גריה\nאצטדיון: Chavdar Tsvetkov\, Svoge
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111020-sportist-svoge-chernomorets-pomorie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111020T120000Z
+DTEND:20111020T134500Z
+SUMMARY:Sportist Svoge 3-0 Chernomorets Pomorie
+DESCRIPTION:גביע בולגריה
+LOCATION:Chavdar Tsvetkov\, Svoge
+END:VEVENT
+END:VCALENDAR

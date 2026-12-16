@@ -1,0 +1,410 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Milton Keynes Dons · Kadınlar FA Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-milton-keynes-dons-luton-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | 🏟️ | Lut
+ on Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Stadium MK\, Denbigh
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-milton-keynes-dons-luton-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Milton Keynes Dons 2-1 Luton Town
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Stadium MK\, Denbigh
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-gillingham-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | ✈️ | Gil
+ lingham 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-gillingham-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Gillingham 6-1 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-loughborough-foxes-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | ✈️ | Loug
+ hborough Foxes 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Loughborough University Stadium\
+ , Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-loughborough-foxes-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:Loughborough Foxes 1-3 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Loughborough University Stadium\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140119-charlton-athletic-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140119
+DTEND;VALUE=DATE:20140120
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | ✈️ | Cha
+ rlton Athletic 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Bayliss Avenue\, Thamesmead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140119-charlton-athletic-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140119
+DTEND;VALUE=DATE:20140120
+SUMMARY:Charlton Athletic 3-0 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Bayliss Avenue\, Thamesmead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-crystal-palace-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | ✈️ | Crys
+ tal Palace 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-crystal-palace-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Crystal Palace 2-0 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-milton-keynes-dons-crystal-palace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | 🏟️ | Cry
+ stal Palace 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-milton-keynes-dons-crystal-palace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Milton Keynes Dons 0-4 Crystal Palace
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-milton-keynes-dons-hemel-hempstead-town-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | 🏟️ | Hem
+ el Hempstead Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-milton-keynes-dons-hemel-hempstead-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Milton Keynes Dons 3-1 Hemel Hempstead Town
+DESCRIPTION:Kadınlar FA Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-coventry-united-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | ✈️ | Cov
+ entry United 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Pack Meadow\, Coleshill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-coventry-united-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:Coventry United 4-0 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Pack Meadow\, Coleshill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-ashford-town-middlesex-milton-keynes-dons-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | ✈️ | Ashf
+ ord Town (Middlesex) 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Robert Parker Stadium\, Stanwell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-ashford-town-middlesex-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Ashford Town (Middlesex) 0-6 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Robert Parker Stadium\, Stanwell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-milton-keynes-dons-cardiff-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | 🏟️ | Ca
+ rdiff City 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-milton-keynes-dons-cardiff-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Milton Keynes Dons 0-1 Cardiff City
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-milton-keynes-dons-southampton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | 🏟️ | So
+ uthampton 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-milton-keynes-dons-southampton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Milton Keynes Dons 4-0 Southampton
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-nottingham-forest-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:MK DONS | Kadınlar FA Kupası | Third round proper | ✈️ | Nott
+ ingham Forest 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Bill Stokeld Stadium\, Gedling
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-nottingham-forest-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:Nottingham Forest 0-1 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Bill Stokeld Stadium\, Gedling
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190210-liverpool-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190210
+DTEND;VALUE=DATE:20190211
+SUMMARY:MK DONS | Kadınlar FA Kupası | Fourth round proper | ✈️ | Liv
+ erpool 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Prenton Park\, Prenton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190210-liverpool-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190210
+DTEND;VALUE=DATE:20190211
+SUMMARY:Liverpool 6-0 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Prenton Park\, Prenton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-southampton-women-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | ✈️ | Sou
+ thampton Women 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: The AEC Protection Ground\, Roms
+ ey
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-southampton-women-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:Southampton Women 1-1 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası\nSouthampton Women won 3–2 on penalties.
+LOCATION:The AEC Protection Ground\, Romsey
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-watford-fc-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | ✈️ | Wat
+ ford FC 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Gaywood Park\, Kings Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-watford-fc-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Watford FC 3-1 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Gaywood Park\, Kings Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-milton-keynes-dons-ipswich-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | 🏟️ | Ips
+ wich Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-milton-keynes-dons-ipswich-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Milton Keynes Dons 0-2 Ipswich Town
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Willen Road\, Newport Pagnell
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-milton-keynes-dons-mulbarton-wanderers-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | 🏟️ | Mul
+ barton Wanderers 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Weston Park\, Wootton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-milton-keynes-dons-mulbarton-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Milton Keynes Dons 8-1 Mulbarton Wanderers
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Weston Park\, Wootton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-milton-keynes-dons-worthing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | 🏟️ | Wo
+ rthing 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Fairfields Sports Centre\, Fairf
+ ields
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-milton-keynes-dons-worthing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Milton Keynes Dons 3-2 Worthing
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Fairfields Sports Centre\, Fairfields
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-charlton-athletic-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:MK DONS | Kadınlar FA Kupası | Third round proper | ✈️ | Char
+ lton Athletic 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Charlton Athletic\, Crayford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-charlton-athletic-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Charlton Athletic 3-1 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Charlton Athletic\, Crayford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-cambridge-united-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:MK DONS | Kadınlar FA Kupası | First round proper | ✈️ | Camb
+ ridge United 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Rowley Park\, St Neots
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-cambridge-united-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Cambridge United 1-2 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Rowley Park\, St Neots
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-worcester-city-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:MK DONS | Kadınlar FA Kupası | Second round proper | ✈️ | Wor
+ cester City 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Sixways Stadium\, Worcester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-worcester-city-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Worcester City 0-3 Milton Keynes Dons
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Sixways Stadium\, Worcester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-milton-keynes-dons-birmingham-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:MK DONS | Kadınlar FA Kupası | Third round proper | 🏟️ | Bir
+ mingham City 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-milton-keynes-dons-birmingham-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:Milton Keynes Dons 0-2 Birmingham City
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+END:VCALENDAR

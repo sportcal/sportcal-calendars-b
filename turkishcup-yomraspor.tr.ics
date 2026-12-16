@@ -1,0 +1,210 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yomraspor · Türkiye Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170830-ofspor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:YOMRASPOR | Türkiye Kupası | Ikinci tur | ✈️ | Ofspor 🇹
+ 🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170830-ofspor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:Ofspor 2-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-hekimoglu-trabzon-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:YOMRASPOR | Türkiye Kupası | Ikinci tur | ✈️ | Hekimoğlu Tra
+ bzon 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-hekimoglu-trabzon-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:Hekimoğlu Trabzon 0-2 Yomraspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-sanl-urfaspor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:YOMRASPOR | Türkiye Kupası | Üçüncü tur | ✈️ | Şanlıurf
+ aspor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-sanl-urfaspor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Şanlıurfaspor 0-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181030-antalyaspor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:YOMRASPOR | Türkiye Kupası | Dördüncü tur | ✈️ | Antalyasp
+ or 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181030-antalyaspor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Antalyaspor 1-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-fatsa-belediyespor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201014
+DTEND;VALUE=DATE:20201015
+SUMMARY:YOMRASPOR | Türkiye Kupası | Birinci tur | ✈️ | Fatsa Belediy
+ espor 🇹🇷
+DESCRIPTION:Başlama: 12:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: F
+ atsa İlçe\, Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-fatsa-belediyespor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201014T103000Z
+DTEND:20201014T121500Z
+SUMMARY:Fatsa Belediyespor 1-2 Yomraspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Fatsa İlçe\, Ordu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-ofspor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:YOMRASPOR | Türkiye Kupası | Ikinci tur | ✈️ | Ofspor 🇹
+ 🇷
+DESCRIPTION:Başlama: 12:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: V
+ ali İsmet Gürbüz Civelek\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-ofspor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T103000Z
+DTEND:20201021T121500Z
+SUMMARY:Ofspor 0-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Vali İsmet Gürbüz Civelek\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-kayserispor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:YOMRASPOR | Türkiye Kupası | Üçüncü tur | ✈️ | Kayserispo
+ r 🇹🇷
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: K
+ ayseri Büyükşehir Belediyesi Kadir Has\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-kayserispor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T150000Z
+DTEND:20201104T164500Z
+SUMMARY:Kayserispor 5-0 Yomraspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Kayseri Büyükşehir Belediyesi Kadir Has\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210929-yomraspor-yesilyurt-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210929
+DTEND;VALUE=DATE:20210930
+SUMMARY:YOMRASPOR | Türkiye Kupası | Ikinci tur | 🏟️ | Yeşilyurt Be
+ lediyespor 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: Y
+ omra İlçe\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210929-yomraspor-yesilyurt-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210929T110000Z
+DTEND:20210929T124500Z
+SUMMARY:Yomraspor 4-0 Yeşilyurt Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Yomra İlçe\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-ankara-demirspor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:YOMRASPOR | Türkiye Kupası | Üçüncü tur | ✈️ | Ankara Dem
+ irspor 🇹🇷
+DESCRIPTION:Başlama: 12:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: T
+ CDD Ankara Demirspor\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-ankara-demirspor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T103000Z
+DTEND:20211027T121500Z
+SUMMARY:Ankara Demirspor 2-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:TCDD Ankara Demirspor\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220914-fatsa-belediyespor-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:YOMRASPOR | Türkiye Kupası | Birinci tur | ✈️ | Fatsa Belediy
+ espor 🇹🇷
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220914-fatsa-belediyespor-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T113000Z
+DTEND:20220914T131500Z
+SUMMARY:Fatsa Belediyespor 0-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-nigde-anadolu-fk-yomraspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:YOMRASPOR | Türkiye Kupası | Ikinci tur | ✈️ | Niğde Anadolu
+  FK 🇹🇷
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-nigde-anadolu-fk-yomraspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T113000Z
+DTEND:20220928T131500Z
+SUMMARY:Niğde Anadolu FK 2-1 Yomraspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+END:VCALENDAR

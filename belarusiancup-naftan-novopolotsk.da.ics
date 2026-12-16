@@ -7,8 +7,593 @@ X-WR-CALNAME:Naftan Novopolotsk · Belaruss pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20100718-slavia-mozyr-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | Slavia Mozyr 
+ 🇧🇾
+DESCRIPTION:Belaruss pokal\nStadion: Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-slavia-mozyr-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:Slavia Mozyr 0-1 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-naftan-novopolotsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale | 🏟️ | Gorodeya 
+ 🇧🇾
+DESCRIPTION:Belaruss pokal\nStadion: Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-naftan-novopolotsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Naftan Novopolotsk 4-2 Gorodeya
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110302-neman-grodno-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:NAFTAN | Belaruss pokal | Kvartfinaler - Første kamp | ✈️ | Ne
+ man Grodno 🇧🇾
+DESCRIPTION:Belaruss pokal\nStadion: Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110302-neman-grodno-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:Neman Grodno 1-1 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110306-naftan-novopolotsk-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:NAFTAN | Belaruss pokal | Kvartfinaler - Returkamp | 🏟️ | Nema
+ n Grodno 🇧🇾
+DESCRIPTION:Belaruss pokal\nStadion: SDYuSShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110306-naftan-novopolotsk-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
+DESCRIPTION:Belaruss pokal
+LOCATION:SDYuSShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-beltransgaz-slonim-naftan-novopolotsk-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | Beltransgaz Slon
+ im 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Yu
+ nost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-beltransgaz-slonim-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T150000Z
+DTEND:20110629T164500Z
+SUMMARY:Beltransgaz Slonim 2-4 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110921-naftan-novopolotsk-partizan-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale | 🏟️ | Partizan Mi
+ nsk 🇧🇾
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110921-naftan-novopolotsk-partizan-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T130000Z
+DTEND:20110921T144500Z
+SUMMARY:Naftan Novopolotsk 2-1 Partizan Minsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120317-lida-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120317
+DTEND;VALUE=DATE:20120318
+SUMMARY:NAFTAN | Belaruss pokal | Kvartfinaler | ✈️ | Lida 🇧🇾
+DESCRIPTION:Kampstart: 10:00 (Europe/Madrid) · Belaruss pokal\nStadion: Ne
+ man Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120317-lida-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120317T090000Z
+DTEND:20120317T104500Z
+SUMMARY:Lida 1-2 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120425-naftan-novopolotsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120425
+DTEND;VALUE=DATE:20120426
+SUMMARY:NAFTAN | Belaruss pokal | Semifinaler | 🏟️ | Gomel 🇧🇾
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120425-naftan-novopolotsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120425T130000Z
+DTEND:20120425T144500Z
+SUMMARY:Naftan Novopolotsk 0-0 Gomel
+DESCRIPTION:Belaruss pokal\nNaftan Novopolotsk won 3–1 on penalties.
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120520-minsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:NAFTAN | Belaruss pokal | Finale | ✈️ | Minsk 🇧🇾
+DESCRIPTION:Belaruss pokal\nStadion: Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120520-minsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:Minsk 2-2 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal\nNaftan Novopolotsk won 4–3 on penalties.
+LOCATION:Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120906-volna-pinsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120906
+DTEND;VALUE=DATE:20120907
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | Volna Pinsk 🇧
+ 🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vo
+ lna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120906-volna-pinsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120906T150000Z
+DTEND:20120906T164500Z
+SUMMARY:Volna Pinsk 0-0 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal\nVolna Pinsk won 3–2 on penalties.
+LOCATION:Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130727-granit-mikashevichi-naftan-novopolotsk-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130727
+DTEND;VALUE=DATE:20130728
+SUMMARY:NAFTAN | Belaruss pokal | Anden runde | ✈️ | Granit Mikashevich
+ i 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Po
+ lesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130727-granit-mikashevichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130727T150000Z
+DTEND:20130727T164500Z
+SUMMARY:Granit Mikashevichi 2-0 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-ak-zhdanovichi-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | AK Zhdanovichi 
+ 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: SO
+ K Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-ak-zhdanovichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140726T150000Z
+DTEND:20140726T164500Z
+SUMMARY:AK Zhdanovichi 0-4 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140823-naftan-novopolotsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale | 🏟️ | Vitebsk 
+ 🇧🇾
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140823-naftan-novopolotsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T130000Z
+DTEND:20140823T144500Z
+SUMMARY:Naftan Novopolotsk 1-2 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150716-dnepr-mogilev-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150716
+DTEND;VALUE=DATE:20150717
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale - Første kamp | ✈️ | D
+ nepr Mogilev 🇧🇾
+DESCRIPTION:Kampstart: 18:30 (Europe/Madrid) · Belaruss pokal\nStadion: Sp
+ artak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150716-dnepr-mogilev-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150716T163000Z
+DTEND:20150716T181500Z
+SUMMARY:Dnepr Mogilev 0-4 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-naftan-novopolotsk-dnepr-mogilev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale - Returkamp | 🏟️ | Dne
+ pr Mogilev 🇧🇾
+DESCRIPTION:Kampstart: 14:30 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-naftan-novopolotsk-dnepr-mogilev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T123000Z
+DTEND:20150801T141500Z
+SUMMARY:Naftan Novopolotsk 3-2 Dnepr Mogilev
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151112-naftan-novopolotsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151112
+DTEND;VALUE=DATE:20151113
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale - Første kamp | 🏟
+ ️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151112-naftan-novopolotsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151112T110000Z
+DTEND:20151112T124500Z
+SUMMARY:Naftan Novopolotsk 3-1 Dinamo Brest
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151116-dinamo-brest-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151116
+DTEND;VALUE=DATE:20151117
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale - Returkamp | ✈️ | 
+ Dinamo Brest 🇧🇾
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Belaruss pokal\nStadion: OS
+ K Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151116-dinamo-brest-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151116T100000Z
+DTEND:20151116T114500Z
+SUMMARY:Dinamo Brest 1-0 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:OSK Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160320-naftan-novopolotsk-belshina-bobruisk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160320
+DTEND;VALUE=DATE:20160321
+SUMMARY:NAFTAN | Belaruss pokal | Kvartfinaler - Første kamp | 🏟️ | B
+ elshina Bobruisk 🇧🇾
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160320-naftan-novopolotsk-belshina-bobruisk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160320T130000Z
+DTEND:20160320T144500Z
+SUMMARY:Naftan Novopolotsk 1-1 Belshina Bobruisk
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-belshina-bobruisk-naftan-novopolotsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:NAFTAN | Belaruss pokal | Kvartfinaler - Returkamp | ✈️ | Belsh
+ ina Bobruisk 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Al
+ eksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-belshina-bobruisk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T140000Z
+DTEND:20160406T154500Z
+SUMMARY:Belshina Bobruisk 1-3 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-naftan-novopolotsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:NAFTAN | Belaruss pokal | Semifinaler - Første kamp | 🏟️ | BA
+ TE Borisov 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-naftan-novopolotsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160420T150000Z
+DTEND:20160420T164500Z
+SUMMARY:Naftan Novopolotsk 2-2 BATE Borisov
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-bate-borisov-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:NAFTAN | Belaruss pokal | Semifinaler - Returkamp | ✈️ | BATE B
+ orisov 🇧🇾
+DESCRIPTION:Kampstart: 18:30 (Europe/Madrid) · Belaruss pokal\nStadion: Bo
+ risov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-bate-borisov-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T163000Z
+DTEND:20160504T181500Z
+SUMMARY:BATE Borisov 0-0 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-senno-a-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160709
+DTEND;VALUE=DATE:20160710
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | Senno (A) 🇧
+ 🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Ci
+ ty Stadium\, Beshenkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-senno-a-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160709T140000Z
+DTEND:20160709T154500Z
+SUMMARY:Senno (A) 0-1 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:City Stadium\, Beshenkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-dinamo-brest-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale | ✈️ | Dinamo Brest
+  🇧🇾
+DESCRIPTION:Kampstart: 17:30 (Europe/Madrid) · Belaruss pokal\nStadion: OS
+ K Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-dinamo-brest-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T153000Z
+DTEND:20160921T171500Z
+SUMMARY:Dinamo Brest 2-1 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-baranovichi-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170708
+DTEND;VALUE=DATE:20170709
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | Baranovichi 🇧
+ 🇾
+DESCRIPTION:Kampstart: 15:30 (Europe/Madrid) · Belaruss pokal\nStadion: Lo
+ komotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-baranovichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170708T133000Z
+DTEND:20170708T151500Z
+SUMMARY:Baranovichi 0-1 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170722-naftan-novopolotsk-krumkachy-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:NAFTAN | Belaruss pokal | Ottendedelsfinale | 🏟️ | Krumkachy M
+ insk 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170722-naftan-novopolotsk-krumkachy-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T140000Z
+DTEND:20170722T154500Z
+SUMMARY:Naftan Novopolotsk 1-2 Krumkachy Minsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180611-montazhnik-mozyr-a-naftan-novopolotsk-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180611
+DTEND;VALUE=DATE:20180612
+SUMMARY:NAFTAN | Belaruss pokal | Anden runde | ✈️ | Montazhnik Mozyr (
+ A) 🇧🇾
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Belaruss pokal\nStadion: Po
+ lesye Stadium\, Kozenki
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180611-montazhnik-mozyr-a-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180611T143000Z
+DTEND:20180611T161500Z
+SUMMARY:Montazhnik Mozyr (A) 0-0 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal\nNaftan Novopolotsk won 4–1 on penalties.
+LOCATION:Polesye Stadium\, Kozenki
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180728
+DTEND;VALUE=DATE:20180729
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | 🏟️ | Slutsk 🇧🇾
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T143000Z
+DTEND:20180728T161500Z
+SUMMARY:Naftan Novopolotsk 0-1 Slutsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-spartak-shklov-a-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:NAFTAN | Belaruss pokal | Anden runde | ✈️ | Spartak Shklov (A)
+  🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Sp
+ artak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-spartak-shklov-a-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T150000Z
+DTEND:20200606T164500Z
+SUMMARY:Spartak Shklov (A) 0-4 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Spartak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-naftan-novopolotsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | 🏟️ | Gorodeya 🇧
+ 🇾
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-naftan-novopolotsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T120000Z
+DTEND:20200829T134500Z
+SUMMARY:Naftan Novopolotsk 0-2 Gorodeya
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-gazovik-vitebsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:NAFTAN | Belaruss pokal | Anden runde | ✈️ | Gazovik Vitebsk 
+ 🇧🇾
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-gazovik-vitebsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T120000Z
+DTEND:20210529T134500Z
+SUMMARY:Gazovik Vitebsk 1-8 Naftan Novopolotsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210710-naftan-novopolotsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:NAFTAN | Belaruss pokal | Tredje runde | 🏟️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Kampstart: 15:30 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210710-naftan-novopolotsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210710T133000Z
+DTEND:20210710T151500Z
+SUMMARY:Naftan Novopolotsk 2-2 Dinamo Brest
+DESCRIPTION:Belaruss pokal\nDinamo Brest won 5–4 on penalties.
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260719-orsha-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:NAFTAN | Belaruss pokal | 16-delsfinale | ✈️ | Orsha 🇧🇾
@@ -17,7 +602,7 @@ DESCRIPTION:Kampstart: 03:30 (Europe/Madrid) · Belaruss pokal\nStadion: Ci
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260719-orsha-naftan-novopolotsk@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260719T013000Z
 DTEND:20260719T031500Z
 SUMMARY:Orsha 2-2 Naftan Novopolotsk

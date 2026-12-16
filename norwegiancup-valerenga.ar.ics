@@ -7,8 +7,977 @@ X-WR-CALNAME:Vålerenga · كأس النرويج
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Lyn 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Lyn 1-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-skeid-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Skeid 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-skeid-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Skeid 0-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-sandefjord-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | Sandefjord 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Komplett Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-sandefjord-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Sandefjord 3-1 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Komplett Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130416-frigg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130416
+DTEND;VALUE=DATE:20130417
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Frigg 🇳🇴
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Frogner Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130416-frigg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130416T163000Z
+DTEND:20130416T181500Z
+SUMMARY:Frigg 1-6 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Frogner Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-ullern-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Ullern 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ullern Idrettsplass\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-ullern-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Ullern 1-8 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Ullern Idrettsplass\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-asker-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | Asker 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-asker-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Asker 2-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130626-valerenga-sogndal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130626
+DTEND;VALUE=DATE:20130627
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | 🏟
+ ️ | Sogndal 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130626-valerenga-sogndal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130626T160000Z
+DTEND:20130626T174500Z
+SUMMARY:Vålerenga 3-1 Sogndal
+DESCRIPTION:كأس النرويج
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130821-rosenborg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:VÅLERENGA | كأس النرويج | ربع النهائي | ✈️
+  | Rosenborg 🇳🇴
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130821-rosenborg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130821T163000Z
+DTEND:20130821T181500Z
+SUMMARY:Rosenborg 2-1 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-nordstrand-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Nordstrand 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Hallager kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-nordstrand-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Nordstrand 0-5 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Hallager kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140508-elverum-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140508
+DTEND;VALUE=DATE:20140509
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Elverum 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Sentralidrettsplassen\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140508-elverum-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140508T160000Z
+DTEND:20140508T174500Z
+SUMMARY:Elverum 2-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Sentralidrettsplassen\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-valerenga-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | 🏟
+ ️ | Lyn 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-valerenga-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T170000Z
+DTEND:20140604T184500Z
+SUMMARY:Vålerenga 5-2 Lyn
+DESCRIPTION:كأس النرويج
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-odd-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | ✈
+ ️ | Odd 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-odd-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Odd 3-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150421-lokomotiv-oslo-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150421
+DTEND;VALUE=DATE:20150422
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Lokomotiv Oslo 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Frogner stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150421-lokomotiv-oslo-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150421T160000Z
+DTEND:20150421T174500Z
+SUMMARY:Lokomotiv Oslo 0-8 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Frogner stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-gj-vik-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Gjøvik-Lyn 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-gj-vik-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:Gjøvik-Lyn 1-0 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-l-ten-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Løten 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Løten Stadion\, Løten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-l-ten-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Løten 1-4 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Løten Stadion\, Løten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-h-nefoss-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Hønefoss 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-h-nefoss-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Hønefoss 1-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-kfum-oslo-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | KFUM Oslo 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: KFUM-Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-kfum-oslo-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T170000Z
+DTEND:20160504T184500Z
+SUMMARY:KFUM Oslo 0-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:KFUM-Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-valerenga-vidar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | 🏟
+ ️ | Vidar 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-valerenga-vidar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T160000Z
+DTEND:20160525T174500Z
+SUMMARY:Vålerenga 3-1 Vidar
+DESCRIPTION:كأس النرويج
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160922-str-msgodset-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:VÅLERENGA | كأس النرويج | ربع النهائي | ✈️
+  | Strømsgodset 🇳🇴
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160922-str-msgodset-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T180000Z
+DTEND:20160922T194500Z
+SUMMARY:Strømsgodset 2-0 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-gran-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Gran 🇳🇴
+DESCRIPTION:ضربة البداية: 19:15 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Sparebank1banen\, Gran
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-gran-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T171500Z
+DTEND:20170426T190000Z
+SUMMARY:Gran 0-8 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Sparebank1banen\, Gran
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-kraker-y-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Kråkerøy 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Kråkerøy Stadium\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-kraker-y-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Kråkerøy 2-2 Vålerenga
+DESCRIPTION:كأس النرويج\nVålerenga won 3–2 on penalties.
+LOCATION:Kråkerøy Stadium\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-rn-horten-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | Ørn-Horten 🇳🇴
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Lystlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-rn-horten-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170531T163000Z
+DTEND:20170531T181500Z
+SUMMARY:Ørn-Horten 0-1 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Lystlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-valerenga-elverum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170810
+DTEND;VALUE=DATE:20170811
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | 🏟
+ ️ | Elverum 🇳🇴
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-valerenga-elverum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170810T163000Z
+DTEND:20170810T181500Z
+SUMMARY:Vålerenga 1-0 Elverum
+DESCRIPTION:كأس النرويج
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-rosenborg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:VÅLERENGA | كأس النرويج | ربع النهائي | ✈️
+  | Rosenborg 🇳🇴
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-rosenborg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T181500Z
+DTEND:20170827T200000Z
+SUMMARY:Rosenborg 1-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170920-valerenga-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:VÅLERENGA | كأس النرويج | نصف النهائي | 🏟
+ ️ | Sarpsborg 08 🇳🇴
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Valle Hovin\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170920-valerenga-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T181500Z
+DTEND:20170920T200000Z
+SUMMARY:Vålerenga 0-3 Sarpsborg 08
+DESCRIPTION:كأس النرويج
+LOCATION:Valle Hovin\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-arvoll-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Årvoll 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Årvoll Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-arvoll-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Årvoll 0-8 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Årvoll Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180501-grorud-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Grorud 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180501-grorud-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180501T160000Z
+DTEND:20180501T174500Z
+SUMMARY:Grorud 0-1 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-skeid-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | Skeid 🇳🇴
+DESCRIPTION:ضربة البداية: 19:15 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Nordre Åsen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-skeid-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T171500Z
+DTEND:20180509T190000Z
+SUMMARY:Skeid 1-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Nordre Åsen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180614-troms-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180614
+DTEND;VALUE=DATE:20180615
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | ✈
+ ️ | Tromsø 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180614-troms-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180614T160000Z
+DTEND:20180614T174500Z
+SUMMARY:Tromsø 3-3 Vålerenga
+DESCRIPTION:كأس النرويج\nVålerenga won 5–4 on penalties.
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180926-rosenborg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:VÅLERENGA | كأس النرويج | ربع النهائي | ✈️
+  | Rosenborg 🇳🇴
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180926-rosenborg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T180000Z
+DTEND:20180926T194500Z
+SUMMARY:Rosenborg 2-0 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-faaberg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Faaberg 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Jorekstad Hovedbanen\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-faaberg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190502T160000Z
+DTEND:20190502T174500Z
+SUMMARY:Faaberg 0-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Jorekstad Hovedbanen\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-eidsvold-turn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Eidsvold Turn 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-eidsvold-turn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T170000Z
+DTEND:20190522T184500Z
+SUMMARY:Eidsvold Turn 0-5 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-b-rum-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | Bærum 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Sandvika Stadion\, Bærum Municipality
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-b-rum-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T160000Z
+DTEND:20190619T174500Z
+SUMMARY:Bærum 5-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Sandvika Stadion\, Bærum Municipality
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Lyn 🇳🇴
+DESCRIPTION:ضربة البداية: 16:15 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T141500Z
+DTEND:20210725T160000Z
+SUMMARY:Lyn 0-4 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-ullern-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Ullern 🇳🇴
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-ullern-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T140000Z
+DTEND:20210801T154500Z
+SUMMARY:Ullern 1-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-valerenga-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | 🏟
+ ️ | Odd 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-valerenga-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Vålerenga 0-3 Odd
+DESCRIPTION:كأس النرويج
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-kolbu-kk-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Kolbu/KK 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Kolbu Idrettsplass\, Kolbu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-kolbu-kk-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Kolbu/KK 1-5 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Kolbu Idrettsplass\, Kolbu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brumunddal-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Brumunddal 🇳🇴
+DESCRIPTION:ضربة البداية: 19:05 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: SH-Banen\, Brumunddal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brumunddal-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T170500Z
+DTEND:20220622T185000Z
+SUMMARY:Brumunddal 3-4 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:SH-Banen\, Brumunddal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-valerenga-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | 🏟
+ ️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-valerenga-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T181500Z
+DTEND:20220629T200000Z
+SUMMARY:Vålerenga 0-1 Bodø/Glimt
+DESCRIPTION:كأس النرويج
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-rade-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Råde 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-rade-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230525T160000Z
+DTEND:20230525T174500Z
+SUMMARY:Råde 0-1 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Lyn 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T170000Z
+DTEND:20230601T184500Z
+SUMMARY:Lyn 1-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-sotra-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
+ ️ | Sotra 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Straume Idrettspark\, Sotra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-sotra-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T170000Z
+DTEND:20230607T184500Z
+SUMMARY:Sotra 0-2 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Straume Idrettspark\, Sotra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-stj-rdals-blink-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | ✈
+ ️ | Stjørdals-Blink 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: M.U.S Stadion Sandskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-stj-rdals-blink-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T160000Z
+DTEND:20230628T174500Z
+SUMMARY:Stjørdals-Blink 0-5 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:M.U.S Stadion Sandskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-valerenga-sk-brann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+SUMMARY:VÅLERENGA | كأس النرويج | ربع النهائي | 🏟
+ ️ | SK Brann 🇳🇴
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-valerenga-sk-brann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230712T180000Z
+DTEND:20230712T194500Z
+SUMMARY:Vålerenga 3-2 SK Brann
+DESCRIPTION:كأس النرويج
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230928-valerenga-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230928
+DTEND;VALUE=DATE:20230929
+SUMMARY:VÅLERENGA | كأس النرويج | نصف النهائي | 🏟
+ ️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230928-valerenga-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230928T170000Z
+DTEND:20230928T184500Z
+SUMMARY:Vålerenga 2-4 Bodø/Glimt
+DESCRIPTION:كأس النرويج
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-union-carl-berner-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Union Carl Berner 🇳🇴
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Jordal Idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-union-carl-berner-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T150000Z
+DTEND:20240410T164500Z
+SUMMARY:Union Carl Berner 0-3 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Jordal Idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-oppsal-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
+ ️ | Oppsal 🇳🇴
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-oppsal-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240425T150000Z
+DTEND:20240425T164500Z
+SUMMARY:Oppsal 0-4 Vålerenga
+DESCRIPTION:كأس النرويج
+LOCATION:Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-valerenga-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | 🏟
+ ️ | Tromsø 🇳🇴
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-valerenga-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T140000Z
+DTEND:20240501T154500Z
+SUMMARY:Vålerenga 1-0 Tromsø
+DESCRIPTION:كأس النرويج
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-valerenga-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الرابع | 🏟
+ ️ | HamKam 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-valerenga-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T160000Z
+DTEND:20240508T174500Z
+SUMMARY:Vålerenga 2-2 HamKam
+DESCRIPTION:كأس النرويج\nVålerenga won 4–3 on penalties.
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-valerenga-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:VÅLERENGA | كأس النرويج | ربع النهائي | 🏟
+ ️ | Fredrikstad 🇳🇴
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-valerenga-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241006T180000Z
+DTEND:20241006T194500Z
+SUMMARY:Vålerenga 0-1 Fredrikstad
+DESCRIPTION:كأس النرويج
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-gamle-oslo-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
+  | Gamle Oslo 🇳🇴
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Vallhall Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-gamle-oslo-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Gamle Oslo 1-1 Vålerenga
+DESCRIPTION:كأس النرويج\nGamle Oslo won 3–1 on penalties.
+LOCATION:Vallhall Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260823-christiania-valerenga-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:VÅLERENGA | كأس النرويج | الدور الأول | ✈️
@@ -18,7 +987,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الن
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260823-christiania-valerenga@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T130000Z
 DTEND:20260823T144500Z
 SUMMARY:Christiania 2-7 Vålerenga
@@ -27,7 +996,7 @@ LOCATION:Jordal Idrettspark\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260917-skeid-valerenga-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:VÅLERENGA | كأس النرويج | الدور الثاني | ✈
@@ -37,7 +1006,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260917-skeid-valerenga@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260917T160000Z
 DTEND:20260917T174500Z
 SUMMARY:Skeid 1-4 Vålerenga
@@ -46,7 +1015,7 @@ LOCATION:Nordre Åsen Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-sarpsborg-08-valerenga-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:VÅLERENGA | كأس النرويج | الدور الثالث | ✈
@@ -56,7 +1025,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-sarpsborg-08-valerenga@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Sarpsborg 08 3-2 Vålerenga

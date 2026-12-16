@@ -7,8 +7,1042 @@ X-WR-CALNAME:Viking · Norsk pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-flekkefjord-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Flekkefjord 🇳
+ 🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Uenes
+  stadion\, Flekkefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-flekkefjord-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Flekkefjord 1-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Uenes stadion\, Flekkefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-jerv-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120510
+DTEND;VALUE=DATE:20120511
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Jerv 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Lever
+ myr Stadion\, Grimstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-jerv-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120510T160000Z
+DTEND:20120510T174500Z
+SUMMARY:Jerv 1-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Levermyr Stadion\, Grimstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-asane-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Åsane 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Åsan
+ e Idrettspark\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-asane-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Åsane 0-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Åsane Idrettspark\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120704-viking-sk-brann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120704
+DTEND;VALUE=DATE:20120705
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | 🏟️ | SK Brann 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120704-viking-sk-brann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120704T160000Z
+DTEND:20120704T174500Z
+SUMMARY:Viking 2-3 SK Brann
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-vaulen-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Vaulen 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Vaule
+ nbanen\, Vaulen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-vaulen-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Vaulen 0-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Vaulenbanen\, Vaulen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-vidar-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Vidar 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Lassa
+  Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-vidar-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Vidar 0-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-viking-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:VIKING | Norsk pokal | Tredje runde | 🏟️ | Bryne 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-viking-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Viking 2-4 Bryne
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-brodd-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Brodd 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Midjo
+ rd kunstgrasbane\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-brodd-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Brodd 0-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Midjord kunstgrasbane\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140508-sola-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140508
+DTEND;VALUE=DATE:20140509
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Sola 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Sola 
+ Stadium\, Sola
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140508-sola-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140508T160000Z
+DTEND:20140508T174500Z
+SUMMARY:Sola 1-7 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Sola Stadium\, Sola
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-egersund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Egersund 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Idret
+ tsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-egersund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T160000Z
+DTEND:20140604T174500Z
+SUMMARY:Egersund 0-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Idrettsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-viking-sogndal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | 🏟️ | Sogndal 🇳🇴
+DESCRIPTION:Kampstart: 19:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-viking-sogndal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Viking 4-1 Sogndal
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-molde-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:VIKING | Norsk pokal | Kvartfinaler | ✈️ | Molde 🇳🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Aker 
+ Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-molde-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140813T180000Z
+DTEND:20140813T194500Z
+SUMMARY:Molde 5-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-algard-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Ålgård 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Ålg
+ ård Stadion\, Ålgård
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-algard-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Ålgård 0-7 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Ålgård Stadion\, Ålgård
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150507-varegg-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150507
+DTEND;VALUE=DATE:20150508
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Varegg 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Stemm
+ emyren Idrettsplass\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150507-varegg-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150507T160000Z
+DTEND:20150507T174500Z
+SUMMARY:Varegg 0-9 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Stemmemyren Idrettsplass\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150603-arendal-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150603
+DTEND;VALUE=DATE:20150604
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Arendal 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Bjøn
+ nes Stadium\, Arendal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150603-arendal-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150603T160000Z
+DTEND:20150603T174500Z
+SUMMARY:Arendal 3-5 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Bjønnes Stadium\, Arendal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150624-kristiansund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150624
+DTEND;VALUE=DATE:20150625
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | ✈️ | Kristiansund 🇳
+ 🇴
+DESCRIPTION:Kampstart: 19:00 (Europe/Madrid) · Norsk pokal\nStadion: Atlan
+ ten Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150624-kristiansund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150624T170000Z
+DTEND:20150624T184500Z
+SUMMARY:Kristiansund 2-2 Viking
+DESCRIPTION:Norsk pokal\nViking won 3–0 on penalties.
+LOCATION:Atlanten Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150812-viking-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:VIKING | Norsk pokal | Kvartfinaler | 🏟️ | Molde 🇳🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150812-viking-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150812T180000Z
+DTEND:20150812T194500Z
+SUMMARY:Viking 3-0 Molde
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150924-viking-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:VIKING | Norsk pokal | Semifinaler | 🏟️ | Sarpsborg 08 🇳
+ 🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150924-viking-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150924T180000Z
+DTEND:20150924T194500Z
+SUMMARY:Viking 0-1 Sarpsborg 08
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-vardeneset-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Vardeneset 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Moden
+ abanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-vardeneset-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Vardeneset 1-5 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Modenabanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-vard-haugesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Vard Haugesund 🇳
+ 🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Hauge
+ sund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-vard-haugesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Vard Haugesund 0-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-vidar-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Vidar 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Lassa
+  Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-vidar-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T160000Z
+DTEND:20160504T174500Z
+SUMMARY:Vidar 2-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-riska-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Riska 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Riska
+  stadion\, Riska
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-riska-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Riska 1-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Riska stadion\, Riska
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170525-egersund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170525
+DTEND;VALUE=DATE:20170526
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Egersund 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Idret
+ tsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170525-egersund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170525T160000Z
+DTEND:20170525T174500Z
+SUMMARY:Egersund 3-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Idrettsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-madla-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Madla 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: ISS S
+ tadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-madla-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Madla 0-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:ISS Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-bryne-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Bryne 🇳🇴
+DESCRIPTION:Kampstart: 19:00 (Europe/Madrid) · Norsk pokal\nStadion: Bryne
+  Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-bryne-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T170000Z
+DTEND:20180502T184500Z
+SUMMARY:Bryne 1-0 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-fr-yland-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Frøyland 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Frøy
+ land Stadion\, Kvernaland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-fr-yland-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190502T160000Z
+DTEND:20190502T174500Z
+SUMMARY:Frøyland 1-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Frøyland Stadion\, Kvernaland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-hinna-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Hinna 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Winte
+ rshallbanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-hinna-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190523T160000Z
+DTEND:20190523T174500Z
+SUMMARY:Hinna 1-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Wintershallbanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-sandnes-ulf-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Sandnes Ulf 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Sandn
+ es Stadion\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-sandnes-ulf-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T160000Z
+DTEND:20190619T174500Z
+SUMMARY:Sandnes Ulf 1-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Sandnes Stadion\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-viking-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190626
+DTEND;VALUE=DATE:20190627
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | 🏟️ | Stabæk 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-viking-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190626T160000Z
+DTEND:20190626T174500Z
+SUMMARY:Viking 5-2 Stabæk
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190926-aalesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:VIKING | Norsk pokal | Kvartfinaler | ✈️ | Aalesund 🇳🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Color
+  Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190926-aalesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T180000Z
+DTEND:20190926T194500Z
+SUMMARY:Aalesund 1-1 Viking
+DESCRIPTION:Norsk pokal\nViking won 5–3 on penalties.
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191030-viking-ranheim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:VIKING | Norsk pokal | Semifinaler | 🏟️ | Ranheim 🇳🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191030-viking-ranheim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191030T190000Z
+DTEND:20191030T204500Z
+SUMMARY:Viking 3-0 Ranheim
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191208-haugesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191208
+DTEND;VALUE=DATE:20191209
+SUMMARY:VIKING | Norsk pokal | Finale | ✈️ | Haugesund 🇳🇴
+DESCRIPTION:Kampstart: 13:15 (Europe/Madrid) · Norsk pokal\nStadion: Ullev
+ aal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191208-haugesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191208T121500Z
+DTEND:20191208T140000Z
+SUMMARY:Haugesund 0-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-staal-j-rpeland-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Staal Jørpeland 
+ 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Jørp
+ eland Stadion\, Jørpeland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-staal-j-rpeland-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T160000Z
+DTEND:20210725T174500Z
+SUMMARY:Staal Jørpeland 2-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Jørpeland Stadion\, Jørpeland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-djerv-1919-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Djerv 1919 🇳🇴
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Norsk pokal\nStadion: Djerv
+ banen\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-djerv-1919-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T140000Z
+DTEND:20210801T154500Z
+SUMMARY:Djerv 1919 0-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Djervbanen\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-viking-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:VIKING | Norsk pokal | Tredje runde | 🏟️ | Rosenborg 🇳🇴
+DESCRIPTION:Kampstart: 20:10 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-viking-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T181000Z
+DTEND:20210922T195500Z
+SUMMARY:Viking 3-1 Rosenborg
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220312-kongsvinger-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | ✈️ | Kongsvinger 🇳🇴
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Norsk pokal\nStadion: Gjems
+ elund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220312-kongsvinger-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220312T140000Z
+DTEND:20220312T154500Z
+SUMMARY:Kongsvinger 0-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220319-kfum-oslo-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220319
+DTEND;VALUE=DATE:20220320
+SUMMARY:VIKING | Norsk pokal | Kvartfinaler | ✈️ | KFUM Oslo 🇳🇴
+DESCRIPTION:Kampstart: 16:15 (Europe/Madrid) · Norsk pokal\nStadion: Intil
+ ity Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220319-kfum-oslo-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220319T151500Z
+DTEND:20220319T170000Z
+SUMMARY:KFUM Oslo 0-5 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220421-bod-glimt-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220421
+DTEND;VALUE=DATE:20220422
+SUMMARY:VIKING | Norsk pokal | Semifinaler | ✈️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:Kampstart: 20:10 (Europe/Madrid) · Norsk pokal\nStadion: Aspmy
+ ra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220421-bod-glimt-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220421T181000Z
+DTEND:20220421T195500Z
+SUMMARY:Bodø/Glimt 2-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rosseland-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Rosseland 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Rosse
+ land Kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rosseland-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Rosseland 1-6 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Rosseland Kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-vard-haugesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Vard Haugesund 🇳
+ 🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Hauge
+ sund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-vard-haugesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Vard Haugesund 1-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20221012-viking-kristiansund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:VIKING | Norsk pokal | Tredje runde | 🏟️ | Kristiansund 🇳
+ 🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20221012-viking-kristiansund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221012T160000Z
+DTEND:20221012T174500Z
+SUMMARY:Viking 1-0 Kristiansund
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-viking-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | 🏟️ | Rosenborg 🇳🇴
+DESCRIPTION:Kampstart: 20:15 (Europe/Madrid) · Norsk pokal\nStadion: Vikin
+ g Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-viking-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230312T191500Z
+DTEND:20230312T210000Z
+SUMMARY:Viking 2-0 Rosenborg
+DESCRIPTION:Norsk pokal
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230318-bod-glimt-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:VIKING | Norsk pokal | Kvartfinaler | ✈️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:Kampstart: 16:15 (Europe/Madrid) · Norsk pokal\nStadion: Aspmy
+ ra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230318-bod-glimt-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230318T151500Z
+DTEND:20230318T170000Z
+SUMMARY:Bodø/Glimt 5-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-forus-og-gausel-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Forus og Gausel 
+ 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: XL-By
+ gg-banen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-forus-og-gausel-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Forus og Gausel 0-5 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:XL-Bygg-banen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-vidar-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Vidar 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Lassa
+  Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-vidar-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Vidar 0-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-fredrikstad-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Fredrikstad 🇳🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Fredr
+ ikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-fredrikstad-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T180000Z
+DTEND:20230607T194500Z
+SUMMARY:Fredrikstad 1-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Fredrikstad Stadion\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-raufoss-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | ✈️ | Raufoss 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Nammo
+  Stadion\, Raufoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-raufoss-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T160000Z
+DTEND:20230628T174500Z
+SUMMARY:Raufoss 4-4 Viking
+DESCRIPTION:Norsk pokal\nRaufoss won 4–1 on penalties.
+LOCATION:Nammo Stadion\, Raufoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-varhaug-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Varhaug 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Varha
+ ug Stadion\, Varhaug
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-varhaug-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Varhaug 0-5 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Varhaug Stadion\, Varhaug
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-torvastad-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Torvastad 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Torva
+ stad idrettssenter\, Torvastad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-torvastad-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Torvastad 3-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Torvastad idrettssenter\, Torvastad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-tromsdalen-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Tromsdalen 🇳🇴
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Norsk pokal\nStadion: TUIL 
+ Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-tromsdalen-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T140000Z
+DTEND:20240501T154500Z
+SUMMARY:Tromsdalen 0-4 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-levanger-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | ✈️ | Levanger 🇳🇴
+DESCRIPTION:Kampstart: 19:05 (Europe/Madrid) · Norsk pokal\nStadion: Moan 
+ Fritidspark\, Levanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-levanger-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T170500Z
+DTEND:20240508T185000Z
+SUMMARY:Levanger 4-2 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Moan Fritidspark\, Levanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-hana-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Hana 🇳🇴
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Norsk pokal\nStadion: Hanab
+ anen\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-hana-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Hana 0-6 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Hanabanen\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-fl-y-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Fløy 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Cemo 
+ Arena\, Flekkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-fl-y-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Fløy 0-3 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Cemo Arena\, Flekkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-moss-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:VIKING | Norsk pokal | Tredje runde | ✈️ | Moss 🇳🇴
+DESCRIPTION:Kampstart: 19:05 (Europe/Madrid) · Norsk pokal\nStadion: Mell
+ øs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-moss-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T170500Z
+DTEND:20250507T185000Z
+SUMMARY:Moss 0-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-asane-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250520
+DTEND;VALUE=DATE:20250521
+SUMMARY:VIKING | Norsk pokal | Fjerde runde | ✈️ | Åsane 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Åsan
+ e Arena\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250520-asane-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250520T160000Z
+DTEND:20250520T174500Z
+SUMMARY:Åsane 0-7 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Åsane Arena\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250625-aalesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250625
+DTEND;VALUE=DATE:20250626
+SUMMARY:VIKING | Norsk pokal | Kvartfinaler | ✈️ | Aalesund 🇳🇴
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Color
+  Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250625-aalesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250625T160000Z
+DTEND:20250625T174500Z
+SUMMARY:Aalesund 0-1 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250709-sarpsborg-08-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:VIKING | Norsk pokal | Semifinaler | ✈️ | Sarpsborg 08 🇳🇴
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · Norsk pokal\nStadion: Sarps
+ borg Stadion\, Sarpsborg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250709-sarpsborg-08-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250709T180000Z
+DTEND:20250709T194500Z
+SUMMARY:Sarpsborg 08 1-0 Viking
+DESCRIPTION:Norsk pokal
+LOCATION:Sarpsborg Stadion\, Sarpsborg
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260902-brodd-viking-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:VIKING | Norsk pokal | Første runde | ✈️ | Brodd 🇳🇴
@@ -17,7 +1051,7 @@ DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Midjo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260902-brodd-viking@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T160000Z
 DTEND:20260902T174500Z
 SUMMARY:Brodd 1-3 Viking
@@ -26,7 +1060,7 @@ LOCATION:Midjord idrettspark\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261001-madla-viking-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:VIKING | Norsk pokal | Anden runde | ✈️ | Madla 🇳🇴
@@ -35,7 +1069,7 @@ DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Norsk pokal\nStadion: Madla
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261001-madla-viking@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261001T160000Z
 DTEND:20261001T174500Z
 SUMMARY:Madla 0-3 Viking
@@ -44,7 +1078,7 @@ LOCATION:Madla Handelslag stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270228-viking-kfum-oslo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:VIKING | Norsk pokal | Tredje runde | 🏟️ | KFUM Oslo 🇳🇴
@@ -52,7 +1086,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Norsk pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270228-viking-kfum-oslo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Viking - KFUM Oslo · TBD

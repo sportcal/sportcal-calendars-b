@@ -1,0 +1,392 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metalurh Zaporizhya · גביע אוקראינה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-metalurh-zaporizhya-illichivets-mariupol-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | 1/16 גמר | 
+ 🏟️ | Illichivets Mariupol 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: Slavutych Arena\, Za
+ porizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-metalurh-zaporizhya-illichivets-mariupol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Metalurh Zaporizhya 1-0 Illichivets Mariupol
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-feniks-illichivets-kalinine-metalurh-zaporizhya-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | שמינית גמ
+ ר | ✈️ | Feniks-Illichivets Kalinine 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: Yunist\, Kalinine\, 
+ AR Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-feniks-illichivets-kalinine-metalurh-zaporizhya@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:Feniks-Illichivets Kalinine 1-2 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:Yunist\, Kalinine\, AR Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-shakhtar-donetsk-metalurh-zaporizhya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | רבעי גמר |
+  ✈️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: Donbas Arena\, Donet
+ sk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-shakhtar-donetsk-metalurh-zaporizhya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:Shakhtar Donetsk 1-0 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:Donbas Arena\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110817-ukrahrokom-pryiutivka-metalurh-zaporizhya-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | Second Preliminar
+ y Round (1/32) | ✈️ | UkrAhroKom Pryiutivka 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: HOLovkivskyi\, Holov
+ kivka\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110817-ukrahrokom-pryiutivka-metalurh-zaporizhya@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:UkrAhroKom Pryiutivka 0-1 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:HOLovkivskyi\, Holovkivka\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-metalurh-zaporizhya-hoverla-zakarpattia-uzhhorod-
+ dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | 1/16 גמר | 
+ 🏟️ | Hoverla-Zakarpattia Uzhhorod 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: Slavutych Arena\, Za
+ porizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-metalurh-zaporizhya-hoverla-zakarpattia-uzhhorod@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Metalurh Zaporizhya 1-0 Hoverla-Zakarpattia Uzhhorod
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-metalurh-zaporizhya-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | שמינית גמ
+ ר | 🏟️ | Vorskla Poltava 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: Slavutych Arena\, Za
+ porizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-metalurh-zaporizhya-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:Metalurh Zaporizhya 3-0 Vorskla Poltava
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-metalurh-zaporizhya-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | רבעי גמר |
+  🏟️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:גביע אוקראינה\nאצטדיון: Slavutych Arena\, Za
+ porizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-metalurh-zaporizhya-shakhtar-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:Metalurh Zaporizhya 0-1 Shakhtar Donetsk
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-ukrahrokom-pryiutivka-metalurh-zaporizhya-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120923
+DTEND;VALUE=DATE:20120924
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | 1/16 גמר | ✈
+ ️ | UkrAhroKom Pryiutivka 🇺🇦
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: CSC Nika Stadium\, Oleksandria\, Kirovohrad Ob
+ last
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-ukrahrokom-pryiutivka-metalurh-zaporizhya@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20120923T140000Z
+DTEND:20120923T154500Z
+SUMMARY:UkrAhroKom Pryiutivka 1-1 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה\nUkrAhroKom Pryiutivka won 5–4 on p
+ enalties.
+LOCATION:CSC Nika Stadium\, Oleksandria\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-stal-dniprodzerzhynsk-metalurh-zaporizhya-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | 1/16 גמר | ✈
+ ️ | Stal Dniprodzerzhynsk 🇺🇦
+DESCRIPTION:שריקת פתיחה: 15:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Metalurh\, Dniprodzerzhynsk\, Dnipropetrovsk O
+ blast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-stal-dniprodzerzhynsk-metalurh-zaporizhya@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T130000Z
+DTEND:20130925T144500Z
+SUMMARY:Stal Dniprodzerzhynsk 1-2 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:Metalurh\, Dniprodzerzhynsk\, Dnipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20131030-desna-chernihiv-metalurh-zaporizhya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | שמינית גמ
+ ר | ✈️ | Desna Chernihiv 🇺🇦
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: imeni Haharina\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20131030-desna-chernihiv-metalurh-zaporizhya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T150000Z
+DTEND:20131030T164500Z
+SUMMARY:Desna Chernihiv 1-1 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה\nDesna Chernihiv won 5–4 on penalti
+ es.
+LOCATION:imeni Haharina\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-helios-kharkiv-metalurh-zaporizhya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | 1/16 גמר | ✈
+ ️ | Helios Kharkiv 🇺🇦
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Sonyachny Training Center\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-helios-kharkiv-metalurh-zaporizhya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T150000Z
+DTEND:20140823T164500Z
+SUMMARY:Helios Kharkiv 0-1 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:Sonyachny Training Center\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140928-olimpik-donetsk-metalurh-zaporizhya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140928
+DTEND;VALUE=DATE:20140929
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | שמינית גמ
+ ר - משחק ראשון | ✈️ | Olimpik Donetsk 🇺🇦
+DESCRIPTION:שריקת פתיחה: 15:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Bannikov Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140928-olimpik-donetsk-metalurh-zaporizhya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140928T130000Z
+DTEND:20140928T144500Z
+SUMMARY:Olimpik Donetsk 2-0 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:Bannikov Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-metalurh-zaporizhya-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | שמינית גמ
+ ר - משחק גומלין | 🏟️ | Olimpik Donetsk 🇺🇦
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-metalurh-zaporizhya-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T150000Z
+DTEND:20141028T164500Z
+SUMMARY:Metalurh Zaporizhya 0-4 Olimpik Donetsk
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-fc-ternopil-metalurh-zaporizhya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | 1/16 גמר | ✈
+ ️ | FC Ternopil 🇺🇦
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: City Stadium\, Ternopil
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-fc-ternopil-metalurh-zaporizhya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150822T150000Z
+DTEND:20150822T164500Z
+SUMMARY:FC Ternopil 3-1 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:City Stadium\, Ternopil
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160720-metalurh-zaporizhya-zhemchuzhyna-odesa-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160720
+DTEND;VALUE=DATE:20160721
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | First Preliminary
+  round (1/64) | 🏟️ | Zhemchuzhyna Odesa 🇺🇦
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160720-metalurh-zaporizhya-zhemchuzhyna-odesa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160720T160000Z
+DTEND:20160720T174500Z
+SUMMARY:Metalurh Zaporizhya 1-2 Zhemchuzhyna Odesa
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170709-metalurh-zaporizhya-polissya-zhytomyr-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170709
+DTEND;VALUE=DATE:20170710
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | First Preliminary
+  round (1/64) | 🏟️ | Polissya Zhytomyr 🇺🇦
+DESCRIPTION:שריקת פתיחה: 13:30 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Kolos\, Chkalove\, Dnipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170709-metalurh-zaporizhya-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170709T113000Z
+DTEND:20170709T131500Z
+SUMMARY:Metalurh Zaporizhya 0-2 Polissya Zhytomyr
+DESCRIPTION:גביע אוקראינה
+LOCATION:Kolos\, Chkalove\, Dnipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180718-podillya-khmelnytskyi-metalurh-zaporizhya-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180718
+DTEND;VALUE=DATE:20180719
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | First Preliminary
+  round (1/64) | ✈️ | Podillya Khmelnytskyi 🇺🇦
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Podillia\, Khmelnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180718-podillya-khmelnytskyi-metalurh-zaporizhya@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20180718T150000Z
+DTEND:20180718T164500Z
+SUMMARY:Podillya Khmelnytskyi 0-2 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה
+LOCATION:Podillia\, Khmelnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180920-metalurh-zaporizhya-sc-dnipro-1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | Second Preliminar
+ y round (1/32) | 🏟️ | SC Dnipro-1 🇺🇦
+DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180920-metalurh-zaporizhya-sc-dnipro-1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180920T160000Z
+DTEND:20180920T174500Z
+SUMMARY:Metalurh Zaporizhya 0-2 SC Dnipro-1
+DESCRIPTION:גביע אוקראינה
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190827-hirnyk-sport-horishni-plavni-metalurh-zaporizhya-
+ dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190827
+DTEND;VALUE=DATE:20190828
+SUMMARY:METALURH ZAPORIZHYA | גביע אוקראינה | Second Preliminar
+ y round (1/32) | ✈️ | Hirnyk-Sport Horishni Plavni 🇺🇦
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע אוק
+ ראינה\nאצטדיון: Yunist\, Horishni Plavni\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190827-hirnyk-sport-horishni-plavni-metalurh-zaporizhya@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190827T140000Z
+DTEND:20190827T154500Z
+SUMMARY:Hirnyk-Sport Horishni Plavni 1-1 Metalurh Zaporizhya
+DESCRIPTION:גביע אוקראינה\nHirnyk-Sport Horishni Plavni won 6
+ –5 on penalties.
+LOCATION:Yunist\, Horishni Plavni\, Poltava Oblast
+END:VEVENT
+END:VCALENDAR

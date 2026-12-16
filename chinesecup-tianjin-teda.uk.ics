@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tianjin Teda · Кубок Англії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20120718-tianjin-teda-shandong-luneng-taishan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:TIANJIN TEDA | Кубок Англії | Четвертий рау
+ нд | 🏟️ | Shandong Luneng Taishan 🇨🇳
+DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120718-tianjin-teda-shandong-luneng-taishan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120718T113000Z
+DTEND:20120718T131500Z
+SUMMARY:Tianjin Teda 1-1 Shandong Luneng Taishan
+DESCRIPTION:Кубок Китаю\nShandong Luneng Taishan won 4–2 on pen
+ alties.
+LOCATION:Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-liaoning-whowin-tianjin-teda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130710
+DTEND;VALUE=DATE:20130711
+SUMMARY:TIANJIN TEDA | Кубок Англії | Четвертий рау
+ нд | ✈️ | Liaoning Whowin 🇨🇳
+DESCRIPTION:Початок: 09:30 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Huludao Stadium\, Huludao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-liaoning-whowin-tianjin-teda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130710T073000Z
+DTEND:20130710T091500Z
+SUMMARY:Liaoning Whowin 5-0 Tianjin Teda
+DESCRIPTION:Кубок Китаю
+LOCATION:Huludao Stadium\, Huludao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-tianjin-teda-shenzhen-ruby-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140522
+DTEND;VALUE=DATE:20140523
+SUMMARY:TIANJIN TEDA | Кубок Англії | Третій раунд | 
+ 🏟️ | Shenzhen Ruby 🇨🇳
+DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-tianjin-teda-shenzhen-ruby@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140522T113000Z
+DTEND:20140522T131500Z
+SUMMARY:Tianjin Teda 2-1 Shenzhen Ruby
+DESCRIPTION:Кубок Китаю
+LOCATION:Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140715-qingdao-hainiu-tianjin-teda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140715
+DTEND;VALUE=DATE:20140716
+SUMMARY:TIANJIN TEDA | Кубок Англії | Третій раунд | 
+ ✈️ | Qingdao Hainiu 🇨🇳
+DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140715-qingdao-hainiu-tianjin-teda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140715T113000Z
+DTEND:20140715T131500Z
+SUMMARY:Qingdao Hainiu 4-1 Tianjin Teda
+DESCRIPTION:Кубок Китаю
+LOCATION:Guoxin Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shanghai-jiading-boo-king-a-tianjin-teda-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:TIANJIN TEDA | Кубок Англії | Третій раунд | 
+ ✈️ | Shanghai Jiading Boo King (A) 🇨🇳
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Jiading Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shanghai-jiading-boo-king-a-tianjin-teda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T120000Z
+DTEND:20170502T134500Z
+SUMMARY:Shanghai Jiading Boo King (A) 0-2 Tianjin Teda
+DESCRIPTION:Кубок Китаю
+LOCATION:Jiading Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-guangzhou-haoxin-a-tianjin-teda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:TIANJIN TEDA | Кубок Англії | Третій раунд | 
+ ✈️ | Guangzhou Haoxin (A) 🇨🇳
+DESCRIPTION:Початок: 09:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Wuchuan Sports Centre Stadium\, Wuchuan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-guangzhou-haoxin-a-tianjin-teda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170511T070000Z
+DTEND:20170511T084500Z
+SUMMARY:Guangzhou Haoxin (A) 1-7 Tianjin Teda
+DESCRIPTION:Кубок Китаю
+LOCATION:Wuchuan Sports Centre Stadium\, Wuchuan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-tianjin-teda-shandong-luneng-taishan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170621
+DTEND;VALUE=DATE:20170622
+SUMMARY:TIANJIN TEDA | Кубок Англії | Четвертий рау
+ нд | 🏟️ | Shandong Luneng Taishan 🇨🇳
+DESCRIPTION:Початок: 13:35 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Tuanbo Football Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-tianjin-teda-shandong-luneng-taishan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170621T113500Z
+DTEND:20170621T132000Z
+SUMMARY:Tianjin Teda 0-1 Shandong Luneng Taishan
+DESCRIPTION:Кубок Китаю
+LOCATION:Tuanbo Football Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170628-tianjin-teda-guangzhou-evergrande-taobao-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170628
+DTEND;VALUE=DATE:20170629
+SUMMARY:TIANJIN TEDA | Кубок Англії | Четвертий рау
+ нд | 🏟️ | Guangzhou Evergrande Taobao 🇨🇳
+DESCRIPTION:Початок: 13:35 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170628-tianjin-teda-guangzhou-evergrande-taobao@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170628T113500Z
+DTEND:20170628T132000Z
+SUMMARY:Tianjin Teda 0-3 Guangzhou Evergrande Taobao
+DESCRIPTION:Кубок Китаю
+LOCATION:Tianjin Olympic Center Stadium\, Tianjin
+END:VEVENT
+END:VCALENDAR

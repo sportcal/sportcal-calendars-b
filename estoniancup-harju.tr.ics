@@ -7,8 +7,183 @@ X-WR-CALNAME:Harju · Estonya Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20230712-harju-pelgu-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+SUMMARY:HARJU | Estonya Kupası | Son 64 turu | 🏟️ | Pelgu City 🇪
+ 🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230712-harju-pelgu-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+SUMMARY:Harju 12-0 Pelgu City
+DESCRIPTION:Estonya Kupası
+LOCATION:Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230911-tallinna-olympic-olybet-harju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230911
+DTEND;VALUE=DATE:20230912
+SUMMARY:HARJU | Estonya Kupası | Son 32 turu | ✈️ | Tallinna Olympic O
+ lybet 🇪🇪
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230911-tallinna-olympic-olybet-harju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230911
+DTEND;VALUE=DATE:20230912
+SUMMARY:Tallinna Olympic Olybet 0-8 Harju
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231014-nomme-kalju-harju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:HARJU | Estonya Kupası | Son 16 turu | ✈️ | Nõmme Kalju 🇪
+ 🇪
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231014-nomme-kalju-harju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:Nõmme Kalju 3-1 Harju
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-kose-ii-harju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:HARJU | Estonya Kupası | Birinci tur | ✈️ | Kose II 🇪🇪
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-kose-ii-harju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:Kose II 0-26 Harju
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240807-tallinna-transferwise-harju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240808
+SUMMARY:HARJU | Estonya Kupası | Son 64 turu | ✈️ | Tallinna TransferW
+ ise 🇪🇪
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240807-tallinna-transferwise-harju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240807
+DTEND;VALUE=DATE:20240808
+SUMMARY:Tallinna TransferWise 0-15 Harju
+DESCRIPTION:Estonya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240814-harju-nomme-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:HARJU | Estonya Kupası | Son 32 turu | 🏟️ | Nõmme United 
+ 🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240814-harju-nomme-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:Harju 3-0 Nõmme United
+DESCRIPTION:Estonya Kupası
+LOCATION:Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241031-harju-narva-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:HARJU | Estonya Kupası | Son 16 turu | 🏟️ | Narva Trans 🇪
+ 🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241031-harju-narva-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:Harju 0-3 Narva Trans
+DESCRIPTION:Estonya Kupası
+LOCATION:Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250722-harju-tallinna-transferwise-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250722
+DTEND;VALUE=DATE:20250723
+SUMMARY:HARJU | Estonya Kupası | Son 64 turu | 🏟️ | Tallinna Transfer
+ Wise 🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250722-harju-tallinna-transferwise@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250722
+DTEND;VALUE=DATE:20250723
+SUMMARY:Harju 26-0 Tallinna TransferWise
+DESCRIPTION:Estonya Kupası
+LOCATION:Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250827-tabasalu-ulasabat-harju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:HARJU | Estonya Kupası | Son 32 turu | ✈️ | Tabasalu Ulasabat 
+ 🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250827-tabasalu-ulasabat-harju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Tabasalu Ulasabat 0-3 Harju
+DESCRIPTION:Estonya Kupası
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20251030-harju-nomme-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:HARJU | Estonya Kupası | Son 16 turu | 🏟️ | Nõmme United 
+ 🇪🇪
+DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20251030-harju-nomme-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:Harju 0-1 Nõmme United
+DESCRIPTION:Estonya Kupası
+LOCATION:Laagri kunstmurustaadion
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260723-harju-rae-spordikool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:HARJU | Estonya Kupası | Son 64 turu | 🏟️ | Rae Spordikool 
@@ -17,7 +192,7 @@ DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260723-harju-rae-spordikool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260724
 SUMMARY:Harju 8-0 Rae Spordikool
@@ -26,7 +201,7 @@ LOCATION:Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260811-harju-tallinna-tamper-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:HARJU | Estonya Kupası | Son 32 turu | 🏟️ | Tallinna Tamper 
@@ -35,7 +210,7 @@ DESCRIPTION:Estonya Kupası\nStadyum: Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260811-harju-tallinna-tamper@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:Harju 3-1 Tallinna Tamper
@@ -44,7 +219,7 @@ LOCATION:Laagri kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20261003-tallinn-harju-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:HARJU | Estonya Kupası | Son 16 turu | ✈️ | Tallinn 🇪🇪
@@ -52,7 +227,7 @@ DESCRIPTION:Estonya Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20261003-tallinn-harju@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Tallinn 0-10 Harju

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Needham Market · Women's FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-bowers-pitsea-needham-market-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:NEEDHAM MARKET | Women's FA Cup | First round proper | ✈️ | Bow
+ ers & Pitsea 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Crown Avenue\, Pitsea
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-bowers-pitsea-needham-market@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Bowers & Pitsea 2-0 Needham Market
+DESCRIPTION:Women's FA Cup
+LOCATION:Crown Avenue\, Pitsea
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-dussindale-hellesdon-rovers-needham-market-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:NEEDHAM MARKET | Women's FA Cup | First round proper | ✈️ | Dus
+ sindale & Hellesdon Rovers 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: The Nest (3G)\, Horsford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-dussindale-hellesdon-rovers-needham-market@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Dussindale & Hellesdon Rovers 3-4 Needham Market
+DESCRIPTION:Women's FA Cup
+LOCATION:The Nest (3G)\, Horsford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-west-bromwich-albion-needham-market-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:NEEDHAM MARKET | Women's FA Cup | Second round proper | ✈️ | We
+ st Bromwich Albion 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Ray Hall Lane\, Great Barr
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-west-bromwich-albion-needham-market@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:West Bromwich Albion 3-0 Needham Market
+DESCRIPTION:Women's FA Cup
+LOCATION:Ray Hall Lane\, Great Barr
+END:VEVENT
+END:VCALENDAR

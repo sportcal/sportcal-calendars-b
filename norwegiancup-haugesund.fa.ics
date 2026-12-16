@@ -7,8 +7,958 @@ X-WR-CALNAME:Haugesund · جام حذفی نروژ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-avaldsnes-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Ava
+ ldsnes 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Avaldsnes Idrettssenter\, Avaldsnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-avaldsnes-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Avaldsnes 1-7 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Avaldsnes Idrettssenter\, Avaldsnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-staal-j-rpeland-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Sta
+ al Jørpeland 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Jørpeland stadion\, Jørpeland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-staal-j-rpeland-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Staal Jørpeland 1-5 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Jørpeland stadion\, Jørpeland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-haugesund-egersund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | 🏟️ | Eg
+ ersund 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-haugesund-egersund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Haugesund 8-2 Egersund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120704-odd-grenland-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120704
+DTEND;VALUE=DATE:20120705
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | ✈️ |
+  Odd Grenland 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120704-odd-grenland-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120704T160000Z
+DTEND:20120704T174500Z
+SUMMARY:Odd Grenland 0-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120818-haugesund-h-dd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:HAUGESUND | جام حذفی نروژ | یک‌چهارم نهایی
+  | 🏟️ | Hødd 🇳🇴
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120818-haugesund-h-dd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120818T180000Z
+DTEND:20120818T194500Z
+SUMMARY:Haugesund 2-2 Hødd
+DESCRIPTION:جام حذفی نروژ\nHødd won 5–4 on penalties.
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-brodd-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Bro
+ dd 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Midjord idrettspark\, Storhaug
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-brodd-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Brodd 2-5 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Midjord idrettspark\, Storhaug
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-nest-sotra-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Nes
+ t-Sotra 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Ågotnes Stadion\, Ågotnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-nest-sotra-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Nest-Sotra 2-4 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Ågotnes Stadion\, Ågotnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-vard-haugesund-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Var
+ d Haugesund 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-vard-haugesund-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Vard Haugesund 2-5 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-haugesund-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | 🏟️ 
+ | Alta 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-haugesund-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T160000Z
+DTEND:20130619T174500Z
+SUMMARY:Haugesund 4-3 Alta
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130703-haugesund-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130703
+DTEND;VALUE=DATE:20130704
+SUMMARY:HAUGESUND | جام حذفی نروژ | یک‌چهارم نهایی
+  | 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130703-haugesund-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130703T160000Z
+DTEND:20130703T174500Z
+SUMMARY:Haugesund 1-1 Bodø/Glimt
+DESCRIPTION:جام حذفی نروژ\nHaugesund won 5–3 on penalties.
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130925-rosenborg-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:HAUGESUND | جام حذفی نروژ | نیمه‌نهایی | ✈
+ ️ | Rosenborg 🇳🇴
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130925-rosenborg-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Rosenborg 2-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-akra-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Åk
+ ra 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Åkra kuntsgress\, Åkra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-akra-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Åkra 1-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Åkra kuntsgress\, Åkra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-vidar-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Vid
+ ar 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Lassa idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-vidar-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Vidar 2-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Lassa idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140605-hamkam-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140605
+DTEND;VALUE=DATE:20140606
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Ham
+ Kam 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140605-hamkam-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140605T160000Z
+DTEND:20140605T174500Z
+SUMMARY:HamKam 0-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-haugesund-tromsdalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | 🏟️ 
+ | Tromsdalen 🇳🇴
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-haugesund-tromsdalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Haugesund 5-0 Tromsdalen
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-stab-k-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:HAUGESUND | جام حذفی نروژ | یک‌چهارم نهایی
+  | ✈️ | Stabæk 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-stab-k-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140813T160000Z
+DTEND:20140813T174500Z
+SUMMARY:Stabæk 1-0 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-randaberg-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Ran
+ daberg 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Randaberg Stadion\, Randaberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-randaberg-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Randaberg 0-4 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Randaberg Stadion\, Randaberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-fyllingsdalen-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Fyl
+ lingsdalen 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-fyllingsdalen-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:Fyllingsdalen 4-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160412-stord-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160412
+DTEND;VALUE=DATE:20160413
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Sto
+ rd 🇳🇴
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Vikahaugane Kunstgress\, Stord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160412-stord-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160412T150000Z
+DTEND:20160412T164500Z
+SUMMARY:Stord 1-8 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Vikahaugane Kunstgress\, Stord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160428-varegg-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Var
+ egg 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Stemmemyren idrettsplass\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160428-varegg-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160428T160000Z
+DTEND:20160428T174500Z
+SUMMARY:Varegg 2-4 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Stemmemyren idrettsplass\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-asane-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Ås
+ ane 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Åsane Idrettspark\, Åsane
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-asane-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T160000Z
+DTEND:20160504T174500Z
+SUMMARY:Åsane 1-4 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Åsane Idrettspark\, Åsane
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-bod-glimt-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | ✈️ |
+  Bodø/Glimt 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-bod-glimt-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T160000Z
+DTEND:20160525T174500Z
+SUMMARY:Bodø/Glimt 3-3 Haugesund
+DESCRIPTION:جام حذفی نروژ\nBodø/Glimt won 7–6 on penalties.
+LOCATION:Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170427-vidar-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170427
+DTEND;VALUE=DATE:20170428
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Vid
+ ar 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170427-vidar-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170427T160000Z
+DTEND:20170427T174500Z
+SUMMARY:Vidar 0-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-vard-haugesund-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Var
+ d Haugesund 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-vard-haugesund-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Vard Haugesund 0-6 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-egersund-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Ege
+ rsund 🇳🇴
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Idrettsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-egersund-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170531T163000Z
+DTEND:20170531T181500Z
+SUMMARY:Egersund 1-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Idrettsparken\, Egersund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-haugesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | 🏟️ 
+ | Molde 🇳🇴
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-haugesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T163000Z
+DTEND:20170809T181500Z
+SUMMARY:Haugesund 0-2 Molde
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-skjold-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Skj
+ old 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Grinde kunstgras\, Skjold
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-skjold-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Skjold 0-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Grinde kunstgras\, Skjold
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-lysekloster-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Lys
+ ekloster 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Monastery Framo Idrettspark\, Os
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-lysekloster-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Lysekloster 1-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Monastery Framo Idrettspark\, Os
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-nest-sotra-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Nes
+ t-Sotra 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-nest-sotra-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T160000Z
+DTEND:20180509T174500Z
+SUMMARY:Nest-Sotra 1-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180613-mj-ndalen-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180613
+DTEND;VALUE=DATE:20180614
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | ✈️ |
+  Mjøndalen 🇳🇴
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Isachsen Stadion\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180613-mj-ndalen-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180613T163000Z
+DTEND:20180613T181500Z
+SUMMARY:Mjøndalen 2-2 Haugesund
+DESCRIPTION:جام حذفی نروژ\nHaugesund won 7–6 on penalties.
+LOCATION:Isachsen Stadion\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180927-haugesund-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:HAUGESUND | جام حذفی نروژ | یک‌چهارم نهایی
+  | 🏟️ | Strømsgodset 🇳🇴
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180927-haugesund-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180927T180000Z
+DTEND:20180927T194500Z
+SUMMARY:Haugesund 0-1 Strømsgodset
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-akra-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Åk
+ ra 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Åkra Kunstgress\, Åkrehamn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-akra-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Åkra 0-4 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Åkra Kunstgress\, Åkrehamn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-sotra-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Sot
+ ra 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Straume Idrettspark\, Sotra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-sotra-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Sotra 1-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Straume Idrettspark\, Sotra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-bryne-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Bry
+ ne 🇳🇴
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-bryne-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T170000Z
+DTEND:20190619T184500Z
+SUMMARY:Bryne 2-6 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-haugesund-str-mmen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190626
+DTEND;VALUE=DATE:20190627
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | 🏟️ 
+ | Strømmen 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190626-haugesund-str-mmen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190626T160000Z
+DTEND:20190626T174500Z
+SUMMARY:Haugesund 2-0 Strømmen
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190925-mj-ndalen-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:HAUGESUND | جام حذفی نروژ | یک‌چهارم نهایی
+  | ✈️ | Mjøndalen 🇳🇴
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Consto Arena\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190925-mj-ndalen-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Mjøndalen 1-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Consto Arena\, Mjøndalen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191031-odd-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191031
+DTEND;VALUE=DATE:20191101
+SUMMARY:HAUGESUND | جام حذفی نروژ | نیمه‌نهایی | ✈
+ ️ | Odd 🇳🇴
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191031-odd-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191031T190000Z
+DTEND:20191031T204500Z
+SUMMARY:Odd 0-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191208-haugesund-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191208
+DTEND;VALUE=DATE:20191209
+SUMMARY:HAUGESUND | جام حذفی نروژ | فینال | 🏟️ | Vikin
+ g 🇳🇴
+DESCRIPTION:شروع: 13:15 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20191208-haugesund-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191208T121500Z
+DTEND:20191208T140000Z
+SUMMARY:Haugesund 0-1 Viking
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-stord-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Sto
+ rd 🇳🇴
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Stord Stadion\, Stord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-stord-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T140000Z
+DTEND:20210724T154500Z
+SUMMARY:Stord 2-2 Haugesund
+DESCRIPTION:جام حذفی نروژ\nStord won 7–6 on penalties.
+LOCATION:Stord Stadion\, Stord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-djerv-1919-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Dje
+ rv 1919 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Djervbanen\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-djerv-1919-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Djerv 1919 1-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Djervbanen\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-fana-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Fan
+ a 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Nesttun Kunstgress\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-fana-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Fana 0-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Nesttun Kunstgress\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-sotra-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Sot
+ ra 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Straume Stadion\, Straume
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-sotra-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T160000Z
+DTEND:20220629T174500Z
+SUMMARY:Sotra 0-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Straume Stadion\, Straume
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-sk-brann-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور چهارم | ✈️ |
+  SK Brann 🇳🇴
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Åsane Arena\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-sk-brann-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230312T120000Z
+DTEND:20230312T134500Z
+SUMMARY:SK Brann 3-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Åsane Arena\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-staal-j-rpeland-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Sta
+ al Jørpeland 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Jørpeland Stadion\, Jørpeland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-staal-j-rpeland-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230525T160000Z
+DTEND:20230525T174500Z
+SUMMARY:Staal Jørpeland 1-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Jørpeland Stadion\, Jørpeland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-stord-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Sto
+ rd 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Stord Stadion\, Stord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-stord-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Stord 1-3 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Stord Stadion\, Stord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-brattvag-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Bra
+ ttvåg 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-brattvag-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T160000Z
+DTEND:20230607T174500Z
+SUMMARY:Brattvåg 2-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-torvastad-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Tor
+ vastad 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Torvastad idrettssenter\, Torvastad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-torvastad-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Torvastad 1-1 Haugesund
+DESCRIPTION:جام حذفی نروژ\nTorvastad won 2–0 on penalties.
+LOCATION:Torvastad idrettssenter\, Torvastad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-nord-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Nor
+ d 🇳🇴
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Bauge Auto Arena\, Karmøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-nord-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Nord 0-11 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Bauge Auto Arena\, Karmøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-vidar-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Vid
+ ar 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-vidar-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Vidar 1-2 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Lassa Idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-stab-k-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Sta
+ bæk 🇳🇴
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
+ رزشگاه: Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-stab-k-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Stabæk 2-1 Haugesund
+DESCRIPTION:جام حذفی نروژ
+LOCATION:Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-vard-haugesund-haugesund-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:HAUGESUND | جام حذفی نروژ | دور اول | ✈️ | Var
@@ -18,7 +968,7 @@ DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی نروژ\nو
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-vard-haugesund-haugesund@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Vard Haugesund 3-4 Haugesund
@@ -27,7 +977,7 @@ LOCATION:Haugesund Stadion\, Haugesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260908-djerv-1919-haugesund-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:HAUGESUND | جام حذفی نروژ | دور دوم | ✈️ | Dje
@@ -37,7 +987,7 @@ DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی نروژ\nو
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260908-djerv-1919-haugesund@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260908T160000Z
 DTEND:20260908T174500Z
 SUMMARY:Djerv 1919 0-4 Haugesund
@@ -46,7 +996,7 @@ LOCATION:Djervbanen\, Haugesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-troms-haugesund-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HAUGESUND | جام حذفی نروژ | دور سوم | ✈️ | Tro
@@ -56,7 +1006,7 @@ DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی نروژ\nو
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-troms-haugesund@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T180000Z
 DTEND:20261028T194500Z
 SUMMARY:Tromsø 3-2 Haugesund

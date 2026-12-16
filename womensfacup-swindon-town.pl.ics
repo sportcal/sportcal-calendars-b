@@ -1,0 +1,357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swindon Town · Puchar Anglii Kobiet
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-chichester-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | ✈️ | Chic
+ hester City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Oaklands Park\, Chichester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-chichester-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Chichester City 1-4 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Oaklands Park\, Chichester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | ✈️ | Exe
+ ter City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Exeter City 2-3 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Third round proper | 🏟️ | Gil
+ lingham 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Swindon Town 0-1 Gillingham
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-larkhall-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | ✈️ | Lark
+ hall Athletic 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: The Plain Ham Ground\, Larkhall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-larkhall-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Larkhall Athletic 0-0 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet\nSwindon Town won 5–4 on penalties.
+LOCATION:The Plain Ham Ground\, Larkhall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-swindon-town-carshalton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | 🏟️ | Ca
+ rshalton Athletic 🇬🇧
+DESCRIPTION:Godzina do potwierdzenia · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-swindon-town-carshalton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Swindon Town - Carshalton Athletic · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | ✈️ | Acto
+ nians 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Actonians 0-1 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-swindon-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | 🏟️ | To
+ ttenham Hotspur 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: New Gerard Buxton Sports Ground\
+ , Royal Wootton Bassett
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-swindon-town-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:Swindon Town 1-4 Tottenham Hotspur
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:New Gerard Buxton Sports Ground\, Royal Wootton Bassett
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161211-southampton-women-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | ✈️ | Sout
+ hampton Women 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161211-southampton-women-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:Southampton Women 2-0 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | ✈️ | Bri
+ slington 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Brislington Stadium\, Brislingto
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Brislington 3-2 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Brislington Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-southampton-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | ✈️ | Sout
+ hampton 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-southampton-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Southampton 1-0 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-swindon-town-frampton-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | 🏟️ | Fra
+ mpton Rangers 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Sem Stadium\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-swindon-town-frampton-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Swindon Town 3-0 Frampton Rangers
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Sem Stadium\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | 🏟️ | Pl
+ ymouth Argyle 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Swindon Town 0-3 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-swindon-town-sherborne-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | 🏟️ | She
+ rborne Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Foundation Park\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-swindon-town-sherborne-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Swindon Town 6-0 Sherborne Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Foundation Park\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-swindon-town-afc-bournemouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | 🏟️ | AF
+ C Bournemouth 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-swindon-town-afc-bournemouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Swindon Town 1-2 AFC Bournemouth
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-gwalia-united-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | ✈️ | Gwal
+ ia United 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Newport Stadium\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-gwalia-united-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Gwalia United 4-1 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Newport Stadium\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:SWINDON | Puchar Anglii Kobiet | First round proper | 🏟️ | Dul
+ wich Hamlet 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Swindon Town 1-0 Dulwich Hamlet
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Second round proper | ✈️ | Oxf
+ ord City 🇬🇧
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Court Place Farm\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T150000Z
+DTEND:20251123T164500Z
+SUMMARY:Oxford City 0-3 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Court Place Farm\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leafield-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Third round proper | ✈️ | Leaf
+ ield Athletic 🇬🇧
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: The Dominos Arena\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leafield-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T150000Z
+DTEND:20251214T164500Z
+SUMMARY:Leafield Athletic 2-3 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:The Dominos Arena\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-charlton-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:SWINDON | Puchar Anglii Kobiet | Czwarta runda | ✈️ | Charlton 
+ Athletic 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: The Valley\, Charlton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-charlton-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260118T140000Z
+DTEND:20260118T154500Z
+SUMMARY:Charlton Athletic 10-0 Swindon Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:The Valley\, Charlton
+END:VEVENT
+END:VCALENDAR

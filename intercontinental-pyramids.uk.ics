@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pyramids · Міжконтинентальний кубок
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-20250914-pyramids-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:PYRAMIDS | Міжконтинентальний кубок | Пер
+ ший раунд | 🏟️ | Auckland City
+DESCRIPTION:Міжконтинентальний кубок ФІФА\nСт
+ адіон: 30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20250914-pyramids-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:Pyramids 3-0 Auckland City
+DESCRIPTION:Міжконтинентальний кубок ФІФА
+LOCATION:30 June Stadium\, Cairo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20250923-al-ahli-pyramids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:PYRAMIDS | Міжконтинентальний кубок | Дру
+ гий раунд | ✈️ | Al-Ahli
+DESCRIPTION:Початок: 20:00 (Europe/Madrid) · Міжконтинен
+ тальний кубок ФІФА\nСтадіон: King Abdullah Sports C
+ ity\, Jeddah
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20250923-al-ahli-pyramids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250923T180000Z
+DTEND:20250923T194500Z
+SUMMARY:Al-Ahli 1-3 Pyramids
+DESCRIPTION:Міжконтинентальний кубок ФІФА
+LOCATION:King Abdullah Sports City\, Jeddah
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20251213-flamengo-pyramids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:PYRAMIDS | Міжконтинентальний кубок | Пле
+ й-оф | ✈️ | Flamengo
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Міжконтинен
+ тальний кубок ФІФА\nСтадіон: Ahmad bin Ali Stadium\
+ , Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20251213-flamengo-pyramids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251213T170000Z
+DTEND:20251213T184500Z
+SUMMARY:Flamengo 2-0 Pyramids
+DESCRIPTION:Міжконтинентальний кубок ФІФА
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+END:VCALENDAR

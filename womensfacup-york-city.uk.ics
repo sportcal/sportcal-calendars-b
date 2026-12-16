@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:York City · Кубок Англії серед жінок
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-cheadle-town-stingers-york-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:YORK | Кубок Англії серед жінок | First round 
+ proper | ✈️ | Cheadle Town Stingers 🇬🇧
+DESCRIPTION:Кубок Англії серед жінок\nСтадіон: 
+ Park Road Stadium\, Cheadle
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-cheadle-town-stingers-york-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Cheadle Town Stingers 2-2 York City
+DESCRIPTION:Кубок Англії серед жінок\nCheadle Town Sti
+ ngers won 2–1 on penalties.
+LOCATION:Park Road Stadium\, Cheadle
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-york-city-fc-united-of-manchester-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:YORK | Кубок Англії серед жінок | First round 
+ proper | 🏟️ | FC United Of Manchester 🇬🇧
+DESCRIPTION:Кубок Англії серед жінок\nСтадіон: 
+ York Community Stadium\, Huntington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-york-city-fc-united-of-manchester@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:York City 0-2 FC United Of Manchester
+DESCRIPTION:Кубок Англії серед жінок
+LOCATION:York Community Stadium\, Huntington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-handsworth-york-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:YORK | Кубок Англії серед жінок | First round 
+ proper | ✈️ | Handsworth 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї серед жінок\nСтадіон: Olivers Mount\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-handsworth-york-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Handsworth 2-0 York City
+DESCRIPTION:Кубок Англії серед жінок
+LOCATION:Olivers Mount\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-york-city-leeds-modernians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:YORK | Кубок Англії серед жінок | First round 
+ proper | 🏟️ | Leeds Modernians 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї серед жінок\nСтадіон: York Sport Stadium\, Heslington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-york-city-leeds-modernians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:York City 1-0 Leeds Modernians
+DESCRIPTION:Кубок Англії серед жінок
+LOCATION:York Sport Stadium\, Heslington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-york-city-wroxham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:YORK | Кубок Англії серед жінок | Second round
+  proper | 🏟️ | Wroxham 🇬🇧
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Англі
+ ї серед жінок\nСтадіон: University of York Sports Centre
+ \, Heslington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-york-city-wroxham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T130000Z
+DTEND:20251123T144500Z
+SUMMARY:York City 3-1 Wroxham
+DESCRIPTION:Кубок Англії серед жінок
+LOCATION:University of York Sports Centre\, Heslington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-altrincham-york-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:YORK | Кубок Англії серед жінок | Third round 
+ proper | ✈️ | Altrincham 🇬🇧
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Англі
+ ї серед жінок\nСтадіон: Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-altrincham-york-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T140000Z
+DTEND:20251214T154500Z
+SUMMARY:Altrincham 0-3 York City
+DESCRIPTION:Кубок Англії серед жінок
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-chatham-town-york-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:YORK | Кубок Англії серед жінок | Четвер
+ тий раунд | ✈️ | Chatham Town 🇬🇧
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Англі
+ ї серед жінок\nСтадіон: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-chatham-town-york-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260118T130000Z
+DTEND:20260118T144500Z
+SUMMARY:Chatham Town 3-0 York City
+DESCRIPTION:Кубок Англії серед жінок
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+END:VCALENDAR

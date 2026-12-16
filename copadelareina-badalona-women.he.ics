@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Badalona Women · קופה דה לה ריינה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20251104-ca-osasuna-badalona-women-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251104
+DTEND;VALUE=DATE:20251105
+SUMMARY:BADALONA WOMEN | קופה דה לה ריינה | סיבוב שלי
+ שי | ✈️ | CA Osasuna 🇪🇸
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · קופה דה 
+ לה ריינה\nאצטדיון: Tajonar Facilities\, Aranguren
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251104-ca-osasuna-badalona-women@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251104T180000Z
+DTEND:20251104T194500Z
+SUMMARY:CA Osasuna 0-3 Badalona Women
+DESCRIPTION:קופה דה לה ריינה
+LOCATION:Tajonar Facilities\, Aranguren
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251220-badalona-women-granada-cf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251220
+DTEND;VALUE=DATE:20251221
+SUMMARY:BADALONA WOMEN | קופה דה לה ריינה | שמינית גמ
+ ר | 🏟️ | Granada CF 🇪🇸
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · קופה דה 
+ לה ריינה\nאצטדיון: Estadi Palamós Costa Brava\, Palamós
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251220-badalona-women-granada-cf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251220T180000Z
+DTEND:20251220T194500Z
+SUMMARY:Badalona Women 1-0 Granada CF
+DESCRIPTION:קופה דה לה ריינה
+LOCATION:Estadi Palamós Costa Brava\, Palamós
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260205-real-sociedad-badalona-women-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:BADALONA WOMEN | קופה דה לה ריינה | רבעי גמר | 
+ ✈️ | Real Sociedad 🇪🇸
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · קופה דה 
+ לה ריינה\nאצטדיון: Zubieta Facilities\, Zubieta
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260205-real-sociedad-badalona-women@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260205T180000Z
+DTEND:20260205T194500Z
+SUMMARY:Real Sociedad 0-1 Badalona Women
+DESCRIPTION:קופה דה לה ריינה
+LOCATION:Zubieta Facilities\, Zubieta
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260312-badalona-women-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:BADALONA WOMEN | קופה דה לה ריינה | חצאי גמר | 
+ 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קופה דה 
+ לה ריינה\nאצטדיון: Estadio municipal de Badalona\, Badalona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260312-badalona-women-fc-barcelona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260312T200000Z
+DTEND:20260312T214500Z
+SUMMARY:Badalona Women 0-0 FC Barcelona
+DESCRIPTION:קופה דה לה ריינה
+LOCATION:Estadio municipal de Badalona\, Badalona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260318-fc-barcelona-badalona-women-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:BADALONA WOMEN | קופה דה לה ריינה | חצאי גמר | 
+ ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · קופה דה 
+ לה ריינה\nאצטדיון: Johan Cruyff Stadium\, Sant Joan Despí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260318-fc-barcelona-badalona-women@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260318T200000Z
+DTEND:20260318T214500Z
+SUMMARY:FC Barcelona 4-1 Badalona Women
+DESCRIPTION:קופה דה לה ריינה
+LOCATION:Johan Cruyff Stadium\, Sant Joan Despí
+END:VEVENT
+END:VCALENDAR

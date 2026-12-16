@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pfeil Broistedt · DFB-Ποκάλ Γυναικών
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20210822-fsv-babelsberg-pfeil-broistedt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210822
+DTEND;VALUE=DATE:20210823
+SUMMARY:PFEIL BROISTEDT | DFB-Ποκάλ Γυναικών | Πρώτος γ
+ ύρος | ✈️ | FSV Babelsberg 🇩🇪
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · DFB-Ποκάλ Γυνα
+ ικών\nΣτάδιο: Sportanlage in der Rudolf-Breitscheid-Straße\, Po
+ tsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210822-fsv-babelsberg-pfeil-broistedt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210822T120000Z
+DTEND:20210822T134500Z
+SUMMARY:FSV Babelsberg 5-2 Pfeil Broistedt
+DESCRIPTION:DFB-Ποκάλ Γυναικών
+LOCATION:Sportanlage in der Rudolf-Breitscheid-Straße\, Potsdam
+END:VEVENT
+END:VCALENDAR

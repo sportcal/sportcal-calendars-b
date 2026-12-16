@@ -5,11 +5,725 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Jagiellonia Białystok · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Conference League\, Ekstraklasa\, Euro
- pa League\, Polish Cup.
-X-SPORTCAL-COMBINED:conference,ekstraklasa,europa,pucharpolski
+ pa League\, Polish Super Cup\, Polish Cup.
+X-SPORTCAL-COMBINED:conference,ekstraklasa,europa,polishsupercup,pucharpols
+ ki
+BEGIN:VEVENT
+UID:polishsupercup-20100801-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100801
+DTEND;VALUE=DATE:20100802
+SUMMARY:JAGIELLONIA | سوپرجام لهستان | فینال | ✈️ | L
+ ech Poznań 🇵🇱
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · سوپرجام لهستان\
+ nورزشگاه: Stadion im. Kazimierza Górskiego\, Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20100801-lech-poznan-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100801T150000Z
+DTEND:20100801T164500Z
+SUMMARY:Lech Poznań 0-1 Jagiellonia Białystok
+DESCRIPTION:سوپرجام لهستان
+LOCATION:Stadion im. Kazimierza Górskiego\, Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100922-flota-swinoujscie-jagiellonia-bia-ystok-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | دور 2 | ✈️ | Fl
+ ota Świnoujście 🇵🇱
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Świnoujście City Stadium\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100922-flota-swinoujscie-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100922T133000Z
+DTEND:20100922T151500Z
+SUMMARY:Flota Świnoujście 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Świnoujście City Stadium\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101026-korona-kielce-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | دور 3 | ✈️ | Ko
+ rona Kielce 🇵🇱
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Arena Kielc\, Kielce
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101026-korona-kielce-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T150000Z
+DTEND:20101026T164500Z
+SUMMARY:Korona Kielce 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Arena Kielc\, Kielce
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110302-lechia-gdansk-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی - بازی رفت | ✈️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Lechii\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110302-lechia-gdansk-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110302T173000Z
+DTEND:20110302T191500Z
+SUMMARY:Lechia Gdańsk 0-0 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Lechii\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110316-jagiellonia-bia-ystok-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی - بازی برگشت | 🏟️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110316-jagiellonia-bia-ystok-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110316T173000Z
+DTEND:20110316T191500Z
+SUMMARY:Jagiellonia Białystok 1-1 Lechia Gdańsk
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110921-ruch-zdzieszowice-jagiellonia-bia-ystok-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | دور 2 | ✈️ | Ru
+ ch Zdzieszowice 🇵🇱
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Zdzieszowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110921-ruch-zdzieszowice-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T140000Z
+DTEND:20110921T154500Z
+SUMMARY:Ruch Zdzieszowice 3-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Zdzieszowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-soko-ostroda-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Sokół Ostróda 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Ostróda
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-soko-ostroda-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120811T180000Z
+DTEND:20120811T194500Z
+SUMMARY:Sokół Ostróda 1-8 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Ostróda
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20121003-jagiellonia-bia-ystok-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121003
+DTEND;VALUE=DATE:20121004
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | 🏟️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20121003-jagiellonia-bia-ystok-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121003T163000Z
+DTEND:20121003T181500Z
+SUMMARY:Jagiellonia Białystok 2-2 Lechia Gdańsk
+DESCRIPTION:جام حذفی لهستان\nJagiellonia Białystok won 5–4 
+ on penalties.
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130228-wis-a-krakow-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130228
+DTEND;VALUE=DATE:20130301
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی - بازی رفت | ✈️ | Wisła Kraków 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130228-wis-a-krakow-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130228T190000Z
+DTEND:20130228T204500Z
+SUMMARY:Wisła Kraków 2-0 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130312-jagiellonia-bia-ystok-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130312
+DTEND;VALUE=DATE:20130313
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی - بازی برگشت | 🏟️ | Wisła Kraków 🇵🇱
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130312-jagiellonia-bia-ystok-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130312T170000Z
+DTEND:20130312T184500Z
+SUMMARY:Jagiellonia Białystok 2-4 Wisła Kraków
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130818-puszcza-niepo-omice-jagiellonia-bia-ystok-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130818
+DTEND;VALUE=DATE:20130819
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Puszcza Niepołomice 🇵🇱
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Niepołomice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130818-puszcza-niepo-omice-jagiellonia-bia-ystok@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20130818T133000Z
+DTEND:20130818T151500Z
+SUMMARY:Puszcza Niepołomice 0-3 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Niepołomice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131021-slask-wroc-aw-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131021
+DTEND;VALUE=DATE:20131022
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | ✈️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131021-slask-wroc-aw-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131021T180000Z
+DTEND:20131021T194500Z
+SUMMARY:Śląsk Wrocław 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140312-jagiellonia-bia-ystok-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140312
+DTEND;VALUE=DATE:20140313
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی - بازی رفت | 🏟️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140312-jagiellonia-bia-ystok-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140312T173000Z
+DTEND:20140312T191500Z
+SUMMARY:Jagiellonia Białystok 2-1 Lechia Gdańsk
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140325-lechia-gdansk-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140325
+DTEND;VALUE=DATE:20140326
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی - بازی برگشت | ✈️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: PGE Arena\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140325-lechia-gdansk-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140325T193000Z
+DTEND:20140325T211500Z
+SUMMARY:Lechia Gdańsk 1-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:PGE Arena\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140409-jagiellonia-bia-ystok-zawisza-bydgoszcz-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140409
+DTEND;VALUE=DATE:20140410
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | نیمه‌نهایی 
+ - بازی رفت | 🏟️ | Zawisza Bydgoszcz 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140409-jagiellonia-bia-ystok-zawisza-bydgoszcz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140409T163000Z
+DTEND:20140409T181500Z
+SUMMARY:Jagiellonia Białystok 0-2 Zawisza Bydgoszcz
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140415-zawisza-bydgoszcz-jagiellonia-bia-ystok-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140415
+DTEND;VALUE=DATE:20140416
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | نیمه‌نهایی 
+ - بازی برگشت | ✈️ | Zawisza Bydgoszcz 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Kompleks Sportowy Zawisza\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140415-zawisza-bydgoszcz-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140415T163000Z
+DTEND:20140415T181500Z
+SUMMARY:Zawisza Bydgoszcz 1-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Kompleks Sportowy Zawisza\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140925-chrobry-g-ogow-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140925
+DTEND;VALUE=DATE:20140926
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Chrobry Głogów 🇵🇱
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Chrobrego\, Głogów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140925-chrobry-g-ogow-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140925T160000Z
+DTEND:20140925T174500Z
+SUMMARY:Chrobry Głogów 1-3 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Chrobrego\, Głogów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:شروع: 17:45 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-lech-poznan-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T164500Z
+DTEND:20141030T183000Z
+SUMMARY:Lech Poznań 4-2 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150812-jagiellonia-bia-ystok-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | 🏟️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150812-jagiellonia-bia-ystok-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150812T153000Z
+DTEND:20150812T171500Z
+SUMMARY:Jagiellonia Białystok 2-1 Pogoń Szczecin
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150923-jagiellonia-bia-ystok-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | 🏟️ | Zagłębie Lubin 🇵🇱
+DESCRIPTION:شروع: 17:45 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150923-jagiellonia-bia-ystok-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T154500Z
+DTEND:20150923T173000Z
+SUMMARY:Jagiellonia Białystok 0-2 Zagłębie Lubin
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-cracovia-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Cracovia 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-cracovia-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160809T183000Z
+DTEND:20160809T201500Z
+SUMMARY:Cracovia 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160928-pogon-szczecin-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160928
+DTEND;VALUE=DATE:20160929
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | ✈️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:شروع: 17:45 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160928-pogon-szczecin-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160928T154500Z
+DTEND:20160928T173000Z
+SUMMARY:Pogoń Szczecin 4-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-zag-ebie-lubin-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Zagłębie Lubin 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Zagłębia\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-zag-ebie-lubin-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T180000Z
+DTEND:20170809T194500Z
+SUMMARY:Zagłębie Lubin 2-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Zagłębia\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180926-lechia-dzierzoniow-jagiellonia-bia-ystok-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌سی
+ ‌ودوم نهایی | ✈️ | Lechia Dzierżoniów 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180926-lechia-dzierzoniow-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Lechia Dzierżoniów 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181031-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | GKS Katowice 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181031-gks-katowice-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:GKS Katowice 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان\nپس از وقت اضافه.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181204-arka-gdynia-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | ✈️ | Arka Gdynia 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181204-arka-gdynia-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:Arka Gdynia 0-2 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190312-odra-opole-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190312
+DTEND;VALUE=DATE:20190313
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی | ✈️ | Odra Opole 🇵🇱
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Odry\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190312-odra-opole-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190312T160000Z
+DTEND:20190312T174500Z
+SUMMARY:Odra Opole 0-2 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Odry\, Opole
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190409-jagiellonia-bia-ystok-miedz-legnica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190409
+DTEND;VALUE=DATE:20190410
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | نیمه‌نهایی 
+ | 🏟️ | Miedź Legnica 🇵🇱
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Białystok City Stadium\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190409-jagiellonia-bia-ystok-miedz-legnica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190409T160000Z
+DTEND:20190409T174500Z
+SUMMARY:Jagiellonia Białystok 2-1 Miedź Legnica
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Białystok City Stadium\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190502-jagiellonia-bia-ystok-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | فینال | 🏟️ |
+  Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190502-jagiellonia-bia-ystok-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190502T140000Z
+DTEND:20190502T154500Z
+SUMMARY:Jagiellonia Białystok 0-1 Lechia Gdańsk
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-cracovia-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌سی
+ ‌ودوم نهایی | ✈️ | Cracovia 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-cracovia-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:Cracovia 4-2 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210921-jagiellonia-bia-ystok-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210921
+DTEND;VALUE=DATE:20210922
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌سی
+ ‌ودوم نهایی | 🏟️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210921-jagiellonia-bia-ystok-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210921T153000Z
+DTEND:20210921T171500Z
+SUMMARY:Jagiellonia Białystok 1-3 Lechia Gdańsk
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220901-odra-opole-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | دور اول | ✈️
+  | Odra Opole 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220901-odra-opole-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:Odra Opole 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان\nپس از وقت اضافه.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221012-lechia-zielona-gora-jagiellonia-bia-ystok-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Lechia Zielona Góra 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221012-lechia-zielona-gora-jagiellonia-bia-ystok@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221012
+DTEND;VALUE=DATE:20221013
+SUMMARY:Lechia Zielona Góra 3-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230926-jagiellonia-bia-ystok-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | دور اول | 🏟
+ ️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230926-jagiellonia-bia-ystok-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:Jagiellonia Białystok 2-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231108-resovia-rzeszow-jagiellonia-bia-ystok-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Resovia Rzeszów 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231108-resovia-rzeszow-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:Resovia Rzeszów 1-3 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231205-jagiellonia-bia-ystok-warta-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231205
+DTEND;VALUE=DATE:20231206
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | 🏟️ | Warta Poznań 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231205-jagiellonia-bia-ystok-warta-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231205
+DTEND;VALUE=DATE:20231206
+SUMMARY:Jagiellonia Białystok 2-0 Warta Poznań
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240228-jagiellonia-bia-ystok-korona-kielce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی | 🏟️ | Korona Kielce 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240228-jagiellonia-bia-ystok-korona-kielce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:Jagiellonia Białystok 2-1 Korona Kielce
+DESCRIPTION:جام حذفی لهستان\nپس از وقت اضافه.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240403-pogon-szczecin-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | نیمه‌نهایی 
+ | ✈️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240403-pogon-szczecin-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240403T183000Z
+DTEND:20240403T201500Z
+SUMMARY:Pogoń Szczecin 2-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Szczecin
+END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-fc-kopenhagen-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه1 | ✈️ | FC 
@@ -19,7 +733,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-fc-kopenhagen-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:FC Kopenhagen 1-2 Jagiellonia Białystok
@@ -29,7 +743,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-jagiellonia-bia-ystok-petrocub-hincesti-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه2 | 🏟️ | Pe
@@ -39,15 +753,36 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-jagiellonia-bia-ystok-petrocub-hincesti@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Jagiellonia Białystok 2-0 Petrocub Hîncești
 DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20241030-chojniczanka-chojnice-jagiellonia-bia-ystok-dia@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
+ نزدهم نهایی | ✈️ | Chojniczanka Chojnice 🇵🇱
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Chojnice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241030-chojniczanka-chojnice-jagiellonia-bia-ystok@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T163000Z
+DTEND:20241030T181500Z
+SUMMARY:Chojniczanka Chojnice 0-3 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Chojnice
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241107-jagiellonia-bia-ystok-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه3 | 🏟️ | Mo
@@ -57,7 +792,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-jagiellonia-bia-ystok-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Jagiellonia Białystok 3-0 Molde
@@ -65,7 +800,7 @@ DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-celje-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه4 | ✈️ | Cel
@@ -75,15 +810,35 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-celje-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:Celje 3-3 Jagiellonia Białystok
 DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20241205-olimpia-grudziadz-jagiellonia-bia-ystok-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
+ تم نهایی | ✈️ | Olimpia Grudziądz 🇵🇱
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241205-olimpia-grudziadz-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241205T140000Z
+DTEND:20241205T154500Z
+SUMMARY:Olimpia Grudziądz 1-3 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20241212-mlada-boleslav-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه5 | ✈️ | Mla
@@ -93,7 +848,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-mlada-boleslav-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:Mladá Boleslav 1-0 Jagiellonia Białystok
@@ -102,7 +857,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-jagiellonia-bia-ystok-olimpija-ljubljana-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه6 | 🏟️ | Ol
@@ -112,7 +867,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-jagiellonia-bia-ystok-olimpija-ljubljana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Jagiellonia Białystok 0-0 Olimpija Ljubljana
@@ -120,7 +875,7 @@ DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-tsc-backa-topola-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | پلی‌آف | 
@@ -130,7 +885,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-tsc-backa-topola-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250213T174500Z
 DTEND:20250213T193000Z
 SUMMARY:TSC Bačka Topola 1-3 Jagiellonia Białystok
@@ -138,7 +893,7 @@ DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-jagiellonia-bia-ystok-tsc-backa-topola-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | پلی‌آف | 
@@ -148,15 +903,34 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-jagiellonia-bia-ystok-tsc-backa-topola@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250220T200000Z
 DTEND:20250220T214500Z
 SUMMARY:Jagiellonia Białystok 3-1 TSC Bačka Topola
 DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20250226-legia-warsaw-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:JAGIELLONIA | جام حذفی لهستان | یک‌چهارم نه
+ ایی | ✈️ | Legia Warsaw 🇵🇱
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20250226-legia-warsaw-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T200000Z
+DTEND:20250226T214500Z
+SUMMARY:Legia Warsaw 3-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20250306-jagiellonia-bia-ystok-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | مرحله یک‌
@@ -166,7 +940,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250306-jagiellonia-bia-ystok-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250306T200000Z
 DTEND:20250306T214500Z
 SUMMARY:Jagiellonia Białystok 3-0 Cercle Brugge
@@ -174,7 +948,7 @@ DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-cercle-brugge-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | مرحله یک‌
@@ -184,15 +958,34 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250313-cercle-brugge-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250313T174500Z
 DTEND:20250313T193000Z
 SUMMARY:Cercle Brugge 2-0 Jagiellonia Białystok
 DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
+UID:polishsupercup-20250402-jagiellonia-bia-ystok-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:JAGIELLONIA | سوپرجام لهستان | فینال | 🏟️ | 
+ Wisła Kraków 🇵🇱
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · سوپرجام لهستان\
+ nورزشگاه: National Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20250402-jagiellonia-bia-ystok-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T190000Z
+DTEND:20250402T204500Z
+SUMMARY:Jagiellonia Białystok 1-0 Wisła Kraków
+DESCRIPTION:سوپرجام لهستان
+LOCATION:National Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20250410-real-betis-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | یک‌چهارم 
@@ -202,7 +995,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250410-real-betis-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250410T190000Z
 DTEND:20250410T204500Z
 SUMMARY:Real Betis 2-0 Jagiellonia Białystok
@@ -210,7 +1003,7 @@ DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250417-jagiellonia-bia-ystok-real-betis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250417
 DTEND;VALUE=DATE:20250418
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | یک‌چهارم 
@@ -220,7 +1013,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250417-jagiellonia-bia-ystok-real-betis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250417T164500Z
 DTEND:20250417T183000Z
 SUMMARY:Jagiellonia Białystok 1-1 Real Betis
@@ -228,7 +1021,7 @@ DESCRIPTION:لیگ کنفرانس اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه1 | 🏟️ | Ħ
@@ -238,7 +1031,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251002T164500Z
 DTEND:20251002T183000Z
 SUMMARY:Jagiellonia Białystok 1-0 Ħamrun Spartans
@@ -247,7 +1040,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-strasbourg-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه2 | ✈️ | Str
@@ -257,7 +1050,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-strasbourg-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:Strasbourg 1-1 Jagiellonia Białystok
@@ -266,7 +1059,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-shkendija-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه3 | ✈️ | Shk
@@ -276,7 +1069,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-shkendija-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Shkëndija 1-1 Jagiellonia Białystok
@@ -285,7 +1078,7 @@ LOCATION:Toše Proeski Arena\, Skopje
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-jagiellonia-bia-ystok-kups-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه4 | 🏟️ | Ku
@@ -295,7 +1088,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-jagiellonia-bia-ystok-kups@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251127T200000Z
 DTEND:20251127T214500Z
 SUMMARY:Jagiellonia Białystok 1-0 KuPS
@@ -304,7 +1097,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-jagiellonia-bia-ystok-rayo-vallecano-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه5 | 🏟️ | Ra
@@ -314,7 +1107,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-jagiellonia-bia-ystok-rayo-vallecano@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251211T174500Z
 DTEND:20251211T193000Z
 SUMMARY:Jagiellonia Białystok 1-2 Rayo Vallecano
@@ -323,7 +1116,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-az-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | ه6 | ✈️ | AZ 
@@ -333,7 +1126,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-az-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251218T200000Z
 DTEND:20251218T214500Z
 SUMMARY:AZ 0-0 Jagiellonia Białystok
@@ -342,7 +1135,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-jagiellonia-bia-ystok-acf-fiorentina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | پلی‌آف | 
@@ -352,7 +1145,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-jagiellonia-bia-ystok-acf-fiorentina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260219T200000Z
 DTEND:20260219T214500Z
 SUMMARY:Jagiellonia Białystok 0-3 ACF Fiorentina
@@ -361,7 +1154,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-acf-fiorentina-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:JAGIELLONIA | لیگ کنفرانس اروپا | پلی‌آف | 
@@ -371,7 +1164,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ کنفرانس ارو
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-acf-fiorentina-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260226T174500Z
 DTEND:20260226T193000Z
 SUMMARY:ACF Fiorentina 2-4 Jagiellonia Białystok
@@ -380,7 +1173,7 @@ LOCATION:Stadio Artemio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-jagiellonia-bia-ystok-korona-kielce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه1 | 🏟️ | Korona Kielc
@@ -390,7 +1183,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-jagiellonia-bia-ystok-korona-kielce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T124500Z
 DTEND:20260725T143000Z
 SUMMARY:Jagiellonia Białystok 1-0 Korona Kielce
@@ -399,7 +1192,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260731-motor-lublin-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه2 | ✈️ | Motor Lublin 
@@ -409,7 +1202,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260731-motor-lublin-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260731T183000Z
 DTEND:20260731T201500Z
 SUMMARY:Motor Lublin 1-2 Jagiellonia Białystok
@@ -418,7 +1211,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-jagiellonia-bia-ystok-widzew-odz-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه3 | 🏟️ | Widzew Łód
@@ -428,7 +1221,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-jagiellonia-bia-ystok-widzew-odz@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T181500Z
 DTEND:20260809T200000Z
 SUMMARY:Jagiellonia Białystok 0-2 Widzew Łódź
@@ -438,7 +1231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-rakow-czestochowa-jagiellonia-bia-ystok-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه6 | ✈️ | Raków Częst
@@ -448,7 +1241,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-rakow-czestochowa-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T124500Z
 DTEND:20260830T143000Z
 SUMMARY:Raków Częstochowa 2-5 Jagiellonia Białystok
@@ -457,7 +1250,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه5 | ✈️ | Lech Poznań 
@@ -467,7 +1260,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260903T183000Z
 DTEND:20260903T201500Z
 SUMMARY:Lech Poznań 2-1 Jagiellonia Białystok
@@ -476,7 +1269,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-jagiellonia-bia-ystok-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه7 | 🏟️ | Śląsk Wroc
@@ -486,7 +1279,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-jagiellonia-bia-ystok-slask-wroc-aw@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T181500Z
 DTEND:20260906T200000Z
 SUMMARY:Jagiellonia Białystok 2-1 Śląsk Wrocław
@@ -495,7 +1288,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260911-wis-a-krakow-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه8 | ✈️ | Wisła Krakó
@@ -505,7 +1298,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260911-wis-a-krakow-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260911T183000Z
 DTEND:20260911T201500Z
 SUMMARY:Wisła Kraków 2-0 Jagiellonia Białystok
@@ -514,7 +1307,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-olympiakos-piraeus-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه1 | ✈️ | Olympiakos Piraeus
@@ -524,7 +1317,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-olympiakos-piraeus-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:Olympiakos Piraeus 2-1 Jagiellonia Białystok
@@ -533,7 +1326,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-jagiellonia-bia-ystok-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه9 | 🏟️ | Legia Warsaw
@@ -543,7 +1336,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-jagiellonia-bia-ystok-legia-warsaw@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T153000Z
 DTEND:20260920T171500Z
 SUMMARY:Jagiellonia Białystok 1-3 Legia Warsaw
@@ -552,7 +1345,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-jagiellonia-bia-ystok-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه10 | 🏟️ | Górnik Zab
@@ -562,7 +1355,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-jagiellonia-bia-ystok-gornik-zabrze@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T181500Z
 DTEND:20261010T200000Z
 SUMMARY:Jagiellonia Białystok 1-3 Górnik Zabrze
@@ -571,7 +1364,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-jagiellonia-bia-ystok-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه2 | 🏟️ | FC Ararat-Armenia
@@ -581,7 +1374,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-jagiellonia-bia-ystok-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Jagiellonia Białystok 3-1 FC Ararat-Armenia
@@ -590,7 +1383,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261018-zag-ebie-lubin-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه11 | ✈️ | Zagłębie L
@@ -600,7 +1393,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261018-zag-ebie-lubin-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T124500Z
 DTEND:20261018T143000Z
 SUMMARY:Zagłębie Lubin 1-0 Jagiellonia Białystok
@@ -609,7 +1402,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-jagiellonia-bia-ystok-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه3 | 🏟️ | RSC Anderlecht 
@@ -619,7 +1412,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-jagiellonia-bia-ystok-rsc-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Jagiellonia Białystok 0-3 RSC Anderlecht
@@ -628,7 +1421,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-jagiellonia-bia-ystok-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه12 | 🏟️ | Wisła Pło
@@ -638,7 +1431,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-jagiellonia-bia-ystok-wis-a-p-ock@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T134500Z
 DTEND:20261025T153000Z
 SUMMARY:Jagiellonia Białystok 1-0 Wisła Płock
@@ -647,7 +1440,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-lechia-gdansk-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌شا
@@ -657,7 +1450,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-lechia-gdansk-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T193000Z
 DTEND:20261028T211500Z
 SUMMARY:Lechia Gdańsk 0-6 Jagiellonia Białystok
@@ -667,7 +1460,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-wieczysta-krakow-jagiellonia-bia-ystok-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه13 | ✈️ | Wieczysta Kr
@@ -677,7 +1470,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-wieczysta-krakow-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T134500Z
 DTEND:20261031T153000Z
 SUMMARY:Wieczysta Kraków 1-3 Jagiellonia Białystok
@@ -686,7 +1479,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه4 | ✈️ | PFC Levski Sofia 
@@ -696,7 +1489,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:PFC Levski Sofia 1-0 Jagiellonia Białystok
@@ -705,7 +1498,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-jagiellonia-bia-ystok-gks-katowice-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه14 | 🏟️ | GKS Katowic
@@ -715,7 +1508,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-jagiellonia-bia-ystok-gks-katowice@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T134500Z
 DTEND:20261108T153000Z
 SUMMARY:Jagiellonia Białystok 1-0 GKS Katowice
@@ -724,7 +1517,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261121-cracovia-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه15 | ✈️ | Cracovia 
@@ -734,7 +1527,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261121-cracovia-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261121T134500Z
 DTEND:20261121T153000Z
 SUMMARY:Cracovia 3-1 Jagiellonia Białystok
@@ -743,7 +1536,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-sunderland-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه5 | ✈️ | Sunderland 🇬
@@ -753,7 +1546,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-sunderland-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Sunderland 1-1 Jagiellonia Białystok
@@ -762,7 +1555,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-jagiellonia-bia-ystok-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه16 | 🏟️ | Radomiak Ra
@@ -772,7 +1565,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-jagiellonia-bia-ystok-radomiak-radom@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T191500Z
 DTEND:20261129T210000Z
 SUMMARY:Jagiellonia Białystok 2-1 Radomiak Radom
@@ -782,7 +1575,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261203-bruk-bet-termalica-nieciecza-jagiellonia-bia-ysto
  k-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:JAGIELLONIA | جام حذفی لهستان | مرحله یک‌هش
@@ -793,7 +1586,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261203-bruk-bet-termalica-nieciecza-jagiellonia-bia-ysto
  k@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261203T163000Z
 DTEND:20261203T181500Z
 SUMMARY:Bruk-Bet Termalica Nieciecza 0-3 Jagiellonia Białystok
@@ -802,7 +1595,7 @@ LOCATION:Stadion Sportowy Bruk-Bet Termalica\, Nieciecza
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261206-piast-gliwice-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه17 | ✈️ | Piast Gliwic
@@ -812,7 +1605,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261206-piast-gliwice-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Piast Gliwice 0-1 Jagiellonia Białystok
@@ -821,7 +1614,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-jagiellonia-bia-ystok-crystal-palace-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه6 | 🏟️ | Crystal Palace 
@@ -831,7 +1624,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-jagiellonia-bia-ystok-crystal-palace@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:Jagiellonia Białystok 2-2 Crystal Palace
@@ -840,7 +1633,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-korona-kielce-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه18 | ✈️ | Korona Kielc
@@ -850,7 +1643,7 @@ DESCRIPTION:شروع: 12:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-korona-kielce-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T111500Z
 DTEND:20261213T130000Z
 SUMMARY:Korona Kielce 2-1 Jagiellonia Białystok
@@ -859,7 +1652,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261216-jagiellonia-bia-ystok-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه4 | 🏟️ | Pogoń Szcze
@@ -868,7 +1661,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261216-jagiellonia-bia-ystok-pogon-szczecin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Jagiellonia Białystok - Pogoń Szczecin · TBD
@@ -878,7 +1671,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-jagiellonia-bia-ystok-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه7 | 🏟️ | Olympique Lyonnai
@@ -888,7 +1681,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-jagiellonia-bia-ystok-olympique-lyonnais@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:Jagiellonia Białystok - Olympique Lyonnais
@@ -897,7 +1690,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-fc-viktoria-plzen-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:JAGIELLONIA | لیگ اروپا | ه8 | ✈️ | FC Viktoria Plzen 
@@ -907,7 +1700,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ اروپا\nورزش
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-fc-viktoria-plzen-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:FC Viktoria Plzen - Jagiellonia Białystok
@@ -916,7 +1709,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270201-jagiellonia-bia-ystok-motor-lublin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه19 | 🏟️ | Motor Lubli
@@ -926,7 +1719,7 @@ DESCRIPTION:شروع: 19:00 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270201-jagiellonia-bia-ystok-motor-lublin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270201T180000Z
 DTEND:20270201T194500Z
 SUMMARY:Jagiellonia Białystok - Motor Lublin
@@ -935,7 +1728,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-widzew-odz-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه20 | ✈️ | Widzew Łód
@@ -944,7 +1737,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-widzew-odz-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Widzew Łódź - Jagiellonia Białystok · TBD
@@ -954,7 +1747,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-pogon-szczecin-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه21 | ✈️ | Pogoń Szcze
@@ -963,7 +1756,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-pogon-szczecin-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Pogoń Szczecin - Jagiellonia Białystok · TBD
@@ -973,7 +1766,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه22 | 🏟️ | Lech Pozna
@@ -982,7 +1775,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Jagiellonia Białystok - Lech Poznań · TBD
@@ -993,7 +1786,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-jagiellonia-bia-ystok-rakow-czestochowa-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه23 | 🏟️ | Raków Czę
@@ -1002,7 +1795,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-jagiellonia-bia-ystok-rakow-czestochowa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Jagiellonia Białystok - Raków Częstochowa · TBD
@@ -1012,7 +1805,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-slask-wroc-aw-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه24 | ✈️ | Śląsk Wroc
@@ -1021,7 +1814,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-slask-wroc-aw-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Śląsk Wrocław - Jagiellonia Białystok · TBD
@@ -1031,7 +1824,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-jagiellonia-bia-ystok-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه25 | 🏟️ | Wisła Krak
@@ -1040,7 +1833,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-jagiellonia-bia-ystok-wis-a-krakow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Jagiellonia Białystok - Wisła Kraków · TBD
@@ -1050,7 +1843,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-legia-warsaw-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه26 | ✈️ | Legia Warsaw
@@ -1059,7 +1852,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-legia-warsaw-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Legia Warsaw - Jagiellonia Białystok · TBD
@@ -1069,7 +1862,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-gornik-zabrze-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه27 | ✈️ | Górnik Zabr
@@ -1078,7 +1871,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-gornik-zabrze-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Górnik Zabrze - Jagiellonia Białystok · TBD
@@ -1088,7 +1881,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-jagiellonia-bia-ystok-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه28 | 🏟️ | Zagłębie 
@@ -1097,7 +1890,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-jagiellonia-bia-ystok-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Jagiellonia Białystok - Zagłębie Lubin · TBD
@@ -1107,7 +1900,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-wis-a-p-ock-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه29 | ✈️ | Wisła Płoc
@@ -1116,7 +1909,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-wis-a-p-ock-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Wisła Płock - Jagiellonia Białystok · TBD
@@ -1127,7 +1920,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-jagiellonia-bia-ystok-wieczysta-krakow-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه30 | 🏟️ | Wieczysta K
@@ -1136,7 +1929,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-jagiellonia-bia-ystok-wieczysta-krakow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Jagiellonia Białystok - Wieczysta Kraków · TBD
@@ -1146,7 +1939,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه31 | ✈️ | GKS Katowice
@@ -1155,7 +1948,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-gks-katowice-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GKS Katowice - Jagiellonia Białystok · TBD
@@ -1165,7 +1958,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-jagiellonia-bia-ystok-cracovia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه32 | 🏟️ | Cracovia 
@@ -1174,7 +1967,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-jagiellonia-bia-ystok-cracovia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Jagiellonia Białystok - Cracovia · TBD
@@ -1184,7 +1977,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-radomiak-radom-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه33 | ✈️ | Radomiak Rad
@@ -1193,7 +1986,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-radomiak-radom-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Radomiak Radom - Jagiellonia Białystok · TBD
@@ -1203,7 +1996,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-jagiellonia-bia-ystok-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:JAGIELLONIA | اکستراکلاسا | ه34 | 🏟️ | Piast Gliwi
@@ -1212,7 +2005,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-jagiellonia-bia-ystok-piast-gliwice@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Jagiellonia Białystok - Piast Gliwice · TBD

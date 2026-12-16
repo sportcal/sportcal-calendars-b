@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haskovo · Bulgarian cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20130917-cska-sofia-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:HASKOVO | Bulgarian cup | First legs | ✈️ | CSKA Sofia 🇧🇬
+DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130917-cska-sofia-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130917T143000Z
+DTEND:20130917T161500Z
+SUMMARY:CSKA Sofia 6-2 Haskovo
+DESCRIPTION:Bulgarian cup
+LOCATION:Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131012-haskovo-cska-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:HASKOVO | Bulgarian cup | Second legs | 🏟️ | CSKA Sofia 🇧
+ 🇬
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Gradski\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131012-haskovo-cska-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131012T110000Z
+DTEND:20131012T124500Z
+SUMMARY:Haskovo 1-1 CSKA Sofia
+DESCRIPTION:Bulgarian cup
+LOCATION:Gradski\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140924-septemvri-simitli-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:HASKOVO | Bulgarian cup | Ensimmäinen kierros | ✈️ | Septemvri
+  Simitli 🇧🇬
+DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Struma\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140924-septemvri-simitli-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T130000Z
+DTEND:20140924T144500Z
+SUMMARY:Septemvri Simitli 1-3 Haskovo
+DESCRIPTION:Bulgarian cup
+LOCATION:Struma\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141029-haskovo-bansko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:HASKOVO | Bulgarian cup | First legs | 🏟️ | Bansko 🇧🇬
+DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141029-haskovo-bansko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T123000Z
+DTEND:20141029T141500Z
+SUMMARY:Haskovo 3-0 Bansko
+DESCRIPTION:Bulgarian cup
+LOCATION:Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141203-bansko-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:HASKOVO | Bulgarian cup | Second legs | ✈️ | Bansko 🇧🇬
+DESCRIPTION:Ottelun alku: 12:00 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141203-bansko-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T110000Z
+DTEND:20141203T124500Z
+SUMMARY:Bansko 2-0 Haskovo
+DESCRIPTION:Bulgarian cup
+LOCATION:St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150221-pfc-levski-sofia-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150221
+DTEND;VALUE=DATE:20150222
+SUMMARY:HASKOVO | Bulgarian cup | First legs | ✈️ | PFC Levski Sofia 
+ 🇧🇬
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150221-pfc-levski-sofia-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150221T150000Z
+DTEND:20150221T164500Z
+SUMMARY:PFC Levski Sofia 3-0 Haskovo
+DESCRIPTION:Bulgarian cup
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150303-haskovo-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:HASKOVO | Bulgarian cup | Second legs | 🏟️ | PFC Levski Sofia 
+ 🇧🇬
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150303-haskovo-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T120000Z
+DTEND:20150303T134500Z
+SUMMARY:Haskovo 1-1 PFC Levski Sofia
+DESCRIPTION:Bulgarian cup
+LOCATION:Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-haskovo-spartak-pleven-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:HASKOVO | Bulgarian cup | Alustava kierros | 🏟️ | Spartak Plev
+ en 🇧🇬
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Bulgarian cup\nStadion: 
+ Stadion Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-haskovo-spartak-pleven@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251012T120000Z
+DTEND:20251012T134500Z
+SUMMARY:Haskovo 0-4 Spartak Pleven
+DESCRIPTION:Bulgarian cup
+LOCATION:Stadion Haskovo\, Haskovo
+END:VEVENT
+END:VCALENDAR

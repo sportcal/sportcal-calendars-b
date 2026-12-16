@@ -7,8 +7,154 @@ X-WR-CALNAME:Dender EH · Belgian cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20201011-olsa-brakel-dender-eh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:DENDER | Belgian cup | Viides kierros | ✈️ | Olsa Brakel 🇧
+ 🇪
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Belgian cup\nStadion: St
+ ephan Van den Berghe Stadion\, Brakel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-olsa-brakel-dender-eh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Olsa Brakel 2-0 Dender EH
+DESCRIPTION:Belgian cup
+LOCATION:Stephan Van den Berghe Stadion\, Brakel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210904-dender-eh-waasland-beveren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:DENDER | Belgian cup | Viides kierros | 🏟️ | Waasland-Beveren 
+ 🇧🇪
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Belgian cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210904-dender-eh-waasland-beveren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210904T160000Z
+DTEND:20210904T174500Z
+SUMMARY:Dender EH 1-0 Waasland-Beveren
+DESCRIPTION:Belgian cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-dender-eh-k-a-s-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:DENDER | Belgian cup | Kuudes kierros | 🏟️ | K.A.S.Eupen 🇧
+ 🇪
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Belgian cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-dender-eh-k-a-s-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T190000Z
+DTEND:20211027T204500Z
+SUMMARY:Dender EH 0-1 K.A.S.Eupen
+DESCRIPTION:Belgian cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221108-dender-eh-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:DENDER | Belgian cup | Kuudes kierros | 🏟️ | Standard Liège 
+ 🇧🇪
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · Belgian cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221108-dender-eh-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221108T193000Z
+DTEND:20221108T211500Z
+SUMMARY:Dender EH 0-1 Standard Liège
+DESCRIPTION:Belgian cup
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241029-zulte-waregem-dender-eh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:DENDER | Belgian cup | Seitsemäs kierros | ✈️ | Zulte Waregem 
+ 🇧🇪
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Belgian cup\nStadion: El
+ indus Arena\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241029-zulte-waregem-dender-eh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T190000Z
+DTEND:20241029T204500Z
+SUMMARY:Zulte Waregem 2-1 Dender EH
+DESCRIPTION:Belgian cup
+LOCATION:Elindus Arena\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-dender-eh-olympic-charleroi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:DENDER | Belgian cup | Seitsemäs kierros | 🏟️ | Olympic Charl
+ eroi 🇧🇪
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · Belgian cup\nStadion: De
+ nder Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-dender-eh-olympic-charleroi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T193000Z
+DTEND:20251028T211500Z
+SUMMARY:Dender EH 4-2 Olympic Charleroi
+DESCRIPTION:Belgian cup
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-dender-eh-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:DENDER | Belgian cup | Kahdeksas kierros | 🏟️ | Standard Lièg
+ e 🇧🇪
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · Belgian cup\nStadion: De
+ nder Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-dender-eh-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251202T193000Z
+DTEND:20251202T211500Z
+SUMMARY:Dender EH 3-2 Standard Liège
+DESCRIPTION:Belgian cup
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260114-dender-eh-union-sg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:DENDER | Belgian cup | Puolivälierät | 🏟️ | Union SG 🇧
+ 🇪
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · Belgian cup\nStadion: De
+ nder Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260114-dender-eh-union-sg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260114T193000Z
+DTEND:20260114T211500Z
+SUMMARY:Dender EH 0-2 Union SG
+DESCRIPTION:Belgian cup
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-hoogstraten-dender-eh-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:DENDER | Belgian cup | Kuudes kierros | ✈️ | Hoogstraten 🇧
@@ -18,7 +164,7 @@ DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Belgian cup\nStadion: Sp
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-hoogstraten-dender-eh@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T180000Z
 DTEND:20260926T194500Z
 SUMMARY:Hoogstraten 0-6 Dender EH
@@ -27,7 +173,7 @@ LOCATION:Sportcomplex Seminarie\, Hoogstraten
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-standard-liege-dender-eh-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:DENDER | Belgian cup | Seitsemäs kierros | ✈️ | Standard Lièg
@@ -37,7 +183,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Belgian cup\nStadion: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-standard-liege-dender-eh@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261016T190000Z
 DTEND:20261016T204500Z
 SUMMARY:Standard Liège 2-0 Dender EH

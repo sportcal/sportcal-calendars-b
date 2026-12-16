@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASK Elektra · Avusturya Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20190719-atsv-wolfsberg-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190719
+DTEND;VALUE=DATE:20190720
+SUMMARY:ASK ELEKTRA | Avusturya Kupası | Birinci tur | ✈️ | ATSV Wolfs
+ berg 🇦🇹
+DESCRIPTION:Başlama: 20:00 (Europe/Madrid) · Avusturya Kupası\nStadyum: 
+ ATSV Arena\, Wolfsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190719-atsv-wolfsberg-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190719T180000Z
+DTEND:20190719T194500Z
+SUMMARY:ATSV Wolfsberg 4-1 ASK Elektra
+DESCRIPTION:Avusturya Kupası
+LOCATION:ATSV Arena\, Wolfsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200922-sc-weiz-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:ASK ELEKTRA | Avusturya Kupası | Birinci tur | ✈️ | SC Weiz 
+ 🇦🇹
+DESCRIPTION:Başlama: 19:30 (Europe/Madrid) · Avusturya Kupası\nStadyum: 
+ Stadion Weiz\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200922-sc-weiz-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200922T173000Z
+DTEND:20200922T191500Z
+SUMMARY:SC Weiz 0-1 ASK Elektra
+DESCRIPTION:Avusturya Kupası
+LOCATION:Stadion Weiz\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201016-sv-horn-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201016
+DTEND;VALUE=DATE:20201017
+SUMMARY:ASK ELEKTRA | Avusturya Kupası | Ikinci tur | ✈️ | SV Horn 
+ 🇦🇹
+DESCRIPTION:Başlama: 19:30 (Europe/Madrid) · Avusturya Kupası\nStadyum: 
+ Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201016-sv-horn-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201016T173000Z
+DTEND:20201016T191500Z
+SUMMARY:SV Horn 0-3 ASK Elektra
+DESCRIPTION:Avusturya Kupası
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201216-lask-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201216
+DTEND;VALUE=DATE:20201217
+SUMMARY:ASK ELEKTRA | Avusturya Kupası | Üçüncü tur | ✈️ | LASK 
+ 🇦🇹
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Avusturya Kupası\nStadyum: 
+ Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201216-lask-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201216T170000Z
+DTEND:20201216T184500Z
+SUMMARY:LASK 3-0 ASK Elektra
+DESCRIPTION:Avusturya Kupası
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+END:VCALENDAR

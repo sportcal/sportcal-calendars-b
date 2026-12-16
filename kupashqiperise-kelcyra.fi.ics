@@ -7,8 +7,27 @@ X-WR-CALNAME:Këlcyra · Albanian cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:kupashqiperise-20241016-apolonia-kelcyra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:KËLCYRA | Albanian cup | Kuudestoistaosavälierät | ✈️ | Apol
+ onia 🇦🇱
+DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Albanian cup\nStadion: L
+ oni Papuçiu Stadium\, Fier
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-apolonia-kelcyra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Apolonia 3-0 Këlcyra
+DESCRIPTION:Albanian cup
+LOCATION:Loni Papuçiu Stadium\, Fier
+END:VEVENT
+BEGIN:VEVENT
 UID:kupashqiperise-20261007-laci-kelcyra-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:KËLCYRA | Albanian cup | Kuudestoistaosavälierät | ✈️ | Laç
@@ -18,7 +37,7 @@ DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Albanian cup\nStadion: N
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20261007-laci-kelcyra@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T113000Z
 DTEND:20261007T131500Z
 SUMMARY:Laçi 8-2 Këlcyra

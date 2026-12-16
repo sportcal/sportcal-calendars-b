@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Al-Duhail · كأس العالم للأندية
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20210201-al-duhail-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210201
+DTEND;VALUE=DATE:20210202
+SUMMARY:AL-DUHAIL | كأس العالم للأندية | الدور الأ
+ ول | 🏟️ | Auckland City
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس الع
+ الم للأندية\nالملعب: Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210201-al-duhail-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210201T173000Z
+DTEND:20210201T191500Z
+SUMMARY:Al-Duhail 3-0 Auckland City
+DESCRIPTION:كأس العالم للأندية
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210204-al-duhail-al-ahly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210204
+DTEND;VALUE=DATE:20210205
+SUMMARY:AL-DUHAIL | كأس العالم للأندية | الدور الث
+ اني | 🏟️ | Al Ahly
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس الع
+ الم للأندية\nالملعب: Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210204-al-duhail-al-ahly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210204T173000Z
+DTEND:20210204T191500Z
+SUMMARY:Al-Duhail 0-1 Al Ahly
+DESCRIPTION:كأس العالم للأندية
+LOCATION:Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210207-ulsan-hyundai-al-duhail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:AL-DUHAIL | كأس العالم للأندية | Match for fifth pl
+ ace | ✈️ | Ulsan Hyundai
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الع
+ الم للأندية\nالملعب: Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210207-ulsan-hyundai-al-duhail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210207T150000Z
+DTEND:20210207T164500Z
+SUMMARY:Ulsan Hyundai 1-3 Al-Duhail
+DESCRIPTION:كأس العالم للأندية
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+END:VCALENDAR

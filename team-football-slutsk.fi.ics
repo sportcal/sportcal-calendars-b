@@ -1,0 +1,653 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slutsk · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Premier League.
+X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
+BEGIN:VEVENT
+UID:belarusiancup-20110615-neman-mosty-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:SLUTSK | Valko-Venäjän cup | Ensimmäinen kierros | ✈️ | Nema
+ n Mosty 🇧🇾
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-neman-mosty-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T160000Z
+DTEND:20110615T174500Z
+SUMMARY:Neman Mosty 0-4 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-slutsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | 🏟️ | D
+ inamo Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Shakhtyor Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-slutsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T150000Z
+DTEND:20110629T164500Z
+SUMMARY:Slutsk 1-2 Dinamo Minsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Shakhtyor Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-gorki-a-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:SLUTSK | Valko-Venäjän cup | Ensimmäinen kierros | ✈️ | Gork
+ i (A) 🇧🇾
+DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: SDYuShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-gorki-a-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T143000Z
+DTEND:20120613T161500Z
+SUMMARY:Gorki (A) 1-4 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:SDYuShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-slutsk-dnepr-mogilev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120721
+DTEND;VALUE=DATE:20120722
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | 🏟️ | D
+ nepr Mogilev 🇧🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-slutsk-dnepr-mogilev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120721T150000Z
+DTEND:20120721T164500Z
+SUMMARY:Slutsk 1-2 Dnepr Mogilev
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130728-gomelzheldortrans-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130728
+DTEND;VALUE=DATE:20130729
+SUMMARY:SLUTSK | Valko-Venäjän cup | Toinen kierros | ✈️ | Gomelzheld
+ ortrans 🇧🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130728-gomelzheldortrans-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130728T150000Z
+DTEND:20130728T164500Z
+SUMMARY:Gomelzheldortrans 0-3 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130824-slutsk-dnepr-mogilev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130824
+DTEND;VALUE=DATE:20130825
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | 🏟️ | Dne
+ pr Mogilev 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130824-slutsk-dnepr-mogilev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130824T140000Z
+DTEND:20130824T154500Z
+SUMMARY:Slutsk 0-1 Dnepr Mogilev
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140725-lida-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140725
+DTEND;VALUE=DATE:20140726
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | ✈️ | Li
+ da 🇧🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Start Stadium\, Lida
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140725-lida-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140725T150000Z
+DTEND:20140725T164500Z
+SUMMARY:Lida 0-1 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Start Stadium\, Lida
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20141011-bate-borisov-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | ✈️ | BATE
+  Borisov 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20141011-bate-borisov-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141011T140000Z
+DTEND:20141011T154500Z
+SUMMARY:BATE Borisov 2-1 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-krumkachy-minsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät - Ensimmäine
+ n osaottelu | ✈️ | Krumkachy Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-krumkachy-minsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T140000Z
+DTEND:20150718T154500Z
+SUMMARY:Krumkachy Minsk 2-2 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-slutsk-krumkachy-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät - Toinen osao
+ ttelu | 🏟️ | Krumkachy Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-slutsk-krumkachy-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T143000Z
+DTEND:20150801T161500Z
+SUMMARY:Slutsk 4-0 Krumkachy Minsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151114-gomel-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät - Ensimmäinen 
+ osaottelu | ✈️ | Gomel 🇧🇾
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151114-gomel-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151114T120000Z
+DTEND:20151114T134500Z
+SUMMARY:Gomel 0-3 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151121-slutsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151121
+DTEND;VALUE=DATE:20151122
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät - Toinen osaott
+ elu | 🏟️ | Gomel 🇧🇾
+DESCRIPTION:Ottelun alku: 12:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151121-slutsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151121T110000Z
+DTEND:20151121T124500Z
+SUMMARY:Slutsk 2-0 Gomel
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-bate-borisov-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160319
+DTEND;VALUE=DATE:20160320
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Ensimmäinen osaot
+ telu | ✈️ | BATE Borisov 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-bate-borisov-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160319T150000Z
+DTEND:20160319T164500Z
+SUMMARY:BATE Borisov 1-0 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-slutsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Toinen osaottelu |
+  🏟️ | BATE Borisov 🇧🇾
+DESCRIPTION:Ottelun alku: 15:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-slutsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T133000Z
+DTEND:20160406T151500Z
+SUMMARY:Slutsk 0-2 BATE Borisov
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-khimik-svetlogorsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160709
+DTEND;VALUE=DATE:20160710
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | ✈️ | Kh
+ imik Svetlogorsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Khimik Stadium\, Svetlogorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-khimik-svetlogorsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160709T140000Z
+DTEND:20160709T154500Z
+SUMMARY:Khimik Svetlogorsk 0-4 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Khimik Stadium\, Svetlogorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-slutsk-smorgon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | 🏟️ | Smo
+ rgon 🇧🇾
+DESCRIPTION:Ottelun alku: 15:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-slutsk-smorgon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T133000Z
+DTEND:20160921T151500Z
+SUMMARY:Slutsk 3-0 Smorgon
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-torpedo-belaz-zhodino-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Ensimmäinen osaot
+ telu | ✈️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-torpedo-belaz-zhodino-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170315T140000Z
+DTEND:20170315T154500Z
+SUMMARY:Torpedo-BelAZ Zhodino 1-0 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-slutsk-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170319
+DTEND;VALUE=DATE:20170320
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Toinen osaottelu |
+  🏟️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-slutsk-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170319T130000Z
+DTEND:20170319T144500Z
+SUMMARY:Slutsk 2-0 Torpedo-BelAZ Zhodino
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170405-slutsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:SLUTSK | Valko-Venäjän cup | Välierät - Ensimmäinen osaottelu 
+ | 🏟️ | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170405-slutsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T143000Z
+DTEND:20170405T161500Z
+SUMMARY:Slutsk 1-2 Shakhtyor Soligorsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170426-shakhtyor-soligorsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:SLUTSK | Valko-Venäjän cup | Välierät - Toinen osaottelu | ✈
+ ️ | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Stroitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170426-shakhtyor-soligorsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T150000Z
+DTEND:20170426T164500Z
+SUMMARY:Shakhtyor Soligorsk 1-1 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Stroitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-uas-dyussh-zhitkovichi-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170708
+DTEND;VALUE=DATE:20170709
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | ✈️ | UA
+ S-DYuSSh-Zhitkovichi 🇧🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Zhitkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-uas-dyussh-zhitkovichi-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170708T150000Z
+DTEND:20170708T164500Z
+SUMMARY:UAS-DYuSSh-Zhitkovichi 0-3 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Zhitkovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170723-vitebsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170723
+DTEND;VALUE=DATE:20170724
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | ✈️ | Vite
+ bsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170723-vitebsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170723T140000Z
+DTEND:20170723T154500Z
+SUMMARY:Vitebsk 0-0 Slutsk
+DESCRIPTION:Valko-Venäjän cup\nSlutsk won 4–2 on penalties.
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180314-dinamo-brest-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Ensimmäinen osaot
+ telu | ✈️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Ottelun alku: 14:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Yunost Stadium\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180314-dinamo-brest-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180314T133000Z
+DTEND:20180314T151500Z
+SUMMARY:Dinamo Brest 2-0 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Yunost Stadium\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180318-slutsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180318
+DTEND;VALUE=DATE:20180319
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Toinen osaottelu |
+  🏟️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Ottelun alku: 12:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180318-slutsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180318T113000Z
+DTEND:20180318T131500Z
+SUMMARY:Slutsk 1-2 Dinamo Brest
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180728
+DTEND;VALUE=DATE:20180729
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | ✈️ | Na
+ ftan Novopolotsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180728-naftan-novopolotsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T143000Z
+DTEND:20180728T161500Z
+SUMMARY:Naftan Novopolotsk 0-1 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180812-torpedo-minsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | ✈️ | Torp
+ edo Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180812-torpedo-minsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180812T140000Z
+DTEND:20180812T154500Z
+SUMMARY:Torpedo Minsk 0-2 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190310-dinamo-minsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190310
+DTEND;VALUE=DATE:20190311
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Ensimmäinen osaot
+ telu | ✈️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190310-dinamo-minsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190310T130000Z
+DTEND:20190310T144500Z
+SUMMARY:Dinamo Minsk 2-0 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190315-slutsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190315
+DTEND;VALUE=DATE:20190316
+SUMMARY:SLUTSK | Valko-Venäjän cup | Puolivälierät - Toinen osaottelu |
+  🏟️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 11:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190315-slutsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190315T100000Z
+DTEND:20190315T114500Z
+SUMMARY:Slutsk 1-0 Dinamo Minsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Aleksandr Prokopenko Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-lokomotiv-gomel-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kahdeksannesvälierät | ✈️ | Lo
+ komotiv Gomel 🇧🇾
+DESCRIPTION:Ottelun alku: 15:30 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: Lokomotiv Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-lokomotiv-gomel-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T133000Z
+DTEND:20200829T151500Z
+SUMMARY:Lokomotiv Gomel 0-2 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:Lokomotiv Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201002-slutsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201002
+DTEND;VALUE=DATE:20201003
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | 🏟️ | Sha
+ khtyor Soligorsk 🇧🇾
+DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201002-slutsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201002T130000Z
+DTEND:20201002T144500Z
+SUMMARY:Slutsk 1-4 Shakhtyor Soligorsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210623-malorita-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:SLUTSK | Valko-Venäjän cup | Kolmas kierros | ✈️ | Malorita 
+ 🇧🇾
+DESCRIPTION:Ottelun alku: 16:45 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Malorita
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210623-malorita-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210623T144500Z
+DTEND:20210623T163000Z
+SUMMARY:Malorita 1-2 Slutsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Malorita
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210807-slutsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:SLUTSK | Valko-Venäjän cup | Neljännesvälierät | 🏟️ | Din
+ amo Minsk 🇧🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Valko-Venäjän cup\nSta
+ dion: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210807-slutsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210807T140000Z
+DTEND:20210807T154500Z
+SUMMARY:Slutsk 0-4 Dinamo Minsk
+DESCRIPTION:Valko-Venäjän cup
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueby-20261202-arsenal-dzerzhinsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SLUTSK | Valko-Venäjän Premier League | K31 | ✈️ | Arsenal Dz
+ erzhinsk 🇧🇾
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
+ ysaw
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueby-20261202-arsenal-dzerzhinsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Arsenal Dzerzhinsk 1-0 Slutsk
+DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Haradski Stadium\, Barysaw
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueby-20261205-slutsk-arsenal-dzerzhinsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:SLUTSK | Valko-Venäjän Premier League | K31 | 🏟️ | Arsenal D
+ zerzhinsk 🇧🇾
+DESCRIPTION:Valko-Venäjän Premier League
+END:VEVENT
+BEGIN:VEVENT
+UID:premierleagueby-20261205-slutsk-arsenal-dzerzhinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Slutsk 0-2 Arsenal Dzerzhinsk
+DESCRIPTION:Valko-Venäjän Premier League
+END:VEVENT
+END:VCALENDAR

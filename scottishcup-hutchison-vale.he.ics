@@ -7,8 +7,84 @@ X-WR-CALNAME:Hutchison Vale · גביע סקוטלנד
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20230902-tynecastle-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:HUTCHISON | גביע סקוטלנד | סיבוב מקדים שני 
+ | ✈️ | Tynecastle 🇬🇧
+DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · גביע סקו
+ טלנד\nאצטדיון: Meggetland Sports Complex\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-tynecastle-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T133000Z
+DTEND:20230902T151500Z
+SUMMARY:Tynecastle 0-1 Hutchison Vale
+DESCRIPTION:גביע סקוטלנד
+LOCATION:Meggetland Sports Complex\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-tranent-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:HUTCHISON | גביע סקוטלנד | סיבוב ראשון | ✈
+ ️ | Tranent 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע סקו
+ טלנד\nאצטדיון: Foresters Park\, Tranent
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-tranent-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230923T140000Z
+DTEND:20230923T154500Z
+SUMMARY:Tranent 4-1 Hutchison Vale
+DESCRIPTION:גביע סקוטלנד
+LOCATION:Foresters Park\, Tranent
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-rutherglen-glencairn-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:HUTCHISON | גביע סקוטלנד | סיבוב מקדים שני 
+ | ✈️ | Rutherglen Glencairn 🇬🇧
+DESCRIPTION:שריקת פתיחה: 15:00 (Europe/Madrid) · גביע סקו
+ טלנד\nאצטדיון: The Hamish B. Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-rutherglen-glencairn-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T130000Z
+DTEND:20240831T144500Z
+SUMMARY:Rutherglen Glencairn 2-0 Hutchison Vale
+DESCRIPTION:גביע סקוטלנד
+LOCATION:The Hamish B. Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-sauchie-juniors-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:HUTCHISON | גביע סקוטלנד | סיבוב מקדים שני 
+ | ✈️ | Sauchie Juniors 🇬🇧
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע סקו
+ טלנד\nאצטדיון: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-sauchie-juniors-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250830T140000Z
+DTEND:20250830T154500Z
+SUMMARY:Sauchie Juniors 2-0 Hutchison Vale
+DESCRIPTION:גביע סקוטלנד
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20260822-st-andrews-united-hutchison-vale-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:HUTCHISON | גביע סקוטלנד | סיבוב מקדים שני 
@@ -19,7 +95,7 @@ DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע סקו
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260822-st-andrews-united-hutchison-vale@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:St Andrews United 6-1 Hutchison Vale

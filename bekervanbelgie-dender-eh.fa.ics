@@ -7,8 +7,154 @@ X-WR-CALNAME:Dender EH · جام حذفی بلژیک
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20201011-olsa-brakel-dender-eh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:DENDER | جام حذفی بلژیک | دور پنجم | ✈️ | Ol
+ sa Brakel 🇧🇪
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Stephan Van den Berghe Stadion\, Brakel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-olsa-brakel-dender-eh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Olsa Brakel 2-0 Dender EH
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Stephan Van den Berghe Stadion\, Brakel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210904-dender-eh-waasland-beveren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:DENDER | جام حذفی بلژیک | دور پنجم | 🏟️ | W
+ aasland-Beveren 🇧🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی بلژیک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210904-dender-eh-waasland-beveren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210904T160000Z
+DTEND:20210904T174500Z
+SUMMARY:Dender EH 1-0 Waasland-Beveren
+DESCRIPTION:جام حذفی بلژیک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-dender-eh-k-a-s-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:DENDER | جام حذفی بلژیک | دور ششم | 🏟️ | K.A
+ .S.Eupen 🇧🇪
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام حذفی بلژیک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-dender-eh-k-a-s-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T190000Z
+DTEND:20211027T204500Z
+SUMMARY:Dender EH 0-1 K.A.S.Eupen
+DESCRIPTION:جام حذفی بلژیک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221108-dender-eh-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:DENDER | جام حذفی بلژیک | دور ششم | 🏟️ | Sta
+ ndard Liège 🇧🇪
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی بلژیک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221108-dender-eh-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221108T193000Z
+DTEND:20221108T211500Z
+SUMMARY:Dender EH 0-1 Standard Liège
+DESCRIPTION:جام حذفی بلژیک
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241029-zulte-waregem-dender-eh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:DENDER | جام حذفی بلژیک | دور هفتم | ✈️ | Zu
+ lte Waregem 🇧🇪
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Elindus Arena\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241029-zulte-waregem-dender-eh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T190000Z
+DTEND:20241029T204500Z
+SUMMARY:Zulte Waregem 2-1 Dender EH
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Elindus Arena\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-dender-eh-olympic-charleroi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:DENDER | جام حذفی بلژیک | دور هفتم | 🏟️ | O
+ lympic Charleroi 🇧🇪
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-dender-eh-olympic-charleroi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T193000Z
+DTEND:20251028T211500Z
+SUMMARY:Dender EH 4-2 Olympic Charleroi
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-dender-eh-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:DENDER | جام حذفی بلژیک | دور هشتم | 🏟️ | S
+ tandard Liège 🇧🇪
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-dender-eh-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251202T193000Z
+DTEND:20251202T211500Z
+SUMMARY:Dender EH 3-2 Standard Liège
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260114-dender-eh-union-sg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:DENDER | جام حذفی بلژیک | یک‌چهارم نهایی 
+ | 🏟️ | Union SG 🇧🇪
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260114-dender-eh-union-sg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260114T193000Z
+DTEND:20260114T211500Z
+SUMMARY:Dender EH 0-2 Union SG
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-hoogstraten-dender-eh-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:DENDER | جام حذفی بلژیک | دور ششم | ✈️ | Hoog
@@ -18,7 +164,7 @@ DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی بلژیک\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-hoogstraten-dender-eh@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T180000Z
 DTEND:20260926T194500Z
 SUMMARY:Hoogstraten 0-6 Dender EH
@@ -27,7 +173,7 @@ LOCATION:Sportcomplex Seminarie\, Hoogstraten
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-standard-liege-dender-eh-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:DENDER | جام حذفی بلژیک | دور هفتم | ✈️ | St
@@ -37,7 +183,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام حذفی بلژیک\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-standard-liege-dender-eh@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261016T190000Z
 DTEND:20261016T204500Z
 SUMMARY:Standard Liège 2-0 Dender EH

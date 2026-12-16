@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bolton Wanderers FC · Puchar Anglii Kobiet
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20171112-liverpool-marshall-feds-bolton-wanderers-fc-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:BOLTON | Puchar Anglii Kobiet | First round proper | ✈️ | Liver
+ pool Marshall Feds 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: I.M. Marsh Campus\, Aigburth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-liverpool-marshall-feds-bolton-wanderers-fc@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Liverpool Marshall Feds 1-0 Bolton Wanderers FC
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:I.M. Marsh Campus\, Aigburth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-norton-stockton-ancients-bolton-wanderers-fc-dia@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:BOLTON | Puchar Anglii Kobiet | First round proper | ✈️ | Norto
+ n & Stockton Ancients 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Sports Complex\, Norton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-norton-stockton-ancients-bolton-wanderers-fc@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:Norton & Stockton Ancients 0-1 Bolton Wanderers FC
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Norton Sports Complex\, Norton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181209-bolton-wanderers-fc-west-bromwich-albion-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181209
+DTEND;VALUE=DATE:20181210
+SUMMARY:BOLTON | Puchar Anglii Kobiet | Second round proper | 🏟️ | Wes
+ t Bromwich Albion 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Little Lever School\, Little Lev
+ er
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181209-bolton-wanderers-fc-west-bromwich-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181209
+DTEND;VALUE=DATE:20181210
+SUMMARY:Bolton Wanderers FC 2-2 West Bromwich Albion
+DESCRIPTION:Puchar Anglii Kobiet\nBolton Wanderers FC won 5–4 on penaltie
+ s.
+LOCATION:Little Lever School\, Little Lever
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-cardiff-city-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:BOLTON | Puchar Anglii Kobiet | Third round proper | ✈️ | Cardi
+ ff City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: CCB Centre for Sporting Excellen
+ ce\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-cardiff-city-bolton-wanderers-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:Cardiff City 2-0 Bolton Wanderers FC
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:CCB Centre for Sporting Excellence\, Ystrad Mynach
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-bolton-wanderers-fc-ponteland-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:BOLTON | Puchar Anglii Kobiet | First round proper | 🏟️ | Pont
+ eland United 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Victory Park\, Chorley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-bolton-wanderers-fc-ponteland-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Bolton Wanderers FC 1-1 Ponteland United
+DESCRIPTION:Puchar Anglii Kobiet\nPonteland United won 4–2 on penalties.
+LOCATION:Victory Park\, Chorley
+END:VEVENT
+END:VCALENDAR

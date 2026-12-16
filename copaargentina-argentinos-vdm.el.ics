@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Argentinos (VdM) · Κόπα Αργεντίνα
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131030-fc-tres-algarrobos-argentinos-vdm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:ARGENTINOS (VDM) | Κόπα Αργεντίνα | Regional Prelimina
+ ry Round I | ✈️ | FC Tres Algarrobos 🇦🇷
+DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Pedro Tártara\, Tre
+ s Algarrobos\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-fc-tres-algarrobos-argentinos-vdm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:FC Tres Algarrobos 2-1 Argentinos (VdM)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Pedro Tártara\, Tres Algarrobos\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-once-tigres-argentinos-vdm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:ARGENTINOS (VDM) | Κόπα Αργεντίνα | Round II | ✈️ 
+ | Once Tigres 🇦🇷
+DESCRIPTION:Έναρξη: 01:00 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: Abel del Fabro\, Avenida 9 de Julio\, Pcia. de Buenos 
+ Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-once-tigres-argentinos-vdm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141106T000000Z
+DTEND:20141106T014500Z
+SUMMARY:Once Tigres 0-0 Argentinos (VdM)
+DESCRIPTION:Κόπα Αργεντίνα\nArgentinos (VdM) won 5–4 on pena
+ lties.
+LOCATION:Abel del Fabro\, Avenida 9 de Julio\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-agropecuario-argentinos-vdm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:ARGENTINOS (VDM) | Κόπα Αργεντίνα | Round III | ✈️
+  | Agropecuario 🇦🇷
+DESCRIPTION:Έναρξη: 01:00 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: De la Calle Carlos Arroyo\, Carlos Casares\, Pcia. de 
+ Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-agropecuario-argentinos-vdm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T000000Z
+DTEND:20141113T014500Z
+SUMMARY:Agropecuario 3-2 Argentinos (VdM)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:De la Calle Carlos Arroyo\, Carlos Casares\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170209-argentinos-vdm-kimberley-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170209
+DTEND;VALUE=DATE:20170210
+SUMMARY:ARGENTINOS (VDM) | Κόπα Αργεντίνα | Round I - Πρώτ
+ ος αγώνας | 🏟️ | Kimberley 🇦🇷
+DESCRIPTION:Έναρξη: 00:30 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: Club Atlético Argentinos\, Veinticinco de Mayo\, Pcia
+ . de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170209-argentinos-vdm-kimberley@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170208T233000Z
+DTEND:20170209T011500Z
+SUMMARY:Argentinos (VdM) 2-2 Kimberley
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Club Atlético Argentinos\, Veinticinco de Mayo\, Pcia. de Buenos 
+ Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170212-kimberley-argentinos-vdm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170212
+DTEND;VALUE=DATE:20170213
+SUMMARY:ARGENTINOS (VDM) | Κόπα Αργεντίνα | Round I - Επαν
+ αληπτικός αγώνας | ✈️ | Kimberley 🇦🇷
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: José Antonio Valle\, Mar del Plata\, Pcia. de Buenos 
+ Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170212-kimberley-argentinos-vdm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170212T200000Z
+DTEND:20170212T214500Z
+SUMMARY:Kimberley 2-1 Argentinos (VdM)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:José Antonio Valle\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swindon Town · Women's FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-chichester-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:SWINDON | Women's FA Cup | First round proper | ✈️ | Chichester
+  City 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Oaklands Park\, Chichester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-chichester-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Chichester City 1-4 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Oaklands Park\, Chichester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | ✈️ | Exeter Ci
+ ty 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Exeter City 2-3 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:SWINDON | Women's FA Cup | Third round proper | 🏟️ | Gillingha
+ m 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Swindon Town 0-1 Gillingham
+DESCRIPTION:Women's FA Cup
+LOCATION:Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-larkhall-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:SWINDON | Women's FA Cup | First round proper | ✈️ | Larkhall A
+ thletic 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: The Plain Ham Ground\, Larkhall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-larkhall-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Larkhall Athletic 0-0 Swindon Town
+DESCRIPTION:Women's FA Cup\nSwindon Town won 5–4 on penalties.
+LOCATION:The Plain Ham Ground\, Larkhall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-swindon-town-carshalton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | 🏟️ | Carshalt
+ on Athletic 🇬🇧
+DESCRIPTION:Tidspunkt afventer bekræftelse · Women's FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-swindon-town-carshalton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Swindon Town - Carshalton Athletic · TBD
+DESCRIPTION:Afventer bekræftelse: starttidspunktet er endnu ikke officielt
+ . · Women's FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:SWINDON | Women's FA Cup | First round proper | ✈️ | Actonians 
+ 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Actonians 0-1 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-swindon-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | 🏟️ | Tottenha
+ m Hotspur 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: New Gerard Buxton Sports Ground\, Roya
+ l Wootton Bassett
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-swindon-town-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:Swindon Town 1-4 Tottenham Hotspur
+DESCRIPTION:Women's FA Cup
+LOCATION:New Gerard Buxton Sports Ground\, Royal Wootton Bassett
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161211-southampton-women-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:SWINDON | Women's FA Cup | First round proper | ✈️ | Southampto
+ n Women 🇬🇧
+DESCRIPTION:Women's FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161211-southampton-women-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:Southampton Women 2-0 Swindon Town
+DESCRIPTION:Women's FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | ✈️ | Brislingt
+ on 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Brislington Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Brislington 3-2 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Brislington Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-southampton-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SWINDON | Women's FA Cup | First round proper | ✈️ | Southampto
+ n 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-southampton-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Southampton 1-0 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-swindon-town-frampton-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SWINDON | Women's FA Cup | First round proper | 🏟️ | Frampton 
+ Rangers 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Sem Stadium\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-swindon-town-frampton-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Swindon Town 3-0 Frampton Rangers
+DESCRIPTION:Women's FA Cup
+LOCATION:Sem Stadium\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | 🏟️ | Plymouth
+  Argyle 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Swindon Town 0-3 Plymouth Argyle
+DESCRIPTION:Women's FA Cup
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-swindon-town-sherborne-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:SWINDON | Women's FA Cup | First round proper | 🏟️ | Sherborne
+  Town 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: Foundation Park\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-swindon-town-sherborne-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Swindon Town 6-0 Sherborne Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Foundation Park\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-swindon-town-afc-bournemouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | 🏟️ | AFC Bour
+ nemouth 🇬🇧
+DESCRIPTION:Women's FA Cup\nStadion: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-swindon-town-afc-bournemouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Swindon Town 1-2 AFC Bournemouth
+DESCRIPTION:Women's FA Cup
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-gwalia-united-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SWINDON | Women's FA Cup | First round proper | ✈️ | Gwalia Uni
+ ted 🇬🇧
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Women's FA Cup\nStadion: Ne
+ wport Stadium\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-gwalia-united-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Gwalia United 4-1 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Newport Stadium\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:SWINDON | Women's FA Cup | First round proper | 🏟️ | Dulwich H
+ amlet 🇬🇧
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Women's FA Cup\nStadion: Co
+ unty Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Swindon Town 1-0 Dulwich Hamlet
+DESCRIPTION:Women's FA Cup
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SWINDON | Women's FA Cup | Second round proper | ✈️ | Oxford Ci
+ ty 🇬🇧
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Women's FA Cup\nStadion: Co
+ urt Place Farm\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T150000Z
+DTEND:20251123T164500Z
+SUMMARY:Oxford City 0-3 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:Court Place Farm\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leafield-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:SWINDON | Women's FA Cup | Third round proper | ✈️ | Leafield A
+ thletic 🇬🇧
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Women's FA Cup\nStadion: Th
+ e Dominos Arena\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leafield-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T150000Z
+DTEND:20251214T164500Z
+SUMMARY:Leafield Athletic 2-3 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:The Dominos Arena\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-charlton-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:SWINDON | Women's FA Cup | Fjerde runde | ✈️ | Charlton Athleti
+ c 🇬🇧
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Women's FA Cup\nStadion: Th
+ e Valley\, Charlton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-charlton-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260118T140000Z
+DTEND:20260118T154500Z
+SUMMARY:Charlton Athletic 10-0 Swindon Town
+DESCRIPTION:Women's FA Cup
+LOCATION:The Valley\, Charlton
+END:VEVENT
+END:VCALENDAR

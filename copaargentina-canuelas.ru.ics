@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cañuelas · Кубок Аргентины
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110831-canuelas-centro-espanol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:CAÑUELAS | Кубок Аргентины | Первый раунд
+  | 🏟️ | Centro Español 🇦🇷
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: Estadio Jorge Alfredo Arín\, Cañuelas\, Buenos A
+ ires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110831-canuelas-centro-espanol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110831T180000Z
+DTEND:20110831T194500Z
+SUMMARY:Cañuelas 0-0 Centro Español
+DESCRIPTION:Кубок Аргентины\nCañuelas won 5–3 on penalties
+ .
+LOCATION:Estadio Jorge Alfredo Arín\, Cañuelas\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110921-deportivo-moron-canuelas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:CAÑUELAS | Кубок Аргентины | Metropolitan Zone | ✈
+ ️ | Deportivo Morón 🇦🇷
+DESCRIPTION:Кубок Аргентины
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110921-deportivo-moron-canuelas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Deportivo Morón 2-0 Cañuelas
+DESCRIPTION:Кубок Аргентины
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121031-centro-espanol-canuelas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:CAÑUELAS | Кубок Аргентины | Первый раунд
+  | ✈️ | Centro Español 🇦🇷
+DESCRIPTION:Кубок Аргентины
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121031-centro-espanol-canuelas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:Centro Español 1-1 Cañuelas
+DESCRIPTION:Кубок Аргентины\nCentro Español won 5–4 on pen
+ alties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-canuelas-talleres-re-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:CAÑUELAS | Кубок Аргентины | Metropolitan Initial Ro
+ und I | 🏟️ | Talleres (RE) 🇦🇷
+DESCRIPTION:Кубок Аргентины\nСтадион: Jorge Alfredo Ar
+ ín\, Cañuelas\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-canuelas-talleres-re@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Cañuelas 0-2 Talleres (RE)
+DESCRIPTION:Кубок Аргентины
+LOCATION:Jorge Alfredo Arín\, Cañuelas\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150208-canuelas-dock-sud-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150208
+DTEND;VALUE=DATE:20150209
+SUMMARY:CAÑUELAS | Кубок Аргентины | Round I | 🏟️ | Doc
+ k Sud 🇦🇷
+DESCRIPTION:Начало: 21:00 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: Jorge Alfredo Arín\, Cañuelas\, Pcia. de Buenos 
+ Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150208-canuelas-dock-sud@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150208T200000Z
+DTEND:20150208T214500Z
+SUMMARY:Cañuelas 1-3 Dock Sud
+DESCRIPTION:Кубок Аргентины
+LOCATION:Jorge Alfredo Arín\, Cañuelas\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170426-rosario-central-canuelas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:CAÑUELAS | Кубок Аргентины | 1/32 финала | ✈
+ ️ | Rosario Central 🇦🇷
+DESCRIPTION:Начало: 00:00 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: 15 de Abril\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170426-rosario-central-canuelas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170425T220000Z
+DTEND:20170425T234500Z
+SUMMARY:Rosario Central 1-0 Cañuelas
+DESCRIPTION:Кубок Аргентины
+LOCATION:15 de Abril\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20200312-argentinos-juniors-canuelas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200312
+DTEND;VALUE=DATE:20200313
+SUMMARY:CAÑUELAS | Кубок Аргентины | 1/32 финала | ✈
+ ️ | Argentinos Juniors 🇦🇷
+DESCRIPTION:Начало: 02:10 (Europe/Madrid) · Кубок Аргент
+ ины\nСтадион: Julio Humberto Grondona\, Sarandí\, Pcia. de Buen
+ os Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20200312-argentinos-juniors-canuelas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200312T011000Z
+DTEND:20200312T025500Z
+SUMMARY:Argentinos Juniors 1-0 Cañuelas
+DESCRIPTION:Кубок Аргентины
+LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

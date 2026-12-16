@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cankova · Slovensk pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220813-cankova-goricanka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220813
+DTEND;VALUE=DATE:20220814
+SUMMARY:CANKOVA | Slovensk pokal | MNZ Murska Sobota | 🏟️ | Goričanka
+  🇸🇮
+DESCRIPTION:Kampstart: 17:30 (Europe/Madrid) · Slovensk pokal\nStadion: Ca
+ nkova Field\, Cankova
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220813-cankova-goricanka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220813T153000Z
+DTEND:20220813T171500Z
+SUMMARY:Cankova 3-0 Goričanka
+DESCRIPTION:Slovensk pokal
+LOCATION:Cankova Field\, Cankova
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-carda-martjanci-cankova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:CANKOVA | Slovensk pokal | MNZ Murska Sobota | ✈️ | Čarda Mart
+ janci 🇸🇮
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Slovensk pokal\nStadion: Š
+ RC Martjanci\, Martjanci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-carda-martjanci-cankova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T143000Z
+DTEND:20220914T161500Z
+SUMMARY:Čarda Martjanci 1-0 Cankova
+DESCRIPTION:Slovensk pokal
+LOCATION:ŠRC Martjanci\, Martjanci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230819-izakovci-cankova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:CANKOVA | Slovensk pokal | Indledende runde | ✈️ | Ižakovci 
+ 🇸🇮
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230819-izakovci-cankova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Ižakovci 2-1 Cankova
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-tisina-cankova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:CANKOVA | Slovensk pokal | Første runde | ✈️ | Tišina 🇸
+ 🇮
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-tisina-cankova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Tišina 3-2 Cankova
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250816-cankova-puconci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:CANKOVA | Slovensk pokal | MNZ Murska Sobota | 🏟️ | Puconci 
+ 🇸🇮
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250816-cankova-puconci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:Cankova 3-1 Puconci
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-apace-cankova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:CANKOVA | Slovensk pokal | MNZ Murska Sobota | ✈️ | Apače 🇸
+ 🇮
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-apace-cankova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Apače 3-0 Cankova
+DESCRIPTION:Slovensk pokal
+END:VEVENT
+END:VCALENDAR

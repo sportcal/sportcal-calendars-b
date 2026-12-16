@@ -7,8 +7,189 @@ X-WR-CALNAME:Þróttur V. · Islantin cup
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120506-gnupverjar-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Ensimmäinen kierros | ✈️ | Gnúp
+ verjar 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120506-gnupverjar-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:Gnúpverjar 0-2 Þróttur V.
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120516-bjorninn-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120516
+DTEND;VALUE=DATE:20120517
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Toinen kierros | ✈️ | Björninn 
+ 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120516-bjorninn-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120516
+DTEND;VALUE=DATE:20120517
+SUMMARY:Björninn 0-1 Þróttur V.
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120607-rottur-v-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120607
+DTEND;VALUE=DATE:20120608
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Kolmas kierros | 🏟️ | Aftureldin
+ g 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120607-rottur-v-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120607
+DTEND;VALUE=DATE:20120608
+SUMMARY:Þróttur V. 1-3 Afturelding
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130503-rottur-v-vi-ir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130503
+DTEND;VALUE=DATE:20130504
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Ensimmäinen kierros | 🏟️ | Ví
+ ðir 🇮🇸
+DESCRIPTION:Ottelun alku: 23:00 (Europe/Madrid) · Islantin cup\nStadion: R
+ eykjaneshöllin\, Reykjanesbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130503-rottur-v-vi-ir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130503T210000Z
+DTEND:20130503T224500Z
+SUMMARY:Þróttur V. 3-2 Víðir
+DESCRIPTION:Islantin cup
+LOCATION:Reykjaneshöllin\, Reykjanesbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130514-rottur-v-homer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130514
+DTEND;VALUE=DATE:20130515
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Toinen kierros | 🏟️ | Hómer 
+ 🇮🇸
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Islantin cup\nStadion: V
+ ogavöllur\, Vogar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130514-rottur-v-homer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130514T190000Z
+DTEND:20130514T204500Z
+SUMMARY:Þróttur V. 3-0 Hómer
+DESCRIPTION:Islantin cup
+LOCATION:Vogavöllur\, Vogar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130529-magni-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Kolmas kierros | ✈️ | Magni 🇮
+ 🇸
+DESCRIPTION:Ottelun alku: 21:15 (Europe/Madrid) · Islantin cup\nStadion: B
+ oginn\, Akureyri
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130529-magni-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T191500Z
+DTEND:20130529T210000Z
+SUMMARY:Magni 2-0 Þróttur V.
+DESCRIPTION:Islantin cup
+LOCATION:Boginn\, Akureyri
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170421-kv-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170421
+DTEND;VALUE=DATE:20170422
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Ensimmäinen kierros | ✈️ | KV 
+ 🇮🇸
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Islantin cup\nStadion: K
+ R-völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170421-kv-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170421T190000Z
+DTEND:20170421T204500Z
+SUMMARY:KV 0-2 Þróttur V.
+DESCRIPTION:Islantin cup
+LOCATION:KR-völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-gg-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Toinen kierros | ✈️ | GG 🇮🇸
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Islantin cup\nStadion: G
+ rindavíkurvöllur\, Grindavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-gg-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T150000Z
+DTEND:20170429T164500Z
+SUMMARY:GG 0-3 Þróttur V.
+DESCRIPTION:Islantin cup
+LOCATION:Grindavíkurvöllur\, Grindavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170517-rottur-v-stjarnan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170517
+DTEND;VALUE=DATE:20170518
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Kahdeksannesvälierät | 🏟️ | St
+ jarnan 🇮🇸
+DESCRIPTION:Ottelun alku: 21:15 (Europe/Madrid) · Islantin cup\nStadion: V
+ ogabæjarvöllur\, Vogar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170517-rottur-v-stjarnan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170517T191500Z
+DTEND:20170517T210000Z
+SUMMARY:Þróttur V. 0-1 Stjarnan
+DESCRIPTION:Islantin cup
+LOCATION:Vogabæjarvöllur\, Vogar
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-sr-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:ÞRÓTTUR V. | Islantin cup | Ensimmäinen kierros | ✈️ | SR 
+ 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-sr-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:SR 0-4 Þróttur V.
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260314-rottur-v-grotta-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:ÞRÓTTUR V. | Islantin cup | Alustava kierros | 🏟️ | Grótta 
@@ -18,7 +199,7 @@ DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Islantin cup\nStadion: H
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260314-rottur-v-grotta@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260314T150000Z
 DTEND:20260314T164500Z
 SUMMARY:Þróttur V. 0-2 Grótta

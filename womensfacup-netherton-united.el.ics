@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Netherton United · Κύπελλο Αγγλίας Γυναικ
+ ών
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-netherton-united-knowle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:NETHERTON UNITED | Κύπελλο Αγγλίας Γυναικών |
+  First round proper | 🏟️ | Knowle 🇬🇧
+DESCRIPTION:Κύπελλο Αγγλίας Γυναικών\nΣτάδιο: T
+ he Grange\, Netherton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-netherton-united-knowle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Netherton United 3-2 Knowle
+DESCRIPTION:Κύπελλο Αγγλίας Γυναικών
+LOCATION:The Grange\, Netherton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-long-eaton-united-netherton-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:NETHERTON UNITED | Κύπελλο Αγγλίας Γυναικών |
+  Second round proper | ✈️ | Long Eaton United 🇬🇧
+DESCRIPTION:Κύπελλο Αγγλίας Γυναικών\nΣτάδιο: G
+ range Park\, Long Eaton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-long-eaton-united-netherton-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:Long Eaton United 6-0 Netherton United
+DESCRIPTION:Κύπελλο Αγγλίας Γυναικών
+LOCATION:Grange Park\, Long Eaton
+END:VEVENT
+END:VCALENDAR

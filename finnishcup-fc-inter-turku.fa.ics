@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Inter Turku · جام فنلاند
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20110408-fc-inter-turku-fc-haka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110408
+DTEND;VALUE=DATE:20110409
+SUMMARY:INTER TURKU | جام فنلاند | دور 6 | 🏟️ | FC Haka 
+ 🇫🇮
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام فنلاند
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110408-fc-inter-turku-fc-haka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110408T150000Z
+DTEND:20110408T164500Z
+SUMMARY:FC Inter Turku 0-0 FC Haka
+DESCRIPTION:جام فنلاند\nFC Haka won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130325-vakp-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130325
+DTEND;VALUE=DATE:20130326
+SUMMARY:INTER TURKU | جام فنلاند | دور 4 | ✈️ | VaKP 🇫
+ 🇮
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Sahara\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130325-vakp-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130325T173000Z
+DTEND:20130325T191500Z
+SUMMARY:VaKP 0-9 FC Inter Turku
+DESCRIPTION:جام فنلاند
+LOCATION:Sahara\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130406-rops-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:INTER TURKU | جام فنلاند | دور 5 | ✈️ | RoPS 🇫
+ 🇮
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130406-rops-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130406T120000Z
+DTEND:20130406T134500Z
+SUMMARY:RoPS 2-2 FC Inter Turku
+DESCRIPTION:جام فنلاند\nRoPS won 5–3 on penalties.
+LOCATION:Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170127-fc-inter-turku-ekenas-if-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170127
+DTEND;VALUE=DATE:20170128
+SUMMARY:INTER TURKU | جام فنلاند | مرحله گروهی - گرو
+ ه D | 🏟️ | Ekenäs IF 🇫🇮
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170127-fc-inter-turku-ekenas-if@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170127T120000Z
+DTEND:20170127T134500Z
+SUMMARY:FC Inter Turku 5-0 Ekenäs IF
+DESCRIPTION:جام فنلاند
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170204-fc-legirus-inter-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170204
+DTEND;VALUE=DATE:20170205
+SUMMARY:INTER TURKU | جام فنلاند | مرحله گروهی - گرو
+ ه D | ✈️ | FC Legirus Inter 🇫🇮
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Kalmuuri TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170204-fc-legirus-inter-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170204T100000Z
+DTEND:20170204T114500Z
+SUMMARY:FC Legirus Inter 0-1 FC Inter Turku
+DESCRIPTION:جام فنلاند
+LOCATION:Kalmuuri TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170210-fc-inter-turku-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170210
+DTEND;VALUE=DATE:20170211
+SUMMARY:INTER TURKU | جام فنلاند | مرحله گروهی - گرو
+ ه D | 🏟️ | TPS 🇫🇮
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170210-fc-inter-turku-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170210T120000Z
+DTEND:20170210T134500Z
+SUMMARY:FC Inter Turku 2-2 TPS
+DESCRIPTION:جام فنلاند
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-inter-turku-p-iirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170218
+DTEND;VALUE=DATE:20170219
+SUMMARY:INTER TURKU | جام فنلاند | مرحله گروهی - گرو
+ ه D | 🏟️ | P-Iirot 🇫🇮
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-inter-turku-p-iirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170218T130000Z
+DTEND:20170218T144500Z
+SUMMARY:FC Inter Turku 5-0 P-Iirot
+DESCRIPTION:جام فنلاند
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170301-ifk-mariehamn-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170301
+DTEND;VALUE=DATE:20170302
+SUMMARY:INTER TURKU | جام فنلاند | مرحله گروهی - گرو
+ ه D | ✈️ | IFK Mariehamn 🇫🇮
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Eckeröhallen\, Eckerö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170301-ifk-mariehamn-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170301T170000Z
+DTEND:20170301T184500Z
+SUMMARY:IFK Mariehamn 1-0 FC Inter Turku
+DESCRIPTION:جام فنلاند
+LOCATION:Eckeröhallen\, Eckerö
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170311-fc-inter-turku-vps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170311
+DTEND;VALUE=DATE:20170312
+SUMMARY:INTER TURKU | جام فنلاند | Play-offs for Quarterfinals | 
+ 🏟️ | VPS 🇫🇮
+DESCRIPTION:شروع: 11:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Kupittaa 5 KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170311-fc-inter-turku-vps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170311T100000Z
+DTEND:20170311T114500Z
+SUMMARY:FC Inter Turku 2-0 VPS
+DESCRIPTION:جام فنلاند
+LOCATION:Kupittaa 5 KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170318-sjk-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170318
+DTEND;VALUE=DATE:20170319
+SUMMARY:INTER TURKU | جام فنلاند | یک‌چهارم نهایی | 
+ ✈️ | SJK 🇫🇮
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170318-sjk-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170318T140000Z
+DTEND:20170318T154500Z
+SUMMARY:SJK 3-2 FC Inter Turku
+DESCRIPTION:جام فنلاند
+LOCATION:OmaSp Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220628-fc-inter-turku-hjk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220628
+DTEND;VALUE=DATE:20220629
+SUMMARY:INTER TURKU | جام فنلاند | یک‌چهارم نهایی | 
+ 🏟️ | HJK 🇫🇮
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220628-fc-inter-turku-hjk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220628T150000Z
+DTEND:20220628T164500Z
+SUMMARY:FC Inter Turku 0-0 HJK
+DESCRIPTION:جام فنلاند\nInter Turku won 5–4 on penalties.
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220830-hifk-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:INTER TURKU | جام فنلاند | نیمه‌نهایی | ✈️ 
+ | HIFK 🇫🇮
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220830-hifk-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T150000Z
+DTEND:20220830T164500Z
+SUMMARY:HIFK 2-3 FC Inter Turku
+DESCRIPTION:جام فنلاند
+LOCATION:Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220917-kups-fc-inter-turku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:INTER TURKU | جام فنلاند | فینال | ✈️ | KuPS 🇫
+ 🇮
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · جام فنلاند\nورز
+ شگاه: Helsinki Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220917-kups-fc-inter-turku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220917T130000Z
+DTEND:20220917T144500Z
+SUMMARY:KuPS 1-0 FC Inter Turku
+DESCRIPTION:جام فنلاند
+LOCATION:Helsinki Olympic Stadium\, Helsinki
+END:VEVENT
+END:VCALENDAR

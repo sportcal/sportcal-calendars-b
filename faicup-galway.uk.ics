@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Galway · Кубок Ірландія
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20140822-dundalk-galway-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:GALWAY | Кубок Ірландія | Третій раунд | 
+ ✈️ | Dundalk 🇮🇪
+DESCRIPTION:Кубок Ірландія\nСтадіон: Oriel Park\, Dunda
+ lk
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20140822-dundalk-galway@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Dundalk 2-1 Galway
+DESCRIPTION:Кубок Ірландія
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-ucd-galway-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:GALWAY | Кубок Ірландія | Другий раунд | 
+ ✈️ | UCD 🇮🇪
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Кубок Ірлан
+ дія\nСтадіон: UCD Bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150606-ucd-galway@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150606T184500Z
+DTEND:20150606T203000Z
+SUMMARY:UCD 1-3 Galway
+DESCRIPTION:Кубок Ірландія
+LOCATION:UCD Bowl
+END:VEVENT
+END:VCALENDAR

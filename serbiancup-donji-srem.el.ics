@@ -1,0 +1,182 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Donji Srem · Κύπελλο Σερβίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20110831-donji-srem-big-bull-radnicki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Προκριματικ
+ ός γύρος | 🏟️ | Big Bull Radnički 🇷🇸
+DESCRIPTION:Κύπελλο Σερβίας\nΣτάδιο: SC Suvača\, Peći
+ nci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110831-donji-srem-big-bull-radnicki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:Donji Srem 4-0 Big Bull Radnički
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:SC Suvača\, Pećinci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-donji-srem-vojvodina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 32 | 
+ 🏟️ | Vojvodina 🇷🇸
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: SC Suvača\, Pećinci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-donji-srem-vojvodina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T133000Z
+DTEND:20110921T151500Z
+SUMMARY:Donji Srem 0-1 Vojvodina
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:SC Suvača\, Pećinci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-vojvodina-donji-srem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 32 | 
+ ✈️ | Vojvodina 🇷🇸
+DESCRIPTION:Κύπελλο Σερβίας\nΣτάδιο: Karađorđe Stadiu
+ m\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-vojvodina-donji-srem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Vojvodina 1-0 Donji Srem
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-radnicki-sremska-mitrovica-donji-srem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 32 | 
+ ✈️ | Radnički Sremska Mitrovica 🇷🇸
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Stadion FK Radnički\, Sremska Mitrovica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-radnicki-sremska-mitrovica-donji-srem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Radnički Sremska Mitrovica 0-2 Donji Srem
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Stadion FK Radnički\, Sremska Mitrovica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20131030-donji-srem-borac-cacak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 16 | 
+ 🏟️ | Borac Čačak 🇷🇸
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: SC Suvača\, Pećinci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20131030-donji-srem-borac-cacak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T130000Z
+DTEND:20131030T144500Z
+SUMMARY:Donji Srem 2-0 Borac Čačak
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:SC Suvača\, Pećinci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20131204-jagodina-donji-srem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Προημιτελικ
+ οί | ✈️ | Jagodina 🇷🇸
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Gradski Stadion\, Jagodina
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20131204-jagodina-donji-srem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T150000Z
+DTEND:20131204T164500Z
+SUMMARY:Jagodina 4-1 Donji Srem
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Gradski Stadion\, Jagodina
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140924-proleter-novi-sad-donji-srem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 32 | 
+ ✈️ | Proleter Novi Sad 🇷🇸
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Stadion Slana Bara\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140924-proleter-novi-sad-donji-srem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T140000Z
+DTEND:20140924T154500Z
+SUMMARY:Proleter Novi Sad 0-0 Donji Srem
+DESCRIPTION:Κύπελλο Σερβίας\nProleter Novi Sad won 4–3 on p
+ enalties.
+LOCATION:Stadion Slana Bara\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151028-radnik-surdulica-donji-srem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 32 | 
+ ✈️ | Radnik Surdulica 🇷🇸
+DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Gradski stadion\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151028-radnik-surdulica-donji-srem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:Radnik Surdulica 0-0 Donji Srem
+DESCRIPTION:Κύπελλο Σερβίας\nDonji Srem won 4–3 on penaltie
+ s.
+LOCATION:Gradski stadion\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151202-ofk-beograd-donji-srem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:DONJI SREM | Κύπελλο Σερβίας | Φάση των 16 | 
+ ✈️ | OFK Beograd 🇷🇸
+DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151202-ofk-beograd-donji-srem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T120000Z
+DTEND:20151202T134500Z
+SUMMARY:OFK Beograd 5-0 Donji Srem
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+END:VCALENDAR

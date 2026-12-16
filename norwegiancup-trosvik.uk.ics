@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trosvik · Кубок Норвегії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20150422-trosvik-follo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:TROSVIK | Кубок Норвегії | Перший раунд | 
+ 🏟️ | Follo 🇳🇴
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Норве
+ гії\nСтадіон: Merkur 1\, Fredrikstad
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-trosvik-follo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Trosvik 2-3 Follo
+DESCRIPTION:Кубок Норвегії
+LOCATION:Merkur 1\, Fredrikstad
+END:VEVENT
+END:VCALENDAR

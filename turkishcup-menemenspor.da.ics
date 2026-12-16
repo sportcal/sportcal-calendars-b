@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Menemenspor · Tyrkisk pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20201104-menemenspor-24erzincanspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:MENEMENSPOR | Tyrkisk pokal | Tredje runde | 🏟️ | 24Erzincansp
+ or 🇹🇷
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Tyrkisk pokal\nStadion: Men
+ emen İlçe\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-menemenspor-24erzincanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T100000Z
+DTEND:20201104T114500Z
+SUMMARY:Menemenspor 1-1 24Erzincanspor
+DESCRIPTION:Tyrkisk pokal\n24Erzincanspor won 9–8 on penalties.
+LOCATION:Menemen İlçe\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-menemenspor-kars-yaka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:MENEMENSPOR | Tyrkisk pokal | Tredje runde | 🏟️ | Karşıyaka 
+ 🇹🇷
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Tyrkisk pokal\nStadion: Yen
+ i Buca\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-menemenspor-kars-yaka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T110000Z
+DTEND:20211027T124500Z
+SUMMARY:Menemenspor 1-0 Karşıyaka
+DESCRIPTION:Tyrkisk pokal
+LOCATION:Yeni Buca\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-menemenspor-hekimoglu-trabzon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:MENEMENSPOR | Tyrkisk pokal | Fjerde runde | 🏟️ | Hekimoğlu T
+ rabzon 🇹🇷
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Tyrkisk pokal\nStadion: Men
+ emen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-menemenspor-hekimoglu-trabzon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211202T110000Z
+DTEND:20211202T124500Z
+SUMMARY:Menemenspor 3-0 Hekimoğlu Trabzon
+DESCRIPTION:Tyrkisk pokal
+LOCATION:Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-hatayspor-menemenspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211228
+DTEND;VALUE=DATE:20211229
+SUMMARY:MENEMENSPOR | Tyrkisk pokal | Femte runde | ✈️ | Hatayspor 🇹
+ 🇷
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Tyrkisk pokal\nStadion: Yen
+ i Hatay\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211228-hatayspor-menemenspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211228T120000Z
+DTEND:20211228T134500Z
+SUMMARY:Hatayspor 1-0 Menemenspor
+DESCRIPTION:Tyrkisk pokal
+LOCATION:Yeni Hatay\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220929-menemenspor-bigaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220929
+DTEND;VALUE=DATE:20220930
+SUMMARY:MENEMENSPOR | Tyrkisk pokal | Anden runde | 🏟️ | Bigaspor 🇹
+ 🇷
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Tyrkisk pokal\nStadion: -\,
+  -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220929-menemenspor-bigaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220929T140000Z
+DTEND:20220929T154500Z
+SUMMARY:Menemenspor 3-2 Bigaspor
+DESCRIPTION:Tyrkisk pokal
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-menemenspor-bulvarspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221020
+DTEND;VALUE=DATE:20221021
+SUMMARY:MENEMENSPOR | Tyrkisk pokal | Tredje runde | 🏟️ | Bulvarspor 
+ 🇹🇷
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Tyrkisk pokal\nStadion: -\,
+  -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221020-menemenspor-bulvarspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221020T110000Z
+DTEND:20221020T124500Z
+SUMMARY:Menemenspor 0-1 Bulvarspor
+DESCRIPTION:Tyrkisk pokal
+LOCATION:-\, -
+END:VEVENT
+END:VCALENDAR

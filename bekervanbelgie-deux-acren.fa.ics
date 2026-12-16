@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deux Acren · جام حذفی بلژیک
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-deux-acren-hamoir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:DEUX ACREN | جام حذفی بلژیک | دور پنجم | 🏟️
+  | Hamoir 🇧🇪
+DESCRIPTION:جام حذفی بلژیک\nورزشگاه: Stade des Camomille
+ s\, Deux-Acren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-deux-acren-hamoir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Deux Acren 2-0 Hamoir
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Stade des Camomilles\, Deux-Acren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-lokeren-deux-acren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:DEUX ACREN | جام حذفی بلژیک | 6th Round | ✈️ | Loke
+ ren 🇧🇪
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی بلژیک\n
+ ورزشگاه: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-lokeren-deux-acren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T180000Z
+DTEND:20150923T194500Z
+SUMMARY:Lokeren 6-2 Deux Acren
+DESCRIPTION:جام حذفی بلژیک
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+END:VCALENDAR

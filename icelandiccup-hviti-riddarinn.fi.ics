@@ -7,8 +7,169 @@ X-WR-CALNAME:Hvíti riddarinn · Islantin cup
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120508-hviti-riddarinn-afrika-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Ensimmäinen kierros | 🏟️ | 
+ Afríka 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120508-hviti-riddarinn-afrika@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:Hvíti riddarinn 4-1 Afríka
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120517-hviti-riddarinn-kfs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120517
+DTEND;VALUE=DATE:20120518
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Toinen kierros | 🏟️ | KFS 
+ 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120517-hviti-riddarinn-kfs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120517
+DTEND;VALUE=DATE:20120518
+SUMMARY:Hvíti riddarinn 2-5 KFS
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130503-hviti-riddarinn-arborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130503
+DTEND;VALUE=DATE:20130504
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Ensimmäinen kierros | 🏟️ | 
+ Árborg 🇮🇸
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Islantin cup\nStadion: V
+ armárvöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130503-hviti-riddarinn-arborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130503T190000Z
+DTEND:20130503T204500Z
+SUMMARY:Hvíti riddarinn 0-3 Árborg
+DESCRIPTION:Islantin cup
+LOCATION:Varmárvöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-hviti-riddarinn-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Ensimmäinen kierros | 🏟️ | 
+ Gnúpverjar 🇮🇸
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Islantin cup\nStadion: T
+ ungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-hviti-riddarinn-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T150000Z
+DTEND:20160430T164500Z
+SUMMARY:Hvíti riddarinn 6-2 Gnúpverjar
+DESCRIPTION:Islantin cup
+LOCATION:Tungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-hviti-riddarinn-hk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Toinen kierros | 🏟️ | HK 
+ 🇮🇸
+DESCRIPTION:Ottelun alku: 22:00 (Europe/Madrid) · Islantin cup\nStadion: T
+ ungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-hviti-riddarinn-hk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160510T200000Z
+DTEND:20160510T214500Z
+SUMMARY:Hvíti riddarinn 0-1 HK
+DESCRIPTION:Islantin cup
+LOCATION:Tungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kh-hviti-riddarinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Ensimmäinen kierros | ✈️ | K
+ H 🇮🇸
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Islantin cup\nStadion: V
+ alsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kh-hviti-riddarinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:KH 1-0 Hvíti riddarinn
+DESCRIPTION:Islantin cup
+LOCATION:Valsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-hviti-riddarinn-v-ngir-jupiters-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Ensimmäinen kierros | 🏟️ | 
+ Vængir Júpiters 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180413-hviti-riddarinn-v-ngir-jupiters@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:Hvíti riddarinn 2-3 Vængir Júpiters
+DESCRIPTION:Islantin cup\nJatkoajan jälkeen.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190413-hviti-riddarinn-kormakur-hvot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190413
+DTEND;VALUE=DATE:20190414
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Ensimmäinen kierros | 🏟️ | 
+ Kormákur/Hvöt 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190413-hviti-riddarinn-kormakur-hvot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190413
+DTEND;VALUE=DATE:20190414
+SUMMARY:Hvíti riddarinn 4-1 Kormákur/Hvöt
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190418-hviti-riddarinn-njar-vik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190418
+DTEND;VALUE=DATE:20190419
+SUMMARY:HVÍTI RIDDARINN | Islantin cup | Toinen kierros | 🏟️ | Njarð
+ vík 🇮🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190418-hviti-riddarinn-njar-vik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190418
+DTEND;VALUE=DATE:20190419
+SUMMARY:Hvíti riddarinn 0-6 Njarðvík
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260317-kh-hviti-riddarinn-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
 SUMMARY:HVÍTI RIDDARINN | Islantin cup | Alustava kierros | ✈️ | KH 
@@ -18,7 +179,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Islantin cup\nStadion: V
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260317-kh-hviti-riddarinn@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260317T200000Z
 DTEND:20260317T214500Z
 SUMMARY:KH 1-2 Hvíti riddarinn
@@ -27,7 +188,7 @@ LOCATION:Valsvöllur
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260330-njar-vik-hviti-riddarinn-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260330
 DTEND;VALUE=DATE:20260331
 SUMMARY:HVÍTI RIDDARINN | Islantin cup | Kuudestoistaosavälierät | ✈
@@ -37,7 +198,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · Islantin cup\nStadion: N
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260330-njar-vik-hviti-riddarinn@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260330T190000Z
 DTEND:20260330T204500Z
 SUMMARY:Njarðvík 5-2 Hvíti riddarinn

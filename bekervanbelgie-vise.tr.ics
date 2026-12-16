@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Visé · Belçika Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-vise-oh-leuven-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:VISÉ | Belçika Kupası | 6. tur | 🏟️ | OH Leuven 🇧🇪
+DESCRIPTION:Başlama: 20:00 (Europe/Madrid) · Belçika Kupası\nStadyum: S
+ tade de la Cité de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-vise-oh-leuven@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Visé 0-2 OH Leuven
+DESCRIPTION:Belçika Kupası
+LOCATION:Stade de la Cité de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-vise-dessel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:VISÉ | Belçika Kupası | Beşinci tur | 🏟️ | Dessel 🇧🇪
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belçika Kupası\nStadyum: S
+ tade de la Cité de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-vise-dessel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Visé 1-2 Dessel
+DESCRIPTION:Belçika Kupası
+LOCATION:Stade de la Cité de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210904-vise-rwdm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:VISÉ | Belçika Kupası | Beşinci tur | 🏟️ | RWDM 🇧🇪
+DESCRIPTION:Başlama: 19:30 (Europe/Madrid) · Belçika Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210904-vise-rwdm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210904T173000Z
+DTEND:20210904T191500Z
+SUMMARY:Visé 0-1 RWDM
+DESCRIPTION:Belçika Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230910-vise-lommel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:VISÉ | Belçika Kupası | Altıncı tur | 🏟️ | Lommel 🇧
+ 🇪
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belçika Kupası\nStadyum: S
+ tade de la Cite de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230910-vise-lommel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230910T140000Z
+DTEND:20230910T154500Z
+SUMMARY:Visé 2-0 Lommel
+DESCRIPTION:Belçika Kupası
+LOCATION:Stade de la Cite de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231101-vise-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:VISÉ | Belçika Kupası | Yedinci tur | 🏟️ | Genk 🇧🇪
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belçika Kupası\nStadyum: S
+ tade de la Cité de l'Oie\, Visé
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231101-vise-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T150000Z
+DTEND:20231101T164500Z
+SUMMARY:Visé 0-4 Genk
+DESCRIPTION:Belçika Kupası
+LOCATION:Stade de la Cité de l'Oie\, Visé
+END:VEVENT
+END:VCALENDAR

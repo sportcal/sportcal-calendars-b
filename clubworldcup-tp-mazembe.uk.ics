@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TP Mazembe · Клубний чемпіонат світу
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101210
+DTEND;VALUE=DATE:20101211
+SUMMARY:TP MAZEMBE | Клубний чемпіонат світу | Чве
+ ртьфінали | 🏟️ | Pachuca
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Mohammed Bin Zayed Stadi
+ um\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101210T160000Z
+DTEND:20101210T174500Z
+SUMMARY:TP Mazembe 1-0 Pachuca
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101214-tp-mazembe-internacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101214
+DTEND;VALUE=DATE:20101215
+SUMMARY:TP MAZEMBE | Клубний чемпіонат світу | Пів
+ фінали | 🏟️ | Internacional
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Mohammed Bin Zayed Stadi
+ um\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101214-tp-mazembe-internacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101214T160000Z
+DTEND:20101214T174500Z
+SUMMARY:TP Mazembe 2-0 Internacional
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101218-tp-mazembe-internazionale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101218
+DTEND;VALUE=DATE:20101219
+SUMMARY:TP MAZEMBE | Клубний чемпіонат світу | Фін
+ ал | 🏟️ | Internazionale
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Zayed Sports City Stadiu
+ m\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101218-tp-mazembe-internazionale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101218T170000Z
+DTEND:20101218T184500Z
+SUMMARY:TP Mazembe 0-3 Internazionale
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-tp-mazembe-sanfrecce-hiroshima-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:TP MAZEMBE | Клубний чемпіонат світу | Чве
+ ртьфінали | 🏟️ | Sanfrecce Hiroshima
+DESCRIPTION:Початок: 11:30 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-tp-mazembe-sanfrecce-hiroshima@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151213T103000Z
+DTEND:20151213T121500Z
+SUMMARY:TP Mazembe 0-3 Sanfrecce Hiroshima
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-america-tp-mazembe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:TP MAZEMBE | Клубний чемпіонат світу | Match f
+ or fifth place | ✈️ | América
+DESCRIPTION:Початок: 08:30 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-america-tp-mazembe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T073000Z
+DTEND:20151216T091500Z
+SUMMARY:América 2-1 TP Mazembe
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+END:VCALENDAR

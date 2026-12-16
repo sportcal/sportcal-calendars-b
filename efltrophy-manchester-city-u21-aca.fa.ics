@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Manchester City U21 (ACA) · جام ای‌اف‌ال
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20181204-barnsley-l1-manchester-city-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:MANCHESTER CITY U21 (ACA) | جام ای‌اف‌ال | بخش شم
+ الی | ✈️ | Barnsley (L1) 🇬🇧
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Oakwell\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181204-barnsley-l1-manchester-city-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T193000Z
+DTEND:20181204T211500Z
+SUMMARY:Barnsley (L1) 3-3 Manchester City U21 (ACA)
+DESCRIPTION:جام ای‌اف‌ال\nManchester City U21 (ACA) won 5–3 
+ on penalties.
+LOCATION:Oakwell\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-rochdale-l1-manchester-city-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:MANCHESTER CITY U21 (ACA) | جام ای‌اف‌ال | بخش شم
+ الی | ✈️ | Rochdale (L1) 🇬🇧
+DESCRIPTION:جام ای‌اف‌ال\nورزشگاه: Spotland Stadium\, R
+ ochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-rochdale-l1-manchester-city-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:Rochdale (L1) 2-4 Manchester City U21 (ACA)
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-sunderland-l1-manchester-city-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190122
+DTEND;VALUE=DATE:20190123
+SUMMARY:MANCHESTER CITY U21 (ACA) | جام ای‌اف‌ال | Round 4 / Q
+ uarter-finals | ✈️ | Sunderland (L1) 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-sunderland-l1-manchester-city-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190122T194500Z
+DTEND:20190122T213000Z
+SUMMARY:Sunderland (L1) 2-0 Manchester City U21 (ACA)
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+END:VCALENDAR

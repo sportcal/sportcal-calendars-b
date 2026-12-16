@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hebei China Fortune · Кубок Англії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20150708-hebei-china-fortune-jiangsu-guoxin-sainty-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150708
+DTEND;VALUE=DATE:20150709
+SUMMARY:HEBEI CHINA FORTUNE | Кубок Англії | Четвертий 
+ раунд | 🏟️ | Jiangsu Guoxin-Sainty 🇨🇳
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150708-hebei-china-fortune-jiangsu-guoxin-sainty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150708T120000Z
+DTEND:20150708T134500Z
+SUMMARY:Hebei China Fortune 1-2 Jiangsu Guoxin-Sainty
+DESCRIPTION:Кубок Китаю
+LOCATION:Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:HEBEI CHINA FORTUNE | Кубок Англії | Другий рау
+ нд | ✈️ | Guangxi Longguida 🇨🇳
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Guangxi Sports Center\, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T120000Z
+DTEND:20160415T134500Z
+SUMMARY:Guangxi Longguida 0-2 Hebei China Fortune
+DESCRIPTION:Кубок Китаю
+LOCATION:Guangxi Sports Center\, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-hebei-china-fortune-shanghai-shenxin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160513
+DTEND;VALUE=DATE:20160514
+SUMMARY:HEBEI CHINA FORTUNE | Кубок Англії | Третій рау
+ нд | 🏟️ | Shanghai Shenxin 🇨🇳
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-hebei-china-fortune-shanghai-shenxin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160513T120000Z
+DTEND:20160513T134500Z
+SUMMARY:Hebei China Fortune 0-0 Shanghai Shenxin
+DESCRIPTION:Кубок Китаю\nHebei China Fortune won 2–1 on penalti
+ es.
+LOCATION:Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shenzhen-fc-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:HEBEI CHINA FORTUNE | Кубок Англії | Третій рау
+ нд | ✈️ | Shenzhen FC 🇨🇳
+DESCRIPTION:Початок: 13:30 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Shenzhen Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shenzhen-fc-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T113000Z
+DTEND:20170502T131500Z
+SUMMARY:Shenzhen FC 0-1 Hebei China Fortune
+DESCRIPTION:Кубок Китаю
+LOCATION:Shenzhen Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-guangzhou-evergrande-taobao-hebei-china-fortune-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170621
+DTEND;VALUE=DATE:20170622
+SUMMARY:HEBEI CHINA FORTUNE | Кубок Англії | Четвертий 
+ раунд | ✈️ | Guangzhou Evergrande Taobao 🇨🇳
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-guangzhou-evergrande-taobao-hebei-china-fortune@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170621T120000Z
+DTEND:20170621T134500Z
+SUMMARY:Guangzhou Evergrande Taobao 1-0 Hebei China Fortune
+DESCRIPTION:Кубок Китаю
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200919-wuhan-zall-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200919
+DTEND;VALUE=DATE:20200920
+SUMMARY:HEBEI CHINA FORTUNE | Кубок Англії | Перший рау
+ нд | ✈️ | Wuhan Zall 🇨🇳
+DESCRIPTION:Початок: 12:00 (Europe/Madrid) · Кубок Китаю\
+ nСтадіон: Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200919-wuhan-zall-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200919T100000Z
+DTEND:20200919T114500Z
+SUMMARY:Wuhan Zall 1-1 Hebei China Fortune
+DESCRIPTION:Кубок Китаю\nWuhan Zall won 4–3 on penalties.
+LOCATION:Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+END:VCALENDAR

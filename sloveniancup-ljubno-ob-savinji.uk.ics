@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ljubno ob Savinji · Кубок Словенії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-sampion-ljubno-ob-savinji-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:LJUBNO OB SAVINJI | Кубок Словенії | MNZ Celje | ✈
+ ️ | Šampion 🇸🇮
+DESCRIPTION:Початок: 19:30 (Europe/Madrid) · Кубок Слове
+ нії\nСтадіон: Olimp Stadium\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-sampion-ljubno-ob-savinji@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T173000Z
+DTEND:20220824T191500Z
+SUMMARY:Šampion 8-0 Ljubno ob Savinji
+DESCRIPTION:Кубок Словенії
+LOCATION:Olimp Stadium\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-smarje-pri-jelsah-ljubno-ob-savinji-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:LJUBNO OB SAVINJI | Кубок Словенії | Перший ра
+ унд | ✈️ | Šmarje pri Jelšah 🇸🇮
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-smarje-pri-jelsah-ljubno-ob-savinji@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Šmarje pri Jelšah 1-1 Ljubno ob Savinji
+DESCRIPTION:Кубок Словенії\nŠmarje pri Jelšah won 4–3 on p
+ enalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-zrece-ljubno-ob-savinji-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:LJUBNO OB SAVINJI | Кубок Словенії | MNZ Celje | ✈
+ ️ | Zreče 🇸🇮
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-zrece-ljubno-ob-savinji@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Zreče 3-0 Ljubno ob Savinji
+DESCRIPTION:Кубок Словенії
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sweden · Women's Euro
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefawomenseuro-20250704-denmark-sweden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250704
+DTEND;VALUE=DATE:20250705
+SUMMARY:SWEDEN | Women's Euro | گروه C | ✈️ | Denmark
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام ملت‌های زن
+ ان اروپا\nورزشگاه: Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250704-denmark-sweden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250704T160000Z
+DTEND:20250704T174500Z
+SUMMARY:Denmark 0-1 Sweden
+DESCRIPTION:جام ملت‌های زنان اروپا
+LOCATION:Stade de Genève\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250708-poland-sweden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250708
+DTEND;VALUE=DATE:20250709
+SUMMARY:SWEDEN | Women's Euro | گروه C | ✈️ | Poland
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام ملت‌های زن
+ ان اروپا\nورزشگاه: Allmend Stadion Luzern\, Lucerne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250708-poland-sweden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250708T190000Z
+DTEND:20250708T204500Z
+SUMMARY:Poland 0-3 Sweden
+DESCRIPTION:جام ملت‌های زنان اروپا
+LOCATION:Allmend Stadion Luzern\, Lucerne
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250712-sweden-germany-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250712
+DTEND;VALUE=DATE:20250713
+SUMMARY:SWEDEN | Women's Euro | گروه C | 🏟️ | Germany
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام ملت‌های زن
+ ان اروپا\nورزشگاه: Stadion Letzigrund\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250712-sweden-germany@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250712T190000Z
+DTEND:20250712T204500Z
+SUMMARY:Sweden 4-1 Germany
+DESCRIPTION:جام ملت‌های زنان اروپا
+LOCATION:Stadion Letzigrund\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250717-sweden-england-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250717
+DTEND;VALUE=DATE:20250718
+SUMMARY:SWEDEN | Women's Euro | یک‌چهارم نهایی | 🏟️ | En
+ gland
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام ملت‌های زن
+ ان اروپا\nورزشگاه: Stadion Letzigrund\, Zurich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefawomenseuro-20250717-sweden-england@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250717T190000Z
+DTEND:20250717T204500Z
+SUMMARY:Sweden 2-2 England
+DESCRIPTION:جام ملت‌های زنان اروپا\nEngland won 3–2 o
+ n penalties.
+LOCATION:Stadion Letzigrund\, Zurich
+END:VEVENT
+END:VCALENDAR

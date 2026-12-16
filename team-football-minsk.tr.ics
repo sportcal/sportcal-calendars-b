@@ -4,11 +4,758 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Minsk · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Premier League.
-X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
+X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Belarusian Super Cup\
+ , Premier League.
+X-SPORTCAL-COMBINED:belarusiancup,belarusiansupercup,premierleagueby
+BEGIN:VEVENT
+UID:belarusiancup-20100717-slutsksakhar-slutsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Slutsksakhar Sluts
+ k 🇧🇾
+DESCRIPTION:Belarus Kupası\nStadyum: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-slutsksakhar-slutsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:Slutsksakhar Slutsk 0-7 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-minsk-dsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | 🏟️ | DSK Gomel 🇧
+ 🇾
+DESCRIPTION:Belarus Kupası\nStadyum: Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-minsk-dsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Minsk 3-1 DSK Gomel
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110302-belshina-bobruisk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - İlk maç | ✈️ | B
+ elshina Bobruisk 🇧🇾
+DESCRIPTION:Belarus Kupası\nStadyum: SDYuSShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110302-belshina-bobruisk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:Belshina Bobruisk 0-1 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:SDYuSShOR-7 Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110306-minsk-belshina-bobruisk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - Rövanş maçı | 🏟
+ ️ | Belshina Bobruisk 🇧🇾
+DESCRIPTION:Belarus Kupası\nStadyum: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110306-minsk-belshina-bobruisk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:Minsk 0-2 Belshina Bobruisk
+DESCRIPTION:Belarus Kupası
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110817-partizan-2-minsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Partizan-2 Minsk 
+ 🇧🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: To
+ rpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110817-partizan-2-minsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110817T150000Z
+DTEND:20110817T164500Z
+SUMMARY:Partizan-2 Minsk 2-4 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20111113-minsk-belshina-bobruisk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111113
+DTEND;VALUE=DATE:20111114
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | 🏟️ | Belshina Bobruisk
+  🇧🇾
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Belarus Kupası\nStadyum: To
+ rpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20111113-minsk-belshina-bobruisk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111113T110000Z
+DTEND:20111113T124500Z
+SUMMARY:Minsk 3-0 Belshina Bobruisk
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120318-skvich-minsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120318
+DTEND;VALUE=DATE:20120319
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller | ✈️ | SKVICH Minsk 
+ 🇧🇾
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Fo
+ otball Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120318-skvich-minsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120318T120000Z
+DTEND:20120318T134500Z
+SUMMARY:SKVICH Minsk 2-3 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120425-neman-grodno-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120425
+DTEND;VALUE=DATE:20120426
+SUMMARY:MINSK | Belarus Kupası | Yarı finaller | ✈️ | Neman Grodno 
+ 🇧🇾
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Ne
+ man Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120425-neman-grodno-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120425T153000Z
+DTEND:20120425T171500Z
+SUMMARY:Neman Grodno 0-2 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120520-minsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:MINSK | Belarus Kupası | Final | 🏟️ | Naftan Novopolotsk 🇧
+ 🇾
+DESCRIPTION:Belarus Kupası\nStadyum: Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120520-minsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:Minsk 2-2 Naftan Novopolotsk
+DESCRIPTION:Belarus Kupası\nNaftan Novopolotsk won 4–3 on penalties.
+LOCATION:Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-isloch-minsk-raion-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120721
+DTEND;VALUE=DATE:20120722
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Isloch Minsk Raion
+  🇧🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: RC
+ OP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-isloch-minsk-raion-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120721T150000Z
+DTEND:20120721T164500Z
+SUMMARY:Isloch Minsk Raion 0-3 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20121011-gorodeya-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121011
+DTEND;VALUE=DATE:20121012
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | ✈️ | Gorodeya 🇧🇾
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Go
+ rodeya Stadium\, Gorodeya
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20121011-gorodeya-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121011T120000Z
+DTEND:20121011T134500Z
+SUMMARY:Gorodeya 0-2 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Gorodeya Stadium\, Gorodeya
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130317-minsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller | 🏟️ | Gomel 🇧
+ 🇾
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Fo
+ otball Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130317-minsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130317T163000Z
+DTEND:20130317T181500Z
+SUMMARY:Minsk 3-2 Gomel
+DESCRIPTION:Belarus Kupası
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130403-minsk-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130403
+DTEND;VALUE=DATE:20130404
+SUMMARY:MINSK | Belarus Kupası | Yarı finaller | 🏟️ | Torpedo-BelAZ 
+ Zhodino 🇧🇾
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Belarus Kupası\nStadyum: KF
+ P Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130403-minsk-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130403T120000Z
+DTEND:20130403T134500Z
+SUMMARY:Minsk 1-0 Torpedo-BelAZ Zhodino
+DESCRIPTION:Belarus Kupası
+LOCATION:KFP Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130526-dinamo-minsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:MINSK | Belarus Kupası | Final | ✈️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Belarus Kupası\nStadyum: Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130526-dinamo-minsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:Dinamo Minsk 1-1 Minsk
+DESCRIPTION:Belarus Kupası\nMinsk won 4–1 on penalties.
+LOCATION:Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130907-minsk-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | 🏟️ | Polotsk 🇧🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Kupası\nStadyum: To
+ rpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130907-minsk-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130907T130000Z
+DTEND:20130907T144500Z
+SUMMARY:Minsk 6-0 Polotsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20140315-bate-borisov-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:MINSK | Belarus Süper Kupası | Final | ✈️ | BATE Borisov 🇧
+ 🇾
+DESCRIPTION:Belarus Süper Kupası\nStadyum: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20140315-bate-borisov-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:BATE Borisov 1-0 Minsk
+DESCRIPTION:Belarus Süper Kupası
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140322-minsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140322
+DTEND;VALUE=DATE:20140323
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller | 🏟️ | Gorodeya 
+ 🇧🇾
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Belarus Kupası\nStadyum: KF
+ P Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140322-minsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140322T110000Z
+DTEND:20140322T124500Z
+SUMMARY:Minsk 3-1 Gorodeya
+DESCRIPTION:Belarus Kupası
+LOCATION:KFP Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140415-minsk-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140415
+DTEND;VALUE=DATE:20140416
+SUMMARY:MINSK | Belarus Kupası | Yarı finaller | 🏟️ | Neman Grodno 
+ 🇧🇾
+DESCRIPTION:Başlama: 15:30 (Europe/Madrid) · Belarus Kupası\nStadyum: To
+ rpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140415-minsk-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140415T133000Z
+DTEND:20140415T151500Z
+SUMMARY:Minsk 1-3 Neman Grodno
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-zvezda-bgu-minsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Zvezda-BGU Minsk 
+ 🇧🇾
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Belarus Kupası\nStadyum: To
+ rpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-zvezda-bgu-minsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140726T113000Z
+DTEND:20140726T131500Z
+SUMMARY:Zvezda-BGU Minsk 1-0 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-gorodeya-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu - İlk maç | ✈️ | Gorode
+ ya 🇧🇾
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Go
+ rodeya Stadium\, Gorodeya
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-gorodeya-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T143000Z
+DTEND:20150718T161500Z
+SUMMARY:Gorodeya 0-0 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Gorodeya Stadium\, Gorodeya
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-minsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu - Rövanş maçı | 🏟️ |
+  Gorodeya 🇧🇾
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-minsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T163000Z
+DTEND:20150801T181500Z
+SUMMARY:Minsk 2-0 Gorodeya
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150908-minsk-slavia-mozyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150908
+DTEND;VALUE=DATE:20150909
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu - İlk maç | 🏟️ | Slavi
+ a Mozyr 🇧🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150908-minsk-slavia-mozyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150908T150000Z
+DTEND:20150908T164500Z
+SUMMARY:Minsk 2-1 Slavia Mozyr
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151115-slavia-mozyr-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu - Rövanş maçı | ✈️ | 
+ Slavia Mozyr 🇧🇾
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Yu
+ nost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151115-slavia-mozyr-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151115T110000Z
+DTEND:20151115T124500Z
+SUMMARY:Slavia Mozyr 3-2 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-minsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160319
+DTEND;VALUE=DATE:20160320
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - İlk maç | 🏟️ | 
+ Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-minsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160319T100000Z
+DTEND:20160319T114500Z
+SUMMARY:Minsk 2-0 Shakhtyor Soligorsk
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-shakhtyor-soligorsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - Rövanş maçı | ✈
+ ️ | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Kupası\nStadyum: St
+ roitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-shakhtyor-soligorsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T153000Z
+DTEND:20160406T171500Z
+SUMMARY:Shakhtyor Soligorsk 0-0 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Stroitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-torpedo-belaz-zhodino-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:MINSK | Belarus Kupası | Yarı finaller - İlk maç | ✈️ | Tor
+ pedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Belarus Kupası\nStadyum: To
+ rpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-torpedo-belaz-zhodino-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160420T170000Z
+DTEND:20160420T184500Z
+SUMMARY:Torpedo-BelAZ Zhodino 1-1 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-minsk-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:MINSK | Belarus Kupası | Yarı finaller - Rövanş maçı | 🏟
+ ️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-minsk-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T150000Z
+DTEND:20160504T164500Z
+SUMMARY:Minsk 0-1 Torpedo-BelAZ Zhodino
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160706-orsha-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160706
+DTEND;VALUE=DATE:20160707
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Orsha 🇧🇾
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Ci
+ ty Stadium\, Orsha
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160706-orsha-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160706T153000Z
+DTEND:20160706T171500Z
+SUMMARY:Orsha 0-4 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:City Stadium\, Orsha
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-baranovichi-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | ✈️ | Baranovichi 🇧
+ 🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Lo
+ komotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-baranovichi-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T130000Z
+DTEND:20160921T144500Z
+SUMMARY:Baranovichi 2-3 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-minsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - İlk maç | 🏟️ | 
+ BATE Borisov 🇧🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-minsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170315T150000Z
+DTEND:20170315T164500Z
+SUMMARY:Minsk 0-1 BATE Borisov
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-bate-borisov-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170319
+DTEND;VALUE=DATE:20170320
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - Rövanş maçı | ✈
+ ️ | BATE Borisov 🇧🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Bo
+ risov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-bate-borisov-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170319T160000Z
+DTEND:20170319T174500Z
+SUMMARY:BATE Borisov 2-1 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170705-volna-pinsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170705
+DTEND;VALUE=DATE:20170706
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Volna Pinsk 🇧
+ 🇾
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Vo
+ lna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170705-volna-pinsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170705T153000Z
+DTEND:20170705T171500Z
+SUMMARY:Volna Pinsk 0-1 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170722-neman-grodno-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | ✈️ | Neman Grodno 🇧
+ 🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Ne
+ man Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170722-neman-grodno-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T150000Z
+DTEND:20170722T164500Z
+SUMMARY:Neman Grodno 1-0 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180727-lida-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180727
+DTEND;VALUE=DATE:20180728
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Lida 🇧🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Yu
+ nost Stadium\, Lida
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180727-lida-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180727T150000Z
+DTEND:20180727T164500Z
+SUMMARY:Lida 0-3 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Yunost Stadium\, Lida
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180812-dinamo-minsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | ✈️ | Dinamo Minsk 🇧
+ 🇾
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Di
+ namo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180812-dinamo-minsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180812T163000Z
+DTEND:20180812T181500Z
+SUMMARY:Dinamo Minsk 2-0 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200905-ostrovets-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Ostrovets 🇧🇾
+DESCRIPTION:Belarus Kupası\nStadyum: City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200905-ostrovets-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:Ostrovets 0-3 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201003-rukh-brest-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201003
+DTEND;VALUE=DATE:20201004
+SUMMARY:MINSK | Belarus Kupası | Son 16 turu | ✈️ | Rukh Brest 🇧
+ 🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Belarus Kupası\nStadyum: OS
+ K Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201003-rukh-brest-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201003T130000Z
+DTEND:20201003T144500Z
+SUMMARY:Rukh Brest 0-3 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:OSK Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210306-minsk-isloch-minsk-raion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - İlk maç | 🏟️ | 
+ Isloch Minsk Raion 🇧🇾
+DESCRIPTION:Başlama: 12:30 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210306-minsk-isloch-minsk-raion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210306T113000Z
+DTEND:20210306T131500Z
+SUMMARY:Minsk 1-1 Isloch Minsk Raion
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210406-isloch-minsk-raion-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210406
+DTEND;VALUE=DATE:20210407
+SUMMARY:MINSK | Belarus Kupası | Çeyrek finaller - Rövanş maçı | ✈
+ ️ | Isloch Minsk Raion 🇧🇾
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Belarus Kupası\nStadyum: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210406-isloch-minsk-raion-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210406T160000Z
+DTEND:20210406T174500Z
+SUMMARY:Isloch Minsk Raion 0-0 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210622-dnepr-mogilev-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:MINSK | Belarus Kupası | Üçüncü tur | ✈️ | Dnepr Mogilev 
+ 🇧🇾
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Sp
+ artak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210622-dnepr-mogilev-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210622T170000Z
+DTEND:20210622T184500Z
+SUMMARY:Dnepr Mogilev 2-1 Minsk
+DESCRIPTION:Belarus Kupası
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260320-minsk-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:MINSK | Belarus Premier Ligi | H1 | 🏟️ | Arsenal Dzerzhinsk 
@@ -17,7 +764,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260320-minsk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Minsk 1-1 Arsenal Dzerzhinsk
@@ -25,7 +772,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260405-minsk-gomel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:MINSK | Belarus Premier Ligi | H17 | 🏟️ | Gomel 🇧🇾
@@ -33,7 +780,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260405-minsk-gomel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:Minsk 2-0 Gomel
@@ -41,7 +788,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-minsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:MINSK | Belarus Premier Ligi | H3 | 🏟️ | Neman Grodno 🇧🇾
@@ -49,7 +796,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-minsk-neman-grodno@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Minsk 0-1 Neman Grodno
@@ -57,7 +804,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-vitebsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:MINSK | Belarus Premier Ligi | H4 | ✈️ | Vitebsk 🇧🇾
@@ -65,7 +812,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-vitebsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Vitebsk 2-0 Minsk
@@ -73,7 +820,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-minsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:MINSK | Belarus Premier Ligi | H5 | 🏟️ | BATE Borisov 🇧🇾
@@ -81,7 +828,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-minsk-bate-borisov@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Minsk 1-0 BATE Borisov
@@ -89,7 +836,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:MINSK | Belarus Premier Ligi | H6 | 🏟️ | Naftan Novopolotsk 
@@ -98,7 +845,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Minsk 4-2 Naftan Novopolotsk
@@ -106,7 +853,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-slavia-mozyr-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:MINSK | Belarus Premier Ligi | H7 | ✈️ | Slavia Mozyr 🇧🇾
@@ -114,7 +861,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-slavia-mozyr-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Slavia Mozyr 1-2 Minsk
@@ -123,7 +870,7 @@ LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-minsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:MINSK | Belarus Premier Ligi | H8 | 🏟️ | Belshina Bobruisk 
@@ -132,7 +879,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260515-minsk-belshina-bobruisk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Minsk 5-1 Belshina Bobruisk
@@ -140,7 +887,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-torpedo-belaz-zhodino-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:MINSK | Belarus Premier Ligi | H9 | ✈️ | Torpedo-BelAZ Zhodino 
@@ -149,7 +896,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-torpedo-belaz-zhodino-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 Minsk
@@ -158,7 +905,7 @@ LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-minsk-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:MINSK | Belarus Premier Ligi | H10 | 🏟️ | Isloch Minsk Raion 
@@ -167,7 +914,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-minsk-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Minsk 1-1 Isloch Minsk Raion
@@ -175,7 +922,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-baranovichi-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:MINSK | Belarus Premier Ligi | H11 | ✈️ | Baranovichi 🇧🇾
@@ -183,7 +930,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-baranovichi-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Baranovichi 2-1 Minsk
@@ -191,7 +938,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-minsk-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:MINSK | Belarus Premier Ligi | H12 | 🏟️ | Maxline Vitebsk 🇧
@@ -200,7 +947,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-minsk-maxline-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Minsk 2-2 Maxline Vitebsk
@@ -208,7 +955,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-dynamo-brest-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:MINSK | Belarus Premier Ligi | H13 | ✈️ | Dynamo Brest 🇧🇾
@@ -216,7 +963,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-dynamo-brest-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Dynamo Brest 0-0 Minsk
@@ -225,7 +972,7 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260702-minsk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:MINSK | Belarus Premier Ligi | H14 | 🏟️ | Dinamo Minsk 🇧
@@ -234,7 +981,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260702-minsk-dinamo-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:Minsk 0-3 Dinamo Minsk
@@ -242,7 +989,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260710-dnepr-mogilev-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:MINSK | Belarus Premier Ligi | H15 | ✈️ | Dnepr Mogilev 🇧
@@ -251,7 +998,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260710-dnepr-mogilev-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:Dnepr Mogilev 1-2 Minsk
@@ -260,7 +1007,7 @@ LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-smorgon-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:MINSK | Belarus Kupası | Son 32 turu | ✈️ | Smorgon 🇧🇾
@@ -269,7 +1016,7 @@ DESCRIPTION:Başlama: 04:30 (Europe/Madrid) · Belarus Kupası\nStadyum: Yu
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-smorgon-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T023000Z
 DTEND:20260718T041500Z
 SUMMARY:Smorgon 3-4 Minsk
@@ -278,7 +1025,7 @@ LOCATION:Yunost Stadium\, Smarhon
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-belshina-bobruisk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260724T230000Z
 DTEND:20260725T004500Z
 SUMMARY:Belshina Bobruisk 1-2 Minsk
@@ -287,7 +1034,7 @@ LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-belshina-bobruisk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:MINSK | Belarus Kupası | Son 16 turu | ✈️ | Belshina Bobruisk 
@@ -297,7 +1044,7 @@ DESCRIPTION:Başlama: 01:00 (Europe/Madrid) · Belarus Kupası\nStadyum: Sp
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260801-arsenal-dzerzhinsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:MINSK | Belarus Premier Ligi | H16 | ✈️ | Arsenal Dzerzhinsk 
@@ -306,7 +1053,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260801-arsenal-dzerzhinsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Arsenal Dzerzhinsk 1-2 Minsk
@@ -315,7 +1062,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260809-gomel-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:MINSK | Belarus Premier Ligi | H2 | ✈️ | Gomel 🇧🇾
@@ -323,7 +1070,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260809-gomel-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Gomel 0-1 Minsk
@@ -332,7 +1079,7 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-neman-grodno-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:MINSK | Belarus Premier Ligi | H18 | ✈️ | Neman Grodno 🇧🇾
@@ -340,7 +1087,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-neman-grodno-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Neman Grodno 2-1 Minsk
@@ -349,7 +1096,7 @@ LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260821-minsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:MINSK | Belarus Premier Ligi | H19 | 🏟️ | Vitebsk 🇧🇾
@@ -357,7 +1104,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260821-minsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Minsk 0-1 Vitebsk
@@ -365,7 +1112,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-bate-borisov-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MINSK | Belarus Premier Ligi | H20 | ✈️ | BATE Borisov 🇧🇾
@@ -373,7 +1120,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-bate-borisov-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BATE Borisov 2-1 Minsk
@@ -382,7 +1129,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:MINSK | Belarus Premier Ligi | H21 | ✈️ | Naftan Novopolotsk 
@@ -391,7 +1138,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Naftan Novopolotsk 0-3 Minsk
@@ -400,7 +1147,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260911-minsk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:MINSK | Belarus Premier Ligi | H22 | 🏟️ | Slavia Mozyr 🇧
@@ -409,7 +1156,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260911-minsk-slavia-mozyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Minsk 1-0 Slavia Mozyr
@@ -417,7 +1164,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260918-belshina-bobruisk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:MINSK | Belarus Premier Ligi | H23 | ✈️ | Belshina Bobruisk 
@@ -426,7 +1173,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260918-belshina-bobruisk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Belshina Bobruisk 2-0 Minsk
@@ -435,7 +1182,7 @@ LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-minsk-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:MINSK | Belarus Premier Ligi | H24 | 🏟️ | Torpedo-BelAZ Zhodin
@@ -444,7 +1191,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-minsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Minsk 0-1 Torpedo-BelAZ Zhodino
@@ -452,7 +1199,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261017-isloch-minsk-raion-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:MINSK | Belarus Premier Ligi | H25 | ✈️ | Isloch Minsk Raion 
@@ -462,7 +1209,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Olympic Sports and Recreation Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261017-isloch-minsk-raion-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Isloch Minsk Raion 4-2 Minsk
@@ -471,7 +1218,7 @@ LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261023-minsk-baranovichi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:MINSK | Belarus Premier Ligi | H26 | 🏟️ | Baranovichi 🇧🇾
@@ -479,7 +1226,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261023-minsk-baranovichi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Minsk 1-3 Baranovichi
@@ -487,7 +1234,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-maxline-vitebsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:MINSK | Belarus Premier Ligi | H27 | ✈️ | Maxline Vitebsk 🇧
@@ -496,7 +1243,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261101-maxline-vitebsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Maxline Vitebsk 4-0 Minsk
@@ -505,7 +1252,7 @@ LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261108-minsk-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:MINSK | Belarus Premier Ligi | H28 | 🏟️ | Dynamo Brest 🇧
@@ -514,7 +1261,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261108-minsk-dynamo-brest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Minsk 2-2 Dynamo Brest
@@ -522,7 +1269,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-dinamo-minsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:MINSK | Belarus Premier Ligi | H29 | ✈️ | Dinamo Minsk 🇧🇾
@@ -530,7 +1277,7 @@ DESCRIPTION:Belarus Premier Ligi\nStadyum: National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261122-dinamo-minsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Dinamo Minsk 4-0 Minsk
@@ -539,7 +1286,7 @@ LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-minsk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:MINSK | Belarus Premier Ligi | H30 | 🏟️ | Dnepr Mogilev 🇧
@@ -548,7 +1295,7 @@ DESCRIPTION:Belarus Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-minsk-dnepr-mogilev@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Minsk 0-2 Dnepr Mogilev

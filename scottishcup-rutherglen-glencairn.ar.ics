@@ -7,9 +7,127 @@ X-WR-CALNAME:Rutherglen Glencairn · كأس اسكتلندا
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20220827-rutherglen-glencairn-kilwinning-rangers-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور التمهيدي 
+ | 🏟️ | Kilwinning Rangers 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس اسك
+ تلندا\nالملعب: Hamish B Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-rutherglen-glencairn-kilwinning-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T130000Z
+DTEND:20220827T144500Z
+SUMMARY:Rutherglen Glencairn 2-2 Kilwinning Rangers
+DESCRIPTION:كأس اسكتلندا
+LOCATION:Hamish B Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220903-kilwinning-rangers-rutherglen-glencairn-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220903
+DTEND;VALUE=DATE:20220904
+SUMMARY:RUTHERGLEN | كأس اسكتلندا | Replays | ✈️ | Kilwinnin
+ g Rangers 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس اسك
+ تلندا\nالملعب: Buffs Park\, Kilwinning
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220903-kilwinning-rangers-rutherglen-glencairn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220903T130000Z
+DTEND:20220903T144500Z
+SUMMARY:Kilwinning Rangers 2-1 Rutherglen Glencairn
+DESCRIPTION:كأس اسكتلندا
+LOCATION:Buffs Park\, Kilwinning
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-penicuik-athletic-rutherglen-glencairn-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور التمهيدي 
+ الثاني | ✈️ | Penicuik Athletic 🇬🇧
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كأس اسك
+ تلندا\nالملعب: Montgomery Park\, Penicuik
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-penicuik-athletic-rutherglen-glencairn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T133000Z
+DTEND:20230902T151500Z
+SUMMARY:Penicuik Athletic 4-2 Rutherglen Glencairn
+DESCRIPTION:كأس اسكتلندا
+LOCATION:Montgomery Park\, Penicuik
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-rutherglen-glencairn-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور التمهيدي 
+ الثاني | 🏟️ | Hutchison Vale 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس اسك
+ تلندا\nالملعب: The Hamish B. Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-rutherglen-glencairn-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T130000Z
+DTEND:20240831T144500Z
+SUMMARY:Rutherglen Glencairn 2-0 Hutchison Vale
+DESCRIPTION:كأس اسكتلندا
+LOCATION:The Hamish B. Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-cowdenbeath-rutherglen-glencairn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور الأول | ✈
+ ️ | Cowdenbeath 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس اسك
+ تلندا\nالملعب: Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-cowdenbeath-rutherglen-glencairn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240928T140000Z
+DTEND:20240928T154500Z
+SUMMARY:Cowdenbeath 3-2 Rutherglen Glencairn
+DESCRIPTION:كأس اسكتلندا
+LOCATION:Central Park\, Cowdenbeath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-rutherglen-glencairn-newtongrange-star-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور التمهيدي 
+ الثاني | 🏟️ | Newtongrange Star 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس اسك
+ تلندا\nالملعب: The Hamish B Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-rutherglen-glencairn-newtongrange-star@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250830T130000Z
+DTEND:20250830T144500Z
+SUMMARY:Rutherglen Glencairn 2-4 Newtongrange Star
+DESCRIPTION:كأس اسكتلندا
+LOCATION:The Hamish B Allan Stadium\, Rutherglen
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20260822-rutherglen-glencairn-dundonald-bluebell-dia@sportc
  al
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور التمهيدي 
@@ -19,7 +137,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس اسك
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260822-rutherglen-glencairn-dundonald-bluebell@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T130000Z
 DTEND:20260822T144500Z
 SUMMARY:Rutherglen Glencairn 2-0 Dundonald Bluebell
@@ -29,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260912-kirkintilloch-rob-roy-rutherglen-glencairn-dia@spo
  rtcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:RUTHERGLEN | كأس اسكتلندا | الدور التمهيدي 
@@ -41,7 +159,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260912-kirkintilloch-rob-roy-rutherglen-glencairn@sportca
  l
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Kirkintilloch Rob Roy 2-1 Rutherglen Glencairn

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lurgan Celtic · Northern Irelandn cup
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:nileaguecup-20130813-killymoon-rangers-lurgan-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:LURGAN CELTIC | Northern Irelandn cup | Ensimmäinen kierros | ✈
+ ️ | Killymoon Rangers 🇬🇧
+DESCRIPTION:Northern Irelandn cup
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130813-killymoon-rangers-lurgan-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130813
+DTEND;VALUE=DATE:20130814
+SUMMARY:Killymoon Rangers 3-3 Lurgan Celtic
+DESCRIPTION:Northern Irelandn cup
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-donegal-celtic-lurgan-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:LURGAN CELTIC | Northern Irelandn cup | Toinen kierros | ✈️ | D
+ onegal Celtic 🇬🇧
+DESCRIPTION:Northern Irelandn cup
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20130826-donegal-celtic-lurgan-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130826
+DTEND;VALUE=DATE:20130827
+SUMMARY:Donegal Celtic 1-2 Lurgan Celtic
+DESCRIPTION:Northern Irelandn cup
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20131015-bangor-lurgan-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131015
+DTEND;VALUE=DATE:20131016
+SUMMARY:LURGAN CELTIC | Northern Irelandn cup | Kolmas kierros | ✈️ | B
+ angor 🇬🇧
+DESCRIPTION:Northern Irelandn cup\nStadion: Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20131015-bangor-lurgan-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131015
+DTEND;VALUE=DATE:20131016
+SUMMARY:Bangor 8-1 Lurgan Celtic
+DESCRIPTION:Northern Irelandn cup
+LOCATION:Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-glebe-rangers-lurgan-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:LURGAN CELTIC | Northern Irelandn cup | Ensimmäinen kierros | ✈
+ ️ | Glebe Rangers 🇬🇧
+DESCRIPTION:Northern Irelandn cup
+END:VEVENT
+BEGIN:VEVENT
+UID:nileaguecup-20140812-glebe-rangers-lurgan-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140812
+DTEND;VALUE=DATE:20140813
+SUMMARY:Glebe Rangers 4-1 Lurgan Celtic
+DESCRIPTION:Northern Irelandn cup
+END:VEVENT
+END:VCALENDAR

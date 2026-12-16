@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marseille · סופר קאפ צרפתי
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tropheechampions-20100728-marseille-paris-saint-germain-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100728
+DTEND;VALUE=DATE:20100729
+SUMMARY:MARSEILLE | סופר קאפ צרפתי | גמר | 🏟️ | Paris S
+ aint-Germain 🇫🇷
+DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · סופר קאפ
+  צרפתי\nאצטדיון: Stade Olympique de Radès\, Tunis
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20100728-marseille-paris-saint-germain@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100728T184500Z
+DTEND:20100728T203000Z
+SUMMARY:Marseille 0-0 Paris Saint-Germain
+DESCRIPTION:סופר קאפ צרפתי\nMarseille won 5–4 on penalties.
+LOCATION:Stade Olympique de Radès\, Tunis
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20110727-lille-marseille-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110727
+DTEND;VALUE=DATE:20110728
+SUMMARY:MARSEILLE | סופר קאפ צרפתי | גמר | ✈️ | Lille 
+ 🇫🇷
+DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · סופר קאפ
+  צרפתי\nאצטדיון: Stade de Tanger\, Tanger
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20110727-lille-marseille@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110727T184500Z
+DTEND:20110727T203000Z
+SUMMARY:Lille 4-5 Marseille
+DESCRIPTION:סופר קאפ צרפתי
+LOCATION:Stade de Tanger\, Tanger
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20210113-paris-saint-germain-marseille-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210113
+DTEND;VALUE=DATE:20210114
+SUMMARY:MARSEILLE | סופר קאפ צרפתי | גמר | ✈️ | Paris Sa
+ int-Germain 🇫🇷
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · סופר קאפ
+  צרפתי\nאצטדיון: Stade Bollaert-Delelis\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20210113-paris-saint-germain-marseille@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210113T200000Z
+DTEND:20210113T214500Z
+SUMMARY:Paris Saint-Germain 2-1 Marseille
+DESCRIPTION:סופר קאפ צרפתי
+LOCATION:Stade Bollaert-Delelis\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20260108-paris-saint-germain-marseille-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+SUMMARY:MARSEILLE | סופר קאפ צרפתי | גמר | ✈️ | Paris Sa
+ int-Germain 🇫🇷
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · סופר קאפ
+  צרפתי\nאצטדיון: Jaber Al-Ahmad International Stadium\, Kuwait
+  City
+END:VEVENT
+BEGIN:VEVENT
+UID:tropheechampions-20260108-paris-saint-germain-marseille@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260108T180000Z
+DTEND:20260108T194500Z
+SUMMARY:Paris Saint-Germain 2-2 Marseille
+DESCRIPTION:סופר קאפ צרפתי\nParis Saint-Germain won 4–1 on pe
+ nalties.
+LOCATION:Jaber Al-Ahmad International Stadium\, Kuwait City
+END:VEVENT
+END:VCALENDAR

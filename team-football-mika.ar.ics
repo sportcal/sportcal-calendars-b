@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mika · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup.
+X-SPORTCAL-COMBINED:armeniancup,armeniansupercup
+BEGIN:VEVENT
+UID:armeniansupercup-20120924-mika-ulisses-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120924
+DTEND;VALUE=DATE:20120925
+SUMMARY:MIKA | كأس السوبر أرمينيا | النهائي | 🏟
+ ️ | Ulisses 🇦🇲
+DESCRIPTION:كأس السوبر أرمينيا\nالملعب: Vazgen Sargsy
+ an Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20120924-mika-ulisses@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120924
+DTEND;VALUE=DATE:20120925
+SUMMARY:Mika 0-0 Ulisses
+DESCRIPTION:كأس السوبر أرمينيا
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20150924-pyunik-mika-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:MIKA | كأس السوبر أرمينيا | النهائي | ✈️
+  | Pyunik 🇦🇲
+DESCRIPTION:كأس السوبر أرمينيا\nالملعب: Vazgen Sargsy
+ an Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20150924-pyunik-mika@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:Pyunik 3-0 Mika
+DESCRIPTION:كأس السوبر أرمينيا
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221005-mika-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:MIKA | كأس أرمينيا | الدور الأول | 🏟️ | Ga
+ ndzasar Kapan 🇦🇲
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: IDPHPA M/Field\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221005-mika-gandzasar-kapan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221005T110000Z
+DTEND:20221005T124500Z
+SUMMARY:Mika 1-2 Gandzasar Kapan
+DESCRIPTION:كأس أرمينيا
+LOCATION:IDPHPA M/Field\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231007-ecoville-mika-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:MIKA | كأس أرمينيا | الدور الأول | ✈️ | Eco
+ ville 🇦🇲
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231007-ecoville-mika@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231007T150000Z
+DTEND:20231007T164500Z
+SUMMARY:Ecoville 1-4 Mika
+DESCRIPTION:كأس أرمينيا
+LOCATION:FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231122-mika-kilikia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231122
+DTEND;VALUE=DATE:20231123
+SUMMARY:MIKA | كأس أرمينيا | الدور الثاني | 🏟️ | 
+ Kilikia 🇦🇲
+DESCRIPTION:ضربة البداية: 11:00 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231122-mika-kilikia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231122T100000Z
+DTEND:20231122T114500Z
+SUMMARY:Mika 1-2 Kilikia
+DESCRIPTION:كأس أرمينيا
+LOCATION:Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240822-mika-vayk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:MIKA | كأس أرمينيا | الدور الأول | 🏟️ | Va
+ yk 🇦🇲
+DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: RCCSD Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240822-mika-vayk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240822T123000Z
+DTEND:20240822T141500Z
+SUMMARY:Mika 2-1 Vayk
+DESCRIPTION:كأس أرمينيا
+LOCATION:RCCSD Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241001-mika-lernayin-artsakh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:MIKA | كأس أرمينيا | الدور الثاني | 🏟️ | 
+ Lernayin Artsakh 🇦🇲
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: RCCSD Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241001-mika-lernayin-artsakh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241001T110000Z
+DTEND:20241001T124500Z
+SUMMARY:Mika 0-2 Lernayin Artsakh
+DESCRIPTION:كأس أرمينيا
+LOCATION:RCCSD Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20260826-mika-bentonit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:MIKA | كأس أرمينيا | الدور التمهيدي | 🏟
+ ️ | Bentonit 🇦🇲
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: Armenia Sports Union Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20260826-mika-bentonit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260826T120000Z
+DTEND:20260826T134500Z
+SUMMARY:Mika 3-3 Bentonit
+DESCRIPTION:كأس أرمينيا\nBentonit won 3–2 on penalties.
+LOCATION:Armenia Sports Union Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261025-mika-avshar-ararat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:MIKA | كأس أرمينيا | دور الـ16 | 🏟️ | Avshar A
+ rarat 🇦🇲
+DESCRIPTION:ضربة البداية: 10:00 (Europe/Madrid) · كأس أرم
+ ينيا\nالملعب: Armenia Sports Union Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20261025-mika-avshar-ararat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261025T090000Z
+DTEND:20261025T104500Z
+SUMMARY:Mika 0-0 Avshar Ararat
+DESCRIPTION:كأس أرمينيا\nMika won 5–3 on penalties.
+LOCATION:Armenia Sports Union Stadium\, Yerevan
+END:VEVENT
+END:VCALENDAR

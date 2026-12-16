@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nekalan Pallo · Κύπελλο Φινλανδία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150118-nekalan-pallo-fc-rauma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150118
+DTEND;VALUE=DATE:20150119
+SUMMARY:NEKALAN PALLO | Κύπελλο Φινλανδία | Δεύτερο
+ ς γύρος | 🏟️ | FC Rauma 🇫🇮
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κύπελλο Φινλ
+ ανδία\nΣτάδιο: Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150118-nekalan-pallo-fc-rauma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150118T180000Z
+DTEND:20150118T194500Z
+SUMMARY:Nekalan Pallo 1-1 FC Rauma
+DESCRIPTION:Κύπελλο Φινλανδία\nNekalan Pallo won 4–2 on p
+ enalties.
+LOCATION:Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150228-nekalan-pallo-tamu-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:NEKALAN PALLO | Κύπελλο Φινλανδία | Τρίτος γ
+ ύρος | 🏟️ | TamU-K 🇫🇮
+DESCRIPTION:Έναρξη: 17:15 (Europe/Madrid) · Κύπελλο Φινλ
+ ανδία\nΣτάδιο: Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150228-nekalan-pallo-tamu-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150228T161500Z
+DTEND:20150228T180000Z
+SUMMARY:Nekalan Pallo 1-5 TamU-K
+DESCRIPTION:Κύπελλο Φινλανδία
+LOCATION:Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-kangasala-nekalan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:NEKALAN PALLO | Κύπελλο Φινλανδία | Ronda 0 | ✈
+ ️ | FC Kangasala 🇫🇮
+DESCRIPTION:Έναρξη: 14:45 (Europe/Madrid) · Κύπελλο Φινλ
+ ανδία\nΣτάδιο: Kauppi 2\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-fc-kangasala-nekalan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220226T134500Z
+DTEND:20220226T153000Z
+SUMMARY:FC Kangasala 2-2 Nekalan Pallo
+DESCRIPTION:Κύπελλο Φινλανδία\nFC Kangasala won 3–2 on pe
+ nalties.
+LOCATION:Kauppi 2\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-nekalan-pallo-toejoen-veikot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:NEKALAN PALLO | Κύπελλο Φινλανδία | Γύρος 1 - 
+ Grup 4 | 🏟️ | Toejoen Veikot 🇫🇮
+DESCRIPTION:Κύπελλο Φινλανδία\nΣτάδιο: Kauppi\, Tampe
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-nekalan-pallo-toejoen-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:Nekalan Pallo 0-8 Toejoen Veikot
+DESCRIPTION:Κύπελλο Φινλανδία
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+END:VCALENDAR

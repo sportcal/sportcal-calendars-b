@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Talleres (RE) · Кубок Аргентини
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110907-talleres-re-central-cordoba-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:TALLERES (RE) | Кубок Аргентини | Metropolitan Zone |
+  🏟️ | Central Córdoba (R) 🇦🇷
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110907-talleres-re-central-cordoba-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:Talleres (RE) 1-1 Central Córdoba (R)
+DESCRIPTION:Кубок Аргентини\nCentral Córdoba (R) won 4–2 o
+ n penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-tristan-suarez-talleres-re-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:TALLERES (RE) | Кубок Аргентини | Другий рау
+ нд | ✈️ | Tristán Suárez 🇦🇷
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-tristan-suarez-talleres-re@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Tristán Suárez 4-2 Talleres (RE)
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-canuelas-talleres-re-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:TALLERES (RE) | Кубок Аргентини | Metropolitan Initia
+ l Round I | ✈️ | Cañuelas 🇦🇷
+DESCRIPTION:Кубок Аргентини\nСтадіон: Jorge Alfredo Ar
+ ín\, Cañuelas\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-canuelas-talleres-re@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Cañuelas 0-2 Talleres (RE)
+DESCRIPTION:Кубок Аргентини
+LOCATION:Jorge Alfredo Arín\, Cañuelas\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-excursionistas-talleres-re-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:TALLERES (RE) | Кубок Аргентини | Primera C/D Zone | 
+ ✈️ | Excursionistas 🇦🇷
+DESCRIPTION:Кубок Аргентини\nСтадіон: Excursionistas\,
+  Belgrano\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-excursionistas-talleres-re@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:Excursionistas 2-3 Talleres (RE)
+DESCRIPTION:Кубок Аргентини
+LOCATION:Excursionistas\, Belgrano\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140204-talleres-re-san-telmo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140204
+DTEND;VALUE=DATE:20140205
+SUMMARY:TALLERES (RE) | Кубок Аргентини | Primera C/D Zone | 
+ 🏟️ | San Telmo 🇦🇷
+DESCRIPTION:Кубок Аргентини\nСтадіон: Talleres (RE)\, 
+ Remedios de Escalada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140204-talleres-re-san-telmo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140204
+DTEND;VALUE=DATE:20140205
+SUMMARY:Talleres (RE) 1-0 San Telmo
+DESCRIPTION:Кубок Аргентини
+LOCATION:Talleres (RE)\, Remedios de Escalada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140306-cambaceres-talleres-re-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140306
+DTEND;VALUE=DATE:20140307
+SUMMARY:TALLERES (RE) | Кубок Аргентини | Metropolitan Initia
+ l Round IV | ✈️ | Cambaceres 🇦🇷
+DESCRIPTION:Кубок Аргентини\nСтадіон: 12 de Octubre\, 
+ Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140306-cambaceres-talleres-re@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140306
+DTEND;VALUE=DATE:20140307
+SUMMARY:Cambaceres 0-0 Talleres (RE)
+DESCRIPTION:Кубок Аргентини\nCambaceres won 4–1 on penaltie
+ s.
+LOCATION:12 de Octubre\, Ensenada\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

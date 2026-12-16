@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sinđelić Niš · Κύπελλο Σερβίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20110927-sin-elic-nis-jagodina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110927
+DTEND;VALUE=DATE:20110928
+SUMMARY:SINĐELIĆ NIŠ | Κύπελλο Σερβίας | Φάση των 3
+ 2 | 🏟️ | Jagodina 🇷🇸
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Stadion Čair\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110927-sin-elic-nis-jagodina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110927T133000Z
+DTEND:20110927T151500Z
+SUMMARY:Sinđelić Niš 1-2 Jagodina
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Stadion Čair\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120905-timok-sin-elic-nis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120905
+DTEND;VALUE=DATE:20120906
+SUMMARY:SINĐELIĆ NIŠ | Κύπελλο Σερβίας | Προκριμα
+ τικός γύρος | ✈️ | Timok 🇷🇸
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Σερβ
+ ίας\nΣτάδιο: Zaječar City Stadium\, Zaječar
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120905-timok-sin-elic-nis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120905T140000Z
+DTEND:20120905T154500Z
+SUMMARY:Timok 2-1 Sinđelić Niš
+DESCRIPTION:Κύπελλο Σερβίας
+LOCATION:Zaječar City Stadium\, Zaječar
+END:VEVENT
+END:VCALENDAR

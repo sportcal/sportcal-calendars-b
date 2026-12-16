@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Independiente (Fo) · Кубок Аргентини
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20141029-independiente-fo-sportivo-rsp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:INDEPENDIENTE (FO) | Кубок Аргентини | Round II | 
+ 🏟️ | Sportivo (RSP) 🇦🇷
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: 17 de Octubre\, Comandante Fontana\, Pcia. de Fo
+ rmosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-independiente-fo-sportivo-rsp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T200000Z
+DTEND:20141029T214500Z
+SUMMARY:Independiente (Fo) 5-0 Sportivo (RSP)
+DESCRIPTION:Кубок Аргентини
+LOCATION:17 de Octubre\, Comandante Fontana\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-comercio-ss-independiente-fo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:INDEPENDIENTE (FO) | Кубок Аргентини | Round III | 
+ ✈️ | Comercio (SS) 🇦🇷
+DESCRIPTION:Початок: 00:30 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Santa Sylvina\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-comercio-ss-independiente-fo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141112T233000Z
+DTEND:20141113T011500Z
+SUMMARY:Comercio (SS) 0-0 Independiente (Fo)
+DESCRIPTION:Кубок Аргентини\nComercio (SS) won 5–4 on penal
+ ties.
+LOCATION:Santa Sylvina\, Pcia. de Chaco
+END:VEVENT
+END:VCALENDAR

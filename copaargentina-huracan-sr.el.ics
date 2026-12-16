@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Huracán (SR) · Κόπα Αργεντίνα
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131113-huracan-sr-atletico-palmira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Regional Preliminary 
+ Round II | 🏟️ | Atlético Palmira 🇦🇷
+DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Pretel Hermanos\, Sa
+ n Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-huracan-sr-atletico-palmira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Huracán (SR) 4-1 Atlético Palmira
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Pretel Hermanos\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-huracan-sr-san-martin-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Regional Preliminary 
+ Round III | 🏟️ | San Martín (M) 🇦🇷
+DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Pretel Hermanos\, Sa
+ n Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-huracan-sr-san-martin-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Huracán (SR) 3-1 San Martín (M)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Pretel Hermanos\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131211-huracan-sr-sport-club-pacifico-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Torneo Argentino B Zo
+ ne | 🏟️ | Sport Club Pacífico 🇦🇷
+DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Pretel Hermanos\, Sa
+ n Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131211-huracan-sr-sport-club-pacifico@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131211
+DTEND;VALUE=DATE:20131212
+SUMMARY:Huracán (SR) 0-0 Sport Club Pacífico
+DESCRIPTION:Κόπα Αργεντίνα\nHuracán (SR) won 5–4 on penalti
+ es.
+LOCATION:Pretel Hermanos\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140205-huracan-sr-union-vk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140205
+DTEND;VALUE=DATE:20140206
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Torneo Argentino B Zo
+ ne | 🏟️ | Unión (VK) 🇦🇷
+DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Pretel Hermanos\, Sa
+ n Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140205-huracan-sr-union-vk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140205
+DTEND;VALUE=DATE:20140206
+SUMMARY:Huracán (SR) 4-1 Unión (VK)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Pretel Hermanos\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140213-juventud-unida-univ-huracan-sr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140213
+DTEND;VALUE=DATE:20140214
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Regional Initial Roun
+ d III | ✈️ | Juventud Unida Univ. 🇦🇷
+DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Mario Sebastián Die
+ z\, San Luis\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140213-juventud-unida-univ-huracan-sr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140213
+DTEND;VALUE=DATE:20140214
+SUMMARY:Juventud Unida Univ. 4-1 Huracán (SR)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Mario Sebastián Diez\, San Luis\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-huracan-sr-sportivo-atletico-ballofet-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Round I | 🏟️ | S
+ portivo Atlético Ballofet 🇦🇷
+DESCRIPTION:Έναρξη: 02:45 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: Pretel Hermanos\, San Rafael\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-huracan-sr-sportivo-atletico-ballofet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141016T004500Z
+DTEND:20141016T023000Z
+SUMMARY:Huracán (SR) 2-2 Sportivo Atlético Ballofet
+DESCRIPTION:Κόπα Αργεντίνα\nHuracán (SR) won 3–2 on penalti
+ es.
+LOCATION:Pretel Hermanos\, San Rafael\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-deportivo-guaymallen-huracan-sr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Round II | ✈️ | D
+ eportivo Guaymallén 🇦🇷
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: Hugo Pedro Alastra\, Guaymallén\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-deportivo-guaymallen-huracan-sr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T193000Z
+DTEND:20141029T211500Z
+SUMMARY:Deportivo Guaymallén 2-0 Huracán (SR)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Hugo Pedro Alastra\, Guaymallén\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180128-sportivo-penarol-ch-huracan-sr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180128
+DTEND;VALUE=DATE:20180129
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Round I - Πρώτο
+ ς αγώνας | ✈️ | Sportivo Peñarol (Ch) 🇦🇷
+DESCRIPTION:Έναρξη: 22:00 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: Ramón Pablo Rojas\, Chimbas\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180128-sportivo-penarol-ch-huracan-sr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180128T210000Z
+DTEND:20180128T224500Z
+SUMMARY:Sportivo Peñarol (Ch) 4-1 Huracán (SR)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Ramón Pablo Rojas\, Chimbas\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180203-huracan-sr-sportivo-penarol-ch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180203
+DTEND;VALUE=DATE:20180204
+SUMMARY:HURACÁN (SR) | Κόπα Αργεντίνα | Round I - Επανα
+ ληπτικός αγώνας | 🏟️ | Sportivo Peñarol (Ch) 🇦🇷
+DESCRIPTION:Έναρξη: 22:00 (Europe/Madrid) · Κόπα Αργεντί
+ να\nΣτάδιο: Deportivo Argentino\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180203-huracan-sr-sportivo-penarol-ch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180203T210000Z
+DTEND:20180203T224500Z
+SUMMARY:Huracán (SR) 2-2 Sportivo Peñarol (Ch)
+DESCRIPTION:Κόπα Αργεντίνα
+LOCATION:Deportivo Argentino\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+END:VCALENDAR

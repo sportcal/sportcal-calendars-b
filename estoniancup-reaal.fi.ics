@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reaal · Viron cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100720-atletik-reaal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100720
+DTEND;VALUE=DATE:20100721
+SUMMARY:REAAL | Viron cup | Ensimmäinen kierros | ✈️ | Atletik 🇪
+ 🇪
+DESCRIPTION:Ottelun alku: 17:45 (Europe/Madrid) · Viron cup\nStadion: Wism
+ ari staadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100720-atletik-reaal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100720T154500Z
+DTEND:20100720T173000Z
+SUMMARY:Atletik 12-1 Reaal
+DESCRIPTION:Viron cup
+LOCATION:Wismari staadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110720-reaal-parnu-lm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110720
+DTEND;VALUE=DATE:20110721
+SUMMARY:REAAL | Viron cup | Ensimmäinen kierros | 🏟️ | Pärnu LM 🇪
+ 🇪
+DESCRIPTION:Viron cup
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110720-reaal-parnu-lm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110720
+DTEND;VALUE=DATE:20110721
+SUMMARY:Reaal 1-9 Pärnu LM
+DESCRIPTION:Viron cup
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kóngarnir · Кубок Ісландія
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20130504-kongarnir-grundarfjor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | 🏟️ | Grundarfjörður 🇮🇸
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Іслан
+ дія\nСтадіон: Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130504-kongarnir-grundarfjor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130504T140000Z
+DTEND:20130504T154500Z
+SUMMARY:Kóngarnir 1-4 Grundarfjörður
+DESCRIPTION:Кубок Ісландія
+LOCATION:Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kh-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | ✈️ | KH 🇮🇸
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Іслан
+ дія\nСтадіон: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kh-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:KH 6-3 Kóngarnir
+DESCRIPTION:Кубок Ісландія
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-arborg-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150501
+DTEND;VALUE=DATE:20150502
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | ✈️ | Árborg 🇮🇸
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Іслан
+ дія\nСтадіон: Jáverk-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-arborg-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150501T150000Z
+DTEND:20150501T164500Z
+SUMMARY:Árborg 9-0 Kóngarnir
+DESCRIPTION:Кубок Ісландія
+LOCATION:Jáverk-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-kongarnir-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | 🏟️ | KFR 🇮🇸
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Іслан
+ дія\nСтадіон: Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-kongarnir-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T160000Z
+DTEND:20160430T174500Z
+SUMMARY:Kóngarnir 0-2 KFR
+DESCRIPTION:Кубок Ісландія
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kongarnir-afrika-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | 🏟️ | Afríka 🇮🇸
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Іслан
+ дія\nСтадіон: Eimskipsvöllurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-kongarnir-afrika@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:Kóngarnir 1-3 Afríka
+DESCRIPTION:Кубок Ісландія
+LOCATION:Eimskipsvöllurinn\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-vestri-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | ✈️ | Vestri 🇮🇸
+DESCRIPTION:Кубок Ісландія
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-vestri-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:Vestri 18-2 Kóngarnir
+DESCRIPTION:Кубок Ісландія
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190412-v-ngir-jupiters-kongarnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190412
+DTEND;VALUE=DATE:20190413
+SUMMARY:KÓNGARNIR | Кубок Ісландія | Перший раунд 
+ | ✈️ | Vængir Júpiters 🇮🇸
+DESCRIPTION:Кубок Ісландія
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190412-v-ngir-jupiters-kongarnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190412
+DTEND;VALUE=DATE:20190413
+SUMMARY:Vængir Júpiters 9-0 Kóngarnir
+DESCRIPTION:Кубок Ісландія
+END:VEVENT
+END:VCALENDAR

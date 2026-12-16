@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Actonians · Kadınlar FA Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | 🏟️ | S
+ windon Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Actonians 0-1 Swindon Town
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191110-actonians-afc-wimbledon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | 🏟️ | A
+ FC Wimbledon 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Rectory Park\, Northolt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191110-actonians-afc-wimbledon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191110
+DTEND;VALUE=DATE:20191111
+SUMMARY:Actonians 2-1 AFC Wimbledon
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Rectory Park\, Northolt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-actonians-crawley-wasps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | Second round proper | 🏟️ | 
+ Crawley Wasps 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Rectory Park\, Northolt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-actonians-crawley-wasps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:Actonians 3-1 Crawley Wasps
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Rectory Park\, Northolt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20200112-billericay-town-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200112
+DTEND;VALUE=DATE:20200113
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | Third round proper | ✈️ | Bi
+ llericay Town 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Parkside\, Aveley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20200112-billericay-town-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200112
+DTEND;VALUE=DATE:20200113
+SUMMARY:Billericay Town 3-2 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Parkside\, Aveley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201213-leyton-orient-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201213
+DTEND;VALUE=DATE:20201214
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | ✈️ | Le
+ yton Orient 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Hornchurch Stadium\, Upminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201213-leyton-orient-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201213
+DTEND;VALUE=DATE:20201214
+SUMMARY:Leyton Orient 2-1 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Hornchurch Stadium\, Upminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-herne-bay-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | ✈️ | He
+ rne Bay 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: MBS Stadium\, Herne Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-herne-bay-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Herne Bay 1-8 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:MBS Stadium\, Herne Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-gillingham-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | Second round proper | ✈️ | G
+ illingham 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Rochester United Sports Ground\,
+  Strood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-gillingham-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:Gillingham 2-0 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Rochester United Sports Ground\, Strood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-afc-stoneham-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | ✈️ | AF
+ C Stoneham 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Stoneham Lane Complex\, Southamp
+ ton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-afc-stoneham-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:AFC Stoneham 0-3 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Stoneham Lane Complex\, Southampton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-ashford-united-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | Second round proper | ✈️ | A
+ shford United 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Homelands Stadium\, Ashford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-ashford-united-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Ashford United 1-3 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Homelands Stadium\, Ashford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221211-hashtag-united-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | Third round proper | ✈️ | Ha
+ shtag United 🇬🇧
+DESCRIPTION:Kadınlar FA Kupası\nStadyum: Parkside\, Aveley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221211-hashtag-united-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:Hashtag United 3-0 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Parkside\, Aveley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-oxford-united-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | ✈️ | Ox
+ ford United 🇬🇧
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kadınlar FA Kupası\nStadyu
+ m: Court Place Farm\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-oxford-united-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:Oxford United 5-0 Actonians
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Court Place Farm\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-actonians-watford-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:ACTONIANS | Kadınlar FA Kupası | First round proper | 🏟️ | W
+ atford FC 🇬🇧
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Kadınlar FA Kupası\nStadyu
+ m: Berkeley Fields\, Greenford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-actonians-watford-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Actonians 0-5 Watford FC
+DESCRIPTION:Kadınlar FA Kupası
+LOCATION:Berkeley Fields\, Greenford
+END:VEVENT
+END:VCALENDAR

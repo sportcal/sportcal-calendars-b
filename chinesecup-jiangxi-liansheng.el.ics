@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jiangxi Liansheng · Κύπελλο Αγγλίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20150330-jiangxi-liansheng-shandong-tengding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150330
+DTEND;VALUE=DATE:20150331
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Πρώτος γ
+ ύρος | 🏟️ | Shandong Tengding 🇨🇳
+DESCRIPTION:Έναρξη: 09:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiangxi Olympic Sports Center\, Nanchang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150330-jiangxi-liansheng-shandong-tengding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150330T070000Z
+DTEND:20150330T084500Z
+SUMMARY:Jiangxi Liansheng 3-0 Shandong Tengding
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiangxi Olympic Sports Center\, Nanchang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150416-jiangxi-liansheng-yanbian-baekdu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150416
+DTEND;VALUE=DATE:20150417
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Δεύτερο
+ ς γύρος | 🏟️ | Yanbian Baekdu 🇨🇳
+DESCRIPTION:Έναρξη: 09:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiangxi Olympic Sports Center\, Nanchang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150416-jiangxi-liansheng-yanbian-baekdu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150416T070000Z
+DTEND:20150416T084500Z
+SUMMARY:Jiangxi Liansheng 0-1 Yanbian Baekdu
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiangxi Olympic Sports Center\, Nanchang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150707-jiangxi-liansheng-guizhou-moutai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150707
+DTEND;VALUE=DATE:20150708
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Τέταρτο
+ ς γύρος | 🏟️ | Guizhou Moutai 🇨🇳
+DESCRIPTION:Έναρξη: 13:30 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiujiang Sports Center Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150707-jiangxi-liansheng-guizhou-moutai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150707T113000Z
+DTEND:20150707T131500Z
+SUMMARY:Jiangxi Liansheng 2-3 Guizhou Moutai
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiujiang Sports Center Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-lijiang-jiayunhao-jiangxi-liansheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Δεύτερο
+ ς γύρος | ✈️ | Lijiang Jiayunhao 🇨🇳
+DESCRIPTION:Έναρξη: 09:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Lijiang Stadium\, Lijiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-lijiang-jiayunhao-jiangxi-liansheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T070000Z
+DTEND:20160415T084500Z
+SUMMARY:Lijiang Jiayunhao 0-0 Jiangxi Liansheng
+DESCRIPTION:Κύπελλο Κίνας\nJiangxi Liansheng won 4–3 on penal
+ ties.
+LOCATION:Lijiang Stadium\, Lijiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-jiangxi-liansheng-liaoning-panjin-whowin-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160513
+DTEND;VALUE=DATE:20160514
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Τρίτος γ
+ ύρος | 🏟️ | Liaoning Panjin Whowin 🇨🇳
+DESCRIPTION:Έναρξη: 13:30 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiujiang Sports Center Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-jiangxi-liansheng-liaoning-panjin-whowin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160513T113000Z
+DTEND:20160513T131500Z
+SUMMARY:Jiangxi Liansheng 4-0 Liaoning Panjin Whowin
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiujiang Sports Center Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170318-shanghai-juju-sports-jiangxi-liansheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170318
+DTEND;VALUE=DATE:20170319
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Πρώτος γ
+ ύρος | ✈️ | Shanghai JuJu Sports 🇨🇳
+DESCRIPTION:Έναρξη: 08:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Kangqiao Football Base\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170318-shanghai-juju-sports-jiangxi-liansheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170318T070000Z
+DTEND:20170318T084500Z
+SUMMARY:Shanghai JuJu Sports 0-0 Jiangxi Liansheng
+DESCRIPTION:Κύπελλο Κίνας\nJiangxi Liansheng won 3–2 on penal
+ ties.
+LOCATION:Kangqiao Football Base\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170319-jiangxi-liansheng-shenyang-urban-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170319
+DTEND;VALUE=DATE:20170320
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Πρώτος γ
+ ύρος | 🏟️ | Shenyang Urban 🇨🇳
+DESCRIPTION:Έναρξη: 08:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiujiang Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170319-jiangxi-liansheng-shenyang-urban@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170319T070000Z
+DTEND:20170319T084500Z
+SUMMARY:Jiangxi Liansheng 0-1 Shenyang Urban
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiujiang Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170419-jiangxi-liansheng-beijing-enterprises-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Δεύτερο
+ ς γύρος | 🏟️ | Beijing Enterprises 🇨🇳
+DESCRIPTION:Έναρξη: 09:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiujiang Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170419-jiangxi-liansheng-beijing-enterprises@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170419T070000Z
+DTEND:20170419T084500Z
+SUMMARY:Jiangxi Liansheng 1-0 Beijing Enterprises
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiujiang Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-jiangxi-liansheng-jiangsu-suning-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:JIANGXI LIANSHENG | Κύπελλο Αγγλίας | Τρίτος γ
+ ύρος | 🏟️ | Jiangsu Suning 🇨🇳
+DESCRIPTION:Έναρξη: 13:35 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Jiujiang Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-jiangxi-liansheng-jiangsu-suning@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T113500Z
+DTEND:20170502T132000Z
+SUMMARY:Jiangxi Liansheng 0-1 Jiangsu Suning
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Jiujiang Stadium\, Jiujiang
+END:VEVENT
+END:VCALENDAR

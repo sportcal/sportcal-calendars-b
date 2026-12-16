@@ -7,9 +7,117 @@ X-WR-CALNAME:Hutnik Kraków · Polsk pokal
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:pucharpolski-20190925-hutnik-krakow-resovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:HUTNIK KRAKÓW | Polsk pokal | 32-delsfinale | 🏟️ | Resovia 
+ 🇵🇱
+DESCRIPTION:Polsk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-hutnik-krakow-resovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:Hutnik Kraków 2-3 Resovia
+DESCRIPTION:Polsk pokal\nEfter forlænget spilletid.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210804-hutnik-krakow-olimpia-grudziadz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210804
+DTEND;VALUE=DATE:20210805
+SUMMARY:HUTNIK KRAKÓW | Polsk pokal | Indledende runde | 🏟️ | Olimpia
+  Grudziądz 🇵🇱
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Polsk pokal\nStadion: Stadi
+ on Miejski Hutnika\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210804-hutnik-krakow-olimpia-grudziadz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210804T140000Z
+DTEND:20210804T154500Z
+SUMMARY:Hutnik Kraków 0-1 Olimpia Grudziądz
+DESCRIPTION:Polsk pokal
+LOCATION:Stadion Miejski Hutnika\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220727-chojniczanka-chojnice-hutnik-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220727
+DTEND;VALUE=DATE:20220728
+SUMMARY:HUTNIK KRAKÓW | Polsk pokal | Indledende runde | ✈️ | Chojnicz
+ anka Chojnice 🇵🇱
+DESCRIPTION:Polsk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220727-chojniczanka-chojnice-hutnik-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220727
+DTEND;VALUE=DATE:20220728
+SUMMARY:Chojniczanka Chojnice 3-1 Hutnik Kraków
+DESCRIPTION:Polsk pokal\nEfter forlænget spilletid.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230809-wis-a-pu-awy-hutnik-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:HUTNIK KRAKÓW | Polsk pokal | Indledende runde | ✈️ | Wisła P
+ uławy 🇵🇱
+DESCRIPTION:Polsk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230809-wis-a-pu-awy-hutnik-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:Wisła Puławy 2-0 Hutnik Kraków
+DESCRIPTION:Polsk pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240806-hutnik-krakow-zag-ebie-lubin-ii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240806
+DTEND;VALUE=DATE:20240807
+SUMMARY:HUTNIK KRAKÓW | Polsk pokal | Indledende runde | 🏟️ | Zagłę
+ bie Lubin II 🇵🇱
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Polsk pokal\nStadion: Suche
+  Stawy Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240806-hutnik-krakow-zag-ebie-lubin-ii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240806T140000Z
+DTEND:20240806T154500Z
+SUMMARY:Hutnik Kraków 4-1 Zagłębie Lubin II
+DESCRIPTION:Polsk pokal
+LOCATION:Suche Stawy Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240925-hutnik-krakow-piast-gliwice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:HUTNIK KRAKÓW | Polsk pokal | Første runde | 🏟️ | Piast Gliw
+ ice 🇵🇱
+DESCRIPTION:Kampstart: 14:30 (Europe/Madrid) · Polsk pokal\nStadion: Suche
+  Stawy Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240925-hutnik-krakow-piast-gliwice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240925T123000Z
+DTEND:20240925T141500Z
+SUMMARY:Hutnik Kraków 3-3 Piast Gliwice
+DESCRIPTION:Polsk pokal\nPiast Gliwice won 5–3 on penalties.
+LOCATION:Suche Stawy Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
 UID:pucharpolski-20260805-podbeskidzie-bielsko-bia-a-hutnik-krakow-dia@spor
  tcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:HUTNIK KRAKÓW | Polsk pokal | Indledende runde | ✈️ | Podbeski
@@ -19,7 +127,7 @@ DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Polsk pokal\nStadion: Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260805-podbeskidzie-bielsko-bia-a-hutnik-krakow@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260805T140000Z
 DTEND:20260805T154500Z
 SUMMARY:Podbeskidzie Bielsko-Biała 2-0 Hutnik Kraków

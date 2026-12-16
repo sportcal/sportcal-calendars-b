@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Europa · Κόπα ντε λα Ρέινα
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-cornella-europa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:EUROPA | Κόπα ντε λα Ρέινα | Πρώτος γύρος 
+ | ✈️ | Cornellà 🇪🇸
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κόπα ντε λα Ρ
+ έινα\nΣτάδιο: Camp Municipal de Cornella\, Cornellà de Llobrega
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-cornella-europa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T184500Z
+DTEND:20250910T203000Z
+SUMMARY:Cornellà 0-6 Europa
+DESCRIPTION:Κόπα ντε λα Ρέινα
+LOCATION:Camp Municipal de Cornella\, Cornellà de Llobregat
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250930-se-aem-europa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:EUROPA | Κόπα ντε λα Ρέινα | Δεύτερος γύρ
+ ος | ✈️ | SE AEM 🇪🇸
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κόπα ντε λα Ρ
+ έινα\nΣτάδιο: Municipal de Recasens\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250930-se-aem-europa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250930T170000Z
+DTEND:20250930T184500Z
+SUMMARY:SE AEM 1-3 Europa
+DESCRIPTION:Κόπα ντε λα Ρέινα
+LOCATION:Municipal de Recasens\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-europa-dux-logrono-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:EUROPA | Κόπα ντε λα Ρέινα | Τρίτος γύρος 
+ | 🏟️ | DUX Logroño 🇪🇸
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κόπα ντε λα Ρ
+ έινα\nΣτάδιο: Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-europa-dux-logrono@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251105T180000Z
+DTEND:20251105T194500Z
+SUMMARY:Europa 1-1 DUX Logroño
+DESCRIPTION:Κόπα ντε λα Ρέινα\nEuropa won 3–2 on penalties.
+LOCATION:Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251219-europa-athletic-bilbao-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:EUROPA | Κόπα ντε λα Ρέινα | Φάση των 16 | 
+ 🏟️ | Athletic Club 🇪🇸
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Κόπα ντε λα Ρ
+ έινα\nΣτάδιο: Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251219-europa-athletic-bilbao@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251219T180000Z
+DTEND:20251219T194500Z
+SUMMARY:Europa 0-3 Athletic Club
+DESCRIPTION:Κόπα ντε λα Ρέινα
+LOCATION:Nou Sardenya\, Barcelona
+END:VEVENT
+END:VCALENDAR

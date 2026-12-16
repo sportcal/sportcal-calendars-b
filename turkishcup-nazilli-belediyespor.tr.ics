@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nazilli Belediyespor · Türkiye Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170920-fethiyespor-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Üçüncü tur | ✈️ |
+  Fethiyespor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-fethiyespor-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Fethiyespor 2-0 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180913-nazilli-belediyespor-kars-yaka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180913
+DTEND;VALUE=DATE:20180914
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Ikinci tur | 🏟️ | Ka
+ rşıyaka 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180913-nazilli-belediyespor-kars-yaka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180913
+DTEND;VALUE=DATE:20180914
+SUMMARY:Nazilli Belediyespor 2-0 Karşıyaka
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-nazilli-belediyespor-tokatspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Üçüncü tur | 🏟️ 
+ | Tokatspor 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-nazilli-belediyespor-tokatspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Nazilli Belediyespor 5-0 Tokatspor
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181031-nazilli-belediyespor-osmanl-spor-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Dördüncü tur | 🏟️
+  | Osmanlıspor FK 🇹🇷
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181031-nazilli-belediyespor-osmanl-spor-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:Nazilli Belediyespor 3-2 Osmanlıspor FK
+DESCRIPTION:Türkiye Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181204-nazilli-belediyespor-goztepe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Beşinci tur - İlk maç 
+ | 🏟️ | Göztepe 🇹🇷
+DESCRIPTION:Başlama: 12:45 (Europe/Madrid) · Türkiye Kupası\nStadyum: N
+ azilli İlçe\, Aydın
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181204-nazilli-belediyespor-goztepe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T114500Z
+DTEND:20181204T133000Z
+SUMMARY:Nazilli Belediyespor 0-3 Göztepe
+DESCRIPTION:Türkiye Kupası
+LOCATION:Nazilli İlçe\, Aydın
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181218-goztepe-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181218
+DTEND;VALUE=DATE:20181219
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Beşinci tur - Rövanş m
+ açı | ✈️ | Göztepe 🇹🇷
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: B
+ ornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181218-goztepe-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181218T140000Z
+DTEND:20181218T154500Z
+SUMMARY:Göztepe 2-1 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Bornova Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-fethiyespor-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Ikinci tur | ✈️ | Fet
+ hiyespor 🇹🇷
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: F
+ ethiye İlçe\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-fethiyespor-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T160000Z
+DTEND:20201021T174500Z
+SUMMARY:Fethiyespor 2-1 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Fethiye İlçe\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-bb-erzurumspor-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Üçüncü tur | ✈️ |
+  BB Erzurumspor 🇹🇷
+DESCRIPTION:Başlama: 14:30 (Europe/Madrid) · Türkiye Kupası\nStadyum: E
+ rzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-bb-erzurumspor-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T123000Z
+DTEND:20211027T141500Z
+SUMMARY:BB Erzurumspor 0-0 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası\nNazilli Belediyespor won 6–5 on penalties.
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-mke-ankaragucu-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Dördüncü tur | ✈️ 
+ | MKE Ankaragücü 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: E
+ ryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211202-mke-ankaragucu-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211202T120000Z
+DTEND:20211202T134500Z
+SUMMARY:MKE Ankaragücü 3-0 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-nazilli-belediyespor-sile-y-ld-zspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Ikinci tur | 🏟️ | Ş
+ ile Yıldızspor 🇹🇷
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-nazilli-belediyespor-sile-y-ld-zspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T120000Z
+DTEND:20220928T134500Z
+SUMMARY:Nazilli Belediyespor 2-1 Şile Yıldızspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-nazilli-belediyespor-arnavutkoy-belediye-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Üçüncü tur | 🏟️ 
+ | Arnavutköy Belediye 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-nazilli-belediyespor-arnavutkoy-belediye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T110000Z
+DTEND:20221019T124500Z
+SUMMARY:Nazilli Belediyespor 2-1 Arnavutköy Belediye
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221108-adana-demirspor-nazilli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Dördüncü tur | ✈️ 
+ | Adana Demirspor 🇹🇷
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: -
+ \, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221108-adana-demirspor-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221108T160000Z
+DTEND:20221108T174500Z
+SUMMARY:Adana Demirspor 4-3 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-nazilli-belediyespor-hacettepe-1945-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Ikinci tur | 🏟️ | Ha
+ cettepe 1945 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: N
+ azilli İlçe\, Aydin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-nazilli-belediyespor-hacettepe-1945@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231011T110000Z
+DTEND:20231011T124500Z
+SUMMARY:Nazilli Belediyespor 0-2 Hacettepe 1945
+DESCRIPTION:Türkiye Kupası
+LOCATION:Nazilli İlçe\, Aydin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-nazilli-belediyespor-somaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Ikinci tur | 🏟️ | So
+ maspor 🇹🇷
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: N
+ azilli İlçe\, Aydin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-nazilli-belediyespor-somaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Nazilli Belediyespor 1-5 Somaspor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Nazilli İlçe\, Aydin
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-denizli-iy-gureller-nazilli-belediyespor-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:NAZILLI BELEDIYESPOR | Türkiye Kupası | Birinci tur | ✈️ | De
+ nizli İY Güreller 🇹🇷
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Türkiye Kupası\nStadyum: D
+ enizli Atatürk Stadium\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-denizli-iy-gureller-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T160000Z
+DTEND:20250903T174500Z
+SUMMARY:Denizli İY Güreller 2-0 Nazilli Belediyespor
+DESCRIPTION:Türkiye Kupası
+LOCATION:Denizli Atatürk Stadium\, Denizli
+END:VEVENT
+END:VCALENDAR

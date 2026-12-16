@@ -7,8 +7,121 @@ X-WR-CALNAME:Ituzaingó · کوپا آرژانتینا
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copaargentina-20110831-ituzaingo-argentino-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | دور اول | 🏟️ 
+ | Argentino (R) 🇦🇷
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · کوپا آرژانتینا\
+ nورزشگاه: Estadio Ituzaingó\, Ituzaingó\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110831-ituzaingo-argentino-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110831T180000Z
+DTEND:20110831T194500Z
+SUMMARY:Ituzaingó 1-0 Argentino (R)
+DESCRIPTION:کوپا آرژانتینا
+LOCATION:Estadio Ituzaingó\, Ituzaingó\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-nueva-chicago-ituzaingo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | Metropolitan Zone | ✈
+ ️ | Nueva Chicago 🇦🇷
+DESCRIPTION:کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-nueva-chicago-ituzaingo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Nueva Chicago 2-0 Ituzaingó
+DESCRIPTION:کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-atlas-ituzaingo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | Metropolitan Initial Rou
+ nd I | ✈️ | Atlas 🇦🇷
+DESCRIPTION:کوپا آرژانتینا\nورزشگاه: Ricardo Puga\, Gra
+ l. Rodríguez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-atlas-ituzaingo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Atlas 0-0 Ituzaingó
+DESCRIPTION:کوپا آرژانتینا\nAtlas won 7–6 on penalties.
+LOCATION:Ricardo Puga\, Gral. Rodríguez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141124-ituzaingo-yupanqui-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141124
+DTEND;VALUE=DATE:20141125
+SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | Round I | 🏟️ | Yupa
+ nqui 🇦🇷
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · کوپا آرژانتینا\
+ nورزشگاه: Ituzaingó\, Ituzaingó\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141124-ituzaingo-yupanqui@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141124T200000Z
+DTEND:20141124T214500Z
+SUMMARY:Ituzaingó 0-0 Yupanqui
+DESCRIPTION:کوپا آرژانتینا\nYupanqui won 5–4 on penalties.
+LOCATION:Ituzaingó\, Ituzaingó\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220505-newell-s-old-boys-ituzaingo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220505
+DTEND;VALUE=DATE:20220506
+SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | مرحله یک‌سی
+ ‌ودوم نهایی | ✈️ | Newell's Old Boys 🇦🇷
+DESCRIPTION:شروع: 00:00 (Europe/Madrid) · کوپا آرژانتینا\
+ nورزشگاه: Presbítero Bartolomé Grella\, Paraná\, Pcia. de Entre 
+ Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220505-newell-s-old-boys-ituzaingo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T220000Z
+DTEND:20220504T234500Z
+SUMMARY:Newell's Old Boys 3-1 Ituzaingó
+DESCRIPTION:کوپا آرژانتینا
+LOCATION:Presbítero Bartolomé Grella\, Paraná\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20230201-defensa-y-justicia-ituzaingo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230201
+DTEND;VALUE=DATE:20230202
+SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | مرحله یک‌سی
+ ‌ودوم نهایی | ✈️ | Defensa y Justicia 🇦🇷
+DESCRIPTION:شروع: 23:00 (Europe/Madrid) · کوپا آرژانتینا\
+ nورزشگاه: Juan Carmelo Zerillo\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20230201-defensa-y-justicia-ituzaingo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230201T220000Z
+DTEND:20230201T234500Z
+SUMMARY:Defensa y Justicia 3-2 Ituzaingó
+DESCRIPTION:کوپا آرژانتینا
+LOCATION:Juan Carmelo Zerillo\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20260120-estudiantes-lp-ituzaingo-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260120
 DTEND;VALUE=DATE:20260121
 SUMMARY:ITUZAINGÓ | کوپا آرژانتینا | مرحله یک‌سی
@@ -18,7 +131,7 @@ DESCRIPTION:شروع: 01:15 (Europe/Madrid) · کوپا آرژانتینا\
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260120-estudiantes-lp-ituzaingo@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260120T001500Z
 DTEND:20260120T020000Z
 SUMMARY:Estudiantes (LP) 4-0 Ituzaingó

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Femarguín Gran Canaria · Κόπα ντε λα Ρέινα
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-juan-grande-femarguin-gran-canaria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:FEMARGUÍN GRAN CANARIA | Κόπα ντε λα Ρέινα | Πρώ
+ τος γύρος | ✈️ | Juan Grande 🇪🇸
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα ντε λα Ρ
+ έινα\nΣτάδιο: Campo de fútbol El Castillo\, Castillo del Romera
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-juan-grande-femarguin-gran-canaria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T190000Z
+DTEND:20250910T204500Z
+SUMMARY:Juan Grande 0-3 Femarguín Gran Canaria
+DESCRIPTION:Κόπα ντε λα Ρέινα
+LOCATION:Campo de fútbol El Castillo\, Castillo del Romeral
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251001-guiniguada-apolinario-femarguin-gran-canaria-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:FEMARGUÍN GRAN CANARIA | Κόπα ντε λα Ρέινα | Δεύ
+ τερος γύρος | ✈️ | Guiniguada Apolinario 🇪🇸
+DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Κόπα ντε λα Ρ
+ έινα\nΣτάδιο: Municipal Parque Atlantico\, Las Palmas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251001-guiniguada-apolinario-femarguin-gran-canaria@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251001T173000Z
+DTEND:20251001T191500Z
+SUMMARY:Guiniguada Apolinario 1-0 Femarguín Gran Canaria
+DESCRIPTION:Κόπα ντε λα Ρέινα
+LOCATION:Municipal Parque Atlantico\, Las Palmas
+END:VEVENT
+END:VCALENDAR

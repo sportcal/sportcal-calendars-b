@@ -7,8 +7,279 @@ X-WR-CALNAME:Dundee United · Κύπελλο Λιγκ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scotleaguecup-20101026-motherwell-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Προημιτελικοί |
+  ✈️ | Motherwell 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20101026-motherwell-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T184500Z
+DTEND:20101026T203000Z
+SUMMARY:Motherwell 1-0 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110920-airdrie-united-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Τρίτος γύρος | 
+ ✈️ | Airdrie United 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Excelsior Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110920-airdrie-united-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110920T184500Z
+DTEND:20110920T203000Z
+SUMMARY:Airdrie United 0-2 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Excelsior Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20111025-dundee-united-falkirk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Προημιτελικοί |
+  🏟️ | Falkirk 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20111025-dundee-united-falkirk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111025T184500Z
+DTEND:20111025T203000Z
+SUMMARY:Dundee United 2-2 Falkirk
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας\nFalkirk won 5–4 on pe
+ nalties.
+LOCATION:Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120925-queen-of-the-south-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Τρίτος γύρος | 
+ ✈️ | Queen of the South 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Palmerston Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120925-queen-of-the-south-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120925T184500Z
+DTEND:20120925T203000Z
+SUMMARY:Queen of the South 0-1 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Palmerston Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20121031-dundee-united-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Προημιτελικοί |
+  🏟️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20121031-dundee-united-heart-of-midlothian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T191500Z
+DTEND:20121031T210000Z
+SUMMARY:Dundee United 1-1 Heart of Midlothian
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας\nHeart of Midlothian won
+  5–4 on penalties.
+LOCATION:Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130828-dumbarton-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130828
+DTEND;VALUE=DATE:20130829
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Δεύτερος γύρος 
+ | ✈️ | Dumbarton 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130828-dumbarton-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130828T184500Z
+DTEND:20130828T203000Z
+SUMMARY:Dumbarton 2-3 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130925-dundee-united-partick-thistle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Τρίτος γύρος | 
+ 🏟️ | Partick Thistle 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130925-dundee-united-partick-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T184500Z
+DTEND:20130925T203000Z
+SUMMARY:Dundee United 4-1 Partick Thistle
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20131029-inverness-caledonian-thistle-dundee-united-dia@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131029
+DTEND;VALUE=DATE:20131030
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Προημιτελικοί |
+  ✈️ | Inverness Caledonian Thistle 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Caledonian Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20131029-inverness-caledonian-thistle-dundee-united@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART:20131029T194500Z
+DTEND:20131029T213000Z
+SUMMARY:Inverness Caledonian Thistle 2-1 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Caledonian Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140924-dundee-united-dundee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Τρίτος γύρος | 
+ 🏟️ | Dundee 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140924-dundee-united-dundee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T184500Z
+DTEND:20140924T203000Z
+SUMMARY:Dundee United 1-0 Dundee
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20141029-hibernian-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Quarter-final | ✈️ | Hib
+ ernian 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20141029-hibernian-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T194500Z
+DTEND:20141029T213000Z
+SUMMARY:Hibernian 3-3 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας\nDundee United won 7–6
+  on penalties.
+LOCATION:Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150131-aberdeen-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150131
+DTEND;VALUE=DATE:20150201
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Semi-final | ✈️ | Aberde
+ en 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150131-aberdeen-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150131T150000Z
+DTEND:20150131T164500Z
+SUMMARY:Aberdeen 1-2 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150315-dundee-united-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150315
+DTEND;VALUE=DATE:20150316
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Τελικός | 🏟️ | C
+ eltic 🇬🇧
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150315-dundee-united-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150315T150000Z
+DTEND:20150315T164500Z
+SUMMARY:Dundee United 0-2 Celtic
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Hampden Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150922-dundee-united-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Τρίτος γύρος | 
+ 🏟️ | Dunfermline Athletic 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150922-dundee-united-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150922T184500Z
+DTEND:20150922T203000Z
+SUMMARY:Dundee United 3-1 Dunfermline Athletic
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20151104-hibernian-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151104
+DTEND;VALUE=DATE:20151105
+SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Προημιτελικοί |
+  ✈️ | Hibernian 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Κύπελλο Λιγκ 
+ Σκωτίας\nΣτάδιο: Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20151104-hibernian-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151104T194500Z
+DTEND:20151104T213000Z
+SUMMARY:Hibernian 3-0 Dundee United
+DESCRIPTION:Κύπελλο Λιγκ Σκωτίας
+LOCATION:Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
 UID:scotleaguecup-20260815-dundee-united-celtic-dia@sportcal
-DTSTAMP:20261211T190047Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:DUNDEE UTD | Κύπελλο Λιγκ | Δεύτερος γύρος 
@@ -18,7 +289,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Κύπελλο Λιγκ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260815-dundee-united-celtic@sportcal
-DTSTAMP:20261211T190047Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T164500Z
 DTEND:20260815T183000Z
 SUMMARY:Dundee United 0-4 Celtic

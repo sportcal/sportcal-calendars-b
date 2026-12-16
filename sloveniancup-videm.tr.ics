@@ -7,8 +7,305 @@ X-WR-CALNAME:Videm · Slovenya Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20160817-jadran-dekani-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160817
+DTEND;VALUE=DATE:20160818
+SUMMARY:VIDEM | Slovenya Kupası | Birinci tur | ✈️ | Jadran Dekani 
+ 🇸🇮
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Slovenya Kupası\nStadyum: D
+ ekani Sports Park\, Dekani
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20160817-jadran-dekani-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160817T140000Z
+DTEND:20160817T154500Z
+SUMMARY:Jadran Dekani 3-0 Videm
+DESCRIPTION:Slovenya Kupası
+LOCATION:Dekani Sports Park\, Dekani
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170816-videm-radomlje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170816
+DTEND;VALUE=DATE:20170817
+SUMMARY:VIDEM | Slovenya Kupası | Birinci tur | 🏟️ | Radomlje 🇸
+ 🇮
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Slovenya Kupası\nStadyum: V
+ idem Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170816-videm-radomlje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170816T140000Z
+DTEND:20170816T154500Z
+SUMMARY:Videm 1-6 Radomlje
+DESCRIPTION:Slovenya Kupası
+LOCATION:Videm Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20180815-videm-triglav-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180815
+DTEND;VALUE=DATE:20180816
+SUMMARY:VIDEM | Slovenya Kupası | Birinci tur | 🏟️ | Triglav Kranj 
+ 🇸🇮
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Slovenya Kupası\nStadyum: V
+ idem Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20180815-videm-triglav-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180815T140000Z
+DTEND:20180815T154500Z
+SUMMARY:Videm 1-2 Triglav Kranj
+DESCRIPTION:Slovenya Kupası
+LOCATION:Videm Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190814-videm-tabor-sezana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190814
+DTEND;VALUE=DATE:20190815
+SUMMARY:VIDEM | Slovenya Kupası | Birinci tur | 🏟️ | Tabor Sežana 
+ 🇸🇮
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Slovenya Kupası\nStadyum: V
+ idem Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20190814-videm-tabor-sezana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190814T140000Z
+DTEND:20190814T154500Z
+SUMMARY:Videm 1-4 Tabor Sežana
+DESCRIPTION:Slovenya Kupası
+LOCATION:Videm Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-videm-gerecja-vas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:VIDEM | Slovenya Kupası | MNZ Ptuj | 🏟️ | Gerečja vas 🇸
+ 🇮
+DESCRIPTION:Başlama: 16:45 (Europe/Madrid) · Slovenya Kupası\nStadyum: V
+ idem Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-videm-gerecja-vas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T144500Z
+DTEND:20220914T163000Z
+SUMMARY:Videm 3-1 Gerečja vas
+DESCRIPTION:Slovenya Kupası
+LOCATION:Videm Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221019-podvinci-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:VIDEM | Slovenya Kupası | MNZ Ptuj | ✈️ | Podvinci 🇸🇮
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Slovenya Kupası\nStadyum: P
+ odvinci Field\, Podvinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221019-podvinci-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T140000Z
+DTEND:20221019T154500Z
+SUMMARY:Podvinci 0-2 Videm
+DESCRIPTION:Slovenya Kupası
+LOCATION:Podvinci Field\, Podvinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221109-videm-dob-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:VIDEM | Slovenya Kupası | Son 32 turu | 🏟️ | Dob 🇸🇮
+DESCRIPTION:Başlama: 13:30 (Europe/Madrid) · Slovenya Kupası\nStadyum: V
+ idem Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221109-videm-dob@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T123000Z
+DTEND:20221109T141500Z
+SUMMARY:Videm 2-2 Dob
+DESCRIPTION:Slovenya Kupası\nVidem won 8–7 on penalties.
+LOCATION:Videm Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230307-celje-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230307
+DTEND;VALUE=DATE:20230308
+SUMMARY:VIDEM | Slovenya Kupası | Son 16 turu | ✈️ | Celje 🇸🇮
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Slovenya Kupası\nStadyum: S
+ tadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230307-celje-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230307T150000Z
+DTEND:20230307T164500Z
+SUMMARY:Celje 3-0 Videm
+DESCRIPTION:Slovenya Kupası
+LOCATION:Stadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230926-markovci-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:VIDEM | Slovenya Kupası | Birinci tur | ✈️ | Markovci 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230926-markovci-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:Markovci 1-4 Videm
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231024-zgornja-polskava-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:VIDEM | Slovenya Kupası | Ikinci tur | ✈️ | Zgornja Polskava 
+ 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231024-zgornja-polskava-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231024
+DTEND;VALUE=DATE:20231025
+SUMMARY:Zgornja Polskava 0-4 Videm
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231126-videm-hajdina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:VIDEM | Slovenya Kupası | Son 32 turu | 🏟️ | Hajdina 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231126-videm-hajdina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Videm 3-2 Hajdina
+DESCRIPTION:Slovenya Kupası\nUzatmaların ardından.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240305-videm-ilirija-1911-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240305
+DTEND;VALUE=DATE:20240306
+SUMMARY:VIDEM | Slovenya Kupası | Son 16 turu | 🏟️ | Ilirija 1911 
+ 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240305-videm-ilirija-1911@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240305
+DTEND;VALUE=DATE:20240306
+SUMMARY:Videm 1-3 Ilirija 1911
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240903-sredisce-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:VIDEM | Slovenya Kupası | Birinci tur | ✈️ | Središče 🇸
+ 🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240903-sredisce-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:Središče 0-7 Videm
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240924-videm-podvinci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:VIDEM | Slovenya Kupası | Ikinci tur | 🏟️ | Podvinci 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240924-videm-podvinci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:Videm 2-0 Podvinci
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20241031-videm-nafta-1903-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:VIDEM | Slovenya Kupası | Son 32 turu | 🏟️ | Nafta 1903 🇸
+ 🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20241031-videm-nafta-1903@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:Videm 0-3 Nafta 1903
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250902-podlehnik-videm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:VIDEM | Slovenya Kupası | MNZ Ptuj | ✈️ | Podlehnik 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250902-podlehnik-videm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:Podlehnik 0-3 Videm
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250924-videm-bistrica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:VIDEM | Slovenya Kupası | MNZ Ptuj | 🏟️ | Bistrica 🇸🇮
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250924-videm-bistrica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:Videm 1-2 Bistrica
+DESCRIPTION:Slovenya Kupası
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20261025-videm-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:VIDEM | Slovenya Kupası | Son 32 turu | 🏟️ | Brinje Grosuplje
@@ -17,7 +314,7 @@ DESCRIPTION:Slovenya Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261025-videm-brinje-grosuplje@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Videm 0-2 Brinje Grosuplje

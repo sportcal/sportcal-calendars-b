@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ViPa · Finlandiya Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20110328-zulimanit-vipa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110328
+DTEND;VALUE=DATE:20110329
+SUMMARY:VIPA | Finlandiya Kupası | 5. tur | ✈️ | Zulimanit 🇫🇮
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Jalkapallohalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110328-zulimanit-vipa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110328T163000Z
+DTEND:20110328T181500Z
+SUMMARY:Zulimanit 1-2 ViPa
+DESCRIPTION:Finlandiya Kupası
+LOCATION:Jalkapallohalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110409-vipa-ff-jaro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110409
+DTEND;VALUE=DATE:20110410
+SUMMARY:VIPA | Finlandiya Kupası | 6. tur | 🏟️ | FF Jaro 🇫🇮
+DESCRIPTION:Başlama: 17:15 (Europe/Madrid) · Finlandiya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110409-vipa-ff-jaro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110409T151500Z
+DTEND:20110409T170000Z
+SUMMARY:ViPa 1-4 FF Jaro
+DESCRIPTION:Finlandiya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-komeetat-vipa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+SUMMARY:VIPA | Finlandiya Kupası | 1. tur - Grup 7 | ✈️ | Komeetat 
+ 🇫🇮
+DESCRIPTION:Başlama: 18:15 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-komeetat-vipa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240313T171500Z
+DTEND:20240313T190000Z
+SUMMARY:Komeetat 0-4 ViPa
+DESCRIPTION:Finlandiya Kupası
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240325-fc-tarzan-vipa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240325
+DTEND;VALUE=DATE:20240326
+SUMMARY:VIPA | Finlandiya Kupası | 2. tur - Grup 6 | ✈️ | FC Tarzan 
+ 🇫🇮
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Lippumäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240325-fc-tarzan-vipa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240325T173000Z
+DTEND:20240325T191500Z
+SUMMARY:FC Tarzan 1-3 ViPa
+DESCRIPTION:Finlandiya Kupası
+LOCATION:Lippumäki Ylipainehalli\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240416-vipa-mp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240416
+DTEND;VALUE=DATE:20240417
+SUMMARY:VIPA | Finlandiya Kupası | 3. tur - Grup 3 | 🏟️ | MP 🇫🇮
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Finlandiya Kupası\nStadyum:
+  Vihtavuori LP\, Laukaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240416-vipa-mp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240416T160000Z
+DTEND:20240416T174500Z
+SUMMARY:ViPa 0-8 MP
+DESCRIPTION:Finlandiya Kupası
+LOCATION:Vihtavuori LP\, Laukaa
+END:VEVENT
+END:VCALENDAR

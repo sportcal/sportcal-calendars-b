@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Harjavallan Pallo · Puchar Finlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220227-mantan-valo-fc-harjavallan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:FC HARJAVALLAN PALLO | Puchar Finlandia | Ronda 0 | ✈️ | Mänt
+ än Valo 🇫🇮
+DESCRIPTION:Rozpoczęcie: 11:00 (Europe/Madrid) · Puchar Finlandia\nStadio
+ n: Kauppi 1\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220227-mantan-valo-fc-harjavallan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220227T100000Z
+DTEND:20220227T114500Z
+SUMMARY:Mäntän Valo 1-4 FC Harjavallan Pallo
+DESCRIPTION:Puchar Finlandia
+LOCATION:Kauppi 1\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220312-fc-harjavallan-pallo-pp-70-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:FC HARJAVALLAN PALLO | Puchar Finlandia | Pierwsza runda - Grup 5 |
+  🏟️ | PP-70 🇫🇮
+DESCRIPTION:Rozpoczęcie: 18:15 (Europe/Madrid) · Puchar Finlandia\nStadio
+ n: Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220312-fc-harjavallan-pallo-pp-70@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220312T171500Z
+DTEND:20220312T190000Z
+SUMMARY:FC Harjavallan Pallo 1-3 PP-70
+DESCRIPTION:Puchar Finlandia
+LOCATION:Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-porin-palloilijat-fc-harjavallan-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:FC HARJAVALLAN PALLO | Puchar Finlandia | Ronda 0 - Grup 4 | ✈️
+  | Porin Palloilijat 🇫🇮
+DESCRIPTION:Puchar Finlandia\nStadion: Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230304-porin-palloilijat-fc-harjavallan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:Porin Palloilijat 3-3 FC Harjavallan Pallo
+DESCRIPTION:Puchar Finlandia\nFC Harjavallan Pallo won 5–4 on penalties.
+LOCATION:Urheilukeskus\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-fc-harjavallan-pallo-nokian-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC HARJAVALLAN PALLO | Puchar Finlandia | Runda 1 - Grup 4 | 🏟
+ ️ | Nokian Palloseura 🇫🇮
+DESCRIPTION:Puchar Finlandia\nStadion: Liikuntakeskus\, Nakkila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-fc-harjavallan-pallo-nokian-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC Harjavallan Pallo 1-10 Nokian Palloseura
+DESCRIPTION:Puchar Finlandia
+LOCATION:Liikuntakeskus\, Nakkila
+END:VEVENT
+END:VCALENDAR

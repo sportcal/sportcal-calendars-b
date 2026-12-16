@@ -1,0 +1,326 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guangzhou Evergrande · كأس الاتحاد الإنجليز
+ ي
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20110504-guangzhou-evergrande-guizhou-zhicheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110504
+DTEND;VALUE=DATE:20110505
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ الدور الأول | 🏟️ | Guizhou Zhicheng 🇨🇳
+DESCRIPTION:ضربة البداية: 13:30 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Yuexiushan Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20110504-guangzhou-evergrande-guizhou-zhicheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110504T113000Z
+DTEND:20110504T131500Z
+SUMMARY:Guangzhou Evergrande 3-2 Guizhou Zhicheng
+DESCRIPTION:كأس الصين
+LOCATION:Yuexiushan Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20110512-shaanxi-renhe-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110512
+DTEND;VALUE=DATE:20110513
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ الدور الثاني | ✈️ | Shaanxi Renhe 🇨🇳
+DESCRIPTION:ضربة البداية: 09:30 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Shaanxi Province Stadium\, Xi'an
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20110512-shaanxi-renhe-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110512T073000Z
+DTEND:20110512T091500Z
+SUMMARY:Shaanxi Renhe 1-1 Guangzhou Evergrande
+DESCRIPTION:كأس الصين\nShaanxi Renhe won 11–10 on penalties.
+LOCATION:Shaanxi Province Stadium\, Xi'an
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120718-guangzhou-evergrande-henan-jianye-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ الدور الرابع | 🏟️ | Henan Jianye 🇨🇳
+DESCRIPTION:ضربة البداية: 13:45 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120718-guangzhou-evergrande-henan-jianye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120718T114500Z
+DTEND:20120718T133000Z
+SUMMARY:Guangzhou Evergrande 2-1 Henan Jianye
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120801-guangzhou-evergrande-dalian-aerbin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120801
+DTEND;VALUE=DATE:20120802
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ ربع النهائي | 🏟️ | Dalian Aerbin 🇨🇳
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120801-guangzhou-evergrande-dalian-aerbin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120801T110000Z
+DTEND:20120801T124500Z
+SUMMARY:Guangzhou Evergrande 1-0 Dalian Aerbin
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120822-guangzhou-evergrande-liaoning-whowin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120822
+DTEND;VALUE=DATE:20120823
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ نصف النهائي - مباراة الذهاب | 🏟️ | Liaoning Who
+ win 🇨🇳
+DESCRIPTION:ضربة البداية: 13:35 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120822-guangzhou-evergrande-liaoning-whowin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120822T113500Z
+DTEND:20120822T132000Z
+SUMMARY:Guangzhou Evergrande 1-0 Liaoning Whowin
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120926-liaoning-whowin-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ نصف النهائي - مباراة الإياب | ✈️ | Liaoning Whow
+ in 🇨🇳
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tiexi New District Sports Center\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120926-liaoning-whowin-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T110000Z
+DTEND:20120926T124500Z
+SUMMARY:Liaoning Whowin 2-2 Guangzhou Evergrande
+DESCRIPTION:كأس الصين
+LOCATION:Tiexi New District Sports Center\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20121110-guizhou-moutai-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121110
+DTEND;VALUE=DATE:20121111
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ النهائي - مباراة الذهاب | ✈️ | Guizhou Moutai 🇨
+ 🇳
+DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Guiyang Olympic Sports Center\, Guiyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20121110-guizhou-moutai-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121110T113000Z
+DTEND:20121110T131500Z
+SUMMARY:Guizhou Moutai 1-1 Guangzhou Evergrande
+DESCRIPTION:كأس الصين
+LOCATION:Guiyang Olympic Sports Center\, Guiyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20121118-guangzhou-evergrande-guizhou-moutai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121118
+DTEND;VALUE=DATE:20121119
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ النهائي - مباراة الإياب | 🏟️ | Guizhou Moutai 🇨
+ 🇳
+DESCRIPTION:ضربة البداية: 08:30 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20121118-guangzhou-evergrande-guizhou-moutai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121118T073000Z
+DTEND:20121118T091500Z
+SUMMARY:Guangzhou Evergrande 4-2 Guizhou Moutai
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-guangzhou-evergrande-dali-travel-ruilong-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130710
+DTEND;VALUE=DATE:20130711
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ الدور الرابع | 🏟️ | Dali Travel Ruilong 🇨🇳
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-guangzhou-evergrande-dali-travel-ruilong@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130710T120000Z
+DTEND:20130710T134500Z
+SUMMARY:Guangzhou Evergrande 7-1 Dali Travel Ruilong
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130807-guangzhou-evergrande-hangzhou-daikin-greentown-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130807
+DTEND;VALUE=DATE:20130808
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ ربع النهائي | 🏟️ | Hangzhou Daikin Greentown 🇨🇳
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130807-guangzhou-evergrande-hangzhou-daikin-greentown@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130807T120000Z
+DTEND:20130807T134500Z
+SUMMARY:Guangzhou Evergrande 2-2 Hangzhou Daikin Greentown
+DESCRIPTION:كأس الصين\nGuangzhou Evergrande won 5–3 on penalties.
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131123-beijing-guoan-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131123
+DTEND;VALUE=DATE:20131124
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ نصف النهائي - مباراة الذهاب | ✈️ | Beijing Guoan
+  🇨🇳
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Workers Stadium\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131123-beijing-guoan-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131123T110000Z
+DTEND:20131123T124500Z
+SUMMARY:Beijing Guoan 0-1 Guangzhou Evergrande
+DESCRIPTION:كأس الصين
+LOCATION:Workers Stadium\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131127-guangzhou-evergrande-beijing-guoan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ نصف النهائي - مباراة الإياب | 🏟️ | Beijing Guoa
+ n 🇨🇳
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131127-guangzhou-evergrande-beijing-guoan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131127T120000Z
+DTEND:20131127T134500Z
+SUMMARY:Guangzhou Evergrande 6-3 Beijing Guoan
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131201-guizhou-moutai-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ النهائي - مباراة الذهاب | ✈️ | Guizhou Moutai 🇨
+ 🇳
+DESCRIPTION:ضربة البداية: 09:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Guiyang Olympic Sports Center\, Guiyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131201-guizhou-moutai-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131201T080000Z
+DTEND:20131201T094500Z
+SUMMARY:Guizhou Moutai 2-0 Guangzhou Evergrande
+DESCRIPTION:كأس الصين
+LOCATION:Guiyang Olympic Sports Center\, Guiyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131207-guangzhou-evergrande-guizhou-moutai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ النهائي - مباراة الإياب | 🏟️ | Guizhou Moutai 🇨
+ 🇳
+DESCRIPTION:ضربة البداية: 09:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20131207-guangzhou-evergrande-guizhou-moutai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131207T080000Z
+DTEND:20131207T094500Z
+SUMMARY:Guangzhou Evergrande 2-1 Guizhou Moutai
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140715-guangzhou-evergrande-guangdong-sunray-cave-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140715
+DTEND;VALUE=DATE:20140716
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ الدور الثالث | 🏟️ | Guangdong Sunray Cave 🇨🇳
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140715-guangzhou-evergrande-guangdong-sunray-cave@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140715T120000Z
+DTEND:20140715T134500Z
+SUMMARY:Guangzhou Evergrande 1-0 Guangdong Sunray Cave
+DESCRIPTION:كأس الصين
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140724-henan-jianye-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140724
+DTEND;VALUE=DATE:20140725
+SUMMARY:GUANGZHOU EVERGRANDE | كأس الاتحاد الإنجليزي | 
+ الدور الرابع | ✈️ | Henan Jianye 🇨🇳
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس الص
+ ين\nالملعب: Hanghai Stadium\, Zhengzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140724-henan-jianye-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140724T120000Z
+DTEND:20140724T134500Z
+SUMMARY:Henan Jianye 2-1 Guangzhou Evergrande
+DESCRIPTION:كأس الصين
+LOCATION:Hanghai Stadium\, Zhengzhou
+END:VEVENT
+END:VCALENDAR

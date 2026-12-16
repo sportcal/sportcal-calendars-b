@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nopsa · Suomin cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220228-nopsa-japs-u23-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220228
+DTEND;VALUE=DATE:20220301
+SUMMARY:NOPSA | Suomin cup | Ensimmäinen kierros - Grup 4 | 🏟️ | JäP
+ S/U23 🇫🇮
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Suomin cup\nStadion: Paj
+ ulahti halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220228-nopsa-japs-u23@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220228T170000Z
+DTEND:20220228T184500Z
+SUMMARY:Nopsa 2-2 JäPS/U23
+DESCRIPTION:Suomin cup\nNopsa won 5–3 on penalties.
+LOCATION:Pajulahti halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240218-nopsa-kypa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:NOPSA | Suomin cup | Ronda 0 - Grup 6 | 🏟️ | KyPa 🇫🇮
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Suomin cup\nStadion: Muk
+ kula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240218-nopsa-kypa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240218T173000Z
+DTEND:20240218T191500Z
+SUMMARY:Nopsa 3-1 KyPa
+DESCRIPTION:Suomin cup
+LOCATION:Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-nopsa-janteva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:NOPSA | Suomin cup | Kierros 1 - Grup 6 | 🏟️ | Jäntevä 🇫
+ 🇮
+DESCRIPTION:Ottelun alku: 17:30 (Europe/Madrid) · Suomin cup\nStadion: Kis
+ apuisto Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-nopsa-janteva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T163000Z
+DTEND:20240310T181500Z
+SUMMARY:Nopsa 2-4 Jäntevä
+DESCRIPTION:Suomin cup
+LOCATION:Kisapuisto Stadion\, Lahti
+END:VEVENT
+END:VCALENDAR

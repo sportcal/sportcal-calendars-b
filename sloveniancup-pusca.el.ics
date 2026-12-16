@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pušča · Κύπελλο Σλοβενίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20240828-pusca-serdica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:PUŠČA | Κύπελλο Σλοβενίας | Πρώτος γύρο
+ ς | 🏟️ | Serdica 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-pusca-serdica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Pušča 1-1 Serdica
+DESCRIPTION:Κύπελλο Σλοβενίας\nPušča won 4–3 on penalti
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240918-pusca-beltinci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:PUŠČA | Κύπελλο Σλοβενίας | Δεύτερος γύ
+ ρος | 🏟️ | Beltinci 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240918-pusca-beltinci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:Pušča 0-2 Beltinci
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250816-pusca-doklezovje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:PUŠČA | Κύπελλο Σλοβενίας | MNZ Murska Sobota | 
+ 🏟️ | Dokležovje 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250816-pusca-doklezovje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:Pušča 0-2 Dokležovje
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+END:VCALENDAR

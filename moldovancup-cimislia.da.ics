@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cimișlia · Moldovas pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20200808-cimislia-sinteza-causeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200808
+DTEND;VALUE=DATE:20200809
+SUMMARY:CIMIȘLIA | Moldovas pokal | Indledende runde | 🏟️ | Sinteza C
+ ăușeni 🇲🇩
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Moldovas pokal\nStadion: Ci
+ mișlia Stadium\, Cimișlia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200808-cimislia-sinteza-causeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200808T143000Z
+DTEND:20200808T161500Z
+SUMMARY:Cimișlia 3-1 Sinteza Căușeni
+DESCRIPTION:Moldovas pokal
+LOCATION:Cimișlia Stadium\, Cimișlia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-cimislia-spartanii-selemet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200815
+DTEND;VALUE=DATE:20200816
+SUMMARY:CIMIȘLIA | Moldovas pokal | Første runde | 🏟️ | Spartanii Se
+ lemet 🇲🇩
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Moldovas pokal\nStadion: Ci
+ mișlia Stadium\, Cimișlia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-cimislia-spartanii-selemet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200815T143000Z
+DTEND:20200815T161500Z
+SUMMARY:Cimișlia 1-5 Spartanii Selemet
+DESCRIPTION:Moldovas pokal
+LOCATION:Cimișlia Stadium\, Cimișlia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210817-atletic-straseni-cimislia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210817
+DTEND;VALUE=DATE:20210818
+SUMMARY:CIMIȘLIA | Moldovas pokal | Indledende runde | ✈️ | Atletic St
+ rășeni 🇲🇩
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Moldovas pokal\nStadion: Ni
+ colae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210817-atletic-straseni-cimislia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210817T160000Z
+DTEND:20210817T174500Z
+SUMMARY:Atletic Strășeni 1-2 Cimișlia
+DESCRIPTION:Moldovas pokal
+LOCATION:Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-cimislia-sporting-trestieni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:CIMIȘLIA | Moldovas pokal | Første runde | 🏟️ | Sporting Tre
+ stieni 🇲🇩
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Moldovas pokal\nStadion: Ci
+ mișlia Stadium\, Cimișlia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-cimislia-sporting-trestieni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T140000Z
+DTEND:20210824T154500Z
+SUMMARY:Cimișlia 0-1 Sporting Trestieni
+DESCRIPTION:Moldovas pokal
+LOCATION:Cimișlia Stadium\, Cimișlia
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220831-maiak-chirsova-cimislia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:CIMIȘLIA | Moldovas pokal | Første runde | ✈️ | Maiak Chirsov
+ a 🇲🇩
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Moldovas pokal\nStadion: Ch
+ irsova Stadium\, Chirsova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220831-maiak-chirsova-cimislia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220831T140000Z
+DTEND:20220831T154500Z
+SUMMARY:Maiak Chirsova 3-1 Cimișlia
+DESCRIPTION:Moldovas pokal
+LOCATION:Chirsova Stadium\, Chirsova
+END:VEVENT
+END:VCALENDAR

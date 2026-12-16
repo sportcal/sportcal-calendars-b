@@ -4,11 +4,453 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Shirak · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Armenian Cup\, Premier League.
-X-SPORTCAL-COMBINED:armeniancup,premierleagueam
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Pre
+ mier League.
+X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,premierleagueam
+BEGIN:VEVENT
+UID:armeniansupercup-20130924-shirak-pyunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:SHIRAK | Armenian supercup | Finaali | 🏟️ | Pyunik 🇦🇲
+DESCRIPTION:Armenian supercup\nStadion: Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20130924-shirak-pyunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:Shirak 2-0 Pyunik
+DESCRIPTION:Armenian supercup
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20160922-kotayk-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:SHIRAK | Armenian cup | Puolivälierät | ✈️ | Kotayk 🇦🇲
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Armenian cup\nStadion: A
+ bovyan City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20160922-kotayk-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T120000Z
+DTEND:20160922T134500Z
+SUMMARY:Kotayk 0-0 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Abovyan City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170412-gandzasar-kapan-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:SHIRAK | Armenian cup | Välierät | ✈️ | Gandzasar Kapan 🇦
+ 🇲
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Armenian cup\nStadion: V
+ azgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170412-gandzasar-kapan-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170412T120000Z
+DTEND:20170412T134500Z
+SUMMARY:Gandzasar Kapan 0-1 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170426-shirak-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:SHIRAK | Armenian cup | Välierät | 🏟️ | Gandzasar Kapan 🇦
+ 🇲
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170426-shirak-gandzasar-kapan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T120000Z
+DTEND:20170426T134500Z
+SUMMARY:Shirak 1-1 Gandzasar Kapan
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170524-shirak-pyunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:SHIRAK | Armenian cup | Finaali | 🏟️ | Pyunik 🇦🇲
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Armenian cup\nStadion: V
+ azgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170524-shirak-pyunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T150000Z
+DTEND:20170524T164500Z
+SUMMARY:Shirak 3-0 Pyunik
+DESCRIPTION:Armenian cup
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170913-shirak-ararat-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170913
+DTEND;VALUE=DATE:20170914
+SUMMARY:SHIRAK | Armenian cup | Quarter–finals | 🏟️ | Ararat Yerevan
+  🇦🇲
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20170913-shirak-ararat-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170913T110000Z
+DTEND:20170913T124500Z
+SUMMARY:Shirak 1-1 Ararat Yerevan
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20170924-shirak-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:SHIRAK | Armenian supercup | Finaali | 🏟️ | Alashkert 🇦🇲
+DESCRIPTION:Armenian supercup\nStadion: Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20170924-shirak-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:Shirak 2-0 Alashkert
+DESCRIPTION:Armenian supercup
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20171025-ararat-yerevan-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:SHIRAK | Armenian cup | Quarter–finals | ✈️ | Ararat Yerevan 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Armenian cup\nStadion: A
+ lashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20171025-ararat-yerevan-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T110000Z
+DTEND:20171025T124500Z
+SUMMARY:Ararat Yerevan 0-2 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180307-gandzasar-kapan-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180307
+DTEND;VALUE=DATE:20180308
+SUMMARY:SHIRAK | Armenian cup | Semi–finals | ✈️ | Gandzasar Kapan 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 11:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180307-gandzasar-kapan-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180307T100000Z
+DTEND:20180307T114500Z
+SUMMARY:Gandzasar Kapan 1-1 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180418-shirak-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:SHIRAK | Armenian cup | Semi–finals | 🏟️ | Gandzasar Kapan 
+ 🇦🇲
+DESCRIPTION:Armenian cup\nStadion: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180418-shirak-gandzasar-kapan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:Shirak 0-1 Gandzasar Kapan
+DESCRIPTION:Armenian cup
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180920-artsakh-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:SHIRAK | Armenian cup | Ensimmäinen kierros | ✈️ | Artsakh 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Armenian cup\nStadion: M
+ ika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180920-artsakh-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180920T120000Z
+DTEND:20180920T134500Z
+SUMMARY:Artsakh 0-0 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181004-shirak-artsakh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181004
+DTEND;VALUE=DATE:20181005
+SUMMARY:SHIRAK | Armenian cup | Ensimmäinen kierros | 🏟️ | Artsakh 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 12:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181004-shirak-artsakh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181004T100000Z
+DTEND:20181004T114500Z
+SUMMARY:Shirak 1-3 Artsakh
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191101-gandzasar-kapan-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191101
+DTEND;VALUE=DATE:20191102
+SUMMARY:SHIRAK | Armenian cup | Toinen kierros | ✈️ | Gandzasar Kapan 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 12:00 (Europe/Madrid) · Armenian cup\nStadion: Y
+ erevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191101-gandzasar-kapan-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191101T110000Z
+DTEND:20191101T124500Z
+SUMMARY:Gandzasar Kapan 2-1 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200919-shirak-alashkert-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200919
+DTEND;VALUE=DATE:20200920
+SUMMARY:SHIRAK | Armenian cup | Ensimmäinen kierros | 🏟️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 14:30 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200919-shirak-alashkert@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200919T123000Z
+DTEND:20200919T141500Z
+SUMMARY:Shirak 1-2 Alashkert
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20201107-alashkert-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201107
+DTEND;VALUE=DATE:20201108
+SUMMARY:SHIRAK | Armenian cup | Ensimmäinen kierros | ✈️ | Alashkert 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 09:00 (Europe/Madrid) · Armenian cup\nStadion: A
+ lashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20201107-alashkert-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201107T080000Z
+DTEND:20201107T094500Z
+SUMMARY:Alashkert 1-0 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210915-shirak-noravank-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210915
+DTEND;VALUE=DATE:20210916
+SUMMARY:SHIRAK | Armenian cup | Ensimmäinen kierros | 🏟️ | Noravank 
+ 🇦🇲
+DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210915-shirak-noravank@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210915T113000Z
+DTEND:20210915T131500Z
+SUMMARY:Shirak 0-1 Noravank
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221005-syunik-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221005
+DTEND;VALUE=DATE:20221006
+SUMMARY:SHIRAK | Armenian cup | Ensimmäinen kierros | ✈️ | Syunik 🇦
+ 🇲
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ andzasar Stadium\, Kapan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221005-syunik-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221005T110000Z
+DTEND:20221005T124500Z
+SUMMARY:Syunik 1-5 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Gandzasar Stadium\, Kapan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221124-shirak-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221124
+DTEND;VALUE=DATE:20221125
+SUMMARY:SHIRAK | Armenian cup | Puolivälierät | 🏟️ | Van 🇦🇲
+DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221124-shirak-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221124T140000Z
+DTEND:20221124T154500Z
+SUMMARY:Shirak 2-0 Van
+DESCRIPTION:Armenian cup
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230405-shirak-pyunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:SHIRAK | Armenian cup | Semi–finals | 🏟️ | Pyunik 🇦🇲
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Armenian cup\nStadion: G
+ yumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230405-shirak-pyunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230405T150000Z
+DTEND:20230405T164500Z
+SUMMARY:Shirak 1-1 Pyunik
+DESCRIPTION:Armenian cup\nShirak won 5–3 on penalties.
+LOCATION:Gyumri City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230513-shirak-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230513
+DTEND;VALUE=DATE:20230514
+SUMMARY:SHIRAK | Armenian cup | Finaali | 🏟️ | Urartu 🇦🇲
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Armenian cup\nStadion: R
+ epublican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20230513-shirak-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230513T150000Z
+DTEND:20230513T164500Z
+SUMMARY:Shirak 1-2 Urartu
+DESCRIPTION:Armenian cup
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20231007-shirak-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:SHIRAK | Armenian supercup | Finaali | 🏟️ | Urartu 🇦🇲
+DESCRIPTION:Armenian supercup\nStadion: Armavir City Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20231007-shirak-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:Shirak 0-0 Urartu
+DESCRIPTION:Armenian supercup
+LOCATION:Armavir City Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240310-kilikia-shirak-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:SHIRAK | Armenian cup | Puolivälierät | ✈️ | Kilikia 🇦🇲
+DESCRIPTION:Ottelun alku: 12:00 (Europe/Madrid) · Armenian cup\nStadion: J
+ unior Sports Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240310-kilikia-shirak@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T110000Z
+DTEND:20240310T124500Z
+SUMMARY:Kilikia 0-1 Shirak
+DESCRIPTION:Armenian cup
+LOCATION:Junior Sports Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240409-shirak-urartu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240409
+DTEND;VALUE=DATE:20240410
+SUMMARY:SHIRAK | Armenian cup | Semi–finals | 🏟️ | Urartu 🇦🇲
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Armenian cup\nStadion: C
+ ity Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240409-shirak-urartu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240409T150000Z
+DTEND:20240409T164500Z
+SUMMARY:Shirak 1-2 Urartu
+DESCRIPTION:Armenian cup
+LOCATION:City Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241001-shirak-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241001
+DTEND;VALUE=DATE:20241002
+SUMMARY:SHIRAK | Armenian cup | Toinen kierros | 🏟️ | Van 🇦🇲
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Armenian cup\nStadion: C
+ ity Stadium\, Gyumri
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20241001-shirak-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241001T150000Z
+DTEND:20241001T164500Z
+SUMMARY:Shirak 0-3 Van
+DESCRIPTION:Armenian cup
+LOCATION:City Stadium\, Gyumri
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260801-bkma-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K1 | ✈️ | BKMA Yereva
@@ -18,7 +460,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Yerevan Football Academy Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260801-bkma-yerevan-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:BKMA Yerevan 0-0 Shirak
@@ -27,7 +469,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K2 | 🏟️ | Noah 🇦
@@ -36,7 +478,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shirak 3-4 Noah
@@ -45,7 +487,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260814-gandzasar-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K3 | ✈️ | Gandzasar 
@@ -54,7 +496,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260814-gandzasar-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:Gandzasar 0-1 Shirak
@@ -63,7 +505,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260822-shirak-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K4 | 🏟️ | Urartu 
@@ -72,7 +514,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260822-shirak-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Shirak 0-1 Urartu
@@ -81,7 +523,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260829-van-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K5 | ✈️ | Van 🇦
@@ -90,7 +532,7 @@ DESCRIPTION:Armenian Premier League\nStadion: City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260829-van-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Van 0-4 Shirak
@@ -99,7 +541,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-shirak-sardarapat-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K6 | 🏟️ | Sardarapat
@@ -108,7 +550,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260906-shirak-sardarapat@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Shirak 2-0 Sardarapat
@@ -117,7 +559,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260913-pyunik-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K7 | ✈️ | Pyunik 🇦
@@ -126,7 +568,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260913-pyunik-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Pyunik 2-0 Shirak
@@ -135,7 +577,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260920-shirak-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K8 | 🏟️ | FC Ararat-
@@ -144,7 +586,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260920-shirak-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Shirak 1-3 FC Ararat-Armenia
@@ -153,7 +595,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261012-syunik-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K9 | ✈️ | Syunik 🇦
@@ -162,7 +604,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261012-syunik-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Syunik 2-0 Shirak
@@ -171,7 +613,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261017-ararat-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K10 | ✈️ | Ararat Yer
@@ -180,7 +622,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261017-ararat-yerevan-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Ararat Yerevan 1-1 Shirak
@@ -189,7 +631,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261024-shirak-alashkert-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K11 | 🏟️ | Alashkert
@@ -198,7 +640,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261024-shirak-alashkert@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Shirak 0-1 Alashkert
@@ -207,7 +649,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261028-lernayin-artsakh-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SHIRAK | Armenian cup | Neljännesvälierät | ✈️ | Lernayin Ar
@@ -217,7 +659,7 @@ DESCRIPTION:Ottelun alku: 12:00 (Europe/Madrid) · Armenian cup\nStadion: C
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261028-lernayin-artsakh-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T110000Z
 DTEND:20261028T124500Z
 SUMMARY:Lernayin Artsakh 1-7 Shirak
@@ -226,7 +668,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261031-shirak-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K12 | 🏟️ | BKMA Yere
@@ -235,7 +677,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261031-shirak-bkma-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Shirak 2-1 BKMA Yerevan
@@ -244,7 +686,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K13 | ✈️ | Noah 🇦
@@ -254,7 +696,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Vahagn Tumasyan Stadium\, Abo
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Noah 1-0 Shirak
@@ -263,7 +705,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261120-shirak-gandzasar-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K14 | 🏟️ | Gandzasar
@@ -272,7 +714,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261120-shirak-gandzasar@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Shirak 3-0 Gandzasar
@@ -281,7 +723,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-urartu-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K15 | ✈️ | Urartu 
@@ -290,7 +732,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-urartu-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Urartu 2-4 Shirak
@@ -299,7 +741,7 @@ LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-shirak-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K16 | 🏟️ | Van 🇦
@@ -308,7 +750,7 @@ DESCRIPTION:Armenian Premier League\nStadion: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-shirak-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Shirak 0-0 Van
@@ -317,7 +759,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-shirak-pyunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K18 | 🏟️ | Pyunik 
@@ -326,7 +768,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-shirak-pyunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Shirak - Pyunik · TBD
@@ -336,7 +778,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-fc-ararat-armenia-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K19 | ✈️ | FC Ararat-
@@ -345,7 +787,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-fc-ararat-armenia-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:FC Ararat-Armenia - Shirak · TBD
@@ -355,7 +797,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-shirak-syunik-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K20 | 🏟️ | Syunik 
@@ -364,7 +806,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-shirak-syunik@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Shirak - Syunik · TBD
@@ -374,7 +816,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-shirak-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K21 | 🏟️ | Ararat Ye
@@ -383,7 +825,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-shirak-ararat-yerevan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Shirak - Ararat Yerevan · TBD
@@ -393,7 +835,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-alashkert-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K22 | ✈️ | Alashkert 
@@ -402,7 +844,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-alashkert-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Alashkert - Shirak · TBD
@@ -412,7 +854,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-bkma-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K23 | ✈️ | BKMA Yerev
@@ -421,7 +863,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-bkma-yerevan-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:BKMA Yerevan - Shirak · TBD
@@ -431,7 +873,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K24 | 🏟️ | Noah 🇦
@@ -440,7 +882,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Shirak - Noah · TBD
@@ -450,7 +892,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-gandzasar-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K25 | ✈️ | Gandzasar 
@@ -459,7 +901,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-gandzasar-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Gandzasar - Shirak · TBD
@@ -469,7 +911,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-shirak-urartu-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K26 | 🏟️ | Urartu 
@@ -478,7 +920,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-shirak-urartu@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Shirak - Urartu · TBD
@@ -488,7 +930,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-van-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K27 | ✈️ | Van 🇦
@@ -497,7 +939,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-van-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Van - Shirak · TBD
@@ -507,7 +949,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-shirak-sardarapat-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K28 | 🏟️ | Sardarapa
@@ -516,7 +958,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-shirak-sardarapat@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Shirak - Sardarapat · TBD
@@ -526,7 +968,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-pyunik-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K29 | ✈️ | Pyunik 
@@ -535,7 +977,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-pyunik-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Pyunik - Shirak · TBD
@@ -545,7 +987,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-shirak-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K30 | 🏟️ | FC Ararat
@@ -554,7 +996,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-shirak-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Shirak - FC Ararat-Armenia · TBD
@@ -564,7 +1006,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-syunik-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K31 | ✈️ | Syunik 
@@ -573,7 +1015,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-syunik-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Syunik - Shirak · TBD
@@ -583,7 +1025,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-ararat-yerevan-shirak-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K32 | ✈️ | Ararat Yer
@@ -592,7 +1034,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-ararat-yerevan-shirak@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ararat Yerevan - Shirak · TBD
@@ -602,7 +1044,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-shirak-alashkert-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:SHIRAK | Valko-Venäjän Premier League | K33 | 🏟️ | Alashkert
@@ -611,7 +1053,7 @@ DESCRIPTION:Aika vahvistamatta · Armenian Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-shirak-alashkert@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Shirak - Alashkert · TBD

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iraklis Larissa · Κύπελλο Ελλάδας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20210829-panagriniakos-iraklis-larissa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:IRAKLIS LARISSA | Κύπελλο Ελλάδας | Qualifying rounds
+  | ✈️ | Panagriniakos 🇬🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Municipal Stadium of Agios Konstantinos\, Agios Kons
+ tantinos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-panagriniakos-iraklis-larissa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Panagriniakos 0-0 Iraklis Larissa
+DESCRIPTION:Κύπελλο Ελλάδας\nPanagriniakos won 4–3 on penal
+ ties.
+LOCATION:Municipal Stadium of Agios Konstantinos\, Agios Konstantinos
+END:VEVENT
+END:VCALENDAR

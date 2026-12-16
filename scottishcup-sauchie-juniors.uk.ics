@@ -7,8 +7,293 @@ X-WR-CALNAME:Sauchie Juniors · Кубок Шотландії
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20210918-fraserburgh-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210918
+DTEND;VALUE=DATE:20210919
+SUMMARY:SAUCHIE | Кубок Шотландії | Перший раунд |
+  ✈️ | Fraserburgh 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210918-fraserburgh-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210918T140000Z
+DTEND:20210918T154500Z
+SUMMARY:Fraserburgh 1-2 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-sauchie-juniors-dunipace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий раунд |
+  🏟️ | Dunipace 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-sauchie-juniors-dunipace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211023T140000Z
+DTEND:20211023T154500Z
+SUMMARY:Sauchie Juniors 2-1 Dunipace
+DESCRIPTION:Кубок Шотландії
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-dumbarton-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:SAUCHIE | Кубок Шотландії | Третій раунд |
+  ✈️ | Dumbarton 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-dumbarton-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Dumbarton 3-1 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-sauchie-juniors-st-andrews-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:SAUCHIE | Кубок Шотландії | Попередній ра
+ унд | 🏟️ | St Andrews United 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-sauchie-juniors-st-andrews-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T140000Z
+DTEND:20220827T154500Z
+SUMMARY:Sauchie Juniors 4-2 St Andrews United
+DESCRIPTION:Кубок Шотландії
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220917-gala-fairydean-rovers-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:SAUCHIE | Кубок Шотландії | Перший раунд |
+  ✈️ | Gala Fairydean Rovers 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Netherdale\, Galashiels
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220917-gala-fairydean-rovers-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220917T140000Z
+DTEND:20220917T154500Z
+SUMMARY:Gala Fairydean Rovers 1-4 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Netherdale\, Galashiels
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221022-sauchie-juniors-bonnyrigg-rose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221022
+DTEND;VALUE=DATE:20221023
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий раунд |
+  🏟️ | Bonnyrigg Rose 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221022-sauchie-juniors-bonnyrigg-rose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221022T140000Z
+DTEND:20221022T154500Z
+SUMMARY:Sauchie Juniors 3-2 Bonnyrigg Rose
+DESCRIPTION:Кубок Шотландії
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-linlithgow-rose-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:SAUCHIE | Кубок Шотландії | Третій раунд |
+  ✈️ | Linlithgow Rose 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Prestonfield\, Linlithgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-linlithgow-rose-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T150000Z
+DTEND:20221126T164500Z
+SUMMARY:Linlithgow Rose 1-0 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Prestonfield\, Linlithgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-sauchie-juniors-burntisland-shipyard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий попере
+ дній раунд | 🏟️ | Burntisland Shipyard 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-sauchie-juniors-burntisland-shipyard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T140000Z
+DTEND:20230902T154500Z
+SUMMARY:Sauchie Juniors 4-0 Burntisland Shipyard
+DESCRIPTION:Кубок Шотландії
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-turriff-united-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:SAUCHIE | Кубок Шотландії | Перший раунд |
+  ✈️ | Turriff United 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: The Haughs\, Turriff
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-turriff-united-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230923T140000Z
+DTEND:20230923T154500Z
+SUMMARY:Turriff United 2-1 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:The Haughs\, Turriff
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-culter-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий попере
+ дній раунд | ✈️ | Culter 🇬🇧
+DESCRIPTION:Початок: 15:30 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Crombie Park\, Peterculter
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-culter-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T133000Z
+DTEND:20240831T151500Z
+SUMMARY:Culter 1-2 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Crombie Park\, Peterculter
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-strathspey-thistle-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+SUMMARY:SAUCHIE | Кубок Шотландії | Перший раунд |
+  ✈️ | Strathspey Thistle 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Seafield Park\, Grantown-on-Spey
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-strathspey-thistle-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240928T140000Z
+DTEND:20240928T154500Z
+SUMMARY:Strathspey Thistle 0-6 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Seafield Park\, Grantown-on-Spey
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241026-sauchie-juniors-buckie-thistle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий раунд |
+  🏟️ | Buckie Thistle 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241026-sauchie-juniors-buckie-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241026T140000Z
+DTEND:20241026T154500Z
+SUMMARY:Sauchie Juniors 0-2 Buckie Thistle
+DESCRIPTION:Кубок Шотландії
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-sauchie-juniors-hutchison-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий попере
+ дній раунд | 🏟️ | Hutchison Vale 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-sauchie-juniors-hutchison-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250830T140000Z
+DTEND:20250830T154500Z
+SUMMARY:Sauchie Juniors 2-0 Hutchison Vale
+DESCRIPTION:Кубок Шотландії
+LOCATION:Beechwood Park\, Sauchie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-inverurie-loco-works-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:SAUCHIE | Кубок Шотландії | Перший раунд |
+  ✈️ | Inverurie Loco Works 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-inverurie-loco-works-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250927T140000Z
+DTEND:20250927T154500Z
+SUMMARY:Inverurie Loco Works 0-2 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Harlaw Park\, Inverurie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251025-clachnacuddin-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:SAUCHIE | Кубок Шотландії | Другий раунд |
+  ✈️ | Clachnacuddin 🇬🇧
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
+ ндії\nСтадіон: Grant Street Park\, Inverness
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251025-clachnacuddin-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251025T140000Z
+DTEND:20251025T154500Z
+SUMMARY:Clachnacuddin 2-0 Sauchie Juniors
+DESCRIPTION:Кубок Шотландії
+LOCATION:Grant Street Park\, Inverness
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20260801-whitletts-victoria-sauchie-juniors-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:SAUCHIE | Кубок Шотландії | Перший попере
@@ -18,7 +303,7 @@ DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Шотла
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260801-whitletts-victoria-sauchie-juniors@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260801T140000Z
 DTEND:20260801T154500Z
 SUMMARY:Whitletts Victoria 1-0 Sauchie Juniors

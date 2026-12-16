@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Ross Celtic · Irlantin cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:NEW ROSS CELTIC | Irlantin cup | Toinen kierros | ✈️ | Rockmoun
+ t 🇮🇪
+DESCRIPTION:Irlantin cup\nStadion: Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:Rockmount 1-4 New Ross Celtic
+DESCRIPTION:Irlantin cup
+LOCATION:Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-waterford-united-new-ross-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:NEW ROSS CELTIC | Irlantin cup | Kolmas kierros | ✈️ | Waterfor
+ d United 🇮🇪
+DESCRIPTION:Irlantin cup\nStadion: RSC
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-waterford-united-new-ross-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Waterford United 3-0 New Ross Celtic
+DESCRIPTION:Irlantin cup
+LOCATION:RSC
+END:VEVENT
+END:VCALENDAR

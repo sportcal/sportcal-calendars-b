@@ -7,8 +7,222 @@ X-WR-CALNAME:Pontyclun · Κύπελλο Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20160820-llangynwyd-rangers-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160820
+DTEND;VALUE=DATE:20160821
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Πρώτος γύρος πρόκ
+ ρισης | ✈️ | Llangynwyd Rangers 🇬🇧
+DESCRIPTION:Κύπελλο Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160820-llangynwyd-rangers-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160820
+DTEND;VALUE=DATE:20160821
+SUMMARY:Llangynwyd Rangers 1-2 Pontyclun
+DESCRIPTION:Κύπελλο Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-pontyclun-garden-village-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Δεύτερος γύρος πρ
+ όκρισης | 🏟️ | Garden Village 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-pontyclun-garden-village@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:Pontyclun 4-3 Garden Village
+DESCRIPTION:Κύπελλο Wales\nΜετά την παράταση.
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161001-afan-lido-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161001
+DTEND;VALUE=DATE:20161002
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Πρώτος γύρος | ✈️
+  | Afan Lido 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Lido Ground\, Neath Port Ta
+ lbot
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161001-afan-lido-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161001
+DTEND;VALUE=DATE:20161002
+SUMMARY:Afan Lido 4-1 Pontyclun
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Lido Ground\, Neath Port Talbot
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-caerau-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Πρώτος γύρος πρόκ
+ ρισης | ✈️ | Caerau 🇬🇧
+DESCRIPTION:Κύπελλο Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-caerau-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Caerau 3-3 Pontyclun
+DESCRIPTION:Κύπελλο Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-cefn-cribwr-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Δεύτερος γύρος πρ
+ όκρισης | ✈️ | Cefn Cribwr 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Cae Gof  Cefn Cribwr
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-cefn-cribwr-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:Cefn Cribwr 2-4 Pontyclun
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Cae Gof  Cefn Cribwr
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-pontyclun-llantwit-major-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Πρώτος γύρος | 🏟
+ ️ | Llantwit Major 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-pontyclun-llantwit-major@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:Pontyclun 3-1 Llantwit Major
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-goytre-united-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Δεύτερος γύρος | 
+ ✈️ | Goytre United 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Glenhafod Park Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-goytre-united-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:Goytre United 1-0 Pontyclun
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Glenhafod Park Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210710-pontyclun-cefn-cribwr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:PONTYCLUN | Κύπελλο Wales | South | 🏟️ | Cefn Cribwr 
+ 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210710-pontyclun-cefn-cribwr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:Pontyclun 2-1 Cefn Cribwr
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210724-pontyclun-afc-whitchurch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:PONTYCLUN | Κύπελλο Wales | South | 🏟️ | AFC Whitchurch
+  🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210724-pontyclun-afc-whitchurch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:Pontyclun 4-0 AFC Whitchurch
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210814-pontyclun-pontardawe-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:PONTYCLUN | Κύπελλο Wales | Southern | 🏟️ | Pontardawe 
+ Town 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210814-pontyclun-pontardawe-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:Pontyclun 0-3 Pontardawe Town
+DESCRIPTION:Κύπελλο Wales
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-pontyclun-ynyshir-albions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:PONTYCLUN | Κύπελλο Wales | South West | 🏟️ | Ynyshir A
+ lbions 🇬🇧
+DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230819-pontyclun-ynyshir-albions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Pontyclun 1-1 Ynyshir Albions
+DESCRIPTION:Κύπελλο Wales\nPontyclun won 4–2 on penalties.
+LOCATION:Ivor Park\, Pontyclun
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230916-aberfan-pontyclun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:PONTYCLUN | Κύπελλο Wales | South West | ✈️ | Aberfan 
+ 🇬🇧
+DESCRIPTION:Κύπελλο Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230916-aberfan-pontyclun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Aberfan 2-1 Pontyclun
+DESCRIPTION:Κύπελλο Wales
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-pontyclun-penlan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:PONTYCLUN | Κύπελλο Wales | Πρώτος γύρος πρόκ
@@ -17,7 +231,7 @@ DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-pontyclun-penlan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Pontyclun 5-0 Penlan
@@ -26,7 +240,7 @@ LOCATION:Ivor Park\, Pontyclun
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-pontyclun-ely-rangers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:PONTYCLUN | Κύπελλο Wales | Δεύτερος γύρος πρ
@@ -35,7 +249,7 @@ DESCRIPTION:Κύπελλο Wales\nΣτάδιο: Ivor Park\, Pontyclun
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-pontyclun-ely-rangers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Pontyclun 2-3 Ely Rangers

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ås · كأس النرويج
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20150423-as-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150423
+DTEND;VALUE=DATE:20150424
+SUMMARY:ÅS | كأس النرويج | الدور الأول | 🏟️ | Fre
+ drikstad 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ås stadion\, Ås
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150423-as-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150423T160000Z
+DTEND:20150423T174500Z
+SUMMARY:Ås 1-5 Fredrikstad
+DESCRIPTION:كأس النرويج
+LOCATION:Ås stadion\, Ås
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-as-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:ÅS | كأس النرويج | الدور الأول | 🏟️ | Sar
+ psborg 08 🇳🇴
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الن
+ رويج\nالملعب: Ås stadion kunstgress\, Ås
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-as-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Ås 0-5 Sarpsborg 08
+DESCRIPTION:كأس النرويج
+LOCATION:Ås stadion kunstgress\, Ås
+END:VEVENT
+END:VCALENDAR

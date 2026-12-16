@@ -7,8 +7,28 @@ X-WR-CALNAME:Riga FC · كأس السوبر لاتفيا
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:latviansupercup-20240302-fk-rfs-riga-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:RIGA FC | كأس السوبر لاتفيا | النهائي | ✈
+ ️ | FK RFS 🇱🇻
+DESCRIPTION:كأس السوبر لاتفيا\nالملعب: LNK Sporta Park
+ s\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:latviansupercup-20240302-fk-rfs-riga-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:FK RFS 1-1 Riga FC
+DESCRIPTION:كأس السوبر لاتفيا\nRiga FC won 5–4 on penaltie
+ s.
+LOCATION:LNK Sporta Parks\, Riga
+END:VEVENT
+BEGIN:VEVENT
 UID:latviansupercup-20260217-riga-fc-fk-auda-dia@sportcal
-DTSTAMP:20261212T025226Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260217
 DTEND;VALUE=DATE:20260218
 SUMMARY:RIGA FC | كأس السوبر لاتفيا | النهائي | 🏟
@@ -18,7 +38,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الس
 END:VEVENT
 BEGIN:VEVENT
 UID:latviansupercup-20260217-riga-fc-fk-auda@sportcal
-DTSTAMP:20261212T025226Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260217T150000Z
 DTEND:20260217T164500Z
 SUMMARY:Riga FC 4-1 FK Auda

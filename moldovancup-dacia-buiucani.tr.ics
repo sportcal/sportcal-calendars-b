@@ -7,8 +7,271 @@ X-WR-CALNAME:Dacia Buiucani · Moldova Kupası
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:moldovancup-20200828-tighina-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200828
+DTEND;VALUE=DATE:20200829
+SUMMARY:DACIA | Moldova Kupası | Ikinci tur | ✈️ | Tighina 🇲🇩
+DESCRIPTION:Başlama: 15:30 (Europe/Madrid) · Moldova Kupası\nStadyum: Be
+ nder Stadium\, Bender
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200828-tighina-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200828T133000Z
+DTEND:20200828T151500Z
+SUMMARY:Tighina 0-4 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Bender Stadium\, Bender
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20201028-speranta-nisporeni-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:DACIA | Moldova Kupası | Son 16 turu | ✈️ | Speranța Nisporen
+ i 🇲🇩
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Moldova Kupası\nStadyum: CS
+ R Orhei\, Orhei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20201028-speranta-nisporeni-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201028T110000Z
+DTEND:20201028T124500Z
+SUMMARY:Speranța Nisporeni 2-1 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:CSR Orhei\, Orhei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-cricova-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:DACIA | Moldova Kupası | Birinci tur | ✈️ | Cricova 🇲🇩
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Cr
+ icova Stadium\, Cricova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-cricova-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T140000Z
+DTEND:20210824T154500Z
+SUMMARY:Cricova 1-2 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Cricova Stadium\, Cricova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210914-spartanii-selemet-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210914
+DTEND;VALUE=DATE:20210915
+SUMMARY:DACIA | Moldova Kupası | Ikinci tur | ✈️ | Spartanii Selemet 
+ 🇲🇩
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Se
+ lemet Stadium\, Selemet
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210914-spartanii-selemet-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210914T130000Z
+DTEND:20210914T144500Z
+SUMMARY:Spartanii Selemet 2-0 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Selemet Stadium\, Selemet
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20221018-iskra-ribnita-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:DACIA | Moldova Kupası | Son 16 turu | ✈️ | Iskra Rîbnița 
+ 🇲🇩
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Moldova Kupası\nStadyum: R
+ îbnița Stadium\, Rîbnița
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20221018-iskra-ribnita-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T100000Z
+DTEND:20221018T114500Z
+SUMMARY:Iskra Rîbnița 0-7 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Rîbnița Stadium\, Rîbnița
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230304-dacia-buiucani-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller - İlk maç | 🏟️ | 
+ Sheriff Tiraspol 🇲🇩
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Jo
+ ma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230304-dacia-buiucani-sheriff-tiraspol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230304T120000Z
+DTEND:20230304T134500Z
+SUMMARY:Dacia Buiucani 0-3 Sheriff Tiraspol
+DESCRIPTION:Moldova Kupası
+LOCATION:Joma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230405-sheriff-tiraspol-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller - Rövanş maçı | ✈
+ ️ | Sheriff Tiraspol 🇲🇩
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Sh
+ eriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230405-sheriff-tiraspol-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230405T140000Z
+DTEND:20230405T154500Z
+SUMMARY:Sheriff Tiraspol 3-1 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20231101-dacia-buiucani-real-succes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:DACIA | Moldova Kupası | Son 16 turu | 🏟️ | Real Succes 🇲
+ 🇩
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Jo
+ ma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20231101-dacia-buiucani-real-succes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Dacia Buiucani 4-2 Real Succes
+DESCRIPTION:Moldova Kupası
+LOCATION:Joma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240302-balti-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller | ✈️ | Bălți 🇲
+ 🇩
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Moldova Kupası\nStadyum: B
+ ălți Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240302-balti-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240302T120000Z
+DTEND:20240302T134500Z
+SUMMARY:Bălți 2-1 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Bălți Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240404-dacia-buiucani-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller | 🏟️ | Bălți 🇲
+ 🇩
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Jo
+ ma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240404-dacia-buiucani-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240404T110000Z
+DTEND:20240404T124500Z
+SUMMARY:Dacia Buiucani 1-1 Bălți
+DESCRIPTION:Moldova Kupası
+LOCATION:Joma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250302-dacia-buiucani-saksan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:DACIA | Moldova Kupası | Son 16 turu | 🏟️ | Saksan 🇲🇩
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Jo
+ ma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250302-dacia-buiucani-saksan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250302T110000Z
+DTEND:20250302T124500Z
+SUMMARY:Dacia Buiucani 0-0 Saksan
+DESCRIPTION:Moldova Kupası\nSaksan won 5–4 on penalties.
+LOCATION:Joma Arena\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20251028-dacia-buiucani-stauceni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:DACIA | Moldova Kupası | Son 16 turu | 🏟️ | Stăuceni 🇲
+ 🇩
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Ni
+ sporeni Stadium\, Nisporeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20251028-dacia-buiucani-stauceni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T140000Z
+DTEND:20251028T154500Z
+SUMMARY:Dacia Buiucani 1-0 Stăuceni
+DESCRIPTION:Moldova Kupası
+LOCATION:Nisporeni Stadium\, Nisporeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260304-sheriff-tiraspol-dacia-buiucani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller | ✈️ | Sheriff Tiras
+ pol 🇲🇩
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Sh
+ eriff Indoor Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260304-sheriff-tiraspol-dacia-buiucani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260304T130000Z
+DTEND:20260304T144500Z
+SUMMARY:Sheriff Tiraspol 2-0 Dacia Buiucani
+DESCRIPTION:Moldova Kupası
+LOCATION:Sheriff Indoor Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260421-dacia-buiucani-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller | 🏟️ | Sheriff Tira
+ spol 🇲🇩
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Ni
+ sporeni Stadium\, Nisporeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260421-dacia-buiucani-sheriff-tiraspol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260421T150000Z
+DTEND:20260421T164500Z
+SUMMARY:Dacia Buiucani 1-2 Sheriff Tiraspol
+DESCRIPTION:Moldova Kupası
+LOCATION:Nisporeni Stadium\, Nisporeni
+END:VEVENT
+BEGIN:VEVENT
 UID:moldovancup-20261027-dacia-buiucani-univer-comrat-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:DACIA | Moldova Kupası | Son 16 turu | 🏟️ | Univer Comrat 
@@ -18,7 +281,7 @@ DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Moldova Kupası\nStadyum: Ni
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20261027-dacia-buiucani-univer-comrat@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T110000Z
 DTEND:20261027T124500Z
 SUMMARY:Dacia Buiucani 6-0 Univer Comrat
@@ -27,7 +290,7 @@ LOCATION:Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270319-dacia-buiucani-real-sireti-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller | 🏟️ | Real Sireți
@@ -36,7 +299,7 @@ DESCRIPTION:Saat onay bekliyor · Moldova Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270319-dacia-buiucani-real-sireti@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Dacia Buiucani - Real Sireți · TBD
@@ -46,7 +309,7 @@ LOCATION:Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270414-real-sireti-dacia-buiucani-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:DACIA | Moldova Kupası | Çeyrek finaller | ✈️ | Real Sireți 
@@ -55,7 +318,7 @@ DESCRIPTION:Saat onay bekliyor · Moldova Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270414-real-sireti-dacia-buiucani@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Real Sireți - Dacia Buiucani · TBD

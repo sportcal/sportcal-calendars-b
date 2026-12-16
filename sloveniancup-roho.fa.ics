@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roho · جام حذفی اسلوونی
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-fuzinar-roho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:ROHO | جام حذفی اسلوونی | MNZ Maribor | ✈️ | Fuž
+ inar 🇸🇮
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی اسلوون
+ ی\nورزشگاه: Ravne City Stadium\, Ravne na Koroškem
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-fuzinar-roho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Fužinar 10-0 Roho
+DESCRIPTION:جام حذفی اسلوونی
+LOCATION:Ravne City Stadium\, Ravne na Koroškem
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-roho-dobrovce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:ROHO | جام حذفی اسلوونی | دور اول | 🏟️ | D
+ obrovce 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231004-roho-dobrovce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Roho 4-1 Dobrovce
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-marjeta-na-dravskem-polju-roho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:ROHO | جام حذفی اسلوونی | دور دوم | ✈️ | Ma
+ rjeta na Dravskem polju 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231031-marjeta-na-dravskem-polju-roho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Marjeta na Dravskem polju 2-3 Roho
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231125-roho-ilirija-1911-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:ROHO | جام حذفی اسلوونی | مرحله یک‌شانز
+ دهم نهایی | 🏟️ | Ilirija 1911 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231125-roho-ilirija-1911@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:Roho 0-5 Ilirija 1911
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240824-pesnica-roho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:ROHO | جام حذفی اسلوونی | دور مقدماتی | ✈
+ ️ | Pesnica 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240824-pesnica-roho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:Pesnica 2-1 Roho
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-roho-marjeta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:ROHO | جام حذفی اسلوونی | MNZ Maribor | 🏟️ | Mar
+ jeta 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250822-roho-marjeta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:Roho 2-2 Marjeta
+DESCRIPTION:جام حذفی اسلوونی\nRoho won 6–5 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-roho-miklavz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:ROHO | جام حذفی اسلوونی | MNZ Maribor | 🏟️ | Mik
+ lavž 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-roho-miklavz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Roho 4-0 Miklavž
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-roho-malecnik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ROHO | جام حذفی اسلوونی | MNZ Maribor | 🏟️ | Mal
+ ečnik 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250917-roho-malecnik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:Roho 2-2 Malečnik
+DESCRIPTION:جام حذفی اسلوونی\nMalečnik won 6–5 on penaltie
+ s.
+END:VEVENT
+END:VCALENDAR

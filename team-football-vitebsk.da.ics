@@ -7,8 +7,671 @@ X-WR-CALNAME:Vitebsk · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Premier League.
 X-SPORTCAL-COMBINED:belarusiancup,premierleagueby
 BEGIN:VEVENT
+UID:belarusiancup-20100717-khimik-svetlogorsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Khimik Svetlogo
+ rsk 🇧🇾
+DESCRIPTION:Belaruss pokal\nStadion: Bumazhnik Stadium\, Svetlogorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-khimik-svetlogorsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:Khimik Svetlogorsk 2-3 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Bumazhnik Stadium\, Svetlogorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-vitebsk-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | 🏟️ | Neman Grod
+ no 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-vitebsk-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100922T140000Z
+DTEND:20100922T154500Z
+SUMMARY:Vitebsk 1-1 Neman Grodno
+DESCRIPTION:Belaruss pokal\nNeman Grodno won 5–4 on penalties.
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-belcard-grodno-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Belcard Grodno 
+ 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Ne
+ man Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-belcard-grodno-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T150000Z
+DTEND:20110629T164500Z
+SUMMARY:Belcard Grodno 2-0 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-mlf-minsk-a-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:VITEBSK | Belaruss pokal | Første runde | ✈️ | MLF Minsk (A) 
+ 🇧🇾
+DESCRIPTION:Kampstart: 17:30 (Europe/Madrid) · Belaruss pokal\nStadion: RC
+ OP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-mlf-minsk-a-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T153000Z
+DTEND:20120613T171500Z
+SUMMARY:MLF Minsk (A) 0-5 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-vitebsk-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120721
+DTEND;VALUE=DATE:20120722
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | 🏟️ | Torpedo-BelAZ 
+ Zhodino 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: CS
+ K Vitebsky\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-vitebsk-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120721T150000Z
+DTEND:20120721T164500Z
+SUMMARY:Vitebsk 1-2 Torpedo-BelAZ Zhodino
+DESCRIPTION:Belaruss pokal
+LOCATION:CSK Vitebsky\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130727-vitebsk-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130727
+DTEND;VALUE=DATE:20130728
+SUMMARY:VITEBSK | Belaruss pokal | Anden runde | 🏟️ | Gorodeya 🇧
+ 🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130727-vitebsk-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130727T150000Z
+DTEND:20130727T164500Z
+SUMMARY:Vitebsk 2-3 Gorodeya
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140727-partizan-minsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140727
+DTEND;VALUE=DATE:20140728
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Partizan Minsk 
+ 🇧🇾
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Belaruss pokal\nStadion: SO
+ K Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140727-partizan-minsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140727T120000Z
+DTEND:20140727T134500Z
+SUMMARY:Partizan Minsk 1-3 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140823-naftan-novopolotsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | ✈️ | Naftan Novo
+ polotsk 🇧🇾
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Belaruss pokal\nStadion: At
+ lant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140823-naftan-novopolotsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T130000Z
+DTEND:20140823T144500Z
+SUMMARY:Naftan Novopolotsk 1-2 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150322-dinamo-minsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150322
+DTEND;VALUE=DATE:20150323
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Første kamp | ✈️ | D
+ inamo Minsk 🇧🇾
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Belaruss pokal\nStadion: KF
+ P Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150322-dinamo-minsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150322T110000Z
+DTEND:20150322T124500Z
+SUMMARY:Dinamo Minsk 1-2 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:KFP Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150404-vitebsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150404
+DTEND;VALUE=DATE:20150405
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Returkamp | 🏟️ | Din
+ amo Minsk 🇧🇾
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150404-vitebsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150404T100000Z
+DTEND:20150404T114500Z
+SUMMARY:Vitebsk 1-3 Dinamo Minsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-volna-pinsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale - Første kamp | ✈️ | 
+ Volna Pinsk 🇧🇾
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vo
+ lna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-volna-pinsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T160000Z
+DTEND:20150718T174500Z
+SUMMARY:Volna Pinsk 1-3 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-vitebsk-volna-pinsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale - Returkamp | 🏟️ | Vo
+ lna Pinsk 🇧🇾
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-vitebsk-volna-pinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T160000Z
+DTEND:20150801T174500Z
+SUMMARY:Vitebsk 2-0 Volna Pinsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151114-vitebsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale - Første kamp | 🏟
+ ️ | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151114-vitebsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151114T110000Z
+DTEND:20151114T124500Z
+SUMMARY:Vitebsk 1-1 Shakhtyor Soligorsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151118-shakhtyor-soligorsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151118
+DTEND;VALUE=DATE:20151119
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale - Returkamp | ✈️ |
+  Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: St
+ roitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151118-shakhtyor-soligorsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151118T150000Z
+DTEND:20151118T164500Z
+SUMMARY:Shakhtyor Soligorsk 3-1 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Stroitel Stadium\, Soligorsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160708-smolevichi-sti-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160708
+DTEND;VALUE=DATE:20160709
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Smolevichi-STI 
+ 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: FO
+ K Stadium\, Smolevichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160708-smolevichi-sti-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160708T150000Z
+DTEND:20160708T164500Z
+SUMMARY:Smolevichi-STI 0-1 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:FOK Stadium\, Smolevichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-torpedo-belaz-zhodino-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | ✈️ | Torpedo-Bel
+ AZ Zhodino 🇧🇾
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Belaruss pokal\nStadion: To
+ rpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-torpedo-belaz-zhodino-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T160000Z
+DTEND:20160921T174500Z
+SUMMARY:Torpedo-BelAZ Zhodino 2-1 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-lokomotiv-gomel-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170708
+DTEND;VALUE=DATE:20170709
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Lokomotiv Gomel
+  🇧🇾
+DESCRIPTION:Kampstart: 16:15 (Europe/Madrid) · Belaruss pokal\nStadion: SD
+ YuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-lokomotiv-gomel-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170708T141500Z
+DTEND:20170708T160000Z
+SUMMARY:Lokomotiv Gomel 0-1 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170723-vitebsk-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170723
+DTEND;VALUE=DATE:20170724
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | 🏟️ | Slutsk 
+ 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170723-vitebsk-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170723T140000Z
+DTEND:20170723T154500Z
+SUMMARY:Vitebsk 0-0 Slutsk
+DESCRIPTION:Belaruss pokal\nSlutsk won 4–2 on penalties.
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180724-orsha-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180724
+DTEND;VALUE=DATE:20180725
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Orsha 🇧🇾
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Belaruss pokal\nStadion: Ci
+ ty Stadium\, Orsha
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180724-orsha-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180724T143000Z
+DTEND:20180724T161500Z
+SUMMARY:Orsha 0-4 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:City Stadium\, Orsha
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180811-vitebsk-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | 🏟️ | Torpedo-Be
+ lAZ Zhodino 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180811-vitebsk-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T150000Z
+DTEND:20180811T164500Z
+SUMMARY:Vitebsk 0-0 Torpedo-BelAZ Zhodino
+DESCRIPTION:Belaruss pokal\nVitebsk won 5–4 on penalties.
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190309-vitebsk-lokomotiv-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190309
+DTEND;VALUE=DATE:20190310
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Første kamp | 🏟️ | 
+ Lokomotiv Gomel 🇧🇾
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190309-vitebsk-lokomotiv-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190309T130000Z
+DTEND:20190309T144500Z
+SUMMARY:Vitebsk 1-0 Lokomotiv Gomel
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190316-lokomotiv-gomel-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190316
+DTEND;VALUE=DATE:20190317
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Returkamp | ✈️ | Loko
+ motiv Gomel 🇧🇾
+DESCRIPTION:Kampstart: 12:00 (Europe/Madrid) · Belaruss pokal\nStadion: SD
+ YuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190316-lokomotiv-gomel-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190316T110000Z
+DTEND:20190316T124500Z
+SUMMARY:Lokomotiv Gomel 1-2 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190410-vitebsk-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:VITEBSK | Belaruss pokal | Semifinaler - Første kamp | 🏟️ | D
+ inamo Minsk 🇧🇾
+DESCRIPTION:Kampstart: 18:45 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190410-vitebsk-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190410T164500Z
+DTEND:20190410T183000Z
+SUMMARY:Vitebsk 1-0 Dinamo Minsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190430-dinamo-minsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190430
+DTEND;VALUE=DATE:20190501
+SUMMARY:VITEBSK | Belaruss pokal | Semifinaler - Returkamp | ✈️ | Dinam
+ o Minsk 🇧🇾
+DESCRIPTION:Kampstart: 16:45 (Europe/Madrid) · Belaruss pokal\nStadion: Tr
+ aktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190430-dinamo-minsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190430T144500Z
+DTEND:20190430T163000Z
+SUMMARY:Dinamo Minsk 0-0 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190526-vitebsk-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190526
+DTEND;VALUE=DATE:20190527
+SUMMARY:VITEBSK | Belaruss pokal | Finale | 🏟️ | Shakhtyor Soligorsk 
+ 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190526-vitebsk-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190526T140000Z
+DTEND:20190526T154500Z
+SUMMARY:Vitebsk 0-2 Shakhtyor Soligorsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-baranovichi-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Baranovichi 
+ 🇧🇾
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Belaruss pokal\nStadion: Kl
+ enovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-baranovichi-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T130000Z
+DTEND:20200829T144500Z
+SUMMARY:Baranovichi 0-6 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201004-energetik-bgu-minsk-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201004
+DTEND;VALUE=DATE:20201005
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | ✈️ | Energetik-B
+ GU Minsk 🇧🇾
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Belaruss pokal\nStadion: RC
+ OR-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201004-energetik-bgu-minsk-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201004T110000Z
+DTEND:20201004T124500Z
+SUMMARY:Energetik-BGU Minsk 0-1 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:RCOR-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210307-bate-borisov-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210307
+DTEND;VALUE=DATE:20210308
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Første kamp | ✈️ | B
+ ATE Borisov 🇧🇾
+DESCRIPTION:Kampstart: 12:30 (Europe/Madrid) · Belaruss pokal\nStadion: FC
+  Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210307-bate-borisov-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210307T113000Z
+DTEND:20210307T131500Z
+SUMMARY:BATE Borisov 2-1 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210407-vitebsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Returkamp | 🏟️ | BAT
+ E Borisov 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210407-vitebsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210407T140000Z
+DTEND:20210407T154500Z
+SUMMARY:Vitebsk 2-3 BATE Borisov
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210623-smolevichi-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:VITEBSK | Belaruss pokal | Tredje runde | ✈️ | Smolevichi 🇧
+ 🇾
+DESCRIPTION:Kampstart: 17:45 (Europe/Madrid) · Belaruss pokal\nStadion: FO
+ K Oktyabrsky\, Oktyabrsky
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210623-smolevichi-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210623T154500Z
+DTEND:20210623T173000Z
+SUMMARY:Smolevichi 1-3 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:FOK Oktyabrsky\, Oktyabrsky
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210807-vitebsk-arsenal-dzerzhinsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | 🏟️ | Arsenal Dz
+ erzhinsk 🇧🇾
+DESCRIPTION:Kampstart: 18:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210807-vitebsk-arsenal-dzerzhinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210807T160000Z
+DTEND:20210807T174500Z
+SUMMARY:Vitebsk 0-0 Arsenal Dzerzhinsk
+DESCRIPTION:Belaruss pokal\nVitebsk won 5–4 on penalties.
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220306-vitebsk-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Første kamp | 🏟️ | 
+ Dinamo Brest 🇧🇾
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Belaruss pokal\nStadion: CS
+ K Vitebsky\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220306-vitebsk-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220306T130000Z
+DTEND:20220306T144500Z
+SUMMARY:Vitebsk 2-0 Dinamo Brest
+DESCRIPTION:Belaruss pokal
+LOCATION:CSK Vitebsky\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220312-dinamo-brest-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:VITEBSK | Belaruss pokal | Kvartfinaler - Returkamp | ✈️ | Dina
+ mo Brest 🇧🇾
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Belaruss pokal\nStadion: OS
+ K Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220312-dinamo-brest-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220312T160000Z
+DTEND:20220312T174500Z
+SUMMARY:Dinamo Brest 1-0 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220407-gomel-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220407
+DTEND;VALUE=DATE:20220408
+SUMMARY:VITEBSK | Belaruss pokal | Semifinaler - Første kamp | ✈️ | Go
+ mel 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: SD
+ YuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220407-gomel-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220407T140000Z
+DTEND:20220407T154500Z
+SUMMARY:Gomel 2-0 Vitebsk
+DESCRIPTION:Belaruss pokal
+LOCATION:SDYuSShOR-8 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220427-vitebsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220427
+DTEND;VALUE=DATE:20220428
+SUMMARY:VITEBSK | Belaruss pokal | Semifinaler - Returkamp | 🏟️ | Gome
+ l 🇧🇾
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Belaruss pokal\nStadion: Vi
+ tebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220427-vitebsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220427T140000Z
+DTEND:20220427T154500Z
+SUMMARY:Vitebsk 1-0 Gomel
+DESCRIPTION:Belaruss pokal
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueby-20260320-vitebsk-gomel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:VITEBSK | Belaruss Premier League | S1 | 🏟️ | Gomel 🇧🇾
@@ -16,7 +679,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260320-vitebsk-gomel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Vitebsk 1-1 Gomel
@@ -24,7 +687,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:VITEBSK | Belaruss Premier League | S2 | ✈️ | Neman Grodno 🇧
@@ -33,7 +696,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Neman Grodno 2-0 Vitebsk
@@ -42,7 +705,7 @@ LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:VITEBSK | Belaruss Premier League | S3 | 🏟️ | BATE Borisov 
@@ -51,7 +714,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Vitebsk 1-0 BATE Borisov
@@ -59,7 +722,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-vitebsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:VITEBSK | Belaruss Premier League | S4 | 🏟️ | Minsk 🇧🇾
@@ -67,7 +730,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-vitebsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Vitebsk 2-0 Minsk
@@ -75,7 +738,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:VITEBSK | Belaruss Premier League | S5 | ✈️ | Naftan Novopolots
@@ -85,7 +748,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Atlant Stadium\, Vitebsk Regi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Naftan Novopolotsk 1-1 Vitebsk
@@ -94,7 +757,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-vitebsk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:VITEBSK | Belaruss Premier League | S6 | 🏟️ | Slavia Mozyr 
@@ -103,7 +766,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-vitebsk-slavia-mozyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Vitebsk 0-0 Slavia Mozyr
@@ -111,7 +774,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-belshina-bobruisk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:VITEBSK | Belaruss Premier League | S7 | ✈️ | Belshina Bobruisk
@@ -120,7 +783,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-belshina-bobruisk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Belshina Bobruisk 1-0 Vitebsk
@@ -129,7 +792,7 @@ LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-torpedo-belaz-zhodino-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:VITEBSK | Belaruss Premier League | S8 | ✈️ | Torpedo-BelAZ Zho
@@ -138,7 +801,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-torpedo-belaz-zhodino-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Torpedo-BelAZ Zhodino 1-1 Vitebsk
@@ -147,7 +810,7 @@ LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-isloch-minsk-raion-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:VITEBSK | Belaruss Premier League | S9 | ✈️ | Isloch Minsk Raio
@@ -157,7 +820,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Olympic Sports and Recreation
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-isloch-minsk-raion-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Isloch Minsk Raion 3-0 Vitebsk
@@ -166,7 +829,7 @@ LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-vitebsk-baranovichi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:VITEBSK | Belaruss Premier League | S10 | 🏟️ | Baranovichi 
@@ -175,7 +838,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-vitebsk-baranovichi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:Vitebsk 2-3 Baranovichi
@@ -183,7 +846,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-maxline-vitebsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:VITEBSK | Belaruss Premier League | S11 | ✈️ | Maxline Vitebsk 
@@ -192,7 +855,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-maxline-vitebsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Maxline Vitebsk 1-2 Vitebsk
@@ -201,7 +864,7 @@ LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-vitebsk-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:VITEBSK | Belaruss Premier League | S12 | 🏟️ | Dynamo Brest 
@@ -210,7 +873,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-vitebsk-dynamo-brest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Vitebsk 1-2 Dynamo Brest
@@ -218,7 +881,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-dinamo-minsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:VITEBSK | Belaruss Premier League | S13 | ✈️ | Dinamo Minsk 
@@ -227,7 +890,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-dinamo-minsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Dinamo Minsk 1-1 Vitebsk
@@ -236,7 +899,7 @@ LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-vitebsk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:VITEBSK | Belaruss Premier League | S14 | 🏟️ | Dnepr Mogilev 
@@ -245,7 +908,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-vitebsk-dnepr-mogilev@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Vitebsk 1-0 Dnepr Mogilev
@@ -253,7 +916,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260712-arsenal-dzerzhinsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:VITEBSK | Belaruss Premier League | S15 | ✈️ | Arsenal Dzerzhin
@@ -262,7 +925,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260712-arsenal-dzerzhinsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Arsenal Dzerzhinsk 0-3 Vitebsk
@@ -271,7 +934,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-ostrovets-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:VITEBSK | Belaruss pokal | 16-delsfinale | ✈️ | Ostrovets 🇧
@@ -281,7 +944,7 @@ DESCRIPTION:Kampstart: 05:00 (Europe/Madrid) · Belaruss pokal\nStadion: AS
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-ostrovets-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T030000Z
 DTEND:20260718T044500Z
 SUMMARY:Ostrovets 2-3 Vitebsk
@@ -290,7 +953,7 @@ LOCATION:ASK Stadium\, Astravyets
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-gomel-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:VITEBSK | Belaruss pokal | Ottendedelsfinale | ✈️ | Gomel 🇧
@@ -300,7 +963,7 @@ DESCRIPTION:Kampstart: 05:00 (Europe/Madrid) · Belaruss pokal\nStadion: Ce
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-gomel-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T030000Z
 DTEND:20260725T044500Z
 SUMMARY:Gomel 1-2 Vitebsk
@@ -309,7 +972,7 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260801-gomel-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:VITEBSK | Belaruss Premier League | S16 | ✈️ | Gomel 🇧🇾
@@ -317,7 +980,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260801-gomel-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Gomel 0-1 Vitebsk
@@ -326,7 +989,7 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:VITEBSK | Belaruss Premier League | S17 | 🏟️ | Neman Grodno 
@@ -335,7 +998,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Vitebsk 1-0 Neman Grodno
@@ -343,7 +1006,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:VITEBSK | Belaruss Premier League | S18 | ✈️ | BATE Borisov 
@@ -352,7 +1015,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BATE Borisov 1-0 Vitebsk
@@ -361,7 +1024,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260821-minsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:VITEBSK | Belaruss Premier League | S19 | ✈️ | Minsk 🇧🇾
@@ -369,7 +1032,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260821-minsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Minsk 0-1 Vitebsk
@@ -377,7 +1040,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:VITEBSK | Belaruss Premier League | S20 | 🏟️ | Naftan Novopolo
@@ -386,7 +1049,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Vitebsk 2-0 Naftan Novopolotsk
@@ -394,7 +1057,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260904-slavia-mozyr-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:VITEBSK | Belaruss Premier League | S21 | ✈️ | Slavia Mozyr 
@@ -403,7 +1066,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260904-slavia-mozyr-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Slavia Mozyr 3-0 Vitebsk
@@ -412,7 +1075,7 @@ LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-vitebsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:VITEBSK | Belaruss Premier League | S22 | 🏟️ | Belshina Bobrui
@@ -421,7 +1084,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-vitebsk-belshina-bobruisk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Vitebsk 1-1 Belshina Bobruisk
@@ -429,7 +1092,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260920-vitebsk-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:VITEBSK | Belaruss Premier League | S23 | 🏟️ | Torpedo-BelAZ Z
@@ -438,7 +1101,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260920-vitebsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Vitebsk 6-0 Torpedo-BelAZ Zhodino
@@ -446,7 +1109,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261011-vitebsk-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:VITEBSK | Belaruss Premier League | S24 | 🏟️ | Isloch Minsk Ra
@@ -455,7 +1118,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261011-vitebsk-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Vitebsk 0-0 Isloch Minsk Raion
@@ -463,7 +1126,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261017-baranovichi-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:VITEBSK | Belaruss Premier League | S25 | ✈️ | Baranovichi 🇧
@@ -472,7 +1135,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261017-baranovichi-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Baranovichi 0-1 Vitebsk
@@ -480,7 +1143,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-vitebsk-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:VITEBSK | Belaruss Premier League | S26 | 🏟️ | Maxline Vitebsk
@@ -489,7 +1152,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-vitebsk-maxline-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Vitebsk 0-2 Maxline Vitebsk
@@ -497,7 +1160,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-dynamo-brest-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:VITEBSK | Belaruss Premier League | S27 | ✈️ | Dynamo Brest 
@@ -507,7 +1170,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Regional Sport Complex Brests
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-dynamo-brest-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Dynamo Brest 3-1 Vitebsk
@@ -516,7 +1179,7 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-vitebsk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:VITEBSK | Belaruss Premier League | S28 | 🏟️ | Dinamo Minsk 
@@ -525,7 +1188,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-vitebsk-dinamo-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Vitebsk 0-1 Dinamo Minsk
@@ -533,7 +1196,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dnepr-mogilev-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:VITEBSK | Belaruss Premier League | S29 | ✈️ | Dnepr Mogilev 
@@ -543,7 +1206,7 @@ DESCRIPTION:Belaruss Premier League\nStadion: Spartak Stadium\, Mogilev Reg
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dnepr-mogilev-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Dnepr Mogilev 2-0 Vitebsk
@@ -552,7 +1215,7 @@ LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-vitebsk-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:VITEBSK | Belaruss Premier League | S30 | 🏟️ | Arsenal Dzerzhi
@@ -561,7 +1224,7 @@ DESCRIPTION:Belaruss Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-vitebsk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Vitebsk 4-1 Arsenal Dzerzhinsk

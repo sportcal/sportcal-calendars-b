@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Adelante · קופה ארחנטינה
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131030-atletico-parana-atletico-adelante-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:ATLÉTICO ADELANTE | קופה ארחנטינה | Regional Prelimina
+ ry Round I | ✈️ | Atlético Paraná 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: Pedro Mutio\, Paran
+ á\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-atletico-parana-atletico-adelante@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Atlético Paraná 0-1 Atlético Adelante
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Pedro Mutio\, Paraná\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-atletico-adelante-aprendices-casildenses-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:ATLÉTICO ADELANTE | קופה ארחנטינה | Regional Prelimina
+ ry Round II | 🏟️ | Aprendices Casildenses 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: Atlético Adelante\,
+  Reconquista\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-atletico-adelante-aprendices-casildenses@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Atlético Adelante 1-1 Aprendices Casildenses
+DESCRIPTION:קופה ארחנטינה\nAtlético Adelante won 4–2 on pena
+ lties.
+LOCATION:Atlético Adelante\, Reconquista\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-sarmiento-r-atletico-adelante-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:ATLÉTICO ADELANTE | קופה ארחנטינה | Regional Prelimina
+ ry Round III | ✈️ | Sarmiento (R) 🇦🇷
+DESCRIPTION:קופה ארחנטינה\nאצטדיון: Centenario\, Resiste
+ ncia\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-sarmiento-r-atletico-adelante@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Sarmiento (R) 1-0 Atlético Adelante
+DESCRIPTION:קופה ארחנטינה
+LOCATION:Centenario\, Resistencia\, Pcia. de Chaco
+END:VEVENT
+END:VCALENDAR

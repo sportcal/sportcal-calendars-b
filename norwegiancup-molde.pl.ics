@@ -7,8 +7,1288 @@ X-WR-CALNAME:Molde · Puchar Norwegii
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-sunndal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Sunndal 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-sunndal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Sunndal 0-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-verdal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Verdal 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Verdal Stadion\, Verdalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-verdal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Verdal 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Verdal Stadion\, Verdalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-molde-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | 🏟️ | HamKam 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-molde-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Molde 3-2 HamKam
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120627-molde-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120627
+DTEND;VALUE=DATE:20120628
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120627-molde-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120627T160000Z
+DTEND:20120627T174500Z
+SUMMARY:Molde 4-3 Rosenborg
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120818-molde-sandefjord-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | 🏟️ | Sandefjord 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120818-molde-sandefjord@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120818T150000Z
+DTEND:20120818T164500Z
+SUMMARY:Molde 2-1 Sandefjord
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120926-troms-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | ✈️ | Tromsø 🇳🇴
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120926-troms-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T180000Z
+DTEND:20120926T194500Z
+SUMMARY:Tromsø 2-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-elnesvagen-omegn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Elnesvågen/Ome
+ gn 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-elnesvagen-omegn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Elnesvågen/Omegn 0-5 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-byasen-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130502
+DTEND;VALUE=DATE:20130503
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Byåsen 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130502-byasen-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130502T160000Z
+DTEND:20130502T174500Z
+SUMMARY:Byåsen 1-5 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Byåsen Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Hødd 2-2 Molde
+DESCRIPTION:Puchar Norwegii\nMolde won 5–4 on penalties.
+LOCATION:Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-molde-ranheim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Ranheim 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-molde-ranheim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T160000Z
+DTEND:20130619T174500Z
+SUMMARY:Molde 6-0 Ranheim
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130703-molde-mj-ndalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130703
+DTEND;VALUE=DATE:20130704
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | 🏟️ | Mjøndalen 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 19:35 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130703-molde-mj-ndalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130703T173500Z
+DTEND:20130703T192000Z
+SUMMARY:Molde 2-0 Mjøndalen
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130926-lillestr-m-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130926
+DTEND;VALUE=DATE:20130927
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | ✈️ | Lillestrøm 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130926-lillestr-m-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130926T180000Z
+DTEND:20130926T194500Z
+SUMMARY:Lillestrøm 2-2 Molde
+DESCRIPTION:Puchar Norwegii\nMolde won 5–4 on penalties.
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20131124-rosenborg-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131124
+DTEND;VALUE=DATE:20131125
+SUMMARY:MOLDE | Puchar Norwegii | Finał | ✈️ | Rosenborg 🇳🇴
+DESCRIPTION:Rozpoczęcie: 13:15 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20131124-rosenborg-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131124T121500Z
+DTEND:20131124T140000Z
+SUMMARY:Rosenborg 2-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-surnadal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Surnadal 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Syltøran Stadion\, Surnadalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-surnadal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Surnadal 0-9 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Syltøran Stadion\, Surnadalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-strindheim-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Strindheim 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Strindheim Kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-strindheim-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Strindheim 0-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Strindheim Kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-flor-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Florø 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-flor-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T160000Z
+DTEND:20140604T174500Z
+SUMMARY:Florø 1-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Florø Stadion\, Florø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-molde-mj-ndalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Mjøndalen 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-molde-mj-ndalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Molde 4-1 Mjøndalen
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-molde-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140813-molde-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140813T180000Z
+DTEND:20140813T194500Z
+SUMMARY:Molde 5-1 Viking
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140924-stab-k-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | ✈️ | Stabæk 🇳🇴
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140924-stab-k-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T180000Z
+DTEND:20140924T194500Z
+SUMMARY:Stabæk 0-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Nadderud Stadion\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20141123-odd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141123
+DTEND;VALUE=DATE:20141124
+SUMMARY:MOLDE | Puchar Norwegii | Finał | ✈️ | Odd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 13:15 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20141123-odd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141123T121500Z
+DTEND:20141123T140000Z
+SUMMARY:Odd 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-brattvag-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Brattvåg 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-brattvag-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Brattvåg 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150507-tr-ff-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150507
+DTEND;VALUE=DATE:20150508
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Træff 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150507-tr-ff-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150507T160000Z
+DTEND:20150507T174500Z
+SUMMARY:Træff 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150602-fyllingsdalen-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150602
+DTEND;VALUE=DATE:20150603
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Fyllingsdalen 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150602-fyllingsdalen-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150602T160000Z
+DTEND:20150602T174500Z
+SUMMARY:Fyllingsdalen 0-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Varden Amfi\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150624-molde-kvik-halden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150624
+DTEND;VALUE=DATE:20150625
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Kvik Halden 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150624-molde-kvik-halden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150624T160000Z
+DTEND:20150624T174500Z
+SUMMARY:Molde 3-0 Kvik Halden
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150812-viking-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | ✈️ | Viking 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150812-viking-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150812T180000Z
+DTEND:20150812T194500Z
+SUMMARY:Viking 3-0 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-kristiansund-fk-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Kristiansund FK
+  🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Gressbanen\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-kristiansund-fk-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Kristiansund FK 0-6 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Gressbanen\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-grorud-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Grorud 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-grorud-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Grorud 2-3 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-stj-rdals-blink-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Stjørdals-Blink
+  🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Nye Blinkbanen\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-stj-rdals-blink-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T160000Z
+DTEND:20160504T174500Z
+SUMMARY:Stjørdals-Blink 2-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Nye Blinkbanen\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-volda-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Volda 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Volda Stadion\, Volda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-volda-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Volda 2-3 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Volda Stadion\, Volda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Hødd 1-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Høddvoll Stadion\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170601-kfum-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170601
+DTEND;VALUE=DATE:20170602
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | KFUM 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : KFUM Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170601-kfum-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170601T160000Z
+DTEND:20170601T174500Z
+SUMMARY:KFUM 1-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:KFUM Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-haugesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | ✈️ | Haugesund 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:30 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-haugesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T163000Z
+DTEND:20170809T181500Z
+SUMMARY:Haugesund 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-molde-kristiansund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | 🏟️ | Kristiansund 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 17:45 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-molde-kristiansund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T154500Z
+DTEND:20170827T173000Z
+SUMMARY:Molde 2-1 Kristiansund
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170921-molde-lillestr-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | 🏟️ | Lillestrøm 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170921-molde-lillestr-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170921T170000Z
+DTEND:20170921T184500Z
+SUMMARY:Molde 0-3 Lillestrøm
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-tr-ff-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Træff 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-tr-ff-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Træff 1-6 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-brattvag-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Brattvåg 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-brattvag-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Brattvåg 1-0 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Brattvåg gras\, Brattvåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-eide-omegn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Eide/Omegn 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-eide-omegn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Eide/Omegn 0-5 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-sunndal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Sunndal 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-sunndal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190523T160000Z
+DTEND:20190523T174500Z
+SUMMARY:Sunndal 0-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Sande Stadion\, Sunndalsøra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Aalesund 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-aalesund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T180000Z
+DTEND:20190619T194500Z
+SUMMARY:Aalesund 4-0 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Color Line Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-spjelkavik-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Spjelkavik 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Spjelkavik Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-spjelkavik-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T130000Z
+DTEND:20210725T144500Z
+SUMMARY:Spjelkavik 1-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Spjelkavik Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Nye Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T140000Z
+DTEND:20210801T154500Z
+SUMMARY:Hødd 1-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Nye Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-bryne-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Bryne 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-bryne-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Bryne 1-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Bryne Stadion\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220313-molde-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Odd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 20:10 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220313-molde-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220313T191000Z
+DTEND:20220313T205500Z
+SUMMARY:Molde 3-2 Odd
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220320-molde-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:15 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220320-molde-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220320T151500Z
+DTEND:20220320T170000Z
+SUMMARY:Molde 4-2 Sarpsborg 08
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220406-molde-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | 🏟️ | Strømsgodset 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220406-molde-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T160000Z
+DTEND:20220406T174500Z
+SUMMARY:Molde 3-0 Strømsgodset
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220501-bod-glimt-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:MOLDE | Puchar Norwegii | Finał | ✈️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220501-bod-glimt-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220501T140000Z
+DTEND:20220501T154500Z
+SUMMARY:Bodø/Glimt 0-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-herd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Herd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : AMFI Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-herd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Herd 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:AMFI Moa Stadion\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brattvag-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Brattvåg 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Brattvåg Kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brattvag-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Brattvåg 2-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Brattvåg Kunstgress\, Ålesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-eidsvold-turn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Eidsvold Turn 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-eidsvold-turn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T160000Z
+DTEND:20220629T174500Z
+SUMMARY:Eidsvold Turn 1-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-skeid-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | ✈️ | Skeid 🇳🇴
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : LSK-Hallen\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-skeid-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230312T140000Z
+DTEND:20230312T154500Z
+SUMMARY:Skeid 1-3 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:LSK-Hallen\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230318-stab-k-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | ✈️ | Stabæk 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 13:30 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : AJ Arena\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230318-stab-k-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230318T123000Z
+DTEND:20230318T141500Z
+SUMMARY:Stabæk 1-1 Molde
+DESCRIPTION:Puchar Norwegii\nStabæk won 9–8 on penalties.
+LOCATION:AJ Arena\, Bærum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-surnadal-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Surnadal 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Syltøran Stadion\, Surnadal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-surnadal-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Surnadal 0-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Syltøran Stadion\, Surnadal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-melhus-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Melhus 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Gruva Arena\, Melhus
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-melhus-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Melhus 0-6 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Gruva Arena\, Melhus
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-kristiansund-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Kristiansund 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-kristiansund-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T170000Z
+DTEND:20230607T184500Z
+SUMMARY:Kristiansund 0-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-molde-str-msgodset-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Strømsgodset 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-molde-str-msgodset@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T160000Z
+DTEND:20230628T174500Z
+SUMMARY:Molde 3-0 Strømsgodset
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-molde-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-molde-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230712T160000Z
+DTEND:20230712T174500Z
+SUMMARY:Molde 3-1 Sarpsborg 08
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230927-kjelsas-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | ✈️ | Kjelsås 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230927-kjelsas-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T140000Z
+DTEND:20230927T154500Z
+SUMMARY:Kjelsås 0-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20231209-bod-glimt-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
+SUMMARY:MOLDE | Puchar Norwegii | Finał | ✈️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20231209-bod-glimt-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231209T150000Z
+DTEND:20231209T164500Z
+SUMMARY:Bodø/Glimt 0-1 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-eide-omegn-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Eide/Omegn 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-eide-omegn-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Eide/Omegn 0-5 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Eide Kunstgressbane\, Eide
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-strindheim-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Strindheim 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-strindheim-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Strindheim 1-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Strindheim kunstgress\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-h-dd-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-h-dd-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T140000Z
+DTEND:20240501T154500Z
+SUMMARY:Hødd 1-3 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Høddvoll\, Ulsteinvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-molde-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Sarpsborg 08 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-molde-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T160000Z
+DTEND:20240508T174500Z
+SUMMARY:Molde 4-2 Sarpsborg 08
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-lillestr-m-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:MOLDE | Puchar Norwegii | Ćwierćfinały | ✈️ | Lillestrøm 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 17:15 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-lillestr-m-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241006T151500Z
+DTEND:20241006T170000Z
+SUMMARY:Lillestrøm 1-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241030-sandnes-ulf-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:MOLDE | Puchar Norwegii | Półfinały | ✈️ | Sandnes Ulf 🇳
+ 🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Øster Hus Arena\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241030-sandnes-ulf-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T170000Z
+DTEND:20241030T184500Z
+SUMMARY:Sandnes Ulf 0-2 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Øster Hus Arena\, Sandnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241207-fredrikstad-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:MOLDE | Puchar Norwegii | Finał | ✈️ | Fredrikstad 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241207-fredrikstad-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241207T150000Z
+DTEND:20241207T164500Z
+SUMMARY:Fredrikstad 0-0 Molde
+DESCRIPTION:Puchar Norwegii\nFredrikstad won 5–4 on penalties.
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-elnesvagen-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Elnesvågen 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-elnesvagen-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Elnesvågen 0-7 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Elnesvågen Stadion\, Elnesvågen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-tr-ff-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Træff 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-tr-ff-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Træff 1-1 Molde
+DESCRIPTION:Puchar Norwegii\nMolde won 12–11 on penalties.
+LOCATION:Reknesbanen\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-rana-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | ✈️ | Rana 🇳🇴
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-rana-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Rana 0-4 Molde
+DESCRIPTION:Puchar Norwegii
+LOCATION:Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250521-molde-kristiansund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Kristiansund 
+ 🇳🇴
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Norwegii\nStadion
+ : Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250521-molde-kristiansund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250521T170000Z
+DTEND:20250521T184500Z
+SUMMARY:Molde 3-4 Kristiansund
+DESCRIPTION:Puchar Norwegii
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-midsund-molde-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:MOLDE | Puchar Norwegii | Pierwsza runda | ✈️ | Midsund 🇳
@@ -18,7 +1298,7 @@ DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Norwegii\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-midsund-molde@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Midsund 0-11 Molde
@@ -27,7 +1307,7 @@ LOCATION:Midsund stadion\, Midsund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-trygg-lade-molde-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:MOLDE | Puchar Norwegii | Druga runda | ✈️ | Trygg/Lade 🇳
@@ -37,7 +1317,7 @@ DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-trygg-lade-molde@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Trygg/Lade 0-5 Molde
@@ -46,7 +1326,7 @@ LOCATION:Obosbanen\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-molde-str-msgodset-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MOLDE | Puchar Norwegii | Trzecia runda | 🏟️ | Strømsgodset 
@@ -56,7 +1336,7 @@ DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Norwegii\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-molde-str-msgodset@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Molde 4-1 Strømsgodset
@@ -65,7 +1345,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-molde-odd-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MOLDE | Puchar Norwegii | Czwarta runda | 🏟️ | Odd 🇳🇴
@@ -73,7 +1353,7 @@ DESCRIPTION:Godzina do potwierdzenia · Puchar Norwegii
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-molde-odd@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Molde - Odd · TBD

@@ -1,0 +1,843 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dumbarton · Totes les competicions
+X-WR-CALDESC:Totes les competicions: League Cup\, Scottish Cup.
+X-SPORTCAL-COMBINED:scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-dumbarton-dundee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:DUMBARTON | Ligový pohár | První kolo | 🏟️ | Dundee 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Strathclyde Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-dumbarton-dundee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Dumbarton 0-4 Dundee
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Strathclyde Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-brechin-city-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | ✈️ | Brechin City 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Gleb
+ e Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-brechin-city-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T150000Z
+DTEND:20111119T164500Z
+SUMMARY:Brechin City 3-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-dumbarton-albion-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:DUMBARTON | Ligový pohár | První kolo | 🏟️ | Albion Rovers 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-dumbarton-albion-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Dumbarton 2-0 Albion Rovers
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120828-livingston-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120828
+DTEND;VALUE=DATE:20120829
+SUMMARY:DUMBARTON | Ligový pohár | Druhé kolo | ✈️ | Livingston 🇬
+ 🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Braidwood Motor Company Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120828-livingston-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120828T184500Z
+DTEND:20120828T203000Z
+SUMMARY:Livingston 3-2 Dumbarton
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Braidwood Motor Company Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-dumbarton-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | East Stirlin
+ gshire 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-dumbarton-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Dumbarton 4-1 East Stirlingshire
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121217-dumbarton-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121217
+DTEND;VALUE=DATE:20121218
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | 🏟️ | Hamilton Ac
+ ademical 🇬🇧
+DESCRIPTION:Výkop: 20:30 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121217-dumbarton-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121217T193000Z
+DTEND:20121217T211500Z
+SUMMARY:Dumbarton 1-3 Hamilton Academical
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-dumbarton-albion-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:DUMBARTON | Ligový pohár | První kolo | 🏟️ | Albion Rovers 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-dumbarton-albion-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Dumbarton 1-0 Albion Rovers
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130828-dumbarton-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130828
+DTEND;VALUE=DATE:20130829
+SUMMARY:DUMBARTON | Ligový pohár | Druhé kolo | 🏟️ | Dundee United 
+ 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130828-dumbarton-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130828T184500Z
+DTEND:20130828T203000Z
+SUMMARY:Dumbarton 2-3 Dundee United
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Dumbarton Football Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-dumbarton-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Cowdenbeath 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: The 
+ Bet Butler Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-dumbarton-cowdenbeath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Dumbarton 2-1 Cowdenbeath
+DESCRIPTION:Skotský pohár
+LOCATION:The Bet Butler Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-berwick-rangers-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131130
+DTEND;VALUE=DATE:20131201
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | ✈️ | Berwick Rang
+ ers 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Shie
+ lfield Park\, Berwick-upon-Tweed
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-berwick-rangers-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131130T150000Z
+DTEND:20131130T164500Z
+SUMMARY:Berwick Rangers 1-3 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Shielfield Park\, Berwick-upon-Tweed
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140208-alloa-athletic-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140208
+DTEND;VALUE=DATE:20140209
+SUMMARY:DUMBARTON | Skotský pohár | Páté kolo | ✈️ | Alloa Athletic
+  🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Recr
+ eation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140208-alloa-athletic-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140208T150000Z
+DTEND:20140208T164500Z
+SUMMARY:Alloa Athletic 0-1 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140308-aberdeen-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140308
+DTEND;VALUE=DATE:20140309
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrtfinále | ✈️ | Aberdeen 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Pitt
+ odrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140308-aberdeen-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140308T150000Z
+DTEND:20140308T164500Z
+SUMMARY:Aberdeen 1-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-brechin-city-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:DUMBARTON | Ligový pohár | První kolo | ✈️ | Brechin City 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-brechin-city-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Brechin City 0-1 Dumbarton
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-hibernian-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:DUMBARTON | Ligový pohár | Druhé kolo | ✈️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-hibernian-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Hibernian 3-2 Dumbarton
+DESCRIPTION:Skotský ligový pohár
+LOCATION:Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-dumbarton-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Rangers 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Bet 
+ Butler Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-dumbarton-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Dumbarton 0-1 Rangers
+DESCRIPTION:Skotský pohár
+LOCATION:Bet Butler Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-east-fife-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:DUMBARTON | Ligový pohár | První kolo | ✈️ | East Fife 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský ligový pohár\nStadi
+ on: Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-east-fife-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:East Fife 1-1 Dumbarton
+DESCRIPTION:Skotský ligový pohár\nEast Fife won 4–3 on penalties.
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151208-dumbarton-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Alloa Athlet
+ ic 🇬🇧
+DESCRIPTION:Výkop: 20:30 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151208-dumbarton-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151208T193000Z
+DTEND:20151208T211500Z
+SUMMARY:Dumbarton 5-0 Alloa Athletic
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-dumbarton-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | 🏟️ | Queen of th
+ e South 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-dumbarton-queen-of-the-south@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160109T150000Z
+DTEND:20160109T164500Z
+SUMMARY:Dumbarton 2-1 Queen of the South
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160206-dumbarton-dundee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160206
+DTEND;VALUE=DATE:20160207
+SUMMARY:DUMBARTON | Skotský pohár | Páté kolo | 🏟️ | Dundee 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160206-dumbarton-dundee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160206T150000Z
+DTEND:20160206T164500Z
+SUMMARY:Dumbarton 0-0 Dundee
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160223-dundee-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160223
+DTEND;VALUE=DATE:20160224
+SUMMARY:DUMBARTON | Skotský pohár | Replays | ✈️ | Dundee 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: Dens
+  Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160223-dundee-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160223T194500Z
+DTEND:20160223T213000Z
+SUMMARY:Dundee 5-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Dens Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161126-bonnyrigg-rose-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | ✈️ | Bonnyrigg Ros
+ e 🇬🇧
+DESCRIPTION:Skotský pohár\nStadion: New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161126-bonnyrigg-rose-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:Bonnyrigg Rose 0-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:New Dundas Park\, Bonnyrigg
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161206-dumbarton-bonnyrigg-rose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161206
+DTEND;VALUE=DATE:20161207
+SUMMARY:DUMBARTON | Skotský pohár | Replays | 🏟️ | Bonnyrigg Rose 
+ 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161206-dumbarton-bonnyrigg-rose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161206T194500Z
+DTEND:20161206T213000Z
+SUMMARY:Dumbarton 0-1 Bonnyrigg Rose
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-dumbarton-elgin-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Elgin City 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-dumbarton-elgin-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Dumbarton 1-0 Elgin City
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180123-peterhead-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180123
+DTEND;VALUE=DATE:20180124
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | ✈️ | Peterhead 
+ 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: Balm
+ oor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180123-peterhead-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180123T194500Z
+DTEND:20180123T213000Z
+SUMMARY:Peterhead 2-3 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180210-greenock-morton-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180210
+DTEND;VALUE=DATE:20180211
+SUMMARY:DUMBARTON | Skotský pohár | Páté kolo | ✈️ | Greenock Morto
+ n 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Capp
+ ielow\, Greenock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180210-greenock-morton-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180210T150000Z
+DTEND:20180210T164500Z
+SUMMARY:Greenock Morton 3-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Cappielow\, Greenock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-airdrieonians-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | ✈️ | Airdrieonians
+  🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Penn
+ y Cars Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-airdrieonians-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T150000Z
+DTEND:20181124T164500Z
+SUMMARY:Airdrieonians 3-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Penny Cars Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-dumbarton-forfar-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191123
+DTEND;VALUE=DATE:20191124
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Forfar Athle
+ tic 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-dumbarton-forfar-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191123T150000Z
+DTEND:20191123T164500Z
+SUMMARY:Dumbarton 3-1 Forfar Athletic
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-aberdeen-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | ✈️ | Aberdeen 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Pitt
+ odrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-aberdeen-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200118T150000Z
+DTEND:20200118T164500Z
+SUMMARY:Aberdeen 1-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-dumbarton-huntly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210323
+DTEND;VALUE=DATE:20210324
+SUMMARY:DUMBARTON | Skotský pohár | Postponed ties | 🏟️ | Huntly 
+ 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210323-dumbarton-huntly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210323T194500Z
+DTEND:20210323T213000Z
+SUMMARY:Dumbarton 4-0 Huntly
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-dumbarton-aberdeen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Aberdeen 
+ 🇬🇧
+DESCRIPTION:Výkop: 13:15 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-dumbarton-aberdeen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T111500Z
+DTEND:20210403T130000Z
+SUMMARY:Dumbarton 0-1 Aberdeen
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-dumbarton-sauchie-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Sauchie Juni
+ ors 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-dumbarton-sauchie-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Dumbarton 3-1 Sauchie Juniors
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-dumbarton-dundee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | 🏟️ | Dundee 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-dumbarton-dundee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220122T150000Z
+DTEND:20220122T164500Z
+SUMMARY:Dumbarton 0-1 Dundee
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221021-cumnock-juniors-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221021
+DTEND;VALUE=DATE:20221022
+SUMMARY:DUMBARTON | Skotský pohár | Druhé kolo | ✈️ | Cumnock Junior
+ s 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: Town
+ head Park\, Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221021-cumnock-juniors-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221021T184500Z
+DTEND:20221021T203000Z
+SUMMARY:Cumnock Juniors 1-3 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Townhead Park\, Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-clyde-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | ✈️ | Clyde 🇬
+ 🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: New 
+ Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-clyde-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T194500Z
+DTEND:20221126T213000Z
+SUMMARY:Clyde 1-3 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-kilmarnock-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230121
+DTEND;VALUE=DATE:20230122
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | ✈️ | Kilmarnock 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Rugb
+ y Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-kilmarnock-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230121T150000Z
+DTEND:20230121T164500Z
+SUMMARY:Kilmarnock 1-0 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-dumbarton-banks-o-dee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:DUMBARTON | Skotský pohár | Druhé kolo | 🏟️ | Banks O' Dee 
+ 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-dumbarton-banks-o-dee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231028T140000Z
+DTEND:20231028T154500Z
+SUMMARY:Dumbarton 3-2 Banks O' Dee
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-annan-athletic-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | ✈️ | Annan Athleti
+ c 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Gala
+ bank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-annan-athletic-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Annan Athletic 4-5 Dumbarton
+DESCRIPTION:Skotský pohár
+LOCATION:Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-dumbarton-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | 🏟️ | Rangers 
+ 🇬🇧
+DESCRIPTION:Výkop: 18:30 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-dumbarton-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240120T173000Z
+DTEND:20240120T191500Z
+SUMMARY:Dumbarton 1-4 Rangers
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241129-dumbarton-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241129
+DTEND;VALUE=DATE:20241130
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Alloa Athlet
+ ic 🇬🇧
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241129-dumbarton-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241129T194500Z
+DTEND:20241129T213000Z
+SUMMARY:Dumbarton 3-2 Alloa Athletic
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-dumbarton-airdrieonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:DUMBARTON | Skotský pohár | Čtvrté kolo | 🏟️ | Airdrieonia
+ ns 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-dumbarton-airdrieonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250118T150000Z
+DTEND:20250118T164500Z
+SUMMARY:Dumbarton 1-5 Airdrieonians
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251025-dumbarton-tayport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:DUMBARTON | Skotský pohár | Druhé kolo | 🏟️ | Tayport 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251025-dumbarton-tayport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251025T140000Z
+DTEND:20251025T154500Z
+SUMMARY:Dumbarton 2-0 Tayport
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-dumbarton-auchinleck-talbot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Auchinleck T
+ albot 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: Dumb
+ arton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-dumbarton-auchinleck-talbot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:Dumbarton 0-4 Auchinleck Talbot
+DESCRIPTION:Skotský pohár
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-dumbarton-keith-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DUMBARTON | Skotský pohár | Druhé kolo | 🏟️ | Keith 🇬
+ 🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: The 
+ Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-dumbarton-keith@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Dumbarton 1-0 Keith
+DESCRIPTION:Skotský pohár
+LOCATION:The Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-dumbarton-johnstone-burgh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:DUMBARTON | Skotský pohár | Třetí kolo | 🏟️ | Johnstone Bu
+ rgh 🇬🇧
+DESCRIPTION:Výkop: 16:00 (Europe/Madrid) · Skotský pohár\nStadion: The 
+ Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-dumbarton-johnstone-burgh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Dumbarton 3-4 Johnstone Burgh
+DESCRIPTION:Skotský pohár
+LOCATION:The Rock\, Dumbarton
+END:VEVENT
+END:VCALENDAR

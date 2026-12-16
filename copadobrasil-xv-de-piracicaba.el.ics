@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:XV de Piracicaba · Κόπα ντο Μπραζίλ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20200206-xv-de-piracicaba-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:XV DE PIRACICABA | Κόπα ντο Μπραζίλ | First Stage | 
+ 🏟️ | Londrina 🇧🇷
+DESCRIPTION:Έναρξη: 00:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Estádio Barão da Serra Negra\, Piracicaba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-xv-de-piracicaba-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200205T233000Z
+DTEND:20200206T011500Z
+SUMMARY:XV de Piracicaba 1-0 Londrina
+DESCRIPTION:Κόπα ντο Μπραζίλ
+LOCATION:Estádio Barão da Serra Negra\, Piracicaba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200226-xv-de-piracicaba-juventude-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200226
+DTEND;VALUE=DATE:20200227
+SUMMARY:XV DE PIRACICABA | Κόπα ντο Μπραζίλ | Second Stage | 
+ 🏟️ | Juventude 🇧🇷
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Κόπα ντο Μπρα
+ ζίλ\nΣτάδιο: Estádio Barão da Serra Negra\, Piracicaba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200226-xv-de-piracicaba-juventude@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200226T193000Z
+DTEND:20200226T211500Z
+SUMMARY:XV de Piracicaba 1-1 Juventude
+DESCRIPTION:Κόπα ντο Μπραζίλ\nJuventude won 8–7 on penaltie
+ s.
+LOCATION:Estádio Barão da Serra Negra\, Piracicaba
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,524 @@ X-WR-CALNAME:Nõmme Kalju · جام استونی
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20100804-aameraas-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:NÕMME KALJU | جام استونی | دور دوم | ✈️ | aamer
+ aaS 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100804-aameraas-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:aameraaS 2-6 Nõmme Kalju
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100904-nomme-kalju-narva-trans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100904
+DTEND;VALUE=DATE:20100905
+SUMMARY:NÕMME KALJU | جام استونی | دور سوم | 🏟️ | Narv
+ a Trans 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100904-nomme-kalju-narva-trans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100904
+DTEND;VALUE=DATE:20100905
+SUMMARY:Nõmme Kalju 0-1 Narva Trans
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130417-nomme-kalju-ganvix-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | Ganvix 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130417-nomme-kalju-ganvix@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:Nõmme Kalju 5-0 Ganvix
+DESCRIPTION:جام استونی
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130430-nomme-kalju-tammeka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130430
+DTEND;VALUE=DATE:20130501
+SUMMARY:NÕMME KALJU | جام استونی | نیمه‌نهایی | 🏟
+ ️ | Tammeka 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130430-nomme-kalju-tammeka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130430
+DTEND;VALUE=DATE:20130501
+SUMMARY:Nõmme Kalju 5-1 Tammeka
+DESCRIPTION:جام استونی
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130518-nomme-kalju-flora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130518
+DTEND;VALUE=DATE:20130519
+SUMMARY:NÕMME KALJU | جام استونی | فینال | 🏟️ | Flora 
+ 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130518-nomme-kalju-flora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130518
+DTEND;VALUE=DATE:20130519
+SUMMARY:Nõmme Kalju 1-3 Flora
+DESCRIPTION:جام استونی
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150429-nomme-kalju-johvi-lokomotiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | Jõhvi Lokomotiv 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Hiiu Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150429-nomme-kalju-johvi-lokomotiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:Nõmme Kalju 5-3 Jõhvi Lokomotiv
+DESCRIPTION:جام استونی
+LOCATION:Hiiu Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150513-flora-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150513
+DTEND;VALUE=DATE:20150514
+SUMMARY:NÕMME KALJU | جام استونی | نیمه‌نهایی | ✈️
+  | Flora 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150513-flora-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150513
+DTEND;VALUE=DATE:20150514
+SUMMARY:Flora 1-2 Nõmme Kalju
+DESCRIPTION:جام استونی
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150530-paide-linnameeskond-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150530
+DTEND;VALUE=DATE:20150531
+SUMMARY:NÕMME KALJU | جام استونی | فینال | ✈️ | Paide Li
+ nnameeskond 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150530-paide-linnameeskond-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150530
+DTEND;VALUE=DATE:20150531
+SUMMARY:Paide Linnameeskond 0-2 Nõmme Kalju
+DESCRIPTION:جام استونی
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20160412-sillamae-kalev-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160412
+DTEND;VALUE=DATE:20160413
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  ✈️ | Sillamäe Kalev 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Sillamäe Kalevi Stadium\,
+  Sillamäe
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20160412-sillamae-kalev-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160412
+DTEND;VALUE=DATE:20160413
+SUMMARY:Sillamäe Kalev 1-0 Nõmme Kalju
+DESCRIPTION:جام استونی
+LOCATION:Sillamäe Kalevi Stadium\, Sillamäe
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170412-nomme-kalju-fci-tallinn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | FCI Tallinn 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Hiiu Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170412-nomme-kalju-fci-tallinn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:Nõmme Kalju 1-1 FCI Tallinn
+DESCRIPTION:جام استونی\nFCI Tallinn won 5–3 on penalties.
+LOCATION:Hiiu Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180417-nomme-kalju-fci-levadia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180417
+DTEND;VALUE=DATE:20180418
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | FCI Levadia 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Hiiu Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180417-nomme-kalju-fci-levadia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180417
+DTEND;VALUE=DATE:20180418
+SUMMARY:Nõmme Kalju 0-1 FCI Levadia
+DESCRIPTION:جام استونی
+LOCATION:Hiiu Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20201013-nomme-kalju-tallinna-jk-piraaja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201013
+DTEND;VALUE=DATE:20201014
+SUMMARY:NÕMME KALJU | جام استونی | Third round (1/16) | 🏟️ |
+  Tallinna JK Piraaja 🇪🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام استونی\nورز
+ شگاه: Hiiu kunstmurustaadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20201013-nomme-kalju-tallinna-jk-piraaja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201013T160000Z
+DTEND:20201013T174500Z
+SUMMARY:Nõmme Kalju 4-0 Tallinna JK Piraaja
+DESCRIPTION:جام استونی
+LOCATION:Hiiu kunstmurustaadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20201028-nomme-kalju-tjk-legion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:NÕMME KALJU | جام استونی | Fourth round (1/8) | 🏟️ |
+  TJK Legion 🇪🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام استونی\nورز
+ شگاه: Hiiu kunstmurustaadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20201028-nomme-kalju-tjk-legion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201028T170000Z
+DTEND:20201028T184500Z
+SUMMARY:Nõmme Kalju 3-0 TJK Legion
+DESCRIPTION:جام استونی
+LOCATION:Hiiu kunstmurustaadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210325-nomme-kalju-tulevik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210325
+DTEND;VALUE=DATE:20210326
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | Tulevik 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210325-nomme-kalju-tulevik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210325
+DTEND;VALUE=DATE:20210326
+SUMMARY:Nõmme Kalju 1-2 Tulevik
+DESCRIPTION:جام استونی
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220515-jk-narva-trans-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:NÕMME KALJU | جام استونی | نیمه‌نهایی | ✈️
+  | JK Narva Trans 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Narva Kalev-Fama Stadium\,
+  Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220515-jk-narva-trans-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:JK Narva Trans 0-1 Nõmme Kalju
+DESCRIPTION:جام استونی
+LOCATION:Narva Kalev-Fama Stadium\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220521-nomme-kalju-paide-linnameeskond-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:NÕMME KALJU | جام استونی | فینال | 🏟️ | Paide L
+ innameeskond 🇪🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام استونی\nورز
+ شگاه: A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220521-nomme-kalju-paide-linnameeskond@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220521T160000Z
+DTEND:20220521T174500Z
+SUMMARY:Nõmme Kalju 0-1 Paide Linnameeskond
+DESCRIPTION:جام استونی
+LOCATION:A. Le Coq Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230802-nomme-kalju-tabasalu-ulasabat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌سی‌ود
+ وم نهایی | 🏟️ | Tabasalu Ulasabat 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230802-nomme-kalju-tabasalu-ulasabat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:Nõmme Kalju 4-0 Tabasalu Ulasabat
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230911-nomme-kalju-tulevik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230911
+DTEND;VALUE=DATE:20230912
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌شانزده
+ م نهایی | 🏟️ | Tulevik 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230911-nomme-kalju-tulevik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230911
+DTEND;VALUE=DATE:20230912
+SUMMARY:Nõmme Kalju 5-1 Tulevik
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231014-nomme-kalju-harju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌هشتم ن
+ هایی | 🏟️ | Harju 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20231014-nomme-kalju-harju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:Nõmme Kalju 3-1 Harju
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240410-nomme-kalju-tallinna-kalev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | Tallinna Kalev 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240410-nomme-kalju-tallinna-kalev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:Nõmme Kalju 2-1 Tallinna Kalev
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240508-paide-linnameeskond-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:NÕMME KALJU | جام استونی | نیمه‌نهایی | ✈️
+  | Paide Linnameeskond 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240508-paide-linnameeskond-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:Paide Linnameeskond 3-1 Nõmme Kalju
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-nomme-kalju-tallinna-eston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌سی‌ود
+ وم نهایی | 🏟️ | Tallinna Eston Villa 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-nomme-kalju-tallinna-eston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:Nõmme Kalju 11-1 Tallinna Eston Villa
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240814-flora-u21-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌شانزده
+ م نهایی | ✈️ | Flora U21 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240814-flora-u21-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:Flora U21 0-7 Nõmme Kalju
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241030-tallinna-tamper-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌هشتم ن
+ هایی | ✈️ | Tallinna Tamper 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20241030-tallinna-tamper-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:Tallinna Tamper 0-9 Nõmme Kalju
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250305-nomme-kalju-paide-linnameeskond-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:NÕMME KALJU | جام استونی | یک‌چهارم نهایی |
+  🏟️ | Paide Linnameeskond 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250305-nomme-kalju-paide-linnameeskond@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:Nõmme Kalju 1-0 Paide Linnameeskond
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250513-tallinna-kalev-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250513
+DTEND;VALUE=DATE:20250514
+SUMMARY:NÕMME KALJU | جام استونی | نیمه‌نهایی | ✈️
+  | Tallinna Kalev 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Unibet Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250513-tallinna-kalev-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250513
+DTEND;VALUE=DATE:20250514
+SUMMARY:Tallinna Kalev 0-5 Nõmme Kalju
+DESCRIPTION:جام استونی
+LOCATION:Unibet Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250524-nomme-kalju-fci-levadia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:NÕMME KALJU | جام استونی | فینال | 🏟️ | FCI Lev
+ adia 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Lilleküla Stadium\, Talli
+ nn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250524-nomme-kalju-fci-levadia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:Nõmme Kalju 3-3 FCI Levadia
+DESCRIPTION:جام استونی\nNõmme Kalju won 4–1 on penalties.
+LOCATION:Lilleküla Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250813-johvi-phoenix-nomme-kalju-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌شانزده
+ م نهایی | ✈️ | Jõhvi Phoenix 🇪🇪
+DESCRIPTION:جام استونی\nورزشگاه: Heino Lipp Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250813-johvi-phoenix-nomme-kalju@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:Jõhvi Phoenix 1-6 Nõmme Kalju
+DESCRIPTION:جام استونی
+LOCATION:Heino Lipp Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20251030-nomme-kalju-viimsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌هشتم ن
+ هایی | 🏟️ | Viimsi 🇪🇪
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20251030-nomme-kalju-viimsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:Nõmme Kalju 0-1 Viimsi
+DESCRIPTION:جام استونی
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260811-parnu-poseidon-nomme-kalju-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌شانزده
@@ -17,7 +533,7 @@ DESCRIPTION:جام استونی\nورزشگاه: Pärnu kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260811-parnu-poseidon-nomme-kalju@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:Pärnu Poseidon 0-12 Nõmme Kalju
@@ -26,7 +542,7 @@ LOCATION:Pärnu kunstmurustaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260826-narva-trans-nomme-kalju-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:NÕMME KALJU | جام استونی | مرحله یک‌هشتم ن
@@ -35,7 +551,7 @@ DESCRIPTION:جام استونی\nورزشگاه: Narva Jalgpallihall
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260826-narva-trans-nomme-kalju@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:Narva Trans 2-0 Nõmme Kalju

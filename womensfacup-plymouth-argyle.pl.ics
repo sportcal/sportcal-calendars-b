@@ -1,0 +1,634 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plymouth Argyle · Puchar Anglii Kobiet
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-forest-green-rovers-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | ✈️ | For
+ est Green Rovers 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Thornhill Park\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-forest-green-rovers-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Forest Green Rovers 2-3 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Thornhill Park\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-larkhall-athletic-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | La
+ rkhall Athletic 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Plain Ham\, Bath
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-larkhall-athletic-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Larkhall Athletic 0-2 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Plain Ham\, Bath
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-newcastle-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | ✈️ | New
+ castle United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Longbenton Sports Ground\, Newca
+ stle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-newcastle-united-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Newcastle United 2-1 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Longbenton Sports Ground\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-plymouth-argyle-university-of-portsmouth-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Un
+ iversity Of Portsmouth 🇬🇧
+DESCRIPTION:Godzina do potwierdzenia · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-plymouth-argyle-university-of-portsmouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:Plymouth Argyle - University Of Portsmouth · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140202-plymouth-argyle-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | E
+ xeter City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Ivybridge Community College\, Iv
+ ybridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140202-plymouth-argyle-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:Plymouth Argyle 6-1 Exeter City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Ivybridge Community College\, Ivybridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140216-plymouth-argyle-brighton-hove-albion-fc-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140216
+DTEND;VALUE=DATE:20140217
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | 🏟️ | Br
+ ighton & Hove Albion FC 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Devonport High School\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140216-plymouth-argyle-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140216
+DTEND;VALUE=DATE:20140217
+SUMMARY:Plymouth Argyle 0-4 Brighton & Hove Albion FC
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Devonport High School\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-plymouth-argyle-c-k-basildon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | C
+ &K Basildon 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Ivybridge Community College\, Iv
+ ybridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-plymouth-argyle-c-k-basildon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Plymouth Argyle 2-3 C&K Basildon
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Ivybridge Community College\, Ivybridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-charlton-athletic-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | Ch
+ arlton Athletic 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Bayliss Avenue\, Thamesmead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-charlton-athletic-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:Charlton Athletic 9-0 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Bayliss Avenue\, Thamesmead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-plymouth-argyle-forest-green-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Fo
+ rest Green Rovers 🇬🇧
+DESCRIPTION:Godzina do potwierdzenia · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-plymouth-argyle-forest-green-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Plymouth Argyle - Forest Green Rovers · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-plymouth-argyle-afc-wimbledon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | A
+ FC Wimbledon 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Haye Road\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-plymouth-argyle-afc-wimbledon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:Plymouth Argyle 0-3 AFC Wimbledon
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Haye Road\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-plymouth-argyle-basingstoke-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Ba
+ singstoke Town 🇬🇧
+DESCRIPTION:Godzina do potwierdzenia · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-plymouth-argyle-basingstoke-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Plymouth Argyle - Basingstoke Town · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-gillingham-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | Gi
+ llingham 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-gillingham-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Gillingham 1-3 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-fylde-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | ✈️ | Fyl
+ de 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: University of Central Lancashire
+  Sports Arena\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-fylde-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:Fylde 1-3 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:University of Central Lancashire Sports Arena\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180211-plymouth-argyle-leicester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180211
+DTEND;VALUE=DATE:20180212
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Fourth round proper | 🏟️ | L
+ eicester City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Haye Road\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180211-plymouth-argyle-leicester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180211
+DTEND;VALUE=DATE:20180212
+SUMMARY:Plymouth Argyle 2-3 Leicester City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Haye Road\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-coventry-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | Co
+ ventry United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Browns Road\, Daventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-coventry-united-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Coventry United 2-1 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Browns Road\, Daventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-oxford-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | Ox
+ ford United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Marsh Lane\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-oxford-united-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:Oxford United 3-4 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Marsh Lane\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20200105-watford-fc-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | ✈️ | Wat
+ ford FC 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Gaywood Park\, Kings Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20200105-watford-fc-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:Watford FC 5-0 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Gaywood Park\, Kings Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-southampton-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | So
+ uthampton 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-southampton-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Southampton 3-0 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-keynsham-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | ✈️ | Key
+ nsham Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Crown Field\, Keynsham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-keynsham-town-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Keynsham Town 3-5 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Crown Field\, Keynsham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-plymouth-argyle-afc-st-austell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | A
+ FC St Austell 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Kimberley Stadium\, Saltash
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-plymouth-argyle-afc-st-austell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:Plymouth Argyle 4-2 AFC St Austell
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Kimberley Stadium\, Saltash
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211212-plymouth-argyle-clapton-community-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | 🏟️ | Cl
+ apton Community 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Kimberley Stadium\, Saltash
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211212-plymouth-argyle-clapton-community@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:Plymouth Argyle 5-0 Clapton Community
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Kimberley Stadium\, Saltash
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20220130-plymouth-argyle-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Fourth round proper | 🏟️ | C
+ harlton Athletic 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20220130-plymouth-argyle-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220130T130000Z
+DTEND:20220130T144500Z
+SUMMARY:Plymouth Argyle 0-6 Charlton Athletic
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-plymouth-argyle-cheltenham-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Ch
+ eltenham Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Haye Road\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-plymouth-argyle-cheltenham-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Plymouth Argyle 4-2 Cheltenham Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Haye Road\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | ✈️ | Sw
+ indon Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Swindon Town 0-3 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221211-oxford-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | ✈️ | Oxf
+ ord United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Court Place Farm\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221211-oxford-united-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:Oxford United 3-0 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Court Place Farm\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231119-plymouth-argyle-ilminster-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Il
+ minster Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Home Park\, Milehouse
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231119-plymouth-argyle-ilminster-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:Plymouth Argyle 13-0 Ilminster Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Milehouse
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-plymouth-argyle-afc-stoneham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | A
+ FC Stoneham 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-plymouth-argyle-afc-stoneham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Plymouth Argyle 4-2 AFC Stoneham
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-plymouth-argyle-oxford-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | 🏟️ | Ox
+ ford United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-plymouth-argyle-oxford-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:Plymouth Argyle 2-2 Oxford United
+DESCRIPTION:Puchar Anglii Kobiet\nPlymouth Argyle won 5–3 on penalties.
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20240114-plymouth-argyle-nottingham-forest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Fourth round proper | 🏟️ | N
+ ottingham Forest 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20240114-plymouth-argyle-nottingham-forest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240114T130000Z
+DTEND:20240114T144500Z
+SUMMARY:Plymouth Argyle 1-6 Nottingham Forest
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-plymouth-argyle-poole-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Po
+ ole Town 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-plymouth-argyle-poole-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:Plymouth Argyle 6-0 Poole Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-plymouth-argyle-exeter-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | E
+ xeter City 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-plymouth-argyle-exeter-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T130000Z
+DTEND:20241124T144500Z
+SUMMARY:Plymouth Argyle 1-5 Exeter City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-plymouth-argyle-maidstone-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | First round proper | 🏟️ | Ma
+ idstone United 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-plymouth-argyle-maidstone-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Plymouth Argyle 7-0 Maidstone United
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-plymouth-argyle-gwalia-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Second round proper | 🏟️ | G
+ walia United 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-plymouth-argyle-gwalia-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T140000Z
+DTEND:20251123T154500Z
+SUMMARY:Plymouth Argyle 2-0 Gwalia United
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-oxford-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:PLYMOUTH | Puchar Anglii Kobiet | Third round proper | ✈️ | Oxf
+ ord United 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: The MGroup Stadium\, Marston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-oxford-united-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T130000Z
+DTEND:20251214T144500Z
+SUMMARY:Oxford United 2-1 Plymouth Argyle
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:The MGroup Stadium\, Marston
+END:VEVENT
+END:VCALENDAR

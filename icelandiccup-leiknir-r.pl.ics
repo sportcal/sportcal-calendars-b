@@ -7,8 +7,260 @@ X-WR-CALNAME:Leiknir R. · Puchar Islandia
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120516-leiknir-r-hk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120516
+DTEND;VALUE=DATE:20120517
+SUMMARY:LEIKNIR R. | Puchar Islandia | Druga runda | 🏟️ | HK 🇮🇸
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120516-leiknir-r-hk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120516
+DTEND;VALUE=DATE:20120517
+SUMMARY:Leiknir R. 3-1 HK
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120606-leiknir-r-rottur-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120606
+DTEND;VALUE=DATE:20120607
+SUMMARY:LEIKNIR R. | Puchar Islandia | Trzecia runda | 🏟️ | Þróttur 
+ R. 🇮🇸
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120606-leiknir-r-rottur-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120606
+DTEND;VALUE=DATE:20120607
+SUMMARY:Leiknir R. 1-2 Þróttur R.
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130513-leiknir-r-njar-vik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130513
+DTEND;VALUE=DATE:20130514
+SUMMARY:LEIKNIR R. | Puchar Islandia | Druga runda | 🏟️ | Njarðvík 
+ 🇮🇸
+DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130513-leiknir-r-njar-vik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130513T190000Z
+DTEND:20130513T204500Z
+SUMMARY:Leiknir R. 6-0 Njarðvík
+DESCRIPTION:Puchar Islandia
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130529-leiknir-r-armann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:LEIKNIR R. | Puchar Islandia | Trzecia runda | 🏟️ | Ármann 
+ 🇮🇸
+DESCRIPTION:Rozpoczęcie: 21:15 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130529-leiknir-r-armann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T191500Z
+DTEND:20130529T210000Z
+SUMMARY:Leiknir R. 3-0 Ármann
+DESCRIPTION:Puchar Islandia
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130619-leiknir-r-kr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:LEIKNIR R. | Puchar Islandia | 1/8 finału | 🏟️ | KR 🇮🇸
+DESCRIPTION:Rozpoczęcie: 21:15 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Leiknisvöllur\, Breiðholt
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130619-leiknir-r-kr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T191500Z
+DTEND:20130619T210000Z
+SUMMARY:Leiknir R. 0-3 KR
+DESCRIPTION:Puchar Islandia
+LOCATION:Leiknisvöllur\, Breiðholt
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150603-stjarnan-leiknir-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150603
+DTEND;VALUE=DATE:20150604
+SUMMARY:LEIKNIR R. | Puchar Islandia | Trzecia runda | ✈️ | Stjarnan 
+ 🇮🇸
+DESCRIPTION:Rozpoczęcie: 23:15 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Samsung völlurinn\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150603-stjarnan-leiknir-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150603T211500Z
+DTEND:20150603T230000Z
+SUMMARY:Stjarnan 1-1 Leiknir R.
+DESCRIPTION:Puchar Islandia\nStjarnan won 6–5 on penalties.
+LOCATION:Samsung völlurinn\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-stokkseyri-leiknir-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:LEIKNIR R. | Puchar Islandia | Druga runda | ✈️ | Stokkseyri 
+ 🇮🇸
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Islandia\nStadion
+ : JÁVERK-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170429-stokkseyri-leiknir-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T170000Z
+DTEND:20170429T184500Z
+SUMMARY:Stokkseyri 0-5 Leiknir R.
+DESCRIPTION:Puchar Islandia
+LOCATION:JÁVERK-völlurinn\, Selfoss
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170516-leiknir-r-rottur-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170516
+DTEND;VALUE=DATE:20170517
+SUMMARY:LEIKNIR R. | Puchar Islandia | 1/16 finału | 🏟️ | Þróttur R
+ . 🇮🇸
+DESCRIPTION:Rozpoczęcie: 21:15 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170516-leiknir-r-rottur-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170516T191500Z
+DTEND:20170516T210000Z
+SUMMARY:Leiknir R. 2-1 Þróttur R.
+DESCRIPTION:Puchar Islandia
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170601-leiknir-r-grindavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170601
+DTEND;VALUE=DATE:20170602
+SUMMARY:LEIKNIR R. | Puchar Islandia | 1/8 finału | 🏟️ | Grindavík 
+ 🇮🇸
+DESCRIPTION:Rozpoczęcie: 21:15 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170601-leiknir-r-grindavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170601T191500Z
+DTEND:20170601T210000Z
+SUMMARY:Leiknir R. 1-1 Grindavík
+DESCRIPTION:Puchar Islandia\nLeiknir R. won 5–4 on penalties.
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170703-leiknir-r-ia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170703
+DTEND;VALUE=DATE:20170704
+SUMMARY:LEIKNIR R. | Puchar Islandia | Ćwierćfinały | 🏟️ | ÍA 🇮
+ 🇸
+DESCRIPTION:Rozpoczęcie: 21:15 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170703-leiknir-r-ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170703T191500Z
+DTEND:20170703T210000Z
+SUMMARY:Leiknir R. 2-1 ÍA
+DESCRIPTION:Puchar Islandia
+LOCATION:Leiknisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170729-fh-leiknir-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170729
+DTEND;VALUE=DATE:20170730
+SUMMARY:LEIKNIR R. | Puchar Islandia | Półfinały | ✈️ | FH 🇮🇸
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Islandia\nStadion
+ : Kaplakrikavöllur\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170729-fh-leiknir-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170729T140000Z
+DTEND:20170729T154500Z
+SUMMARY:FH 1-0 Leiknir R.
+DESCRIPTION:Puchar Islandia
+LOCATION:Kaplakrikavöllur\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180420-kh-leiknir-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:LEIKNIR R. | Puchar Islandia | Druga runda | ✈️ | KH 🇮🇸
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180420-kh-leiknir-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:KH 2-3 Leiknir R.
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-leiknir-r-brei-ablik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:LEIKNIR R. | Puchar Islandia | 1/16 finału | 🏟️ | Breiðablik
+  🇮🇸
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-leiknir-r-brei-ablik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:Leiknir R. 1-3 Breiðablik
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190417-leiknir-r-fjolnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:LEIKNIR R. | Puchar Islandia | Druga runda | 🏟️ | Fjölnir 
+ 🇮🇸
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190417-leiknir-r-fjolnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:Leiknir R. 1-4 Fjölnir
+DESCRIPTION:Puchar Islandia
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260328-leiknir-r-smari-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:LEIKNIR R. | Puchar Islandia | 1/32 finału | 🏟️ | Smári 🇮
@@ -18,7 +270,7 @@ DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Puchar Islandia\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260328-leiknir-r-smari@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260328T160000Z
 DTEND:20260328T174500Z
 SUMMARY:Leiknir R. 3-0 Smári
@@ -27,7 +279,7 @@ LOCATION:Domusnovavöllurinn
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260411-vestri-leiknir-r-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:LEIKNIR R. | Puchar Islandia | 1/16 finału | ✈️ | Vestri 🇮
@@ -37,7 +289,7 @@ DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Islandia\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260411-vestri-leiknir-r@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260411T160000Z
 DTEND:20260411T174500Z
 SUMMARY:Vestri 1-0 Leiknir R.

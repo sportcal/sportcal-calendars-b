@@ -7,8 +7,84 @@ X-WR-CALNAME:Porto Velho · كوبا دو برازيل
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20210325-porto-velho-ferroviario-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210325
+DTEND;VALUE=DATE:20210326
+SUMMARY:PORTO VELHO | كوبا دو برازيل | Matches | 🏟️ | Ferr
+ oviário 🇧🇷
+DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · كوبا دو
+  برازيل\nالملعب: Estádio de Los Larios\, Duque de Caxias
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20210325-porto-velho-ferroviario@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210325T183000Z
+DTEND:20210325T201500Z
+SUMMARY:Porto Velho 0-1 Ferroviário
+DESCRIPTION:كوبا دو برازيل
+LOCATION:Estádio de Los Larios\, Duque de Caxias
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-porto-velho-juventude-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:PORTO VELHO | كوبا دو برازيل | Matches | 🏟️ | Juve
+ ntude 🇧🇷
+DESCRIPTION:ضربة البداية: 21:30 (Europe/Madrid) · كوبا دو
+  برازيل\nالملعب: Estádio Aluízio Ferreira\, Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-porto-velho-juventude@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T203000Z
+DTEND:20220302T221500Z
+SUMMARY:Porto Velho 1-2 Juventude
+DESCRIPTION:كوبا دو برازيل
+LOCATION:Estádio Aluízio Ferreira\, Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250219-porto-velho-cuiaba-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250220
+SUMMARY:PORTO VELHO | كوبا دو برازيل | الدور الأول | 
+ 🏟️ | Cuiabá 🇧🇷
+DESCRIPTION:كوبا دو برازيل\nالملعب: Aluizão\, Porto Velh
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250219-porto-velho-cuiaba@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250220
+SUMMARY:Porto Velho 0-0 Cuiabá
+DESCRIPTION:كوبا دو برازيل\nPorto Velho won 4–3 on penalties.
+LOCATION:Aluizão\, Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250313-capital-porto-velho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250313
+DTEND;VALUE=DATE:20250314
+SUMMARY:PORTO VELHO | كوبا دو برازيل | الدور الثاني 
+ | ✈️ | Capital 🇧🇷
+DESCRIPTION:ضربة البداية: 00:00 (Europe/Madrid) · كوبا دو
+  برازيل\nالملعب: JK Paranoá\, Paranoá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250313-capital-porto-velho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250312T230000Z
+DTEND:20250313T004500Z
+SUMMARY:Capital 3-1 Porto Velho
+DESCRIPTION:كوبا دو برازيل
+LOCATION:JK Paranoá\, Paranoá
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260227-ceov-porto-velho-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:PORTO VELHO | كوبا دو برازيل | الدور الثاني 
@@ -18,7 +94,7 @@ DESCRIPTION:ضربة البداية: 01:00 (Europe/Madrid) · كوبا دو
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260227-ceov-porto-velho@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260227T000000Z
 DTEND:20260227T014500Z
 SUMMARY:CEOV 1-1 Porto Velho
@@ -27,7 +103,7 @@ LOCATION:Dutrinha\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260312-porto-velho-atletico-goianiense-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:PORTO VELHO | كوبا دو برازيل | الدور الثالث 
@@ -37,7 +113,7 @@ DESCRIPTION:ضربة البداية: 00:30 (Europe/Madrid) · كوبا دو
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260312-porto-velho-atletico-goianiense@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260311T233000Z
 DTEND:20260312T011500Z
 SUMMARY:Porto Velho 0-1 Atlético Goianiense

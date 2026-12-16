@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jodoigne · Κύπελλο Βελγίου
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20210829-tienen-jodoigne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:JODOIGNE | Κύπελλο Βελγίου | Πέμπτος γύρο
+ ς | ✈️ | Tienen 🇧🇪
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Βελγ
+ ίου
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210829-tienen-jodoigne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Tienen 1-0 Jodoigne
+DESCRIPTION:Κύπελλο Βελγίου
+END:VEVENT
+END:VCALENDAR

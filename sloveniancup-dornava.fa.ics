@@ -7,8 +7,96 @@ X-WR-CALNAME:Dornava · جام حذفی اسلوونی
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220824-rogoznica-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:DORNAVA | جام حذفی اسلوونی | MNZ Ptuj | ✈️ | Rogo
+ znica 🇸🇮
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی اسلوون
+ ی\nورزشگاه: Grajena Sports Park\, Grajena
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-rogoznica-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Rogoznica 2-2 Dornava
+DESCRIPTION:جام حذفی اسلوونی\nRogoznica won 6–5 on penaltie
+ s.
+LOCATION:Grajena Sports Park\, Grajena
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230827-slovenja-vas-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:DORNAVA | جام حذفی اسلوونی | دور مقدماتی | 
+ ✈️ | Slovenja vas 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230827-slovenja-vas-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:Slovenja vas 0-5 Dornava
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:DORNAVA | جام حذفی اسلوونی | دور اول | ✈️ |
+  Zgornja Polskava 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20231003-zgornja-polskava-dornava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231003
+DTEND;VALUE=DATE:20231004
+SUMMARY:Zgornja Polskava 3-1 Dornava
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-dornava-pragersko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:DORNAVA | جام حذفی اسلوونی | دور مقدماتی | 
+ 🏟️ | Pragersko 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240822-dornava-pragersko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:Dornava 2-5 Pragersko
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-dornava-bukovci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:DORNAVA | جام حذفی اسلوونی | MNZ Ptuj | 🏟️ | Buk
+ ovci 🇸🇮
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-dornava-bukovci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:Dornava 1-7 Bukovci
+DESCRIPTION:جام حذفی اسلوونی
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260901-dornava-bukovci-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:DORNAVA | جام حذفی اسلوونی | دور اول | 🏟️ 
@@ -18,7 +106,7 @@ DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی اسلوون
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260901-dornava-bukovci@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T150000Z
 DTEND:20260901T164500Z
 SUMMARY:Dornava 0-5 Bukovci

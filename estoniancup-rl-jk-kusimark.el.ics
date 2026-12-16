@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(RL) JK Küsimärk · Κύπελλο Εσθονία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20160628-jk-kaitseliit-kalev-rl-jk-kusimark-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160628
+DTEND;VALUE=DATE:20160629
+SUMMARY:(RL) JK KÜSIMÄRK | Κύπελλο Εσθονία | Πρώτος 
+ γύρος | ✈️ | JK Kaitseliit Kalev 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20160628-jk-kaitseliit-kalev-rl-jk-kusimark@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160628
+DTEND;VALUE=DATE:20160629
+SUMMARY:JK Kaitseliit Kalev 12-1 (RL) JK Küsimärk
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+END:VCALENDAR

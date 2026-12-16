@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Niger · КУБОК АФРИКАНСЬКИХ НАЦІЙ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20120123-gabon-niger-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120123
+DTEND;VALUE=DATE:20120124
+SUMMARY:NIGER | КУБОК АФРИКАНСЬКИХ НАЦІЙ | Група
+  C | ✈️ | Gabon
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок африк
+ анських націй\nСтадіон: Stade d'Angondjé\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20120123-gabon-niger@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120123T160000Z
+DTEND:20120123T174500Z
+SUMMARY:Gabon 2-0 Niger
+DESCRIPTION:Кубок африканських націй
+LOCATION:Stade d'Angondjé\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20120127-niger-tunisia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120127
+DTEND;VALUE=DATE:20120128
+SUMMARY:NIGER | КУБОК АФРИКАНСЬКИХ НАЦІЙ | Група
+  C | 🏟️ | Tunisia
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок африк
+ анських націй\nСтадіон: Stade d'Angondjé\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20120127-niger-tunisia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120127T160000Z
+DTEND:20120127T174500Z
+SUMMARY:Niger 1-2 Tunisia
+DESCRIPTION:Кубок африканських націй
+LOCATION:Stade d'Angondjé\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20120131-niger-morocco-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120131
+DTEND;VALUE=DATE:20120201
+SUMMARY:NIGER | КУБОК АФРИКАНСЬКИХ НАЦІЙ | Група
+  C | 🏟️ | Morocco
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Кубок африк
+ анських націй\nСтадіон: Stade d'Angondjé\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20120131-niger-morocco@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120131T180000Z
+DTEND:20120131T194500Z
+SUMMARY:Niger 0-1 Morocco
+DESCRIPTION:Кубок африканських націй
+LOCATION:Stade d'Angondjé\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130120-mali-niger-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130120
+DTEND;VALUE=DATE:20130121
+SUMMARY:NIGER | КУБОК АФРИКАНСЬКИХ НАЦІЙ | Група
+  B | ✈️ | Mali
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Кубок африк
+ анських націй\nСтадіон: Nelson Mandela Bay Stadium\, Po
+ rt Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130120-mali-niger@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130120T180000Z
+DTEND:20130120T194500Z
+SUMMARY:Mali 1-0 Niger
+DESCRIPTION:Кубок африканських націй
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130124-niger-dr-congo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130124
+DTEND;VALUE=DATE:20130125
+SUMMARY:NIGER | КУБОК АФРИКАНСЬКИХ НАЦІЙ | Група
+  B | 🏟️ | DR Congo
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Кубок африк
+ анських націй\nСтадіон: Nelson Mandela Bay Stadium\, Po
+ rt Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130124-niger-dr-congo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130124T180000Z
+DTEND:20130124T194500Z
+SUMMARY:Niger 0-0 DR Congo
+DESCRIPTION:Кубок африканських націй
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130128-niger-ghana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130128
+DTEND;VALUE=DATE:20130129
+SUMMARY:NIGER | КУБОК АФРИКАНСЬКИХ НАЦІЙ | Група
+  B | 🏟️ | Ghana
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок африк
+ анських націй\nСтадіон: Nelson Mandela Bay Stadium\, Po
+ rt Elizabeth
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20130128-niger-ghana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130128T170000Z
+DTEND:20130128T184500Z
+SUMMARY:Niger 0-3 Ghana
+DESCRIPTION:Кубок африканських націй
+LOCATION:Nelson Mandela Bay Stadium\, Port Elizabeth
+END:VEVENT
+END:VCALENDAR

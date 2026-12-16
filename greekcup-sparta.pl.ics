@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sparta · Puchar Grecji
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20160914-panegialios-sparta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:SPARTA | Puchar Grecji | Runda wstępna | ✈️ | Panegialios 🇬
+ 🇷
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Panetolikos Stadium\, Agrinio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160914-panegialios-sparta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160914T130000Z
+DTEND:20160914T144500Z
+SUMMARY:Panegialios 0-4 Sparta
+DESCRIPTION:Puchar Grecji
+LOCATION:Panetolikos Stadium\, Agrinio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160917-sparta-panegialios-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160917
+DTEND;VALUE=DATE:20160918
+SUMMARY:SPARTA | Puchar Grecji | Runda wstępna | 🏟️ | Panegialios 
+ 🇬🇷
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20160917-sparta-panegialios@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160917T120000Z
+DTEND:20160917T134500Z
+SUMMARY:Sparta 1-1 Panegialios
+DESCRIPTION:Puchar Grecji
+LOCATION:Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161027-sparta-chania-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161027
+DTEND;VALUE=DATE:20161028
+SUMMARY:SPARTA | Puchar Grecji | Faza grupowa - Grupa B | 🏟️ | Chania 
+ 🇬🇷
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161027-sparta-chania@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161027T120000Z
+DTEND:20161027T134500Z
+SUMMARY:Sparta 4-0 Chania
+DESCRIPTION:Puchar Grecji
+LOCATION:Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161129-platanias-sparta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:SPARTA | Puchar Grecji | Faza grupowa - Grupa B | ✈️ | Platania
+ s 🇬🇷
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161129-platanias-sparta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T130000Z
+DTEND:20161129T144500Z
+SUMMARY:Platanias 1-0 Sparta
+DESCRIPTION:Puchar Grecji
+LOCATION:Perivolia Municipal Stadium\, Chania
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161215-sparta-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161215
+DTEND;VALUE=DATE:20161216
+SUMMARY:SPARTA | Puchar Grecji | Faza grupowa - Grupa B | 🏟️ | Olympia
+ cos 🇬🇷
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20161215-sparta-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161215T130000Z
+DTEND:20161215T144500Z
+SUMMARY:Sparta 0-1 Olympiacos
+DESCRIPTION:Puchar Grecji
+LOCATION:Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170921-sparta-trikala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:SPARTA | Puchar Grecji | Faza grupowa - Grupa D | 🏟️ | Trikala
+  🇬🇷
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20170921-sparta-trikala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170921T130000Z
+DTEND:20170921T144500Z
+SUMMARY:Sparta 1-3 Trikala
+DESCRIPTION:Puchar Grecji
+LOCATION:Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171024-kerkyra-sparta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:SPARTA | Puchar Grecji | Faza grupowa - Grupa D | ✈️ | Kerkyra 
+ 🇬🇷
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Kerkyra Stadium\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171024-kerkyra-sparta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171024T120000Z
+DTEND:20171024T134500Z
+SUMMARY:Kerkyra 6-1 Sparta
+DESCRIPTION:Puchar Grecji
+LOCATION:Kerkyra Stadium\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171128-sparta-atromitos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171128
+DTEND;VALUE=DATE:20171129
+SUMMARY:SPARTA | Puchar Grecji | Faza grupowa - Grupa D | 🏟️ | Atromit
+ os 🇬🇷
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20171128-sparta-atromitos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171128T130000Z
+DTEND:20171128T144500Z
+SUMMARY:Sparta 0-4 Atromitos
+DESCRIPTION:Puchar Grecji
+LOCATION:Sparta Municipal Stadium\, Sparta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-thyella-kamari-sparta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180916
+DTEND;VALUE=DATE:20180917
+SUMMARY:SPARTA | Puchar Grecji | Qualifying rounds | ✈️ | Thyella Kamar
+ i 🇬🇷
+DESCRIPTION:Rozpoczęcie: 10:00 (Europe/Madrid) · Puchar Grecji\nStadion: 
+ Naxos Stadium\, Naxos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-thyella-kamari-sparta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180916T080000Z
+DTEND:20180916T094500Z
+SUMMARY:Thyella Kamari 1-0 Sparta
+DESCRIPTION:Puchar Grecji
+LOCATION:Naxos Stadium\, Naxos
+END:VEVENT
+END:VCALENDAR

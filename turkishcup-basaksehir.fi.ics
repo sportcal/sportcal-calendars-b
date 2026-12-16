@@ -7,8 +7,84 @@ X-WR-CALNAME:Başakşehir · Turkin cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20251218-galatasaray-basaksehir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:BAŞAKŞEHIR | Turkin cup | Groups - Lohko A | ✈️ | Galatasaray
+  🇹🇷
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Turkin cup\nStadion: Ram
+ s Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251218-galatasaray-basaksehir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251218T173000Z
+DTEND:20251218T191500Z
+SUMMARY:Galatasaray 1-0 Başakşehir
+DESCRIPTION:Turkin cup
+LOCATION:Rams Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260113-basaksehir-boluspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:BAŞAKŞEHIR | Turkin cup | Groups - Lohko A | 🏟️ | Boluspor 
+ 🇹🇷
+DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Turkin cup\nStadion: Ba
+ şakşehir Fatih Terim Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260113-basaksehir-boluspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260113T123000Z
+DTEND:20260113T141500Z
+SUMMARY:Başakşehir 2-1 Boluspor
+DESCRIPTION:Turkin cup
+LOCATION:Başakşehir Fatih Terim Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260204-fatih-karagumruk-basaksehir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:BAŞAKŞEHIR | Turkin cup | Groups - Lohko A | ✈️ | Fatih Karag
+ ümrük 🇹🇷
+DESCRIPTION:Ottelun alku: 13:30 (Europe/Madrid) · Turkin cup\nStadion: Ata
+ türk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260204-fatih-karagumruk-basaksehir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260204T123000Z
+DTEND:20260204T141500Z
+SUMMARY:Fatih Karagümrük 1-4 Başakşehir
+DESCRIPTION:Turkin cup
+LOCATION:Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260303-basaksehir-trabzonspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:BAŞAKŞEHIR | Turkin cup | Groups - Lohko A | 🏟️ | Trabzonspo
+ r 🇹🇷
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Turkin cup\nStadion: Ba
+ şakşehir Fatih Terim Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260303-basaksehir-trabzonspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260303T173000Z
+DTEND:20260303T191500Z
+SUMMARY:Başakşehir 2-4 Trabzonspor
+DESCRIPTION:Turkin cup
+LOCATION:Başakşehir Fatih Terim Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261222-basaksehir-bursaspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:BAŞAKŞEHIR | Turkin cup | Viides kierros | 🏟️ | Bursaspor 
@@ -18,7 +94,7 @@ DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · Turkin cup\nStadion: Ba
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-basaksehir-bursaspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261222T153000Z
 DTEND:20261222T171500Z
 SUMMARY:Başakşehir - Bursaspor

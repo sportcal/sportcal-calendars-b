@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stumbras · Litvanya Kupası
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-silute-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:STUMBRAS | Litvanya Kupası | Son 32 turu | ✈️ | Šilutė 🇱
+ 🇹
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Litvanya Kupası\nStadyum: 
+ Šilutė Stadium\, Šilutė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-silute-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T140000Z
+DTEND:20170527T154500Z
+SUMMARY:Šilutė 0-1 Stumbras
+DESCRIPTION:Litvanya Kupası
+LOCATION:Šilutė Stadium\, Šilutė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170626-prelegentai-vet-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170626
+DTEND;VALUE=DATE:20170627
+SUMMARY:STUMBRAS | Litvanya Kupası | Son 16 turu | ✈️ | Prelegentai (V
+ et) 🇱🇹
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Litvanya Kupası\nStadyum: L
+ FF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170626-prelegentai-vet-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170626T170000Z
+DTEND:20170626T184500Z
+SUMMARY:Prelegentai (Vet) 0-8 Stumbras
+DESCRIPTION:Litvanya Kupası
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-jonava-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:STUMBRAS | Litvanya Kupası | Çeyrek finaller | ✈️ | Jonava 
+ 🇱🇹
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Litvanya Kupası\nStadyum: C
+ entral Stadium of Jonava\, Jonava\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-jonava-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T140000Z
+DTEND:20170827T154500Z
+SUMMARY:Jonava 3-5 Stumbras
+DESCRIPTION:Litvanya Kupası
+LOCATION:Central Stadium of Jonava\, Jonava\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-vilniaus-vytis-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170909
+DTEND;VALUE=DATE:20170910
+SUMMARY:STUMBRAS | Litvanya Kupası | Yarı finaller | ✈️ | Vilniaus Vy
+ tis 🇱🇹
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Litvanya Kupası\nStadyum: L
+ FF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-vilniaus-vytis-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170909T150000Z
+DTEND:20170909T164500Z
+SUMMARY:Vilniaus Vytis 1-1 Stumbras
+DESCRIPTION:Litvanya Kupası\nStumbras won 4–2 on penalties.
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:STUMBRAS | Litvanya Kupası | Final | ✈️ | Žalgiris 🇱🇹
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Litvanya Kupası\nStadyum: A
+ ukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170924T130000Z
+DTEND:20170924T144500Z
+SUMMARY:Žalgiris 0-1 Stumbras
+DESCRIPTION:Litvanya Kupası
+LOCATION:Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+END:VCALENDAR

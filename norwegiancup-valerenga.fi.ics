@@ -7,8 +7,964 @@ X-WR-CALNAME:Vålerenga · Norjan cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Lyn 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Bis
+ lett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Lyn 1-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-skeid-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Skeid 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Bis
+ lett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-skeid-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Skeid 0-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-sandefjord-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Sandefjord 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Kom
+ plett Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-sandefjord-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Sandefjord 3-1 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Komplett Arena\, Sandefjord
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130416-frigg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130416
+DTEND;VALUE=DATE:20130417
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Frigg 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Norjan cup\nStadion: Fro
+ gner Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130416-frigg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130416T163000Z
+DTEND:20130416T181500Z
+SUMMARY:Frigg 1-6 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Frogner Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-ullern-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Ullern 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Ull
+ ern Idrettsplass\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-ullern-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Ullern 1-8 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Ullern Idrettsplass\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-asker-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Asker 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Fø
+ yka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-asker-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Asker 2-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130626-valerenga-sogndal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130626
+DTEND;VALUE=DATE:20130627
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | 🏟️ | Sogndal 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Ull
+ evaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130626-valerenga-sogndal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130626T160000Z
+DTEND:20130626T174500Z
+SUMMARY:Vålerenga 3-1 Sogndal
+DESCRIPTION:Norjan cup
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130821-rosenborg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:VÅLERENGA | Norjan cup | Puolivälierät | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Norjan cup\nStadion: Ler
+ kendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130821-rosenborg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130821T163000Z
+DTEND:20130821T181500Z
+SUMMARY:Rosenborg 2-1 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-nordstrand-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Nordstran
+ d 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Hal
+ lager kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-nordstrand-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Nordstrand 0-5 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Hallager kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140508-elverum-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140508
+DTEND;VALUE=DATE:20140509
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Elverum 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Sen
+ tralidrettsplassen\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140508-elverum-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140508T160000Z
+DTEND:20140508T174500Z
+SUMMARY:Elverum 2-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Sentralidrettsplassen\, Elverum
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-valerenga-lyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140604
+DTEND;VALUE=DATE:20140605
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | 🏟️ | Lyn 🇳🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: Ull
+ evaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140604-valerenga-lyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140604T170000Z
+DTEND:20140604T184500Z
+SUMMARY:Vålerenga 5-2 Lyn
+DESCRIPTION:Norjan cup
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-odd-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140627
+DTEND;VALUE=DATE:20140628
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | ✈️ | Odd 🇳🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: Ska
+ gerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140627-odd-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140627T170000Z
+DTEND:20140627T184500Z
+SUMMARY:Odd 3-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150421-lokomotiv-oslo-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150421
+DTEND;VALUE=DATE:20150422
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Lokomotiv
+  Oslo 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Fro
+ gner stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150421-lokomotiv-oslo-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150421T160000Z
+DTEND:20150421T174500Z
+SUMMARY:Lokomotiv Oslo 0-8 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Frogner stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-gj-vik-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Gjøvik-Lyn 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Gj
+ øvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-gj-vik-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T160000Z
+DTEND:20150506T174500Z
+SUMMARY:Gjøvik-Lyn 1-0 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Gjøvik Stadion\, Gjøvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-l-ten-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Løten 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Lø
+ ten Stadion\, Løten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-l-ten-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Løten 1-4 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Løten Stadion\, Løten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-h-nefoss-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Hønefoss 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Aka
+  Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-h-nefoss-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Hønefoss 1-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-kfum-oslo-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | KFUM Oslo 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: KFU
+ M-Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-kfum-oslo-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T170000Z
+DTEND:20160504T184500Z
+SUMMARY:KFUM Oslo 0-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:KFUM-Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-valerenga-vidar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | 🏟️ | Vidar 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Ull
+ evaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-valerenga-vidar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T160000Z
+DTEND:20160525T174500Z
+SUMMARY:Vålerenga 3-1 Vidar
+DESCRIPTION:Norjan cup
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160922-str-msgodset-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:VÅLERENGA | Norjan cup | Puolivälierät | ✈️ | Strømsgodset 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Norjan cup\nStadion: Mar
+ ienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160922-str-msgodset-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T180000Z
+DTEND:20160922T194500Z
+SUMMARY:Strømsgodset 2-0 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-gran-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Gran 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 19:15 (Europe/Madrid) · Norjan cup\nStadion: Spa
+ rebank1banen\, Gran
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-gran-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T171500Z
+DTEND:20170426T190000Z
+SUMMARY:Gran 0-8 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Sparebank1banen\, Gran
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-kraker-y-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Kråkerøy 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Kr
+ åkerøy Stadium\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-kraker-y-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Kråkerøy 2-2 Vålerenga
+DESCRIPTION:Norjan cup\nVålerenga won 3–2 on penalties.
+LOCATION:Kråkerøy Stadium\, Kråkerøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-rn-horten-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Ørn-Horten 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Norjan cup\nStadion: Lys
+ tlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-rn-horten-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170531T163000Z
+DTEND:20170531T181500Z
+SUMMARY:Ørn-Horten 0-1 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Lystlunden\, Horten
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-valerenga-elverum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170810
+DTEND;VALUE=DATE:20170811
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | 🏟️ | Elverum 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · Norjan cup\nStadion: Ull
+ evaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170810-valerenga-elverum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170810T163000Z
+DTEND:20170810T181500Z
+SUMMARY:Vålerenga 1-0 Elverum
+DESCRIPTION:Norjan cup
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-rosenborg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:VÅLERENGA | Norjan cup | Puolivälierät | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 20:15 (Europe/Madrid) · Norjan cup\nStadion: Ler
+ kendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170827-rosenborg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T181500Z
+DTEND:20170827T200000Z
+SUMMARY:Rosenborg 1-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170920-valerenga-sarpsborg-08-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:VÅLERENGA | Norjan cup | Välierät | 🏟️ | Sarpsborg 08 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 20:15 (Europe/Madrid) · Norjan cup\nStadion: Val
+ le Hovin\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170920-valerenga-sarpsborg-08@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T181500Z
+DTEND:20170920T200000Z
+SUMMARY:Vålerenga 0-3 Sarpsborg 08
+DESCRIPTION:Norjan cup
+LOCATION:Valle Hovin\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-arvoll-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Årvoll 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: År
+ voll Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-arvoll-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Årvoll 0-8 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Årvoll Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180501-grorud-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Grorud 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Gro
+ rud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180501-grorud-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180501T160000Z
+DTEND:20180501T174500Z
+SUMMARY:Grorud 0-1 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Grorud Matchbane\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-skeid-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Skeid 🇳🇴
+DESCRIPTION:Ottelun alku: 19:15 (Europe/Madrid) · Norjan cup\nStadion: Nor
+ dre Åsen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-skeid-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T171500Z
+DTEND:20180509T190000Z
+SUMMARY:Skeid 1-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Nordre Åsen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180614-troms-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180614
+DTEND;VALUE=DATE:20180615
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | ✈️ | Tromsø 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180614-troms-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180614T160000Z
+DTEND:20180614T174500Z
+SUMMARY:Tromsø 3-3 Vålerenga
+DESCRIPTION:Norjan cup\nVålerenga won 5–4 on penalties.
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180926-rosenborg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:VÅLERENGA | Norjan cup | Puolivälierät | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Norjan cup\nStadion: Ler
+ kendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180926-rosenborg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T180000Z
+DTEND:20180926T194500Z
+SUMMARY:Rosenborg 2-0 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-faaberg-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Faaberg 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Jor
+ ekstad Hovedbanen\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190502-faaberg-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190502T160000Z
+DTEND:20190502T174500Z
+SUMMARY:Faaberg 0-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Jorekstad Hovedbanen\, Fåberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-eidsvold-turn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Eidsvold Turn 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: Myh
+ rer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-eidsvold-turn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T170000Z
+DTEND:20190522T184500Z
+SUMMARY:Eidsvold Turn 0-5 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Myhrer Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-b-rum-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Bærum 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: San
+ dvika Stadion\, Bærum Municipality
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190619-b-rum-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T160000Z
+DTEND:20190619T174500Z
+SUMMARY:Bærum 5-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Sandvika Stadion\, Bærum Municipality
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Lyn 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 16:15 (Europe/Madrid) · Norjan cup\nStadion: Bis
+ lett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T141500Z
+DTEND:20210725T160000Z
+SUMMARY:Lyn 0-4 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-ullern-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Ullern 🇳🇴
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Norjan cup\nStadion: Ull
+ ern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-ullern-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T140000Z
+DTEND:20210801T154500Z
+SUMMARY:Ullern 1-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Ullern Kunstgress\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-valerenga-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | 🏟️ | Odd 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-valerenga-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Vålerenga 0-3 Odd
+DESCRIPTION:Norjan cup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-kolbu-kk-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Kolbu/KK 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Kol
+ bu Idrettsplass\, Kolbu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-kolbu-kk-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Kolbu/KK 1-5 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Kolbu Idrettsplass\, Kolbu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brumunddal-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Brumunddal 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 19:05 (Europe/Madrid) · Norjan cup\nStadion: SH-
+ Banen\, Brumunddal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-brumunddal-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T170500Z
+DTEND:20220622T185000Z
+SUMMARY:Brumunddal 3-4 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:SH-Banen\, Brumunddal
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-valerenga-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | 🏟️ | Bodø/Glimt 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 20:15 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220629-valerenga-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220629T181500Z
+DTEND:20220629T200000Z
+SUMMARY:Vålerenga 0-1 Bodø/Glimt
+DESCRIPTION:Norjan cup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-rade-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Råde 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Rå
+ de idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230525-rade-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230525T160000Z
+DTEND:20230525T174500Z
+SUMMARY:Råde 0-1 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Råde idrettspark\, Råde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-lyn-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Lyn 🇳🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: Bis
+ lett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-lyn-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T170000Z
+DTEND:20230601T184500Z
+SUMMARY:Lyn 1-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-sotra-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Sotra 🇳🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: Str
+ aume Idrettspark\, Sotra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-sotra-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T170000Z
+DTEND:20230607T184500Z
+SUMMARY:Sotra 0-2 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Straume Idrettspark\, Sotra
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-stj-rdals-blink-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | ✈️ | Stjørdals-Bli
+ nk 🇳🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: M.U
+ .S Stadion Sandskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-stj-rdals-blink-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T160000Z
+DTEND:20230628T174500Z
+SUMMARY:Stjørdals-Blink 0-5 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:M.U.S Stadion Sandskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-valerenga-sk-brann-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230712
+DTEND;VALUE=DATE:20230713
+SUMMARY:VÅLERENGA | Norjan cup | Puolivälierät | 🏟️ | SK Brann 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230712-valerenga-sk-brann@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230712T180000Z
+DTEND:20230712T194500Z
+SUMMARY:Vålerenga 3-2 SK Brann
+DESCRIPTION:Norjan cup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230928-valerenga-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230928
+DTEND;VALUE=DATE:20230929
+SUMMARY:VÅLERENGA | Norjan cup | Välierät | 🏟️ | Bodø/Glimt 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230928-valerenga-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230928T170000Z
+DTEND:20230928T184500Z
+SUMMARY:Vålerenga 2-4 Bodø/Glimt
+DESCRIPTION:Norjan cup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-union-carl-berner-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Union Car
+ l Berner 🇳🇴
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Norjan cup\nStadion: Jor
+ dal Idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-union-carl-berner-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T150000Z
+DTEND:20240410T164500Z
+SUMMARY:Union Carl Berner 0-3 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Jordal Idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-oppsal-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Oppsal 🇳🇴
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Norjan cup\nStadion: Tra
+ sop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240425-oppsal-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240425T150000Z
+DTEND:20240425T164500Z
+SUMMARY:Oppsal 0-4 Vålerenga
+DESCRIPTION:Norjan cup
+LOCATION:Trasop idrettspark\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-valerenga-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | 🏟️ | Tromsø 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-valerenga-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T140000Z
+DTEND:20240501T154500Z
+SUMMARY:Vålerenga 1-0 Tromsø
+DESCRIPTION:Norjan cup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-valerenga-hamkam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:VÅLERENGA | Norjan cup | Neljäs kierros | 🏟️ | HamKam 🇳
+ 🇴
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240508-valerenga-hamkam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240508T160000Z
+DTEND:20240508T174500Z
+SUMMARY:Vålerenga 2-2 HamKam
+DESCRIPTION:Norjan cup\nVålerenga won 4–3 on penalties.
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-valerenga-fredrikstad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:VÅLERENGA | Norjan cup | Puolivälierät | 🏟️ | Fredrikstad 
+ 🇳🇴
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Norjan cup\nStadion: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20241006-valerenga-fredrikstad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241006T180000Z
+DTEND:20241006T194500Z
+SUMMARY:Vålerenga 0-1 Fredrikstad
+DESCRIPTION:Norjan cup
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-gamle-oslo-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Gamle Osl
+ o 🇳🇴
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Norjan cup\nStadion: Val
+ lhall Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-gamle-oslo-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Gamle Oslo 1-1 Vålerenga
+DESCRIPTION:Norjan cup\nGamle Oslo won 3–1 on penalties.
+LOCATION:Vallhall Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260823-christiania-valerenga-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:VÅLERENGA | Norjan cup | Ensimmäinen kierros | ✈️ | Christian
@@ -18,7 +974,7 @@ DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Norjan cup\nStadion: Jor
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260823-christiania-valerenga@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T130000Z
 DTEND:20260823T144500Z
 SUMMARY:Christiania 2-7 Vålerenga
@@ -27,7 +983,7 @@ LOCATION:Jordal Idrettspark\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260917-skeid-valerenga-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:VÅLERENGA | Norjan cup | Toinen kierros | ✈️ | Skeid 🇳🇴
@@ -36,7 +992,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Nor
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260917-skeid-valerenga@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260917T160000Z
 DTEND:20260917T174500Z
 SUMMARY:Skeid 1-4 Vålerenga
@@ -45,7 +1001,7 @@ LOCATION:Nordre Åsen Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-sarpsborg-08-valerenga-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:VÅLERENGA | Norjan cup | Kolmas kierros | ✈️ | Sarpsborg 08 
@@ -55,7 +1011,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Norjan cup\nStadion: Sar
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-sarpsborg-08-valerenga@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Sarpsborg 08 3-2 Vålerenga

@@ -1,0 +1,566 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stoke City · Puchar Anglii Kobiet
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-stoke-city-leafield-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Leafi
+ eld Athletic 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Wellbeing Park\, Stone
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-stoke-city-leafield-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Stoke City 2-3 Leafield Athletic
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Wellbeing Park\, Stone
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-the-new-saints-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | The N
+ ew Saints 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-the-new-saints-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:The New Saints 0-7 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Park Hall\, Oswestry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140209-coventry-city-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140209
+DTEND;VALUE=DATE:20140210
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Covent
+ ry City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Coventry Building Society Arena\
+ , Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140209-coventry-city-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140209
+DTEND;VALUE=DATE:20140210
+SUMMARY:Coventry City 3-1 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Coventry Building Society Arena\, Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-sporting-club-albion-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | Sport
+ ing Club Albion 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Grove Recreation Ground\, Haleso
+ wen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-sporting-club-albion-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Sporting Club Albion 0-2 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Grove Recreation Ground\, Halesowen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150201-morecambe-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150201
+DTEND;VALUE=DATE:20150202
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Moreca
+ mbe 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Globe Arena\, Morecambe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150201-morecambe-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150201
+DTEND;VALUE=DATE:20150202
+SUMMARY:Morecambe 2-3 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Globe Arena\, Morecambe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150308-stoke-city-coventry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150308
+DTEND;VALUE=DATE:20150309
+SUMMARY:STOKE | Puchar Anglii Kobiet | Fourth round proper | 🏟️ | Cove
+ ntry City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Clayton Wood Training Ground\, T
+ rent Vale
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150308-stoke-city-coventry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150308
+DTEND;VALUE=DATE:20150309
+SUMMARY:Stoke City 1-3 Coventry City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Clayton Wood Training Ground\, Trent Vale
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-whitley-bay-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | Whitl
+ ey Bay 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-whitley-bay-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:Whitley Bay 0-2 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Hillheads Park\, Whitley Bay
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160207-everton-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160207
+DTEND;VALUE=DATE:20160208
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Everto
+ n 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Halton Stadium\, Widnes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160207-everton-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160207
+DTEND;VALUE=DATE:20160208
+SUMMARY:Everton 7-0 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Halton Stadium\, Widnes
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-stoke-city-liverpool-marshall-feds-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Liver
+ pool Marshall Feds 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Cricket Club & Miners Wel
+ fare Institute\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-stoke-city-liverpool-marshall-feds@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Stoke City 1-1 Liverpool Marshall Feds
+DESCRIPTION:Puchar Anglii Kobiet\nStoke City won 4–2 on penalties.
+LOCATION:Norton Cricket Club & Miners Welfare Institute\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-stoke-city-burnley-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | 🏟️ | Burn
+ ley FC 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Cricket Club & Miners Wel
+ fare Institute\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-stoke-city-burnley-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Stoke City 0-0 Burnley FC
+DESCRIPTION:Puchar Anglii Kobiet\nBurnley FC won 4–1 on penalties.
+LOCATION:Norton Cricket Club & Miners Welfare Institute\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-chester-le-street-town-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | Chest
+ er Le Street Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Moor Park\, Chester-le-Street
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-chester-le-street-town-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Chester Le Street Town 0-2 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Moor Park\, Chester-le-Street
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-derby-county-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Derby 
+ County 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Station Road\, Mickleover
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-derby-county-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:Derby County 1-2 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Station Road\, Mickleover
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190210-stoke-city-aston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190210
+DTEND;VALUE=DATE:20190211
+SUMMARY:STOKE | Puchar Anglii Kobiet | Fourth round proper | 🏟️ | Asto
+ n Villa 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Cricket Club & Miners Wel
+ fare Institute\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190210-stoke-city-aston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190210
+DTEND;VALUE=DATE:20190211
+SUMMARY:Stoke City 1-2 Aston Villa
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Norton Cricket Club & Miners Welfare Institute\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191208-stoke-city-huddersfield-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191208
+DTEND;VALUE=DATE:20191209
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | 🏟️ | Hudd
+ ersfield Town 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Sports Community Sports F
+ acility\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191208-stoke-city-huddersfield-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191208
+DTEND;VALUE=DATE:20191209
+SUMMARY:Stoke City 1-1 Huddersfield Town
+DESCRIPTION:Puchar Anglii Kobiet\nHuddersfield Town won 4–3 on penalties.
+LOCATION:Norton Sports Community Sports Facility\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-stoke-city-wem-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | 🏟️ | Wem 
+ Town 🇬🇧
+DESCRIPTION:Godzina do potwierdzenia · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-stoke-city-wem-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Stoke City - Wem Town · TBD
+DESCRIPTION:Oczekuje na potwierdzenie: godzina rozpoczęcia nie jest jeszcz
+ e oficjalna. · Puchar Anglii Kobiet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-stoke-city-doncaster-rovers-belles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Donca
+ ster Rovers Belles 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Sports Complex\, Stockton
+ -on-Tees
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-stoke-city-doncaster-rovers-belles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Stoke City 5-3 Doncaster Rovers Belles
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Norton Sports Complex\, Stockton-on-Tees
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211205-stoke-city-norwich-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | 🏟️ | Norw
+ ich City 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Emerys Stadium\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211205-stoke-city-norwich-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:Stoke City 5-1 Norwich City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Emerys Stadium\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211212-stoke-city-nottingham-forest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | 🏟️ | Notti
+ ngham Forest 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Emerys Builders Merchants Stadiu
+ m\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211212-stoke-city-nottingham-forest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:Stoke City 1-2 Nottingham Forest
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Emerys Builders Merchants Stadium\, Smallthorne
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-stoke-city-derby-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Derby
+  County 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Emerys Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-stoke-city-derby-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Stoke City 1-1 Derby County
+DESCRIPTION:Puchar Anglii Kobiet\nStoke City won 3–2 on penalties.
+LOCATION:Emerys Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-loughborough-lightning-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | Lough
+ borough Lightning 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Loughborough University Stadium\
+ , Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-loughborough-lightning-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Loughborough Lightning 1-3 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Loughborough University Stadium\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-leeds-united-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Leeds 
+ United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Ings Lane\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-leeds-united-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Leeds United 3-1 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Ings Lane\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-stoke-city-dunton-broughton-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Dunto
+ n & Broughton United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Sports\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-stoke-city-dunton-broughton-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Stoke City 6-0 Dunton & Broughton United
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Norton Sports\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-stoke-city-stockport-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | 🏟️ | Stoc
+ kport County 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Norton Sports\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-stoke-city-stockport-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Stoke City 1-0 Stockport County
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Norton Sports\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-newcastle-united-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Newcas
+ tle United 🇬🇧
+DESCRIPTION:Puchar Anglii Kobiet\nStadion: Gateshead International Stadium\
+ , Gateshead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231210-newcastle-united-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:Newcastle United 5-0 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Gateshead International Stadium\, Gateshead
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-stoke-city-hednesford-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Hedne
+ sford Town 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Wellbeing Park\, Stone
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-stoke-city-hednesford-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:Stoke City 5-0 Hednesford Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Wellbeing Park\, Stone
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241205-loughborough-lightning-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | Lough
+ borough Lightning 🇬🇧
+DESCRIPTION:Rozpoczęcie: 20:30 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Holywell Park\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241205-loughborough-lightning-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241205T193000Z
+DTEND:20241205T211500Z
+SUMMARY:Loughborough Lightning 2-4 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Holywell Park\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-chester-le-street-town-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:STOKE | Puchar Anglii Kobiet | Third round proper | ✈️ | Cheste
+ r-Le-Street Town 🇬🇧
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Moor Park\, Chester-le-Street
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-chester-le-street-town-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241208T130000Z
+DTEND:20241208T144500Z
+SUMMARY:Chester-Le-Street Town 1-2 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Moor Park\, Chester-le-Street
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20250115-leicester-city-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:STOKE | Puchar Anglii Kobiet | Czwarta runda | ✈️ | Leicester C
+ ity 🇬🇧
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20250115-leicester-city-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250115T194500Z
+DTEND:20250115T213000Z
+SUMMARY:Leicester City 4-1 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-stoke-city-sutton-coldfield-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:STOKE | Puchar Anglii Kobiet | First round proper | 🏟️ | Sutto
+ n Coldfield Town 🇬🇧
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: Wellbeing Park\, Yarnfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-stoke-city-sutton-coldfield-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Stoke City 7-0 Sutton Coldfield Town
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:Wellbeing Park\, Yarnfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251121-wolverhampton-wanderers-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251121
+DTEND;VALUE=DATE:20251122
+SUMMARY:STOKE | Puchar Anglii Kobiet | Second round proper | ✈️ | Wolve
+ rhampton Wanderers 🇬🇧
+DESCRIPTION:Rozpoczęcie: 20:30 (Europe/Madrid) · Puchar Anglii Kobiet\nSt
+ adion: New Bucks Head\, Wellington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251121-wolverhampton-wanderers-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251121T193000Z
+DTEND:20251121T211500Z
+SUMMARY:Wolverhampton Wanderers 2-0 Stoke City
+DESCRIPTION:Puchar Anglii Kobiet
+LOCATION:New Bucks Head\, Wellington
+END:VEVENT
+END:VCALENDAR

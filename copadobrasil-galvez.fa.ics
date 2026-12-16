@@ -7,8 +7,122 @@ X-WR-CALNAME:Galvez · کوپا دو برزیل
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20160420-galvez-rio-branco-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:GALVEZ | کوپا دو برزیل | دور اول | 🏟️ | Rio B
+ ranco 🇧🇷
+DESCRIPTION:کوپا دو برزیل\nورزشگاه: Florestão\, Rio Bran
+ co
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160420-galvez-rio-branco@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:Galvez 1-0 Rio Branco
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Florestão\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160429-rio-branco-galvez-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160429
+DTEND;VALUE=DATE:20160430
+SUMMARY:GALVEZ | کوپا دو برزیل | دور اول | ✈️ | Rio Br
+ anco 🇧🇷
+DESCRIPTION:کوپا دو برزیل\nورزشگاه: Arena da Floresta\, R
+ io Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160429-rio-branco-galvez@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160429
+DTEND;VALUE=DATE:20160430
+SUMMARY:Rio Branco 1-1 Galvez
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160511-galvez-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:GALVEZ | کوپا دو برزیل | دور دوم | 🏟️ | Santo
+ s 🇧🇷
+DESCRIPTION:کوپا دو برزیل\nورزشگاه: Arena da Floresta\, R
+ io Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160511-galvez-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:Galvez 0-3 Santos
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-galvez-abc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:GALVEZ | کوپا دو برزیل | First Stage | 🏟️ | ABC 
+ 🇧🇷
+DESCRIPTION:شروع: 00:30 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-galvez-abc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190213T233000Z
+DTEND:20190214T011500Z
+SUMMARY:Galvez 0-1 ABC
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200213-galvez-vila-nova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200213
+DTEND;VALUE=DATE:20200214
+SUMMARY:GALVEZ | کوپا دو برزیل | First Stage | 🏟️ | Vila No
+ va 🇧🇷
+DESCRIPTION:شروع: 01:30 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200213-galvez-vila-nova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200213T003000Z
+DTEND:20200213T021500Z
+SUMMARY:Galvez 0-1 Vila Nova
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20210317-galvez-atletico-goianiense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210317
+DTEND;VALUE=DATE:20210318
+SUMMARY:GALVEZ | کوپا دو برزیل | Matches | 🏟️ | Atlético G
+ oianiense 🇧🇷
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · کوپا دو برزیل\nو
+ رزشگاه: Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20210317-galvez-atletico-goianiense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210317T200000Z
+DTEND:20210317T214500Z
+SUMMARY:Galvez 1-3 Atlético Goianiense
+DESCRIPTION:کوپا دو برزیل
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260219-galvez-guapore-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:GALVEZ | کوپا دو برزیل | دور اول | 🏟️ | Guapo
@@ -18,7 +132,7 @@ DESCRIPTION:شروع: 01:00 (Europe/Madrid) · کوپا دو برزیل\nو
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260219-galvez-guapore@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260219T000000Z
 DTEND:20260219T014500Z
 SUMMARY:Galvez 1-1 Guaporé

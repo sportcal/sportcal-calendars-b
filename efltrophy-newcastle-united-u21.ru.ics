@@ -7,8 +7,468 @@ X-WR-CALNAME:Newcastle United U21 · Трофей ЕФЛ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:efltrophy-20170829-crewe-alexandra-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170829
+DTEND;VALUE=DATE:20170830
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа D | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Gresty Road
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20170829-crewe-alexandra-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170829T183000Z
+DTEND:20170829T201500Z
+SUMMARY:Crewe Alexandra 1-2 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Gresty Road
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20171003-port-vale-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171003
+DTEND;VALUE=DATE:20171004
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа D | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20171003-port-vale-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171003T184500Z
+DTEND:20171003T203000Z
+SUMMARY:Port Vale 1-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20171107-oldham-athletic-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171107
+DTEND;VALUE=DATE:20171108
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа D | ✈️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20171107-oldham-athletic-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171107T193000Z
+DTEND:20171107T211500Z
+SUMMARY:Oldham Athletic 4-1 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20180904-doncaster-rovers-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180904
+DTEND;VALUE=DATE:20180905
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа G | ✈️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Keepmoat Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20180904-doncaster-rovers-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180904T180000Z
+DTEND:20180904T194500Z
+SUMMARY:Doncaster Rovers 1-3 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Keepmoat Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181009-notts-county-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181009
+DTEND;VALUE=DATE:20181010
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа G | ✈️ | Notts County 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181009-notts-county-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181009T184500Z
+DTEND:20181009T203000Z
+SUMMARY:Notts County 0-2 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181113-grimsby-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181113
+DTEND;VALUE=DATE:20181114
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа G | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181113-grimsby-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181113T194500Z
+DTEND:20181113T213000Z
+SUMMARY:Grimsby Town 2-3 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20200922-shrewsbury-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа C | ✈️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: New Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20200922-shrewsbury-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200922T163000Z
+DTEND:20200922T181500Z
+SUMMARY:Shrewsbury Town 3-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:New Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20200929-crewe-alexandra-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200929
+DTEND;VALUE=DATE:20200930
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа C | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Gresty Road
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20200929-crewe-alexandra-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200929T180000Z
+DTEND:20200929T194500Z
+SUMMARY:Crewe Alexandra 1-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Gresty Road
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20201117-bolton-wanderers-fc-newcastle-united-u21-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201117
+DTEND;VALUE=DATE:20201118
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа C | ✈️ | Bolton Wanderers FC 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: University of Bolton Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20201117-bolton-wanderers-fc-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201117T190000Z
+DTEND:20201117T204500Z
+SUMMARY:Bolton Wanderers FC 3-2 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:University of Bolton Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20210831-sheffield-wednesday-newcastle-united-u21-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210831
+DTEND;VALUE=DATE:20210901
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа H | ✈️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20210831-sheffield-wednesday-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210831T180000Z
+DTEND:20210831T194500Z
+SUMMARY:Sheffield Wednesday 3-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211005-harrogate-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211005
+DTEND;VALUE=DATE:20211006
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа H | ✈️ | Harrogate Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Wetherby Road\, Harrogate
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211005-harrogate-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211005T184500Z
+DTEND:20211005T203000Z
+SUMMARY:Harrogate Town 2-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Wetherby Road\, Harrogate
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211109-mansfield-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211109
+DTEND;VALUE=DATE:20211110
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа H | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211109-mansfield-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211109T194500Z
+DTEND:20211109T213000Z
+SUMMARY:Mansfield Town 6-3 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20220830-doncaster-rovers-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа E | ✈️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20220830-doncaster-rovers-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T180000Z
+DTEND:20220830T194500Z
+SUMMARY:Doncaster Rovers 0-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ\nDoncaster Rovers won 4–2 on penalties.
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20220920-barnsley-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220920
+DTEND;VALUE=DATE:20220921
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа E | ✈️ | Barnsley 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Oakwell\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20220920-barnsley-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220920T180000Z
+DTEND:20220920T194500Z
+SUMMARY:Barnsley 2-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Oakwell\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221018-lincoln-city-fc-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Северная секция
+  - Группа E | ✈️ | Lincoln City FC 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Sincil Bank\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221018-lincoln-city-fc-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T180000Z
+DTEND:20221018T194500Z
+SUMMARY:Lincoln City FC 2-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Sincil Bank\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20230905-wrexham-afc-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230905
+DTEND;VALUE=DATE:20230906
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа B | ✈️ | Wrexham AFC 🇬🇧
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20230905-wrexham-afc-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230905T183000Z
+DTEND:20230905T201500Z
+SUMMARY:Wrexham AFC 1-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231010-port-vale-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231010
+DTEND;VALUE=DATE:20231011
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа B | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Vale Park\, Burslem
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231010-port-vale-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231010T180000Z
+DTEND:20231010T194500Z
+SUMMARY:Port Vale 1-1 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ\nPort Vale won 3–2 on penalties.
+LOCATION:Vale Park\, Burslem
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231121-crewe-alexandra-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231121
+DTEND;VALUE=DATE:20231122
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа B | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231121-crewe-alexandra-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231121T194500Z
+DTEND:20231121T213000Z
+SUMMARY:Crewe Alexandra 2-1 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20240903-bradford-city-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа H | ✈️ | Bradford City 🇬🇧
+DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20240903-bradford-city-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T183000Z
+DTEND:20240903T201500Z
+SUMMARY:Bradford City 2-2 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ\nNewcastle United U21 won 4–3 on penaltie
+ s.
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20241008-rotherham-united-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа H | ✈️ | Rotherham United 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20241008-rotherham-united-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241008T184500Z
+DTEND:20241008T203000Z
+SUMMARY:Rotherham United 3-1 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20241029-mansfield-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа H | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Quarry Lane Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20241029-mansfield-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T194500Z
+DTEND:20241029T213000Z
+SUMMARY:Mansfield Town 3-0 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Quarry Lane Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20250902-huddersfield-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа F | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20250902-huddersfield-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250902T184500Z
+DTEND:20250902T203000Z
+SUMMARY:Huddersfield Town 6-2 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251015-mansfield-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251015
+DTEND;VALUE=DATE:20251016
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа F | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251015-mansfield-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251015T184500Z
+DTEND:20251015T203000Z
+SUMMARY:Mansfield Town 2-2 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ\nNewcastle United U21 won 5–3 on penaltie
+ s.
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251111-harrogate-town-newcastle-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
+  Группа F | ✈️ | Harrogate Town 🇬🇧
+DESCRIPTION:Начало: 20:01 (Europe/Madrid) · Трофей ЕФЛ\nС
+ тадион: Wetherby Road\, Harrogate
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251111-harrogate-town-newcastle-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251111T190100Z
+DTEND:20251111T204600Z
+SUMMARY:Harrogate Town 3-1 Newcastle United U21
+DESCRIPTION:Трофей ЕФЛ
+LOCATION:Wetherby Road\, Harrogate
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260915-york-city-newcastle-united-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
@@ -18,7 +478,7 @@ DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260915-york-city-newcastle-united-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260915T180000Z
 DTEND:20260915T194500Z
 SUMMARY:York City 1-3 Newcastle United U21
@@ -27,7 +487,7 @@ LOCATION:York Community Stadium\, York
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-bradford-city-newcastle-united-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
@@ -37,7 +497,7 @@ DESCRIPTION:Начало: 20:30 (Europe/Madrid) · Трофей ЕФЛ\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-bradford-city-newcastle-united-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260922T183000Z
 DTEND:20260922T201500Z
 SUMMARY:Bradford City 2-1 Newcastle United U21
@@ -46,7 +506,7 @@ LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261103-rotherham-united-newcastle-united-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | Групповой этап -
@@ -56,7 +516,7 @@ DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261103-rotherham-united-newcastle-united-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261103T190000Z
 DTEND:20261103T204500Z
 SUMMARY:Rotherham United 0-1 Newcastle United U21
@@ -65,7 +525,7 @@ LOCATION:New York Stadium\, Rotherham
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-huddersfield-town-newcastle-united-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:NEWCASTLE U21 | Трофей ЕФЛ | 1/16 финала - Севе
@@ -75,7 +535,7 @@ DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Трофей ЕФЛ\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-huddersfield-town-newcastle-united-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261208T190000Z
 DTEND:20261208T204500Z
 SUMMARY:Huddersfield Town 3-0 Newcastle United U21

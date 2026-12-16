@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cesena · Коппа Італія серед жінок
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-brescia-cesena-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:CESENA | Коппа Італія серед жінок | Перши
+ й раунд | ✈️ | Brescia 🇮🇹
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Коппа Італі
+ я серед жінок\nСтадіон: Centro Sportivo Mario Rigamonti\
+ , Brescia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-brescia-cesena@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250921T130000Z
+DTEND:20250921T144500Z
+SUMMARY:Brescia 1-2 Cesena
+DESCRIPTION:Коппа Італія серед жінок
+LOCATION:Centro Sportivo Mario Rigamonti\, Brescia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-cesena-juventus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:CESENA | Коппа Італія серед жінок | Други
+ й раунд | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:Початок: 14:30 (Europe/Madrid) · Коппа Італі
+ я серед жінок\nСтадіон: Impianto Sportivo Martorano\, Ce
+ sena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-cesena-juventus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T133000Z
+DTEND:20251221T151500Z
+SUMMARY:Cesena 1-7 Juventus
+DESCRIPTION:Коппа Італія серед жінок
+LOCATION:Impianto Sportivo Martorano\, Cesena
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Amed · Tyrkisk pokal
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20241204-amed-adana-01-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:AMED | Tyrkisk pokal | Fjerde runde | 🏟️ | Adana 01 🇹🇷
+DESCRIPTION:Kampstart: 11:30 (Europe/Madrid) · Tyrkisk pokal\nStadion: Diy
+ arbakır\, Diyarbakir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-amed-adana-01@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T103000Z
+DTEND:20241204T121500Z
+SUMMARY:Amed 1-0 Adana 01
+DESCRIPTION:Tyrkisk pokal
+LOCATION:Diyarbakır\, Diyarbakir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241217-alanyaspor-amed-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241217
+DTEND;VALUE=DATE:20241218
+SUMMARY:AMED | Tyrkisk pokal | Femte runde | ✈️ | Alanyaspor 🇹🇷
+DESCRIPTION:Kampstart: 18:30 (Europe/Madrid) · Tyrkisk pokal\nStadion: Gai
+ n Park\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241217-alanyaspor-amed@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241217T173000Z
+DTEND:20241217T191500Z
+SUMMARY:Alanyaspor 3-2 Amed
+DESCRIPTION:Tyrkisk pokal
+LOCATION:Gain Park\, Antalya
+END:VEVENT
+END:VCALENDAR

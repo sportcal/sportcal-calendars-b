@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Millwall FC · Τρόφι EFL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20150901-millwall-fc-peterborough-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150901
+DTEND;VALUE=DATE:20150902
+SUMMARY:MILLWALL | Τρόφι EFL | South East | 🏟️ | Peterborough Uni
+ ted 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20150901-millwall-fc-peterborough-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150901T184500Z
+DTEND:20150901T203000Z
+SUMMARY:Millwall FC 1-0 Peterborough United
+DESCRIPTION:Τρόφι EFL
+LOCATION:The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20151006-millwall-fc-northampton-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151006
+DTEND;VALUE=DATE:20151007
+SUMMARY:MILLWALL | Τρόφι EFL | South East | 🏟️ | Northampton Town
+  🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20151006-millwall-fc-northampton-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151006T184500Z
+DTEND:20151006T203000Z
+SUMMARY:Millwall FC 2-0 Northampton Town
+DESCRIPTION:Τρόφι EFL
+LOCATION:The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20151110-plymouth-argyle-millwall-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151110
+DTEND;VALUE=DATE:20151111
+SUMMARY:MILLWALL | Τρόφι EFL | Area quarter-finals - Νότιο τμή
+ μα | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20151110-plymouth-argyle-millwall-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151110T194500Z
+DTEND:20151110T213000Z
+SUMMARY:Plymouth Argyle 3-5 Millwall FC
+DESCRIPTION:Τρόφι EFL
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20151208-southend-united-millwall-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:MILLWALL | Τρόφι EFL | Area semi-finals - Νότιο τμήμ
+ α | ✈️ | Southend United 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Roots Hall\, Southend-on-Sea
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20151208-southend-united-millwall-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151208T194500Z
+DTEND:20151208T213000Z
+SUMMARY:Southend United 0-2 Millwall FC
+DESCRIPTION:Τρόφι EFL
+LOCATION:Roots Hall\, Southend-on-Sea
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20160114-millwall-fc-oxford-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160114
+DTEND;VALUE=DATE:20160115
+SUMMARY:MILLWALL | Τρόφι EFL | Area finals - Νότιο τμήμα | 
+ 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20160114-millwall-fc-oxford-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160114T194500Z
+DTEND:20160114T213000Z
+SUMMARY:Millwall FC 0-2 Oxford United
+DESCRIPTION:Τρόφι EFL
+LOCATION:The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20160202-oxford-united-millwall-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160202
+DTEND;VALUE=DATE:20160203
+SUMMARY:MILLWALL | Τρόφι EFL | Area finals - Νότιο τμήμα | 
+ ✈️ | Oxford United 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Kassam Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20160202-oxford-united-millwall-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160202T194500Z
+DTEND:20160202T213000Z
+SUMMARY:Oxford United 0-1 Millwall FC
+DESCRIPTION:Τρόφι EFL
+LOCATION:Kassam Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20160830-millwall-fc-west-bromwich-albion-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160830
+DTEND;VALUE=DATE:20160831
+SUMMARY:MILLWALL | Τρόφι EFL | Νότιο τμήμα - Όμιλος H 
+ | 🏟️ | West Bromwich Albion U21 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20160830-millwall-fc-west-bromwich-albion-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160830T184500Z
+DTEND:20160830T203000Z
+SUMMARY:Millwall FC 2-0 West Bromwich Albion U21
+DESCRIPTION:Τρόφι EFL
+LOCATION:The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20161004-millwall-fc-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161004
+DTEND;VALUE=DATE:20161005
+SUMMARY:MILLWALL | Τρόφι EFL | Νότιο τμήμα - Όμιλος H 
+ | 🏟️ | Gillingham 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20161004-millwall-fc-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161004T184500Z
+DTEND:20161004T203000Z
+SUMMARY:Millwall FC 2-1 Gillingham
+DESCRIPTION:Τρόφι EFL
+LOCATION:The Den\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20161108-luton-town-millwall-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161108
+DTEND;VALUE=DATE:20161109
+SUMMARY:MILLWALL | Τρόφι EFL | Νότιο τμήμα - Όμιλος H 
+ | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20161108-luton-town-millwall-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161108T193000Z
+DTEND:20161108T211500Z
+SUMMARY:Luton Town 1-3 Millwall FC
+DESCRIPTION:Τρόφι EFL
+LOCATION:Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20161207-millwall-fc-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161207
+DTEND;VALUE=DATE:20161208
+SUMMARY:MILLWALL | Τρόφι EFL | Νότιο τμήμα | 🏟️ | Wycom
+ be Wanderers 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τρόφι EFL\nΣτάδ
+ ιο: The Den\, Bermondsey\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20161207-millwall-fc-wycombe-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161207T194500Z
+DTEND:20161207T213000Z
+SUMMARY:Millwall FC 1-3 Wycombe Wanderers
+DESCRIPTION:Τρόφι EFL
+LOCATION:The Den\, Bermondsey\, London
+END:VEVENT
+END:VCALENDAR

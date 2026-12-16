@@ -4,11 +4,661 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cracovia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Cup.
-X-SPORTCAL-COMBINED:ekstraklasa,pucharpolski
+X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Super Cup\, Polis
+ h Cup.
+X-SPORTCAL-COMBINED:ekstraklasa,polishsupercup,pucharpolski
+BEGIN:VEVENT
+UID:pucharpolski-20100921-gkp-gorzow-wielkopolski-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100921
+DTEND;VALUE=DATE:20100922
+SUMMARY:CRACOVIA | كأس بولندا | الدور 2 | ✈️ | GKP Gorzó
+ w Wielkopolski 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion OSIR\, Gorzów Wielkopolski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100921-gkp-gorzow-wielkopolski-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100921T140000Z
+DTEND:20100921T154500Z
+SUMMARY:GKP Gorzów Wielkopolski 0-1 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion OSIR\, Gorzów Wielkopolski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101027-cracovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:CRACOVIA | كأس بولندا | الدور 3 | 🏟️ | Lech Pozn
+ ań 🇵🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101027-cracovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T163000Z
+DTEND:20101027T181500Z
+SUMMARY:Cracovia 1-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110921-piast-gliwice-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:CRACOVIA | كأس بولندا | الدور 2 | ✈️ | Piast Gliw
+ ice 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Carbo\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110921-piast-gliwice-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T140000Z
+DTEND:20110921T154500Z
+SUMMARY:Piast Gliwice 0-1 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Carbo\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111109-ruch-chorzow-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111109
+DTEND;VALUE=DATE:20111110
+SUMMARY:CRACOVIA | كأس بولندا | الدور 3 | ✈️ | Ruch Chorz
+ ów 🇵🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Ruchu\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111109-ruch-chorzow-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111109T173000Z
+DTEND:20111109T191500Z
+SUMMARY:Ruch Chorzów 2-1 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Ruchu\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-zawisza-bydgoszcz-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | Zawisza
+  Bydgoszcz 🇵🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Kompleks Sportowy Zawisza\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120811-zawisza-bydgoszcz-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120811T181500Z
+DTEND:20120811T200000Z
+SUMMARY:Zawisza Bydgoszcz 0-2 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Kompleks Sportowy Zawisza\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20121003-flota-swinoujscie-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121003
+DTEND;VALUE=DATE:20121004
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ16 | ✈️ | Flota 
+ Świnoujście 🇵🇱
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20121003-flota-swinoujscie-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121003T133000Z
+DTEND:20121003T151500Z
+SUMMARY:Flota Świnoujście 2-2 Cracovia
+DESCRIPTION:كأس بولندا\nFlota Świnoujście won 8–7 on penalties
+ .
+LOCATION:Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130724-stal-stalowa-wola-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130724
+DTEND;VALUE=DATE:20130725
+SUMMARY:CRACOVIA | كأس بولندا | الدور الأول | ✈️ | S
+ tal Stalowa Wola 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130724-stal-stalowa-wola-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130724
+DTEND;VALUE=DATE:20130725
+SUMMARY:Stal Stalowa Wola 1-0 Cracovia
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-okocimski-ks-brzesko-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | Okocims
+ ki KS Brzesko 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Okocimskiego KS\, Brzesko
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-okocimski-ks-brzesko-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T140000Z
+DTEND:20140924T154500Z
+SUMMARY:Okocimski KS Brzesko 1-2 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Okocimskiego KS\, Brzesko
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141029-ostrovia-ostrow-wielkopolski-cracovia-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ16 | ✈️ | Ostrovi
+ a Ostrów Wielkopolski 🇵🇱
+DESCRIPTION:ضربة البداية: 12:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Ostrów Wielkopolski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141029-ostrovia-ostrow-wielkopolski-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T110000Z
+DTEND:20141029T124500Z
+SUMMARY:Ostrovia Ostrów Wielkopolski 1-2 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Ostrów Wielkopolski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150304-b-ekitni-stargard-szczecinski-cracovia-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150304
+DTEND;VALUE=DATE:20150305
+SUMMARY:CRACOVIA | كأس بولندا | ربع النهائي - مبارا
+ ة الذهاب | ✈️ | Błękitni Stargard Szczeciński 🇵🇱
+DESCRIPTION:ضربة البداية: 14:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Stargard Szczeciński
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150304-b-ekitni-stargard-szczecinski-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150304T130000Z
+DTEND:20150304T144500Z
+SUMMARY:Błękitni Stargard Szczeciński 2-0 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Stargard Szczeciński
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150317-cracovia-b-ekitni-stargard-szczecinski-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150317
+DTEND;VALUE=DATE:20150318
+SUMMARY:CRACOVIA | كأس بولندا | ربع النهائي - مبارا
+ ة الإياب | 🏟️ | Błękitni Stargard Szczeciński 🇵🇱
+DESCRIPTION:ضربة البداية: 17:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150317-cracovia-b-ekitni-stargard-szczecinski@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150317T164500Z
+DTEND:20150317T183000Z
+SUMMARY:Cracovia 0-2 Błękitni Stargard Szczeciński
+DESCRIPTION:كأس بولندا
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150811-dolcan-zabki-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150811
+DTEND;VALUE=DATE:20150812
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | Dolcan 
+ Ząbki 🇵🇱
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Dolcanu\, Ząbki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150811-dolcan-zabki-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150811T150000Z
+DTEND:20150811T164500Z
+SUMMARY:Dolcan Ząbki 2-3 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Dolcanu\, Ząbki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150922-gks-katowice-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ16 | ✈️ | GKS Kat
+ owice 🇵🇱
+DESCRIPTION:ضربة البداية: 17:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150922-gks-katowice-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150922T154500Z
+DTEND:20150922T173000Z
+SUMMARY:GKS Katowice 1-3 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151027-zag-ebie-sosnowiec-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:CRACOVIA | كأس بولندا | ربع النهائي - مبارا
+ ة الذهاب | ✈️ | Zagłębie Sosnowiec 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151027-zag-ebie-sosnowiec-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151027T193000Z
+DTEND:20151027T211500Z
+SUMMARY:Zagłębie Sosnowiec 1-2 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151119-cracovia-zag-ebie-sosnowiec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151119
+DTEND;VALUE=DATE:20151120
+SUMMARY:CRACOVIA | كأس بولندا | ربع النهائي - مبارا
+ ة الإياب | 🏟️ | Zagłębie Sosnowiec 🇵🇱
+DESCRIPTION:ضربة البداية: 17:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151119-cracovia-zag-ebie-sosnowiec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151119T164500Z
+DTEND:20151119T183000Z
+SUMMARY:Cracovia 0-2 Zagłębie Sosnowiec
+DESCRIPTION:كأس بولندا
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-cracovia-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | 🏟️ | Jagiel
+ lonia Białystok 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-cracovia-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160809T183000Z
+DTEND:20160809T201500Z
+SUMMARY:Cracovia 0-1 Jagiellonia Białystok
+DESCRIPTION:كأس بولندا
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-gks-tychy-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | GKS Tyc
+ hy 🇵🇱
+DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Mieski\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-gks-tychy-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T173000Z
+DTEND:20170809T191500Z
+SUMMARY:GKS Tychy 1-1 Cracovia
+DESCRIPTION:كأس بولندا\nCracovia won 4–1 on penalties.
+LOCATION:Stadion Mieski\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170921-cracovia-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ16 | 🏟️ | Zagł
+ ębie Lubin 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170921-cracovia-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170921T184500Z
+DTEND:20170921T203000Z
+SUMMARY:Cracovia 0-3 Zagłębie Lubin
+DESCRIPTION:كأس بولندا
+LOCATION:Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180926-ks-row-1964-rybnik-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ64 | ✈️ | KS ROW 
+ 1964 Rybnik 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180926-ks-row-1964-rybnik-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:KS ROW 1964 Rybnik 1-3 Cracovia
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181031-bruk-bet-termalica-nieciecza-cracovia-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | Bruk-Be
+ t Termalica Nieciecza 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181031-bruk-bet-termalica-nieciecza-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:Bruk-Bet Termalica Nieciecza 2-0 Cracovia
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-cracovia-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ64 | 🏟️ | Jagiel
+ lonia Białystok 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190925-cracovia-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:Cracovia 4-2 Jagiellonia Białystok
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191029-bytovia-bytow-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | Bytovia
+  Bytów 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191029-bytovia-bytow-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:Bytovia Bytów 2-3 Cracovia
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191205-cracovia-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191205
+DTEND;VALUE=DATE:20191206
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ16 | 🏟️ | Raków
+  Częstochowa 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191205-cracovia-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191205
+DTEND;VALUE=DATE:20191206
+SUMMARY:Cracovia 0-0 Raków Częstochowa
+DESCRIPTION:كأس بولندا\nCracovia won 4–1 on penalties. After ext
+ ra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200310-gks-tychy-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200310
+DTEND;VALUE=DATE:20200311
+SUMMARY:CRACOVIA | كأس بولندا | ربع النهائي | ✈️ | G
+ KS Tychy 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Tychy City Stadium\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200310-gks-tychy-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200310T170000Z
+DTEND:20200310T184500Z
+SUMMARY:GKS Tychy 1-2 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Tychy City Stadium\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200526-gks-tychy-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200526
+DTEND;VALUE=DATE:20200527
+SUMMARY:CRACOVIA | كأس بولندا | ربع النهائي | ✈️ | G
+ KS Tychy 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200526-gks-tychy-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200526
+DTEND;VALUE=DATE:20200527
+SUMMARY:GKS Tychy 1-2 Cracovia
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200707-cracovia-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200707
+DTEND;VALUE=DATE:20200708
+SUMMARY:CRACOVIA | كأس بولندا | نصف النهائي | 🏟️ | 
+ Legia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200707-cracovia-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200707T180000Z
+DTEND:20200707T194500Z
+SUMMARY:Cracovia 3-0 Legia Warsaw
+DESCRIPTION:كأس بولندا
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200724-cracovia-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200724
+DTEND;VALUE=DATE:20200725
+SUMMARY:CRACOVIA | كأس بولندا | النهائي | 🏟️ | Lechia 
+ Gdańsk 🇵🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200724-cracovia-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200724T180000Z
+DTEND:20200724T194500Z
+SUMMARY:Cracovia 3-2 Lechia Gdańsk
+DESCRIPTION:كأس بولندا
+LOCATION:Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20201009-legia-warsaw-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201009
+DTEND;VALUE=DATE:20201010
+SUMMARY:CRACOVIA | كأس السوبر البولندي | النهائي | 
+ ✈️ | Legia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20201009-legia-warsaw-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201009T181500Z
+DTEND:20201009T200000Z
+SUMMARY:Legia Warsaw 0-0 Cracovia
+DESCRIPTION:كأس السوبر البولندي\nCracovia won 5–4 on pen
+ alties.
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210923-ks-odz-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210923
+DTEND;VALUE=DATE:20210924
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ64 | ✈️ | ŁKS Ł
+ ódź 🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski im. Władysława Króla\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210923-ks-odz-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210923T153000Z
+DTEND:20210923T171500Z
+SUMMARY:ŁKS Łódź 0-0 Cracovia
+DESCRIPTION:كأس بولندا\nŁKS Łódź won 3–1 on penalties.
+LOCATION:Stadion Miejski im. Władysława Króla\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220831-ks-agow-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:CRACOVIA | كأس بولندا | الدور الأول | ✈️ | 
+ ŁKS Łagów 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220831-ks-agow-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:ŁKS Łagów 1-3 Cracovia
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-resovia-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | ✈️ | Resovia
+  🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-resovia-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:Resovia 4-3 Cracovia
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230927-gornik-eczna-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:CRACOVIA | كأس بولندا | الدور الأول | ✈️ | G
+ órnik Łęczna 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230927-gornik-eczna-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:Górnik Łęczna 3-4 Cracovia
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231102-cracovia-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231102
+DTEND;VALUE=DATE:20231103
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ32 | 🏟️ | Zagł
+ ębie Lubin 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231102-cracovia-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231102
+DTEND;VALUE=DATE:20231103
+SUMMARY:Cracovia 1-0 Zagłębie Lubin
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231206-rakow-czestochowa-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:CRACOVIA | كأس بولندا | دور الـ16 | ✈️ | Raków 
+ Częstochowa 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231206-rakow-czestochowa-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:Raków Częstochowa 1-0 Cracovia
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240924-sandecja-nowy-sacz-cracovia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:CRACOVIA | كأس بولندا | الدور الأول | ✈️ | S
+ andecja Nowy Sącz 🇵🇱
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion im. Ojca Władysława Augustynka\, Nowy Sąc
+ z
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240924-sandecja-nowy-sacz-cracovia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T110000Z
+DTEND:20240924T124500Z
+SUMMARY:Sandecja Nowy Sącz 3-2 Cracovia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion im. Ojca Władysława Augustynka\, Nowy Sącz
+END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-lech-poznan-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:CRACOVIA | إكستراكلاسا | ج1 | ✈️ | Lech Poznań 
@@ -18,7 +668,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-lech-poznan-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T181500Z
 DTEND:20260725T200000Z
 SUMMARY:Lech Poznań 0-0 Cracovia
@@ -27,7 +677,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260803-cracovia-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:CRACOVIA | إكستراكلاسا | ج2 | 🏟️ | Pogoń Szczecin
@@ -37,7 +687,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260803-cracovia-pogon-szczecin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260803T170000Z
 DTEND:20260803T184500Z
 SUMMARY:Cracovia 0-2 Pogoń Szczecin
@@ -46,7 +696,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-slask-wroc-aw-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:CRACOVIA | إكستراكلاسا | ج3 | ✈️ | Śląsk Wrocław
@@ -56,7 +706,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-slask-wroc-aw-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T124500Z
 DTEND:20260809T143000Z
 SUMMARY:Śląsk Wrocław 0-0 Cracovia
@@ -65,7 +715,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-cracovia-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:CRACOVIA | إكستراكلاسا | ج4 | 🏟️ | Raków Częstoc
@@ -75,7 +725,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-cracovia-rakow-czestochowa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T153000Z
 DTEND:20260816T171500Z
 SUMMARY:Cracovia 2-1 Raków Częstochowa
@@ -84,7 +734,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260821-cracovia-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:CRACOVIA | إكستراكلاسا | ج5 | 🏟️ | Wieczysta Krak
@@ -94,7 +744,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260821-cracovia-wieczysta-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T183000Z
 DTEND:20260821T201500Z
 SUMMARY:Cracovia 3-2 Wieczysta Kraków
@@ -103,7 +753,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260829-radomiak-radom-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:CRACOVIA | إكستراكلاسا | ج6 | ✈️ | Radomiak Radom 
@@ -114,7 +764,7 @@ DESCRIPTION:ضربة البداية: 12:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260829-radomiak-radom-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260829T101500Z
 DTEND:20260829T120000Z
 SUMMARY:Radomiak Radom 2-1 Cracovia
@@ -123,7 +773,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260902-znicz-pruszkow-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:CRACOVIA | كأس بولندا | الدور الأول | ✈️ | Z
@@ -133,7 +783,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كأس بول
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260902-znicz-pruszkow-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T153000Z
 DTEND:20260902T171500Z
 SUMMARY:Znicz Pruszków 1-1 Cracovia
@@ -142,7 +792,7 @@ LOCATION:Stadion Znicza Pruszków\, Pruszków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-cracovia-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CRACOVIA | إكستراكلاسا | ج7 | 🏟️ | Górnik Zabrze 
@@ -152,7 +802,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-cracovia-gornik-zabrze@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T124500Z
 DTEND:20260906T143000Z
 SUMMARY:Cracovia 0-1 Górnik Zabrze
@@ -161,7 +811,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260913-wis-a-p-ock-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CRACOVIA | إكستراكلاسا | ج8 | ✈️ | Wisła Płock 
@@ -171,7 +821,7 @@ DESCRIPTION:ضربة البداية: 12:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260913-wis-a-p-ock-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T101500Z
 DTEND:20260913T120000Z
 SUMMARY:Wisła Płock 3-1 Cracovia
@@ -180,7 +830,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-gks-katowice-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:CRACOVIA | إكستراكلاسا | ج9 | ✈️ | GKS Katowice 
@@ -190,7 +840,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-gks-katowice-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T153000Z
 DTEND:20260919T171500Z
 SUMMARY:GKS Katowice 3-2 Cracovia
@@ -199,7 +849,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-cracovia-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CRACOVIA | إكستراكلاسا | ج10 | 🏟️ | Zagłębie Lub
@@ -209,7 +859,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-cracovia-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T124500Z
 DTEND:20261010T143000Z
 SUMMARY:Cracovia 3-1 Zagłębie Lubin
@@ -218,7 +868,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-cracovia-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CRACOVIA | إكستراكلاسا | ج11 | 🏟️ | Legia Warsaw 
@@ -228,7 +878,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-cracovia-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T181500Z
 DTEND:20261017T200000Z
 SUMMARY:Cracovia 1-1 Legia Warsaw
@@ -237,7 +887,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261024-piast-gliwice-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CRACOVIA | إكستراكلاسا | ج12 | ✈️ | Piast Gliwice 
@@ -247,7 +897,7 @@ DESCRIPTION:ضربة البداية: 12:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261024-piast-gliwice-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261024T101500Z
 DTEND:20261024T120000Z
 SUMMARY:Piast Gliwice 3-1 Cracovia
@@ -256,7 +906,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261030-cracovia-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:CRACOVIA | إكستراكلاسا | ج13 | 🏟️ | Motor Lublin 
@@ -266,7 +916,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261030-cracovia-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261030T170000Z
 DTEND:20261030T184500Z
 SUMMARY:Cracovia 1-2 Motor Lublin
@@ -275,7 +925,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261106-wis-a-krakow-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:CRACOVIA | إكستراكلاسا | ج14 | ✈️ | Wisła Kraków 
@@ -285,7 +935,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261106-wis-a-krakow-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261106T193000Z
 DTEND:20261106T211500Z
 SUMMARY:Wisła Kraków 2-1 Cracovia
@@ -294,7 +944,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261121-cracovia-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CRACOVIA | إكستراكلاسا | ج15 | 🏟️ | Jagiellonia Bi
@@ -304,7 +954,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261121-cracovia-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261121T134500Z
 DTEND:20261121T153000Z
 SUMMARY:Cracovia 3-1 Jagiellonia Białystok
@@ -313,7 +963,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261130-korona-kielce-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:CRACOVIA | إكستراكلاسا | ج16 | ✈️ | Korona Kielce 
@@ -323,7 +973,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261130-korona-kielce-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261130T180000Z
 DTEND:20261130T194500Z
 SUMMARY:Korona Kielce 0-1 Cracovia
@@ -332,7 +982,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-cracovia-widzew-odz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CRACOVIA | إكستراكلاسا | ج17 | 🏟️ | Widzew Łódź
@@ -342,7 +992,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-cracovia-widzew-odz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T134500Z
 DTEND:20261205T153000Z
 SUMMARY:Cracovia 3-1 Widzew Łódź
@@ -351,7 +1001,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-cracovia-lech-poznan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CRACOVIA | إكستراكلاسا | ج18 | 🏟️ | Lech Poznań 
@@ -361,7 +1011,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-cracovia-lech-poznan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T134500Z
 DTEND:20261213T153000Z
 SUMMARY:Cracovia 1-4 Lech Poznań
@@ -370,7 +1020,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270130-pogon-szczecin-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CRACOVIA | إكستراكلاسا | ج19 | ✈️ | Pogoń Szczecin
@@ -380,7 +1030,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270130-pogon-szczecin-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270130T163000Z
 DTEND:20270130T181500Z
 SUMMARY:Pogoń Szczecin - Cracovia
@@ -389,7 +1039,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-cracovia-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CRACOVIA | إكستراكلاسا | ج20 | 🏟️ | Śląsk Wrocł
@@ -399,7 +1049,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-cracovia-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cracovia - Śląsk Wrocław · TBD
@@ -409,7 +1059,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-rakow-czestochowa-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CRACOVIA | إكستراكلاسا | ج21 | ✈️ | Raków Częstoc
@@ -419,7 +1069,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-rakow-czestochowa-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Raków Częstochowa - Cracovia · TBD
@@ -429,7 +1079,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-wieczysta-krakow-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CRACOVIA | إكستراكلاسا | ج22 | ✈️ | Wieczysta Krak
@@ -439,7 +1089,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-wieczysta-krakow-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Wieczysta Kraków - Cracovia · TBD
@@ -449,7 +1099,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-cracovia-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CRACOVIA | إكستراكلاسا | ج23 | 🏟️ | Radomiak Radom
@@ -459,7 +1109,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-cracovia-radomiak-radom@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Cracovia - Radomiak Radom · TBD
@@ -469,7 +1119,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-gornik-zabrze-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CRACOVIA | إكستراكلاسا | ج24 | ✈️ | Górnik Zabrze 
@@ -479,7 +1129,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-gornik-zabrze-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Górnik Zabrze - Cracovia · TBD
@@ -489,7 +1139,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-cracovia-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:CRACOVIA | إكستراكلاسا | ج25 | 🏟️ | Wisła Płock 
@@ -499,7 +1149,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-cracovia-wis-a-p-ock@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Cracovia - Wisła Płock · TBD
@@ -509,7 +1159,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-cracovia-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:CRACOVIA | إكستراكلاسا | ج26 | 🏟️ | GKS Katowice 
@@ -519,7 +1169,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-cracovia-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Cracovia - GKS Katowice · TBD
@@ -529,7 +1179,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-zag-ebie-lubin-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:CRACOVIA | إكستراكلاسا | ج27 | ✈️ | Zagłębie Lubi
@@ -539,7 +1189,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-zag-ebie-lubin-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Zagłębie Lubin - Cracovia · TBD
@@ -549,7 +1199,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-legia-warsaw-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:CRACOVIA | إكستراكلاسا | ج28 | ✈️ | Legia Warsaw 
@@ -559,7 +1209,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-legia-warsaw-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Legia Warsaw - Cracovia · TBD
@@ -569,7 +1219,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-cracovia-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CRACOVIA | إكستراكلاسا | ج29 | 🏟️ | Piast Gliwice 
@@ -579,7 +1229,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-cracovia-piast-gliwice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Cracovia - Piast Gliwice · TBD
@@ -589,7 +1239,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-motor-lublin-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:CRACOVIA | إكستراكلاسا | ج30 | ✈️ | Motor Lublin 
@@ -599,7 +1249,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-motor-lublin-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Motor Lublin - Cracovia · TBD
@@ -609,7 +1259,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-cracovia-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:CRACOVIA | إكستراكلاسا | ج31 | 🏟️ | Wisła Kraków
@@ -619,7 +1269,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-cracovia-wis-a-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Cracovia - Wisła Kraków · TBD
@@ -629,7 +1279,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-jagiellonia-bia-ystok-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:CRACOVIA | إكستراكلاسا | ج32 | ✈️ | Jagiellonia Bia
@@ -639,7 +1289,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-jagiellonia-bia-ystok-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Jagiellonia Białystok - Cracovia · TBD
@@ -649,7 +1299,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-cracovia-korona-kielce-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:CRACOVIA | إكستراكلاسا | ج33 | 🏟️ | Korona Kielce 
@@ -659,7 +1309,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-cracovia-korona-kielce@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Cracovia - Korona Kielce · TBD
@@ -669,7 +1319,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-widzew-odz-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:CRACOVIA | إكستراكلاسا | ج34 | ✈️ | Widzew Łódź 
@@ -679,7 +1329,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-widzew-odz-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Widzew Łódź - Cracovia · TBD

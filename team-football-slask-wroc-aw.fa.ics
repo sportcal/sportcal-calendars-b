@@ -4,11 +4,764 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Śląsk Wrocław · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Cup.
-X-SPORTCAL-COMBINED:ekstraklasa,pucharpolski
+X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Polish Super Cup\, Polis
+ h Cup.
+X-SPORTCAL-COMBINED:ekstraklasa,polishsupercup,pucharpolski
+BEGIN:VEVENT
+UID:pucharpolski-20100921-swit-nowy-dwor-mazowiecki-slask-wroc-aw-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100921
+DTEND;VALUE=DATE:20100922
+SUMMARY:ŚLĄSK | جام حذفی لهستان | دور 2 | ✈️ | Świt 
+ Nowy Dwór Mazowiecki 🇵🇱
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Nowy Dwór Mazowiecki City Stadium\, Nowy Dwór Mazowiec
+ ki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100921-swit-nowy-dwor-mazowiecki-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100921T170000Z
+DTEND:20100921T184500Z
+SUMMARY:Świt Nowy Dwór Mazowiecki 0-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Nowy Dwór Mazowiecki City Stadium\, Nowy Dwór Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101026-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:ŚLĄSK | جام حذفی لهستان | دور 3 | 🏟️ | Legia
+  Warsaw 🇵🇱
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Oporowska\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101026-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T164500Z
+DTEND:20101026T183000Z
+SUMMARY:Śląsk Wrocław 1-2 Legia Warsaw
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Oporowska\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110927-okocimski-ks-brzesko-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110927
+DTEND;VALUE=DATE:20110928
+SUMMARY:ŚLĄSK | جام حذفی لهستان | دور 2 | ✈️ | Okocim
+ ski KS Brzesko 🇵🇱
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Okocimskiego KS\, Brzesko
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110927-okocimski-ks-brzesko-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110927T133000Z
+DTEND:20110927T151500Z
+SUMMARY:Okocimski KS Brzesko 1-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Okocimskiego KS\, Brzesko
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111018-podbeskidzie-bielsko-bia-a-slask-wroc-aw-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111018
+DTEND;VALUE=DATE:20111019
+SUMMARY:ŚLĄSK | جام حذفی لهستان | دور 3 | ✈️ | Podbes
+ kidzie Bielsko-Biała 🇵🇱
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: City Stadium\, Bielsko Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111018-podbeskidzie-bielsko-bia-a-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111018T164500Z
+DTEND:20111018T183000Z
+SUMMARY:Podbeskidzie Bielsko-Biała 0-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:City Stadium\, Bielsko Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120314-arka-gdynia-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120314
+DTEND;VALUE=DATE:20120315
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی رفت | ✈️ | Arka Gdynia 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120314-arka-gdynia-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120314T173000Z
+DTEND:20120314T191500Z
+SUMMARY:Arka Gdynia 2-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120321-slask-wroc-aw-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120321
+DTEND;VALUE=DATE:20120322
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی برگشت | 🏟️ | Arka Gdynia 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120321-slask-wroc-aw-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120321T173000Z
+DTEND:20120321T191500Z
+SUMMARY:Śląsk Wrocław 3-1 Arka Gdynia
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120804-ks-polkowice-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | KS Polkowice 🇵🇱
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion KS-u\, Polkowice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120804-ks-polkowice-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T170000Z
+DTEND:20120804T184500Z
+SUMMARY:KS Polkowice 0-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion KS-u\, Polkowice
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20120812-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:ŚLĄSK | سوپرجام لهستان | فینال | 🏟️ | Legi
+ a Warsaw 🇵🇱
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · سوپرجام لهستان\
+ nورزشگاه: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20120812-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120812T133000Z
+DTEND:20120812T151500Z
+SUMMARY:Śląsk Wrocław 1-1 Legia Warsaw
+DESCRIPTION:سوپرجام لهستان\nŚląsk Wrocław won 4–2 on pena
+ lties.
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120926-slask-wroc-aw-gks-be-chatow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | 🏟️ | GKS Bełchatów 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120926-slask-wroc-aw-gks-be-chatow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T183000Z
+DTEND:20120926T201500Z
+SUMMARY:Śląsk Wrocław 3-0 GKS Bełchatów
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130227-slask-wroc-aw-flota-swinoujscie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی رفت | 🏟️ | Flota Świnoujście 🇵🇱
+DESCRIPTION:شروع: 17:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130227-slask-wroc-aw-flota-swinoujscie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130227T160000Z
+DTEND:20130227T174500Z
+SUMMARY:Śląsk Wrocław 3-2 Flota Świnoujście
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130327-flota-swinoujscie-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130327
+DTEND;VALUE=DATE:20130328
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی برگشت | ✈️ | Flota Świnoujście 🇵🇱
+DESCRIPTION:شروع: 14:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130327-flota-swinoujscie-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130327T130000Z
+DTEND:20130327T144500Z
+SUMMARY:Flota Świnoujście 0-2 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion OSiR Wyspiarz\, Świnoujście
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130410-slask-wroc-aw-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130410
+DTEND;VALUE=DATE:20130411
+SUMMARY:ŚLĄSK | جام حذفی لهستان | نیمه‌نهایی - ب
+ ازی رفت | 🏟️ | Wisła Kraków 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130410-slask-wroc-aw-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130410T163000Z
+DTEND:20130410T181500Z
+SUMMARY:Śląsk Wrocław 2-1 Wisła Kraków
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130417-wis-a-krakow-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:ŚLĄSK | جام حذفی لهستان | نیمه‌نهایی - ب
+ ازی برگشت | ✈️ | Wisła Kraków 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130417-wis-a-krakow-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T163000Z
+DTEND:20130417T181500Z
+SUMMARY:Wisła Kraków 2-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130502-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130502
+DTEND;VALUE=DATE:20130503
+SUMMARY:ŚLĄSK | جام حذفی لهستان | فینال - بازی رف
+ ت | 🏟️ | Legia Warsaw 🇵🇱
+DESCRIPTION:شروع: 18:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130502-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130502T163000Z
+DTEND:20130502T181500Z
+SUMMARY:Śląsk Wrocław 0-2 Legia Warsaw
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130508-legia-warsaw-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130508
+DTEND;VALUE=DATE:20130509
+SUMMARY:ŚLĄSK | جام حذفی لهستان | فینال - بازی بر
+ گشت | ✈️ | Legia Warsaw 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130508-legia-warsaw-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130508T183000Z
+DTEND:20130508T201500Z
+SUMMARY:Legia Warsaw 0-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Pepsi Arena\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130817-stal-stalowa-wola-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Stal Stalowa Wola 🇵🇱
+DESCRIPTION:شروع: 15:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion MOSiR\, Stalowa Wola
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130817-stal-stalowa-wola-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130817T133000Z
+DTEND:20130817T151500Z
+SUMMARY:Stal Stalowa Wola 1-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion MOSiR\, Stalowa Wola
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131021-slask-wroc-aw-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131021
+DTEND;VALUE=DATE:20131022
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | 🏟️ | Jagiellonia Białystok 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131021-slask-wroc-aw-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131021T180000Z
+DTEND:20131021T194500Z
+SUMMARY:Śląsk Wrocław 0-1 Jagiellonia Białystok
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140923-widzew-odz-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140923
+DTEND;VALUE=DATE:20140924
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Widzew Łódź 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Widzewa\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140923-widzew-odz-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140923T180000Z
+DTEND:20140923T194500Z
+SUMMARY:Widzew Łódź 1-2 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Widzewa\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141028-stal-stalowa-wola-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | ✈️ | Stal Stalowa Wola 🇵🇱
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion MOSiR\, Stalowa Wola
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141028-stal-stalowa-wola-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T120000Z
+DTEND:20141028T134500Z
+SUMMARY:Stal Stalowa Wola 0-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion MOSiR\, Stalowa Wola
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150212-slask-wroc-aw-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی رفت | 🏟️ | Legia Warsaw 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150212-slask-wroc-aw-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150212T190000Z
+DTEND:20150212T204500Z
+SUMMARY:Śląsk Wrocław 1-1 Legia Warsaw
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150305-legia-warsaw-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150305
+DTEND;VALUE=DATE:20150306
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی برگشت | ✈️ | Legia Warsaw 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150305-legia-warsaw-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150305T190000Z
+DTEND:20150305T204500Z
+SUMMARY:Legia Warsaw 1-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان\nLegia Warsaw won 3–1 on penalti
+ es.
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150812-stomil-olsztyn-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Stomil Olsztyn 🇵🇱
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion OSiR\, Olsztyn
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150812-stomil-olsztyn-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150812T174500Z
+DTEND:20150812T193000Z
+SUMMARY:Stomil Olsztyn 1-5 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion OSiR\, Olsztyn
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150922-podbeskidzie-bielsko-bia-a-slask-wroc-aw-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | ✈️ | Podbeskidzie Bielsko-Biała 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150922-podbeskidzie-bielsko-bia-a-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150922T183000Z
+DTEND:20150922T201500Z
+SUMMARY:Podbeskidzie Bielsko-Biała 0-1 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151027-zawisza-bydgoszcz-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی رفت | ✈️ | Zawisza Bydgoszcz 🇵🇱
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Zdzisław Krzyszkowiak Stadium\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151027-zawisza-bydgoszcz-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151027T170000Z
+DTEND:20151027T184500Z
+SUMMARY:Zawisza Bydgoszcz 0-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Zdzisław Krzyszkowiak Stadium\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151216-slask-wroc-aw-zawisza-bydgoszcz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی - بازی برگشت | 🏟️ | Zawisza Bydgoszcz 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151216-slask-wroc-aw-zawisza-bydgoszcz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T190000Z
+DTEND:20151216T204500Z
+SUMMARY:Śląsk Wrocław 1-2 Zawisza Bydgoszcz
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Miejski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160810-sandecja-nowy-sacz-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Sandecja Nowy Sącz 🇵🇱
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion im. Ojca Władysława Augustynka\, Nowy Sącz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160810-sandecja-nowy-sacz-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160810T153000Z
+DTEND:20160810T171500Z
+SUMMARY:Sandecja Nowy Sącz 1-2 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion im. Ojca Władysława Augustynka\, Nowy Sącz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160922-bytovia-bytow-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | ✈️ | Bytovia Bytów 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion MOSiR\, Bytów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160922-bytovia-bytow-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T183000Z
+DTEND:20160922T201500Z
+SUMMARY:Bytovia Bytów 3-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion MOSiR\, Bytów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170810-arka-gdynia-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170810
+DTEND;VALUE=DATE:20170811
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Arka Gdynia 🇵🇱
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170810-arka-gdynia-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170810T180000Z
+DTEND:20170810T194500Z
+SUMMARY:Arka Gdynia 4-2 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion GOSiR\, Gdynia
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180926-olimpia-elblag-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌سی‌
+ ودوم نهایی | ✈️ | Olimpia Elbląg 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180926-olimpia-elblag-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Olimpia Elbląg 0-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-bytovia-bytow-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Bytovia Bytów 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-bytovia-bytow-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Bytovia Bytów 0-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181204-slask-wroc-aw-miedz-legnica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | 🏟️ | Miedź Legnica 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181204-slask-wroc-aw-miedz-legnica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:Śląsk Wrocław 0-1 Miedź Legnica
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-widzew-odz-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌سی‌
+ ودوم نهایی | ✈️ | Widzew Łódź 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-widzew-odz-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:Widzew Łódź 2-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210923-slask-wroc-aw-bruk-bet-termalica-nieciecza-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210923
+DTEND;VALUE=DATE:20210924
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌سی‌
+ ودوم نهایی | 🏟️ | Bruk-Bet Termalica Nieciecza 🇵🇱
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Stadion Wrocław\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210923-slask-wroc-aw-bruk-bet-termalica-nieciecza@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20210923T183000Z
+DTEND:20210923T201500Z
+SUMMARY:Śląsk Wrocław 0-1 Bruk-Bet Termalica Nieciecza
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Stadion Wrocław\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220831-ruch-wysokie-mazowieckie-slask-wroc-aw-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:ŚLĄSK | جام حذفی لهستان | دور اول | ✈️ | R
+ uch Wysokie Mazowieckie 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220831-ruch-wysokie-mazowieckie-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:Ruch Wysokie Mazowieckie 0-4 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-lech-poznan-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Lech Poznań 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-lech-poznan-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:Lech Poznań 1-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221109-sandecja-nowy-sacz-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | ✈️ | Sandecja Nowy Sącz 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221109-sandecja-nowy-sacz-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:Sandecja Nowy Sącz 0-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230301-kks-1925-kalisz-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:ŚLĄSK | جام حذفی لهستان | یک‌چهارم نهای
+ ی | ✈️ | KKS 1925 Kalisz 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230301-kks-1925-kalisz-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:KKS 1925 Kalisz 3-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230926-jagiellonia-bia-ystok-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:ŚLĄSK | جام حذفی لهستان | دور اول | ✈️ | J
+ agiellonia Białystok 🇵🇱
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230926-jagiellonia-bia-ystok-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:Jagiellonia Białystok 2-0 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241029-radomiak-radom-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Radomiak Radom 🇵🇱
+DESCRIPTION:شروع: 21:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Czachor Brothers Stadium\, Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241029-radomiak-radom-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T200000Z
+DTEND:20241029T214500Z
+SUMMARY:Radomiak Radom 0-3 Śląsk Wrocław
+DESCRIPTION:جام حذفی لهستان
+LOCATION:Czachor Brothers Stadium\, Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241203-slask-wroc-aw-piast-gliwice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌هشتم
+  نهایی | 🏟️ | Piast Gliwice 🇵🇱
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · جام حذفی لهستان
+ \nورزشگاه: Tarczyński Arena\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20241203-slask-wroc-aw-piast-gliwice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241203T140000Z
+DTEND:20241203T154500Z
+SUMMARY:Śląsk Wrocław 1-1 Piast Gliwice
+DESCRIPTION:جام حذفی لهستان\nPiast Gliwice won 8–7 on penalt
+ ies.
+LOCATION:Tarczyński Arena\, Wrocław
+END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-gornik-zabrze-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه1 | ✈️ | Górnik Zabrze 
@@ -18,7 +771,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-gornik-zabrze-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T153000Z
 DTEND:20260725T171500Z
 SUMMARY:Górnik Zabrze 2-1 Śląsk Wrocław
@@ -27,7 +780,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-slask-wroc-aw-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه2 | 🏟️ | Raków Częstoch
@@ -37,7 +790,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-slask-wroc-aw-rakow-czestochowa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260802T153000Z
 DTEND:20260802T171500Z
 SUMMARY:Śląsk Wrocław 2-1 Raków Częstochowa
@@ -46,7 +799,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-slask-wroc-aw-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه3 | 🏟️ | Cracovia 🇵
@@ -56,7 +809,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-slask-wroc-aw-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T124500Z
 DTEND:20260809T143000Z
 SUMMARY:Śląsk Wrocław 0-0 Cracovia
@@ -65,7 +818,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260815-zag-ebie-lubin-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه4 | ✈️ | Zagłębie Lubin 
@@ -75,7 +828,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260815-zag-ebie-lubin-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T124500Z
 DTEND:20260815T143000Z
 SUMMARY:Zagłębie Lubin 2-1 Śląsk Wrocław
@@ -84,7 +837,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260822-slask-wroc-aw-widzew-odz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه5 | 🏟️ | Widzew Łódź 
@@ -94,7 +847,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260822-slask-wroc-aw-widzew-odz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T181500Z
 DTEND:20260822T200000Z
 SUMMARY:Śląsk Wrocław 3-3 Widzew Łódź
@@ -103,7 +856,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260828-legia-warsaw-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه6 | ✈️ | Legia Warsaw 🇵
@@ -113,7 +866,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260828-legia-warsaw-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260828T183000Z
 DTEND:20260828T201500Z
 SUMMARY:Legia Warsaw 1-1 Śląsk Wrocław
@@ -122,7 +875,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260903-slask-wroc-aw-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:ŚLĄSK | جام حذفی لهستان | دور اول | 🏟️ | 
@@ -132,7 +885,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260903-slask-wroc-aw-pogon-szczecin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260903T183000Z
 DTEND:20260903T201500Z
 SUMMARY:Śląsk Wrocław 2-1 Pogoń Szczecin
@@ -141,7 +894,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-jagiellonia-bia-ystok-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه7 | ✈️ | Jagiellonia Biał
@@ -151,7 +904,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-jagiellonia-bia-ystok-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T181500Z
 DTEND:20260906T200000Z
 SUMMARY:Jagiellonia Białystok 2-1 Śląsk Wrocław
@@ -160,7 +913,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-slask-wroc-aw-korona-kielce-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه8 | 🏟️ | Korona Kielce 
@@ -170,7 +923,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-slask-wroc-aw-korona-kielce@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T124500Z
 DTEND:20260912T143000Z
 SUMMARY:Śląsk Wrocław 1-2 Korona Kielce
@@ -179,7 +932,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260918-wis-a-krakow-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه9 | ✈️ | Wisła Kraków 
@@ -189,7 +942,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260918-wis-a-krakow-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260918T183000Z
 DTEND:20260918T201500Z
 SUMMARY:Wisła Kraków 2-1 Śląsk Wrocław
@@ -198,7 +951,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه10 | 🏟️ | Lech Poznań 
@@ -208,7 +961,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T153000Z
 DTEND:20261010T171500Z
 SUMMARY:Śląsk Wrocław 1-4 Lech Poznań
@@ -217,7 +970,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-motor-lublin-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه11 | ✈️ | Motor Lublin 
@@ -227,7 +980,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-motor-lublin-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T124500Z
 DTEND:20261017T143000Z
 SUMMARY:Motor Lublin 3-2 Śląsk Wrocław
@@ -236,7 +989,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-slask-wroc-aw-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه12 | 🏟️ | Wieczysta Krak
@@ -246,7 +999,7 @@ DESCRIPTION:شروع: 12:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-slask-wroc-aw-wieczysta-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T111500Z
 DTEND:20261025T130000Z
 SUMMARY:Śląsk Wrocław 2-0 Wieczysta Kraków
@@ -255,7 +1008,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261029-odra-opole-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:ŚLĄSK | جام حذفی لهستان | مرحله یک‌شانز
@@ -265,7 +1018,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · جام حذفی لهستان
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261029-odra-opole-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261029T193000Z
 DTEND:20261029T211500Z
 SUMMARY:Odra Opole 2-1 Śląsk Wrocław
@@ -274,7 +1027,7 @@ LOCATION:Itaka Arena\, Opole
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261102-radomiak-radom-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه13 | ✈️ | Radomiak Radom 
@@ -284,7 +1037,7 @@ DESCRIPTION:شروع: 18:00 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261102-radomiak-radom-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261102T170000Z
 DTEND:20261102T184500Z
 SUMMARY:Radomiak Radom 3-1 Śląsk Wrocław
@@ -293,7 +1046,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261107-slask-wroc-aw-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه14 | 🏟️ | Piast Gliwice 
@@ -303,7 +1056,7 @@ DESCRIPTION:شروع: 14:45 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261107-slask-wroc-aw-piast-gliwice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T134500Z
 DTEND:20261107T153000Z
 SUMMARY:Śląsk Wrocław 0-0 Piast Gliwice
@@ -312,7 +1065,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261120-pogon-szczecin-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه15 | ✈️ | Pogoń Szczecin 
@@ -322,7 +1075,7 @@ DESCRIPTION:شروع: 20:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261120-pogon-szczecin-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261120T193000Z
 DTEND:20261120T211500Z
 SUMMARY:Pogoń Szczecin 1-2 Śląsk Wrocław
@@ -331,7 +1084,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-slask-wroc-aw-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه16 | 🏟️ | GKS Katowice 
@@ -341,7 +1094,7 @@ DESCRIPTION:شروع: 17:30 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-slask-wroc-aw-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T163000Z
 DTEND:20261128T181500Z
 SUMMARY:Śląsk Wrocław 0-3 GKS Katowice
@@ -350,7 +1103,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261207-wis-a-p-ock-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه17 | ✈️ | Wisła Płock 
@@ -360,7 +1113,7 @@ DESCRIPTION:شروع: 19:00 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261207-wis-a-p-ock-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261207T180000Z
 DTEND:20261207T194500Z
 SUMMARY:Wisła Płock 1-0 Śląsk Wrocław
@@ -369,7 +1122,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261212-slask-wroc-aw-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه18 | 🏟️ | Górnik Zabrze 
@@ -379,7 +1132,7 @@ DESCRIPTION:شروع: 20:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261212-slask-wroc-aw-gornik-zabrze@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T191500Z
 DTEND:20261212T210000Z
 SUMMARY:Śląsk Wrocław 1-1 Górnik Zabrze
@@ -388,7 +1141,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270131-rakow-czestochowa-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه19 | ✈️ | Raków Częstoch
@@ -398,7 +1151,7 @@ DESCRIPTION:شروع: 12:15 (Europe/Madrid) · اکستراکلاسا\nور
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270131-rakow-czestochowa-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270131T111500Z
 DTEND:20270131T130000Z
 SUMMARY:Raków Częstochowa - Śląsk Wrocław
@@ -407,7 +1160,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-cracovia-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه20 | ✈️ | Cracovia 🇵
@@ -416,7 +1169,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-cracovia-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cracovia - Śląsk Wrocław · TBD
@@ -426,7 +1179,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-slask-wroc-aw-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه21 | 🏟️ | Zagłębie Lubi
@@ -435,7 +1188,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-slask-wroc-aw-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Śląsk Wrocław - Zagłębie Lubin · TBD
@@ -445,7 +1198,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-widzew-odz-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه22 | ✈️ | Widzew Łódź 
@@ -454,7 +1207,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-widzew-odz-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Widzew Łódź - Śląsk Wrocław · TBD
@@ -464,7 +1217,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-slask-wroc-aw-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه23 | 🏟️ | Legia Warsaw 
@@ -473,7 +1226,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-slask-wroc-aw-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Śląsk Wrocław - Legia Warsaw · TBD
@@ -483,7 +1236,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-slask-wroc-aw-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه24 | 🏟️ | Jagiellonia Bia
@@ -492,7 +1245,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-slask-wroc-aw-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Śląsk Wrocław - Jagiellonia Białystok · TBD
@@ -502,7 +1255,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-korona-kielce-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه25 | ✈️ | Korona Kielce 
@@ -511,7 +1264,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-korona-kielce-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Korona Kielce - Śląsk Wrocław · TBD
@@ -521,7 +1274,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-slask-wroc-aw-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه26 | 🏟️ | Wisła Kraków 
@@ -530,7 +1283,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-slask-wroc-aw-wis-a-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Śląsk Wrocław - Wisła Kraków · TBD
@@ -540,7 +1293,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه27 | ✈️ | Lech Poznań 
@@ -549,7 +1302,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Lech Poznań - Śląsk Wrocław · TBD
@@ -559,7 +1312,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-slask-wroc-aw-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه28 | 🏟️ | Motor Lublin 
@@ -568,7 +1321,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-slask-wroc-aw-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Śląsk Wrocław - Motor Lublin · TBD
@@ -578,7 +1331,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-wieczysta-krakow-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه29 | ✈️ | Wieczysta Krakó
@@ -587,7 +1340,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-wieczysta-krakow-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Wieczysta Kraków - Śląsk Wrocław · TBD
@@ -597,7 +1350,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-slask-wroc-aw-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه30 | 🏟️ | Radomiak Radom 
@@ -606,7 +1359,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-slask-wroc-aw-radomiak-radom@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Śląsk Wrocław - Radomiak Radom · TBD
@@ -616,7 +1369,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-piast-gliwice-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه31 | ✈️ | Piast Gliwice 
@@ -625,7 +1378,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-piast-gliwice-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Piast Gliwice - Śląsk Wrocław · TBD
@@ -635,7 +1388,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-slask-wroc-aw-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه32 | 🏟️ | Pogoń Szczecin
@@ -644,7 +1397,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-slask-wroc-aw-pogon-szczecin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Śląsk Wrocław - Pogoń Szczecin · TBD
@@ -654,7 +1407,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-gks-katowice-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه33 | ✈️ | GKS Katowice 
@@ -663,7 +1416,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-gks-katowice-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GKS Katowice - Śląsk Wrocław · TBD
@@ -673,7 +1426,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-slask-wroc-aw-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:ŚLĄSK | اکستراکلاسا | ه34 | 🏟️ | Wisła Płock 
@@ -682,7 +1435,7 @@ DESCRIPTION:زمان در انتظار تأیید · اکستراکلاسا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-slask-wroc-aw-wis-a-p-ock@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Śląsk Wrocław - Wisła Płock · TBD

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banat · كأس صربيا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20110921-banat-bsk-borca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:BANAT | كأس صربيا | دور الـ32 | 🏟️ | BSK Borča 
+ 🇷🇸
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كأس صرب
+ يا\nالملعب: Karađorđev Park\, Zrenjanin
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-banat-bsk-borca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T133000Z
+DTEND:20110921T151500Z
+SUMMARY:Banat 2-0 BSK Borča
+DESCRIPTION:كأس صربيا
+LOCATION:Karađorđev Park\, Zrenjanin
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20111025-red-star-banat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:BANAT | كأس صربيا | دور الـ16 | ✈️ | Red Star 
+ 🇷🇸
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس صرب
+ يا\nالملعب: Stadion FK Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20111025-red-star-banat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111025T160000Z
+DTEND:20111025T174500Z
+SUMMARY:Red Star 1-0 Banat
+DESCRIPTION:كأس صربيا
+LOCATION:Stadion FK Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120905-dunav-banat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120905
+DTEND;VALUE=DATE:20120906
+SUMMARY:BANAT | كأس صربيا | الدور التمهيدي | ✈️ | 
+ Dunav 🇷🇸
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس صرب
+ يا\nالملعب: Stadion Pod bairom\, Stari Banovci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120905-dunav-banat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120905T140000Z
+DTEND:20120905T154500Z
+SUMMARY:Dunav 3-1 Banat
+DESCRIPTION:كأس صربيا
+LOCATION:Stadion Pod bairom\, Stari Banovci
+END:VEVENT
+END:VCALENDAR

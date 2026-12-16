@@ -7,8 +7,658 @@ X-WR-CALNAME:Afturelding · Islands pokal
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:icelandiccup-20120506-stal-ulfur-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:AFTURELDING | Islands pokal | Første runde | ✈️ | Stál-úlfur
+  🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120506-stal-ulfur-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:Stál-úlfur 1-4 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120516-afturelding-kari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120516
+DTEND;VALUE=DATE:20120517
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | Kári 🇮
+ 🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120516-afturelding-kari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120516
+DTEND;VALUE=DATE:20120517
+SUMMARY:Afturelding 3-0 Kári
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120607-rottur-v-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120607
+DTEND;VALUE=DATE:20120608
+SUMMARY:AFTURELDING | Islands pokal | Tredje runde | ✈️ | Þróttur V. 
+ 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120607-rottur-v-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120607
+DTEND;VALUE=DATE:20120608
+SUMMARY:Þróttur V. 1-3 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120625-afturelding-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120625
+DTEND;VALUE=DATE:20120626
+SUMMARY:AFTURELDING | Islands pokal | Fjerde runde | 🏟️ | Fram 🇮
+ 🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120625-afturelding-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120625
+DTEND;VALUE=DATE:20120626
+SUMMARY:Afturelding 2-3 Fram
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130513-rottur-r-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130513
+DTEND;VALUE=DATE:20130514
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | ✈️ | Þróttur R. 
+ 🇮🇸
+DESCRIPTION:Kampstart: 21:00 (Europe/Madrid) · Islands pokal\nStadion: Ger
+ vigrasvöllur Laugardals\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130513-rottur-r-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130513T190000Z
+DTEND:20130513T204500Z
+SUMMARY:Þróttur R. 4-2 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Gervigrasvöllur Laugardals\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-midas-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:AFTURELDING | Islands pokal | Første runde | ✈️ | Midas 🇮
+ 🇸
+DESCRIPTION:Kampstart: 17:00 (Europe/Madrid) · Islands pokal\nStadion: Fra
+ mvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-midas-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:Midas 1-2 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-gir-orlakshofn-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | ✈️ | Ægir Þorlák
+ shöfn 🇮🇸
+DESCRIPTION:Kampstart: 21:15 (Europe/Madrid) · Islands pokal\nStadion: Þo
+ rlákshafnarvöllur\, Þorlákshöfn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-gir-orlakshofn-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T191500Z
+DTEND:20140513T210000Z
+SUMMARY:Ægir Þorlákshöfn 0-4 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Þorlákshafnarvöllur\, Þorlákshöfn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140528-afturelding-ir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140528
+DTEND;VALUE=DATE:20140529
+SUMMARY:AFTURELDING | Islands pokal | Tredje runde | 🏟️ | ÍR 🇮🇸
+DESCRIPTION:Kampstart: 23:15 (Europe/Madrid) · Islands pokal\nStadion: N1-
+ völlurinn Varmá\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140528-afturelding-ir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140528T211500Z
+DTEND:20140528T230000Z
+SUMMARY:Afturelding 1-1 ÍR
+DESCRIPTION:Islands pokal\nÍR won 5–4 on penalties.
+LOCATION:N1-völlurinn Varmá\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150520-afturelding-skinandi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150520
+DTEND;VALUE=DATE:20150521
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | Skínandi 
+ 🇮🇸
+DESCRIPTION:Kampstart: 22:00 (Europe/Madrid) · Islands pokal\nStadion: N1-
+ völlurinn Varmá\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150520-afturelding-skinandi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150520T200000Z
+DTEND:20150520T214500Z
+SUMMARY:Afturelding 2-0 Skínandi
+DESCRIPTION:Islands pokal
+LOCATION:N1-völlurinn Varmá\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150603-vatnaliljur-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150603
+DTEND;VALUE=DATE:20150604
+SUMMARY:AFTURELDING | Islands pokal | Tredje runde | ✈️ | Vatnaliljur 
+ 🇮🇸
+DESCRIPTION:Kampstart: 00:00 (Europe/Madrid) · Islands pokal\nStadion: Fag
+ rilundur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150603-vatnaliljur-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150602T220000Z
+DTEND:20150602T234500Z
+SUMMARY:Vatnaliljur 0-3 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Fagrilundur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150618-vikingur-r-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150618
+DTEND;VALUE=DATE:20150619
+SUMMARY:AFTURELDING | Islands pokal | Fjerde runde | ✈️ | Víkingur R. 
+ 🇮🇸
+DESCRIPTION:Kampstart: 23:15 (Europe/Madrid) · Islands pokal\nStadion: Ví
+ kingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150618-vikingur-r-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150618T211500Z
+DTEND:20150618T230000Z
+SUMMARY:Víkingur R. 1-0 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-fram-reykjavik-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | ✈️ | Fram Reykjaví
+ k 🇮🇸
+DESCRIPTION:Kampstart: 22:00 (Europe/Madrid) · Islands pokal\nStadion: Fra
+ mvöllur Úlfarsárdal\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-fram-reykjavik-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160510T200000Z
+DTEND:20160510T214500Z
+SUMMARY:Fram Reykjavík 1-0 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Framvöllur Úlfarsárdal\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-afturelding-grotta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:AFTURELDING | Islands pokal | Første runde | 🏟️ | Grótta 
+ 🇮🇸
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Islands pokal\nStadion: Var
+ márvöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-afturelding-grotta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:Afturelding 0-1 Grótta
+DESCRIPTION:Islands pokal
+LOCATION:Varmárvöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-afturelding-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:AFTURELDING | Islands pokal | Første runde | 🏟️ | KFR 🇮
+ 🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180414-afturelding-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180414
+DTEND;VALUE=DATE:20180415
+SUMMARY:Afturelding 6-1 KFR
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180419-afturelding-kv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180419
+DTEND;VALUE=DATE:20180420
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | KV 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180419-afturelding-kv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180419
+DTEND;VALUE=DATE:20180420
+SUMMARY:Afturelding 8-2 KV
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-afturelding-kr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:AFTURELDING | Islands pokal | 16-delsfinale | 🏟️ | KR 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20180501-afturelding-kr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180501
+DTEND;VALUE=DATE:20180502
+SUMMARY:Afturelding 1-7 KR
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190411-afturelding-lettir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190411
+DTEND;VALUE=DATE:20190412
+SUMMARY:AFTURELDING | Islands pokal | Første runde | 🏟️ | Léttir 
+ 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190411-afturelding-lettir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190411
+DTEND;VALUE=DATE:20190412
+SUMMARY:Afturelding 6-0 Léttir
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190418-afturelding-selfoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190418
+DTEND;VALUE=DATE:20190419
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | Selfoss 🇮
+ 🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190418-afturelding-selfoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190418
+DTEND;VALUE=DATE:20190419
+SUMMARY:Afturelding 3-2 Selfoss
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190430-grindavik-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190430
+DTEND;VALUE=DATE:20190501
+SUMMARY:AFTURELDING | Islands pokal | 16-delsfinale | ✈️ | Grindavík 
+ 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20190430-grindavik-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190430
+DTEND;VALUE=DATE:20190501
+SUMMARY:Grindavík 4-1 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200606-vatnaliljur-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:AFTURELDING | Islands pokal | Første runde | ✈️ | Vatnaliljur 
+ 🇮🇸
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Islands pokal\nStadion: Fag
+ rilundur Gervigras\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200606-vatnaliljur-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T140000Z
+DTEND:20200606T154500Z
+SUMMARY:Vatnaliljur 0-12 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Fagrilundur Gervigras\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-kfg-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200613
+DTEND;VALUE=DATE:20200614
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | ✈️ | KFG 🇮🇸
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Islands pokal\nStadion: Stj
+ örnuvöllur\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-kfg-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200613T140000Z
+DTEND:20200613T154500Z
+SUMMARY:KFG 0-5 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Stjörnuvöllur\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200623-afturelding-arborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200623
+DTEND;VALUE=DATE:20200624
+SUMMARY:AFTURELDING | Islands pokal | Third round (round of 32) | 🏟️ |
+  Árborg 🇮🇸
+DESCRIPTION:Kampstart: 21:15 (Europe/Madrid) · Islands pokal\nStadion: Var
+ márvollur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200623-afturelding-arborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200623T191500Z
+DTEND:20200623T210000Z
+SUMMARY:Afturelding 3-0 Árborg
+DESCRIPTION:Islands pokal
+LOCATION:Varmárvollur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200730-hk-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200730
+DTEND;VALUE=DATE:20200731
+SUMMARY:AFTURELDING | Islands pokal | Fourth round (round of 16) | ✈️ |
+  HK 🇮🇸
+DESCRIPTION:Kampstart: 21:15 (Europe/Madrid) · Islands pokal\nStadion: Kó
+ rinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200730-hk-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200730T191500Z
+DTEND:20200730T210000Z
+SUMMARY:HK 6-2 Afturelding
+DESCRIPTION:Islands pokal
+LOCATION:Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210426-reynir-hellissandur-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210426
+DTEND;VALUE=DATE:20210427
+SUMMARY:AFTURELDING | Islands pokal | Første runde | ✈️ | Reynir Helli
+ ssandur 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210426-reynir-hellissandur-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210426
+DTEND;VALUE=DATE:20210427
+SUMMARY:Reynir Hellissandur 0-2 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210430-afturelding-sr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | SR 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210430-afturelding-sr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:Afturelding 8-0 SR
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210623-afturelding-vestri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:AFTURELDING | Islands pokal | Third round (round of 32) | 🏟️ |
+  Vestri 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210623-afturelding-vestri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210623
+DTEND;VALUE=DATE:20210624
+SUMMARY:Afturelding 1-2 Vestri
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220408-afturelding-ymir-kopavogur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:AFTURELDING | Islands pokal | Første runde | 🏟️ | Ýmir Kópa
+ vogur 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220408-afturelding-ymir-kopavogur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:Afturelding 5-0 Ýmir Kópavogur
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220422-afturelding-v-ngir-jupiters-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220422
+DTEND;VALUE=DATE:20220423
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | Vængir Júpi
+ ters 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220422-afturelding-v-ngir-jupiters@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220422
+DTEND;VALUE=DATE:20220423
+SUMMARY:Afturelding 3-1 Vængir Júpiters
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220524-vestri-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220524
+DTEND;VALUE=DATE:20220525
+SUMMARY:AFTURELDING | Islands pokal | Third round (round of 32) | ✈️ | 
+ Vestri 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220524-vestri-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220524
+DTEND;VALUE=DATE:20220525
+SUMMARY:Vestri 2-3 Afturelding
+DESCRIPTION:Islands pokal\nEfter forlænget spilletid.
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220627-kordrengir-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220627
+DTEND;VALUE=DATE:20220628
+SUMMARY:AFTURELDING | Islands pokal | Fourth round (round of 16) | ✈️ |
+  Kórdrengir 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20220627-kordrengir-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220627
+DTEND;VALUE=DATE:20220628
+SUMMARY:Kórdrengir 2-1 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230406-afturelding-grindavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | 🏟️ | Grindavík 
+ 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20230406-afturelding-grindavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:Afturelding 0-1 Grindavík
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240413-leiknir-reykjavik-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+SUMMARY:AFTURELDING | Islands pokal | Anden runde | ✈️ | Leiknir Reykja
+ vík 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240413-leiknir-reykjavik-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+SUMMARY:Leiknir Reykjavík 1-4 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240425-afturelding-dalvik-reynir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:AFTURELDING | Islands pokal | 16-delsfinale | 🏟️ | Dalvík/Rey
+ nir 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240425-afturelding-dalvik-reynir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:Afturelding 4-1 Dalvík/Reynir
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240517-afturelding-valur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:AFTURELDING | Islands pokal | Ottendedelsfinale | 🏟️ | Valur 
+ 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20240517-afturelding-valur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:Afturelding 1-3 Valur
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250417-afturelding-hottur-huginn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250417
+DTEND;VALUE=DATE:20250418
+SUMMARY:AFTURELDING | Islands pokal | 16-delsfinale | 🏟️ | Höttur/Hug
+ inn 🇮🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250417-afturelding-hottur-huginn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250417
+DTEND;VALUE=DATE:20250418
+SUMMARY:Afturelding 5-0 Höttur/Huginn
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250514-ia-afturelding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250514
+DTEND;VALUE=DATE:20250515
+SUMMARY:AFTURELDING | Islands pokal | Ottendedelsfinale | ✈️ | ÍA 🇮
+ 🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250514-ia-afturelding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250514
+DTEND;VALUE=DATE:20250515
+SUMMARY:ÍA 0-1 Afturelding
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250619-afturelding-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:AFTURELDING | Islands pokal | Kvartfinaler | 🏟️ | Fram 🇮
+ 🇸
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20250619-afturelding-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:Afturelding 0-1 Fram
+DESCRIPTION:Islands pokal
+END:VEVENT
+BEGIN:VEVENT
 UID:icelandiccup-20260329-ir-afturelding-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260329
 DTEND;VALUE=DATE:20260330
 SUMMARY:AFTURELDING | Islands pokal | 32-delsfinale | ✈️ | ÍR 🇮🇸
@@ -17,7 +667,7 @@ DESCRIPTION:Kampstart: 22:00 (Europe/Madrid) · Islands pokal\nStadion: Egi
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260329-ir-afturelding@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260329T200000Z
 DTEND:20260329T214500Z
 SUMMARY:ÍR 2-3 Afturelding
@@ -26,7 +676,7 @@ LOCATION:Egilshöll
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260403-afturelding-ymir-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:AFTURELDING | Islands pokal | 16-delsfinale | 🏟️ | Ýmir 🇮
@@ -36,7 +686,7 @@ DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Islands pokal\nStadion: Mal
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260403-afturelding-ymir@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260403T130000Z
 DTEND:20260403T144500Z
 SUMMARY:Afturelding 6-1 Ýmir
@@ -45,7 +695,7 @@ LOCATION:Malbikstöðin að Varmá
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260513-afturelding-njar-vik-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:AFTURELDING | Islands pokal | Ottendedelsfinale | 🏟️ | Njarðv
@@ -55,7 +705,7 @@ DESCRIPTION:Kampstart: 21:15 (Europe/Madrid) · Islands pokal\nStadion: Mal
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260513-afturelding-njar-vik@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260513T191500Z
 DTEND:20260513T210000Z
 SUMMARY:Afturelding 5-2 Njarðvík
@@ -64,7 +714,7 @@ LOCATION:Malbikstöðin að Varmá
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260610-afturelding-stjarnan-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:AFTURELDING | Islands pokal | Kvartfinaler | 🏟️ | Stjarnan 
@@ -74,7 +724,7 @@ DESCRIPTION:Kampstart: 21:30 (Europe/Madrid) · Islands pokal\nStadion: Mal
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260610-afturelding-stjarnan@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260610T193000Z
 DTEND:20260610T211500Z
 SUMMARY:Afturelding 3-1 Stjarnan
@@ -83,7 +733,7 @@ LOCATION:Malbikstöðin að Varmá
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260721-fylkir-afturelding-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:AFTURELDING | Islands pokal | Semifinaler | ✈️ | Fylkir 🇮
@@ -93,7 +743,7 @@ DESCRIPTION:Kampstart: 21:30 (Europe/Madrid) · Islands pokal\nStadion: tek
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260721-fylkir-afturelding@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260721T193000Z
 DTEND:20260721T211500Z
 SUMMARY:Fylkir 1-1 Afturelding
@@ -102,7 +752,7 @@ LOCATION:tekk VÖLLURINN
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260911-afturelding-brei-ablik-dia@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:AFTURELDING | Islands pokal | Finale | 🏟️ | Breiðablik 🇮
@@ -112,7 +762,7 @@ DESCRIPTION:Kampstart: 21:00 (Europe/Madrid) · Islands pokal\nStadion: Lau
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20260911-afturelding-brei-ablik@sportcal
-DTSTAMP:20261212T025218Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260911T190000Z
 DTEND:20260911T204500Z
 SUMMARY:Afturelding 1-2 Breiðablik

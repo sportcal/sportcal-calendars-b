@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Għaxaq · Κύπελλο Μάλτα
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20180901-st-lawrence-spurs-g-axaq-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180901
+DTEND;VALUE=DATE:20180902
+SUMMARY:GĦAXAQ | Κύπελλο Μάλτα | Προκριματικός γ
+ ύρος | ✈️ | St. Lawrence Spurs 🇲🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Μάλτ
+ α\nΣτάδιο: Kerċem Ajax Stadium\, Kerċem
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180901-st-lawrence-spurs-g-axaq@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180901T160000Z
+DTEND:20180901T174500Z
+SUMMARY:St. Lawrence Spurs 0-2 Għaxaq
+DESCRIPTION:Κύπελλο Μάλτα
+LOCATION:Kerċem Ajax Stadium\, Kerċem
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180909-victoria-wanderers-g-axaq-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:GĦAXAQ | Κύπελλο Μάλτα | Πρώτος γύρος | ✈
+ ️ | Victoria Wanderers 🇲🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Μάλτ
+ α\nΣτάδιο: Gozo Stadium\, Xewkija
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180909-victoria-wanderers-g-axaq@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Victoria Wanderers 0-0 Għaxaq
+DESCRIPTION:Κύπελλο Μάλτα\nGħaxaq won 4–1 on penalties.
+LOCATION:Gozo Stadium\, Xewkija
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20181028-fgura-united-g-axaq-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181028
+DTEND;VALUE=DATE:20181029
+SUMMARY:GĦAXAQ | Κύπελλο Μάλτα | Δεύτερος γύρος |
+  ✈️ | Fgura United 🇲🇹
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Μάλτ
+ α\nΣτάδιο: Luxol Stadium\, Pembroke
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20181028-fgura-united-g-axaq@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181028T140000Z
+DTEND:20181028T154500Z
+SUMMARY:Fgura United 4-1 Għaxaq
+DESCRIPTION:Κύπελλο Μάλτα
+LOCATION:Luxol Stadium\, Pembroke
+END:VEVENT
+END:VCALENDAR

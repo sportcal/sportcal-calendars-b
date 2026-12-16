@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Admira Wacker Mödling · Itävallan cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20150718-sv-schwechat-fc-admira-wacker-modling-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Ensimmäinen kierros |
+  ✈️ | SV Schwechat 🇦🇹
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Rudolf Tonn-Stadion\, Schwechat
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150718-sv-schwechat-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T170000Z
+DTEND:20150718T184500Z
+SUMMARY:SV Schwechat 1-1 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup\nFC Admira Wacker Mödling won 4–2 on penaltie
+ s.
+LOCATION:Rudolf Tonn-Stadion\, Schwechat
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150923-sv-wallern-fc-admira-wacker-modling-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Toinen kierros | ✈
+ ️ | SV Wallern 🇦🇹
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · Itävallan cup\nStadion:
+  Sportplatz\, Wallern
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150923-sv-wallern-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:SV Wallern 2-2 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup\nFC Admira Wacker Mödling won 4–2 on penaltie
+ s.
+LOCATION:Sportplatz\, Wallern
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20151027-fc-piberstein-lankowitz-fc-admira-wacker-modling-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Kolmas kierros | ✈
+ ️ | FC Piberstein Lankowitz 🇦🇹
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Kunstrasenplatz\, Lankowitz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20151027-fc-piberstein-lankowitz-fc-admira-wacker-modling@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151027T180000Z
+DTEND:20151027T194500Z
+SUMMARY:FC Piberstein Lankowitz 0-1 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Kunstrasenplatz\, Lankowitz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160210-sk-rapid-wien-fc-admira-wacker-modling-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160210
+DTEND;VALUE=DATE:20160211
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Puolivälierät | ✈
+ ️ | SK Rapid Wien 🇦🇹
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160210-sk-rapid-wien-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160210T170000Z
+DTEND:20160210T184500Z
+SUMMARY:SK Rapid Wien 0-1 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160419-fc-admira-wacker-modling-skn-st-polten-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160419
+DTEND;VALUE=DATE:20160420
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Välierät | 🏟️ |
+  SKN St. Pölten 🇦🇹
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  BSFZ-Arena\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160419-fc-admira-wacker-modling-skn-st-polten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160419T160000Z
+DTEND:20160419T174500Z
+SUMMARY:FC Admira Wacker Mödling 2-1 SKN St. Pölten
+DESCRIPTION:Itävallan cup
+LOCATION:BSFZ-Arena\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160519-fc-admira-wacker-modling-rb-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160519
+DTEND;VALUE=DATE:20160520
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Finaali | 🏟️ | RB
+  Salzburg 🇦🇹
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · Itävallan cup\nStadion:
+  Wörthersee Stadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160519-fc-admira-wacker-modling-rb-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160519T173000Z
+DTEND:20160519T191500Z
+SUMMARY:FC Admira Wacker Mödling 0-5 RB Salzburg
+DESCRIPTION:Itävallan cup
+LOCATION:Wörthersee Stadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160717-dornbirner-sv-fc-admira-wacker-modling-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160717
+DTEND;VALUE=DATE:20160718
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Ensimmäinen kierros |
+  ✈️ | Dornbirner SV 🇦🇹
+DESCRIPTION:Ottelun alku: 10:30 (Europe/Madrid) · Itävallan cup\nStadion:
+  Sportplatz Dornbirner SV\, Dornbirn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160717-dornbirner-sv-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160717T083000Z
+DTEND:20160717T101500Z
+SUMMARY:Dornbirner SV 1-4 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Sportplatz Dornbirner SV\, Dornbirn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160921-sc-ritzing-fc-admira-wacker-modling-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Toinen kierros | ✈
+ ️ | SC Ritzing 🇦🇹
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · Itävallan cup\nStadion:
+  Sonnensee-Stadion\, Ritzing
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160921-sc-ritzing-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T173000Z
+DTEND:20160921T191500Z
+SUMMARY:SC Ritzing 1-3 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Sonnensee-Stadion\, Ritzing
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20161025-sc-wiener-neustadt-fc-admira-wacker-modling-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Kolmas kierros | ✈
+ ️ | SC Wiener Neustadt 🇦🇹
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Stadion\, Wiener Neustadt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20161025-sc-wiener-neustadt-fc-admira-wacker-modling@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20161025T170000Z
+DTEND:20161025T184500Z
+SUMMARY:SC Wiener Neustadt 1-3 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Stadion\, Wiener Neustadt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170405-fk-austria-wien-fc-admira-wacker-modling-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Puolivälierät | ✈
+ ️ | FK Austria Wien 🇦🇹
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170405-fk-austria-wien-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T160000Z
+DTEND:20170405T174500Z
+SUMMARY:FK Austria Wien 1-2 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170426-fc-admira-wacker-modling-rb-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Välierät | 🏟️ |
+  RB Salzburg 🇦🇹
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  BSFZ-Arena\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170426-fc-admira-wacker-modling-rb-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:FC Admira Wacker Mödling 0-5 RB Salzburg
+DESCRIPTION:Itävallan cup
+LOCATION:BSFZ-Arena\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190720-union-edelwei-linz-fc-admira-wacker-modling-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190720
+DTEND;VALUE=DATE:20190721
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Ensimmäinen kierros |
+  ✈️ | Union Edelweiß Linz 🇦🇹
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Unionplatz\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190720-union-edelwei-linz-fc-admira-wacker-modling@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20190720T180000Z
+DTEND:20190720T194500Z
+SUMMARY:Union Edelweiß Linz 0-5 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Unionplatz\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190924-ask-ebreichsdorf-fc-admira-wacker-modling-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:FC ADMIRA WACKER MÖDLING | Itävallan cup | Toinen kierros | ✈
+ ️ | ASK Ebreichsdorf 🇦🇹
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · Itävallan cup\nStadion:
+  Sportzentrum Ebreichsdorf\, Weigelsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190924-ask-ebreichsdorf-fc-admira-wacker-modling@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190924T110000Z
+DTEND:20190924T124500Z
+SUMMARY:ASK Ebreichsdorf 2-1 FC Admira Wacker Mödling
+DESCRIPTION:Itävallan cup
+LOCATION:Sportzentrum Ebreichsdorf\, Weigelsdorf
+END:VEVENT
+END:VCALENDAR

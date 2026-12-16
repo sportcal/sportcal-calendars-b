@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vitosha Bistritsa · Кубок Болгарії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20130918-bansko-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | First legs | ✈
+ ️ | Bansko 🇧🇬
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130918-bansko-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130918T140000Z
+DTEND:20130918T154500Z
+SUMMARY:Bansko 1-1 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131013-vitosha-bistritsa-bansko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131013
+DTEND;VALUE=DATE:20131014
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | Second legs | 
+ 🏟️ | Bansko 🇧🇬
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131013-vitosha-bistritsa-bansko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131013T120000Z
+DTEND:20131013T134500Z
+SUMMARY:Vitosha Bistritsa 2-0 Bansko
+DESCRIPTION:Кубок Болгарії
+LOCATION:Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131107-lokomotiv-plovdiv-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131107
+DTEND;VALUE=DATE:20131108
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | First legs | ✈
+ ️ | Lokomotiv Plovdiv 🇧🇬
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131107-lokomotiv-plovdiv-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131107T140000Z
+DTEND:20131107T154500Z
+SUMMARY:Lokomotiv Plovdiv 5-0 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131116-vitosha-bistritsa-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131116
+DTEND;VALUE=DATE:20131117
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | Second legs | 
+ 🏟️ | Lokomotiv Plovdiv 🇧🇬
+DESCRIPTION:Початок: 12:15 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131116-vitosha-bistritsa-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131116T111500Z
+DTEND:20131116T130000Z
+SUMMARY:Vitosha Bistritsa 1-0 Lokomotiv Plovdiv
+DESCRIPTION:Кубок Болгарії
+LOCATION:Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160921-vitosha-bistritsa-dunav-ruse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/16 фіналу
+  | 🏟️ | Dunav Ruse 🇧🇬
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Vitosha\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160921-vitosha-bistritsa-dunav-ruse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T130000Z
+DTEND:20160921T144500Z
+SUMMARY:Vitosha Bistritsa 1-1 Dunav Ruse
+DESCRIPTION:Кубок Болгарії\nDunav Ruse won 8–7 on penalties.
+LOCATION:Stadion Vitosha\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170920-litex-lovech-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/16 фіналу
+  | ✈️ | Litex Lovech 🇧🇬
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170920-litex-lovech-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T160000Z
+DTEND:20170920T174500Z
+SUMMARY:Litex Lovech 1-0 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Lovech\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-botev-galabovo-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/16 фіналу
+  | ✈️ | Botev Galabovo 🇧🇬
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Energetik\, Galabovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-botev-galabovo-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T130000Z
+DTEND:20180925T144500Z
+SUMMARY:Botev Galabovo 0-0 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії\nVitosha Bistritsa won 9–8 on pen
+ alties.
+LOCATION:Stadion Energetik\, Galabovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181030-cska-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/8 фіналу 
+ | ✈️ | CSKA Sofia 🇧🇬
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181030-cska-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181030T170000Z
+DTEND:20181030T184500Z
+SUMMARY:CSKA Sofia 3-1 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190926-chernomorets-balchik-vitosha-bistritsa-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/16 фіналу
+  | ✈️ | Chernomorets Balchik 🇧🇬
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190926-chernomorets-balchik-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T150000Z
+DTEND:20190926T164500Z
+SUMMARY:Chernomorets Balchik 0-4 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-botev-galabovo-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/8 фіналу 
+ | ✈️ | Botev Galabovo 🇧🇬
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Trace Arena\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-botev-galabovo-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T130000Z
+DTEND:20191204T144500Z
+SUMMARY:Botev Galabovo 2-1 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Trace Arena\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210907-vitosha-bistritsa-hebar-pazardzhik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210907
+DTEND;VALUE=DATE:20210908
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | Попередн
+ ій раунд | 🏟️ | Hebar Pazardzhik 🇧🇬
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210907-vitosha-bistritsa-hebar-pazardzhik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210907T140000Z
+DTEND:20210907T154500Z
+SUMMARY:Vitosha Bistritsa 1-4 Hebar Pazardzhik
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220922-chernolomets-popovo-vitosha-bistritsa-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220922
+DTEND;VALUE=DATE:20220923
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | Попередн
+ ій раунд | ✈️ | Chernolomets Popovo 🇧🇬
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Stamo Kostov\, Popovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220922-chernolomets-popovo-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220922T130000Z
+DTEND:20220922T144500Z
+SUMMARY:Chernolomets Popovo 1-3 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Stamo Kostov\, Popovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221119-vitosha-bistritsa-botev-vratsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/16 фіналу
+  | 🏟️ | Botev Vratsa 🇧🇬
+DESCRIPTION:Початок: 12:30 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221119-vitosha-bistritsa-botev-vratsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221119T113000Z
+DTEND:20221119T131500Z
+SUMMARY:Vitosha Bistritsa 1-0 Botev Vratsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221128-lokomotiv-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221128
+DTEND;VALUE=DATE:20221129
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/8 фіналу 
+ | ✈️ | Lokomotiv Sofia 🇧🇬
+DESCRIPTION:Початок: 11:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221128-lokomotiv-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221128T100000Z
+DTEND:20221128T114500Z
+SUMMARY:Lokomotiv Sofia 3-0 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-vitosha-bistritsa-lokomotiv-gorna-oryahovitsa-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | Попередн
+ ій раунд | 🏟️ | Lokomotiv Gorna Oryahovitsa 🇧🇬
+DESCRIPTION:Початок: 14:00 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-vitosha-bistritsa-lokomotiv-gorna-oryahovitsa@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251012T120000Z
+DTEND:20251012T134500Z
+SUMMARY:Vitosha Bistritsa 2-1 Lokomotiv Gorna Oryahovitsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-vitosha-bistritsa-beroe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/16 фіналу
+  | 🏟️ | Beroe 🇧🇬
+DESCRIPTION:Початок: 12:30 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-vitosha-bistritsa-beroe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T113000Z
+DTEND:20251029T131500Z
+SUMMARY:Vitosha Bistritsa 0-0 Beroe
+DESCRIPTION:Кубок Болгарії\nVitosha Bistritsa won 4–3 on pen
+ alties.
+LOCATION:Stadion Bistritsa\, Bistritsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:VITOSHA BISTRITSA | Кубок Болгарії | 1/8 фіналу 
+ | ✈️ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:Початок: 16:30 (Europe/Madrid) · Кубок Болга
+ рії\nСтадіон: Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251211T153000Z
+DTEND:20251211T171500Z
+SUMMARY:PFC Levski Sofia 3-0 Vitosha Bistritsa
+DESCRIPTION:Кубок Болгарії
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+END:VCALENDAR

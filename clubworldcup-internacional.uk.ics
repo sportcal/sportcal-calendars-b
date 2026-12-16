@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Internacional · Клубний чемпіонат світу
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20101214-tp-mazembe-internacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101214
+DTEND;VALUE=DATE:20101215
+SUMMARY:INTERNACIONAL | Клубний чемпіонат світу | Пі
+ вфінали | ✈️ | TP Mazembe
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Mohammed Bin Zayed Stadi
+ um\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101214-tp-mazembe-internacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101214T160000Z
+DTEND:20101214T174500Z
+SUMMARY:TP Mazembe 2-0 Internacional
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101218-internacional-seongnam-ilhwa-chunma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101218
+DTEND;VALUE=DATE:20101219
+SUMMARY:INTERNACIONAL | Клубний чемпіонат світу | Matc
+ h for third place | 🏟️ | Seongnam Ilhwa Chunma
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Zayed Sports City Stadiu
+ m\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101218-internacional-seongnam-ilhwa-chunma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101218T140000Z
+DTEND:20101218T154500Z
+SUMMARY:Internacional 4-2 Seongnam Ilhwa Chunma
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+END:VCALENDAR

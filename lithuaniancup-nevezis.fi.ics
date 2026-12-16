@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nevėžis · Liettuan cup
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20130925-nevezis-lietava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:NEVĖŽIS | Liettuan cup | Kolmas kierros | 🏟️ | Lietava 🇱
+ 🇹
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20130925-nevezis-lietava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:Nevėžis 6-0 Lietava
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131016-nevezis-dainava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131016
+DTEND;VALUE=DATE:20131017
+SUMMARY:NEVĖŽIS | Liettuan cup | Neljäs kierros | 🏟️ | Dainava 🇱
+ 🇹
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131016-nevezis-dainava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131016
+DTEND;VALUE=DATE:20131017
+SUMMARY:Nevėžis 4-5 Dainava
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170428-silas-nevezis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170428
+DTEND;VALUE=DATE:20170429
+SUMMARY:NEVĖŽIS | Liettuan cup | Ensimmäinen kierros | ✈️ | Šilas 
+ 🇱🇹
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Liettuan cup\nStadion: K
+ ėdainiai Stadium\, Kėdainiai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170428-silas-nevezis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170428T160000Z
+DTEND:20170428T174500Z
+SUMMARY:Šilas 0-5 Nevėžis
+DESCRIPTION:Liettuan cup
+LOCATION:Kėdainiai Stadium\, Kėdainiai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-panerys-nevezis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:NEVĖŽIS | Liettuan cup | Kahdeksannesvälierät | ✈️ | Panery
+ s 🇱🇹
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · Liettuan cup\nStadion: L
+ FF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-panerys-nevezis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T170000Z
+DTEND:20170527T184500Z
+SUMMARY:Panerys 2-1 Nevėžis
+DESCRIPTION:Liettuan cup
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240508-viltis-nevezis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:NEVĖŽIS | Liettuan cup | Kahdeksannesvälierät | ✈️ | Viltis
+  🇱🇹
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240508-viltis-nevezis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:Viltis 1-2 Nevėžis
+DESCRIPTION:Liettuan cup\nJatkoajan jälkeen.
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240528-nevezis-ekranas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240528
+DTEND;VALUE=DATE:20240529
+SUMMARY:NEVĖŽIS | Liettuan cup | Neljännesvälierät | 🏟️ | Ekranas
+  🇱🇹
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240528-nevezis-ekranas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240528
+DTEND;VALUE=DATE:20240529
+SUMMARY:Nevėžis 2-1 Ekranas
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240813-nevezis-banga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:NEVĖŽIS | Liettuan cup | Puolivälierät | 🏟️ | Banga 🇱
+ 🇹
+DESCRIPTION:Liettuan cup
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240813-nevezis-banga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:Nevėžis 0-5 Banga
+DESCRIPTION:Liettuan cup
+END:VEVENT
+END:VCALENDAR

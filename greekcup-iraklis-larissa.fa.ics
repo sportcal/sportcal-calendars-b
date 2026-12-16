@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iraklis Larissa · جام حذفی یونان
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20210829-panagriniakos-iraklis-larissa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:IRAKLIS LARISSA | جام حذفی یونان | Qualifying rounds | 
+ ✈️ | Panagriniakos 🇬🇷
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام حذفی یونان\n
+ ورزشگاه: Municipal Stadium of Agios Konstantinos\, Agios Konstantin
+ os
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-panagriniakos-iraklis-larissa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Panagriniakos 0-0 Iraklis Larissa
+DESCRIPTION:جام حذفی یونان\nPanagriniakos won 4–3 on penaltie
+ s.
+LOCATION:Municipal Stadium of Agios Konstantinos\, Agios Konstantinos
+END:VEVENT
+END:VCALENDAR

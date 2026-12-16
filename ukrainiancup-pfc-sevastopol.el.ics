@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PFC Sevastopol · Κύπελλο Ουκρανίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-tytan-armyansk-pfc-sevastopol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:PFC SEVASTOPOL | Κύπελλο Ουκρανίας | Φάση τω
+ ν 32 | ✈️ | Tytan Armyansk 🇺🇦
+DESCRIPTION:Κύπελλο Ουκρανίας\nΣτάδιο: Khimik\, Armya
+ nsk\, AR Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-tytan-armyansk-pfc-sevastopol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Tytan Armyansk 0-3 PFC Sevastopol
+DESCRIPTION:Κύπελλο Ουκρανίας
+LOCATION:Khimik\, Armyansk\, AR Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-pfc-sevastopol-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:PFC SEVASTOPOL | Κύπελλο Ουκρανίας | Φάση τω
+ ν 16 | 🏟️ | Dynamo Kyiv 🇺🇦
+DESCRIPTION:Κύπελλο Ουκρανίας\nΣτάδιο: Lokomotiv\, Si
+ mferopol
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-pfc-sevastopol-dynamo-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:PFC Sevastopol 1-2 Dynamo Kyiv
+DESCRIPTION:Κύπελλο Ουκρανίας
+LOCATION:Lokomotiv\, Simferopol
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-stal-dniprodzerzhynsk-pfc-sevastopol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:PFC SEVASTOPOL | Κύπελλο Ουκρανίας | Φάση τω
+ ν 32 | ✈️ | Stal Dniprodzerzhynsk 🇺🇦
+DESCRIPTION:Κύπελλο Ουκρανίας\nΣτάδιο: Metalurh\, Dni
+ prodzerzhynsk\, Dnipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-stal-dniprodzerzhynsk-pfc-sevastopol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Stal Dniprodzerzhynsk 2-1 PFC Sevastopol
+DESCRIPTION:Κύπελλο Ουκρανίας
+LOCATION:Metalurh\, Dniprodzerzhynsk\, Dnipropetrovsk Oblast
+END:VEVENT
+END:VCALENDAR

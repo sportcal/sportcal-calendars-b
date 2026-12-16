@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guangzhou Evergrande · Klubowe Mistrzostwa Świata
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20131214-guangzhou-evergrande-al-ahly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131214
+DTEND;VALUE=DATE:20131215
+SUMMARY:GUANGZHOU EVERGRANDE | Klubowe Mistrzostwa Świata | Ćwierćfinał
+ y | 🏟️ | Al Ahly
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Klubowe Mistrzostwa Świ
+ ata FIFA\nStadion: Stade Adrar\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20131214-guangzhou-evergrande-al-ahly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131214T150000Z
+DTEND:20131214T164500Z
+SUMMARY:Guangzhou Evergrande 2-0 Al Ahly
+DESCRIPTION:Klubowe Mistrzostwa Świata FIFA
+LOCATION:Stade Adrar\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20131217-guangzhou-evergrande-bayern-munich-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131217
+DTEND;VALUE=DATE:20131218
+SUMMARY:GUANGZHOU EVERGRANDE | Klubowe Mistrzostwa Świata | Półfinały |
+  🏟️ | Bayern Munich 🇩🇪
+DESCRIPTION:Rozpoczęcie: 19:30 (Europe/Madrid) · Klubowe Mistrzostwa Świ
+ ata FIFA\nStadion: Stade Adrar\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20131217-guangzhou-evergrande-bayern-munich@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131217T183000Z
+DTEND:20131217T201500Z
+SUMMARY:Guangzhou Evergrande 0-3 Bayern Munich
+DESCRIPTION:Klubowe Mistrzostwa Świata FIFA
+LOCATION:Stade Adrar\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20131221-guangzhou-evergrande-atletico-mineiro-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131221
+DTEND;VALUE=DATE:20131222
+SUMMARY:GUANGZHOU EVERGRANDE | Klubowe Mistrzostwa Świata | Match for thir
+ d place | 🏟️ | Atlético Mineiro
+DESCRIPTION:Rozpoczęcie: 16:30 (Europe/Madrid) · Klubowe Mistrzostwa Świ
+ ata FIFA\nStadion: Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20131221-guangzhou-evergrande-atletico-mineiro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131221T153000Z
+DTEND:20131221T171500Z
+SUMMARY:Guangzhou Evergrande 2-3 Atlético Mineiro
+DESCRIPTION:Klubowe Mistrzostwa Świata FIFA
+LOCATION:Stade de Marrakech\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-america-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:GUANGZHOU EVERGRANDE | Klubowe Mistrzostwa Świata | Ćwierćfinał
+ y | ✈️ | América
+DESCRIPTION:Rozpoczęcie: 08:00 (Europe/Madrid) · Klubowe Mistrzostwa Świ
+ ata FIFA\nStadion: Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-america-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151213T070000Z
+DTEND:20151213T084500Z
+SUMMARY:América 1-2 Guangzhou Evergrande
+DESCRIPTION:Klubowe Mistrzostwa Świata FIFA
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151217-fc-barcelona-guangzhou-evergrande-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151217
+DTEND;VALUE=DATE:20151218
+SUMMARY:GUANGZHOU EVERGRANDE | Klubowe Mistrzostwa Świata | Półfinały |
+  ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:Rozpoczęcie: 11:30 (Europe/Madrid) · Klubowe Mistrzostwa Świ
+ ata FIFA\nStadion: International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151217-fc-barcelona-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151217T103000Z
+DTEND:20151217T121500Z
+SUMMARY:FC Barcelona 3-0 Guangzhou Evergrande
+DESCRIPTION:Klubowe Mistrzostwa Świata FIFA
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151220-sanfrecce-hiroshima-guangzhou-evergrande-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151220
+DTEND;VALUE=DATE:20151221
+SUMMARY:GUANGZHOU EVERGRANDE | Klubowe Mistrzostwa Świata | Match for thir
+ d place | ✈️ | Sanfrecce Hiroshima
+DESCRIPTION:Rozpoczęcie: 08:00 (Europe/Madrid) · Klubowe Mistrzostwa Świ
+ ata FIFA\nStadion: International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151220-sanfrecce-hiroshima-guangzhou-evergrande@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151220T070000Z
+DTEND:20151220T084500Z
+SUMMARY:Sanfrecce Hiroshima 2-1 Guangzhou Evergrande
+DESCRIPTION:Klubowe Mistrzostwa Świata FIFA
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+END:VCALENDAR

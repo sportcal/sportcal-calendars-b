@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sint-Eloois-Winkel · Κύπελλο Βελγίου
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20210829-sint-eloois-winkel-mandel-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:SINT-ELOOIS-WINKEL | Κύπελλο Βελγίου | Πέμπτος
+  γύρος | 🏟️ | Mandel United 🇧🇪
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Βελγ
+ ίου
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210829-sint-eloois-winkel-mandel-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Sint-Eloois-Winkel 0-0 Mandel United
+DESCRIPTION:Κύπελλο Βελγίου\nSint-Eloois-Winkel won 5–4 on 
+ penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-sint-eloois-winkel-k-r-c-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:SINT-ELOOIS-WINKEL | Κύπελλο Βελγίου | Έκτος γ
+ ύρος | 🏟️ | K.R.C. Genk 🇧🇪
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κύπελλο Βελγ
+ ίου\nΣτάδιο: Sportpark Terschueren\, Sint-Eloois-Winkel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-sint-eloois-winkel-k-r-c-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T180000Z
+DTEND:20211027T194500Z
+SUMMARY:Sint-Eloois-Winkel 0-6 K.R.C. Genk
+DESCRIPTION:Κύπελλο Βελγίου
+LOCATION:Sportpark Terschueren\, Sint-Eloois-Winkel
+END:VEVENT
+END:VCALENDAR

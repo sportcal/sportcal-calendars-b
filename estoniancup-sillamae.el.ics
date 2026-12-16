@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sillamäe · Κύπελλο Εσθονία
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20110831-sillamae-voru-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:SILLAMÄE | Κύπελλο Εσθονία | Τρίτος γύρος
+  | 🏟️ | Võru 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110831-sillamae-voru@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:Sillamäe 8-0 Võru
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20111101-paide-lm-sillamae-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111101
+DTEND;VALUE=DATE:20111102
+SUMMARY:SILLAMÄE | Κύπελλο Εσθονία | Τέταρτος γύρ
+ ος | ✈️ | Paide LM 🇪🇪
+DESCRIPTION:Κύπελλο Εσθονία
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20111101-paide-lm-sillamae@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111101
+DTEND;VALUE=DATE:20111102
+SUMMARY:Paide LM 7-6 Sillamäe
+DESCRIPTION:Κύπελλο Εσθονία\nΜετά την παράταση
+ .
+END:VEVENT
+END:VCALENDAR

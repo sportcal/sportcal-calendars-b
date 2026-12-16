@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stegersbach · Avusturya Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110722-stegersbach-kohfidisch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:STEGERSBACH | Avusturya Kupası | Ön eleme turu | 🏟️ | Kohfid
+ isch 🇦🇹
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110722-stegersbach-kohfidisch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:Stegersbach 4-2 Kohfidisch
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-dornbirn-stegersbach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:STEGERSBACH | Avusturya Kupası | Birinci tur | ✈️ | Dornbirn 
+ 🇦🇹
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110805-dornbirn-stegersbach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110805
+DTEND;VALUE=DATE:20110806
+SUMMARY:Dornbirn 4-0 Stegersbach
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120714-stegersbach-reutte-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120714
+DTEND;VALUE=DATE:20120715
+SUMMARY:STEGERSBACH | Avusturya Kupası | Birinci tur | 🏟️ | Reutte 
+ 🇦🇹
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120714-stegersbach-reutte@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120714
+DTEND;VALUE=DATE:20120715
+SUMMARY:Stegersbach 3-2 Reutte
+DESCRIPTION:Avusturya Kupası\nUzatmaların ardından.
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120925-stegersbach-red-bull-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:STEGERSBACH | Avusturya Kupası | Ikinci tur | 🏟️ | Red Bull S
+ alzburg 🇦🇹
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120925-stegersbach-red-bull-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:Stegersbach 1-3 Red Bull Salzburg
+DESCRIPTION:Avusturya Kupası
+END:VEVENT
+END:VCALENDAR

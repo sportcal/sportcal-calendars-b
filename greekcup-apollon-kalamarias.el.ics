@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apollon Kalamarias · Κύπελλο Ελλάδας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20111122-apollon-kalamarias-anagennisi-epanomi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111122
+DTEND;VALUE=DATE:20111123
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Δεύτερο
+ ς γύρος | 🏟️ | Anagennisi Epanomi 🇬🇷
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111122-apollon-kalamarias-anagennisi-epanomi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111122T170000Z
+DTEND:20111122T184500Z
+SUMMARY:Apollon Kalamarias 1-2 Anagennisi Epanomi
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121025-apollon-kalamarias-kallithea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Πρώτος 
+ γύρος | 🏟️ | Kallithea 🇬🇷
+DESCRIPTION:Έναρξη: 17:15 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121025-apollon-kalamarias-kallithea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121025T151500Z
+DTEND:20121025T170000Z
+SUMMARY:Apollon Kalamarias 0-1 Kallithea
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130914-apollon-kalamarias-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130914
+DTEND;VALUE=DATE:20130915
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Πρώτος 
+ γύρος | 🏟️ | Zakynthos 🇬🇷
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130914-apollon-kalamarias-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130914T133000Z
+DTEND:20130914T151500Z
+SUMMARY:Apollon Kalamarias 3-0 Zakynthos
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130925-panionios-apollon-kalamarias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Φάση τω
+ ν 32 | ✈️ | Panionios 🇬🇷
+DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20130925-panionios-apollon-kalamarias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T173000Z
+DTEND:20130925T191500Z
+SUMMARY:Panionios 3-1 Apollon Kalamarias
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Nea Smyrni Stadium\, Nea Smyrni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131030-apollon-kalamarias-panionios-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Φάση τω
+ ν 32 | 🏟️ | Panionios 🇬🇷
+DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20131030-apollon-kalamarias-panionios@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T133000Z
+DTEND:20131030T151500Z
+SUMMARY:Apollon Kalamarias 0-0 Panionios
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140829-apollon-kalamarias-aris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140829
+DTEND;VALUE=DATE:20140830
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Προκριμ
+ ατικός γύρος | 🏟️ | Aris 🇬🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140829-apollon-kalamarias-aris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140829T140000Z
+DTEND:20140829T154500Z
+SUMMARY:Apollon Kalamarias 3-0 Aris
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kalamaria Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140912-aris-apollon-kalamarias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140912
+DTEND;VALUE=DATE:20140913
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Προκριμ
+ ατικός γύρος | ✈️ | Aris 🇬🇷
+DESCRIPTION:Κύπελλο Ελλάδας\nΣτάδιο: Kleanthis Vikelidi
+ s Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140912-aris-apollon-kalamarias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140912
+DTEND;VALUE=DATE:20140913
+SUMMARY:Aris 0-3 Apollon Kalamarias
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140925-apollon-kalamarias-paok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140925
+DTEND;VALUE=DATE:20140926
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Φάση ομ
+ ίλων - Όμιλος B | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kaftanzoglio Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20140925-apollon-kalamarias-paok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140925T160000Z
+DTEND:20140925T174500Z
+SUMMARY:Apollon Kalamarias 1-0 PAOK
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kaftanzoglio Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141030-kerkyra-apollon-kalamarias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Φάση ομ
+ ίλων - Όμιλος B | ✈️ | Kerkyra 🇬🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Kerkyra Stadium\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20141030-kerkyra-apollon-kalamarias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T130000Z
+DTEND:20141030T144500Z
+SUMMARY:Kerkyra 3-0 Apollon Kalamarias
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Kerkyra Stadium\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150107-pas-giannina-apollon-kalamarias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150107
+DTEND;VALUE=DATE:20150108
+SUMMARY:APOLLON KALAMARIAS | Κύπελλο Ελλάδας | Φάση ομ
+ ίλων - Όμιλος B | ✈️ | PAS Giannina 🇬🇷
+DESCRIPTION:Έναρξη: 16:15 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Zosimades Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20150107-pas-giannina-apollon-kalamarias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150107T151500Z
+DTEND:20150107T170000Z
+SUMMARY:PAS Giannina 2-1 Apollon Kalamarias
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Zosimades Stadium\, Ioannina
+END:VEVENT
+END:VCALENDAR

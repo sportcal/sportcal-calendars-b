@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KSZO Ostrowiec Świętokrzyski · גביע פולין
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20100824-mks-kutno-kszo-ostrowiec-swietokrzyski-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100824
+DTEND;VALUE=DATE:20100825
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | סיבוב 1
+  | ✈️ | MKS Kutno 🇵🇱
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100824-mks-kutno-kszo-ostrowiec-swietokrzyski@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100824
+DTEND;VALUE=DATE:20100825
+SUMMARY:MKS Kutno 0-3 KSZO Ostrowiec Świętokrzyski
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-kszo-ostrowiec-swietokrzyski-pelikan-owicz-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | Extra prelim
+ inary round | 🏟️ | Pelikan Łowicz 🇵🇱
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-kszo-ostrowiec-swietokrzyski-pelikan-owicz@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:KSZO Ostrowiec Świętokrzyski 0-2 Pelikan Łowicz
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160723-kszo-ostrowiec-swietokrzyski-pogon-siedlce-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160723
+DTEND;VALUE=DATE:20160724
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | סיבוב 
+ ראשון | 🏟️ | Pogoń Siedlce 🇵🇱
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Miejski Stadion Sportowy "KSZO"\, Ostrowiec Święto
+ krzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160723-kszo-ostrowiec-swietokrzyski-pogon-siedlce@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20160723T150000Z
+DTEND:20160723T164500Z
+SUMMARY:KSZO Ostrowiec Świętokrzyski 2-1 Pogoń Siedlce
+DESCRIPTION:גביע פולין
+LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-kszo-ostrowiec-swietokrzyski-rakow-czestochowa-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | 1/16 גמר 
+ | 🏟️ | Raków Częstochowa 🇵🇱
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Miejski Stadion Sportowy "KSZO"\, Ostrowiec Święto
+ krzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-kszo-ostrowiec-swietokrzyski-rakow-czestochowa@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160809T150000Z
+DTEND:20160809T164500Z
+SUMMARY:KSZO Ostrowiec Świętokrzyski 3-2 Raków Częstochowa
+DESCRIPTION:גביע פולין
+LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160922-kszo-ostrowiec-swietokrzyski-arka-gdynia-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | שמינית
+  גמר | 🏟️ | Arka Gdynia 🇵🇱
+DESCRIPTION:שריקת פתיחה: 17:30 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Miejski Stadion Sportowy "KSZO"\, Ostrowiec Święto
+ krzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160922-kszo-ostrowiec-swietokrzyski-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T153000Z
+DTEND:20160922T171500Z
+SUMMARY:KSZO Ostrowiec Świętokrzyski 1-2 Arka Gdynia
+DESCRIPTION:גביע פולין
+LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170718-kszo-ostrowiec-swietokrzyski-warta-poznan-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170718
+DTEND;VALUE=DATE:20170719
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | סיבוב 
+ מקדים | 🏟️ | Warta Poznań 🇵🇱
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Miejski Stadion Sportowy "KSZO"\, Ostrowiec Święto
+ krzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170718-kszo-ostrowiec-swietokrzyski-warta-poznan@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20170718T150000Z
+DTEND:20170718T164500Z
+SUMMARY:KSZO Ostrowiec Świętokrzyski 1-1 Warta Poznań
+DESCRIPTION:גביע פולין\nKSZO Ostrowiec Świętokrzyski won 3–2 o
+ n penalties.
+LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170722-kszo-ostrowiec-swietokrzyski-stal-mielec-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | סיבוב 
+ ראשון | 🏟️ | Stal Mielec 🇵🇱
+DESCRIPTION:שריקת פתיחה: 17:00 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Miejski Stadion Sportowy "KSZO"\, Ostrowiec Święto
+ krzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170722-kszo-ostrowiec-swietokrzyski-stal-mielec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T150000Z
+DTEND:20170722T164500Z
+SUMMARY:KSZO Ostrowiec Świętokrzyski 0-1 Stal Mielec
+DESCRIPTION:גביע פולין
+LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-kszo-ostrowiec-swietokrzyski-sandecja-nowy-sacz-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | 1/32 גמר 
+ | 🏟️ | Sandecja Nowy Sącz 🇵🇱
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-kszo-ostrowiec-swietokrzyski-sandecja-nowy-sacz@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:KSZO Ostrowiec Świętokrzyski 1-3 Sandecja Nowy Sącz
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210928-kszo-ostrowiec-swietokrzyski-gks-tychy-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210928
+DTEND;VALUE=DATE:20210929
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | 1/32 גמר 
+ | 🏟️ | GKS Tychy 🇵🇱
+DESCRIPTION:שריקת פתיחה: 19:29 (Europe/Madrid) · גביע פול
+ ין\nאצטדיון: Miejski Stadion Sportowy "KSZO"\, Ostrowiec Święto
+ krzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210928-kszo-ostrowiec-swietokrzyski-gks-tychy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210928T172900Z
+DTEND:20210928T191400Z
+SUMMARY:KSZO Ostrowiec Świętokrzyski 1-2 GKS Tychy
+DESCRIPTION:גביע פולין
+LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230927-kszo-ostrowiec-swietokrzyski-warta-poznan-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:KSZO OSTROWIEC ŚWIĘTOKRZYSKI | גביע פולין | סיבוב 
+ ראשון | 🏟️ | Warta Poznań 🇵🇱
+DESCRIPTION:גביע פולין
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20230927-kszo-ostrowiec-swietokrzyski-warta-poznan@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:KSZO Ostrowiec Świętokrzyski 1-2 Warta Poznań
+DESCRIPTION:גביע פולין
+END:VEVENT
+END:VCALENDAR

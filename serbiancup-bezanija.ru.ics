@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bežanija · Кубок Сербии
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20110831-bezanija-novi-sad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:BEŽANIJA | Кубок Сербии | Предварительны
+ й раунд | 🏟️ | Novi Sad 🇷🇸
+DESCRIPTION:Кубок Сербии\nСтадион: Stadion Bežanije\, Be
+ lgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110831-bezanija-novi-sad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:Bežanija 0-0 Novi Sad
+DESCRIPTION:Кубок Сербии\nNovi Sad won 5–4 on penalties.
+LOCATION:Stadion Bežanije\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-bezanija-jagodina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | 🏟️ |
+  Jagodina 🇷🇸
+DESCRIPTION:Кубок Сербии\nСтадион: Stadion Bežanije\, Be
+ lgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-bezanija-jagodina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Bežanija 0-2 Jagodina
+DESCRIPTION:Кубок Сербии
+LOCATION:Stadion Bežanije\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-bezanija-radnicki-nis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | 🏟️ |
+  Radnički Niš 🇷🇸
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Сербии\
+ nСтадион: Stadion Bežanije\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-bezanija-radnicki-nis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Bežanija 0-2 Radnički Niš
+DESCRIPTION:Кубок Сербии
+LOCATION:Stadion Bežanije\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140924-bezanija-partizan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | 🏟️ |
+  Partizan 🇷🇸
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Сербии\
+ nСтадион: Stadion FK Obilić\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140924-bezanija-partizan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T140000Z
+DTEND:20140924T154500Z
+SUMMARY:Bežanija 0-1 Partizan
+DESCRIPTION:Кубок Сербии
+LOCATION:Stadion FK Obilić\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151028-bezanija-radnicki-1923-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | 🏟️ |
+  Radnički 1923 🇷🇸
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Кубок Сербии\
+ nСтадион: Stadion FK Bežanija\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151028-bezanija-radnicki-1923@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:Bežanija 0-0 Radnički 1923
+DESCRIPTION:Кубок Сербии\nBežanija won 6–5 on penalties.
+LOCATION:Stadion FK Bežanija\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151202-spartak-subotica-bezanija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/8 финала | ✈️ | S
+ partak Subotica 🇷🇸
+DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Кубок Сербии\
+ nСтадион: Gradski stadion\, Subotica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20151202-spartak-subotica-bezanija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T120000Z
+DTEND:20151202T134500Z
+SUMMARY:Spartak Subotica 3-2 Bežanija
+DESCRIPTION:Кубок Сербии
+LOCATION:Gradski stadion\, Subotica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160921-vojvodina-bezanija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | ✈️ | 
+ Vojvodina 🇷🇸
+DESCRIPTION:Начало: 20:00 (Europe/Madrid) · Кубок Сербии\
+ nСтадион: Stadion Karađorđe\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160921-vojvodina-bezanija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T180000Z
+DTEND:20160921T194500Z
+SUMMARY:Vojvodina 4-0 Bežanija
+DESCRIPTION:Кубок Сербии
+LOCATION:Stadion Karađorđe\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171011-bezanija-napredak-krusevac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171011
+DTEND;VALUE=DATE:20171012
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | 🏟️ |
+  Napredak Kruševac 🇷🇸
+DESCRIPTION:Кубок Сербии\nСтадион: Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171011-bezanija-napredak-krusevac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171011
+DTEND;VALUE=DATE:20171012
+SUMMARY:Bežanija 0-1 Napredak Kruševac
+DESCRIPTION:Кубок Сербии
+LOCATION:Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180926-radnicki-nis-bezanija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:BEŽANIJA | Кубок Сербии | 1/16 финала | ✈️ | 
+ Radnički Niš 🇷🇸
+DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Кубок Сербии\
+ nСтадион: Čair\, Niš
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180926-radnicki-nis-bezanija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T170000Z
+DTEND:20180926T184500Z
+SUMMARY:Radnički Niš 4-1 Bežanija
+DESCRIPTION:Кубок Сербии
+LOCATION:Čair\, Niš
+END:VEVENT
+END:VCALENDAR

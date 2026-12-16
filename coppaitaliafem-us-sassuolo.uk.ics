@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Sassuolo · Коппа Італія серед жінок
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppaitaliafem-20251220-napoli-us-sassuolo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251220
+DTEND;VALUE=DATE:20251221
+SUMMARY:SASSUOLO | Коппа Італія серед жінок | Друг
+ ий раунд | ✈️ | Napoli 🇮🇹
+DESCRIPTION:Початок: 12:30 (Europe/Madrid) · Коппа Італі
+ я серед жінок\nСтадіон: Stadio Giuseppe Piccolo\, Cercol
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251220-napoli-us-sassuolo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251220T113000Z
+DTEND:20251220T131500Z
+SUMMARY:Napoli 3-1 US Sassuolo
+DESCRIPTION:Коппа Італія серед жінок
+LOCATION:Stadio Giuseppe Piccolo\, Cercola
+END:VEVENT
+END:VCALENDAR

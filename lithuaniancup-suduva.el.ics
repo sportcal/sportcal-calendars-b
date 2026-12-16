@@ -7,8 +7,191 @@ X-WR-CALNAME:Sūduva · Κύπελλο Λιθουανία
 X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:lithuaniancup-20131001-trakai-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131001
+DTEND;VALUE=DATE:20131002
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Τέταρτος γύ
+ ρος | ✈️ | Trakai 🇱🇹
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131001-trakai-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131001
+DTEND;VALUE=DATE:20131002
+SUMMARY:Trakai 1-1 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-hegelmann-litauen-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170528
+DTEND;VALUE=DATE:20170529
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 32 | 
+ ✈️ | Hegelmann Litauen 🇱🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Λιθο
+ υανία\nΣτάδιο: NFA Stadium\, Kaunas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-hegelmann-litauen-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170528T160000Z
+DTEND:20170528T174500Z
+SUMMARY:Hegelmann Litauen 0-3 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία
+LOCATION:NFA Stadium\, Kaunas\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-koralas-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170623
+DTEND;VALUE=DATE:20170624
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 16 | 
+ ✈️ | Koralas 🇱🇹
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Κύπελλο Λιθο
+ υανία\nΣτάδιο: Klaipėda Artificial Football Pitch\, Klaipėda\
+ , Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-koralas-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170623T160000Z
+DTEND:20170623T174500Z
+SUMMARY:Koralas 0-4 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία
+LOCATION:Klaipėda Artificial Football Pitch\, Klaipėda\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-suduva-trakai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170827
+DTEND;VALUE=DATE:20170828
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Προημιτελι
+ κοί | 🏟️ | Trakai 🇱🇹
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Κύπελλο Λιθο
+ υανία\nΣτάδιο: ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170827-suduva-trakai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170827T163000Z
+DTEND:20170827T181500Z
+SUMMARY:Sūduva 4-1 Trakai
+DESCRIPTION:Κύπελλο Λιθουανία
+LOCATION:ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-suduva-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170909
+DTEND;VALUE=DATE:20170910
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Ημιτελικοί 
+ | 🏟️ | Žalgiris 🇱🇹
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Λιθο
+ υανία\nΣτάδιο: ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-suduva-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170909T120000Z
+DTEND:20170909T134500Z
+SUMMARY:Sūduva 2-2 Žalgiris
+DESCRIPTION:Κύπελλο Λιθουανία\nŽalgiris won 4–2 on penal
+ ties.
+LOCATION:ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230509-ukmerge-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230509
+DTEND;VALUE=DATE:20230510
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 32 | 
+ ✈️ | Ukmergė 🇱🇹
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230509-ukmerge-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230509
+DTEND;VALUE=DATE:20230510
+SUMMARY:Ukmergė 0-3 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230530-neptunas-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 16 | 
+ ✈️ | Neptūnas 🇱🇹
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230530-neptunas-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:Neptūnas 0-2 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230815-dziugas-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230815
+DTEND;VALUE=DATE:20230816
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Προημιτελι
+ κοί | ✈️ | Džiugas 🇱🇹
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230815-dziugas-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230815
+DTEND;VALUE=DATE:20230816
+SUMMARY:Džiugas 0-0 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία\nDžiugas won 4–3 on penalt
+ ies.
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240507-minija-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 32 | 
+ ✈️ | Minija 🇱🇹
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240507-minija-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:Minija 1-1 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία\nSūduva won 5–3 on penalti
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240521-siauliai-suduva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240521
+DTEND;VALUE=DATE:20240522
+SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 16 | 
+ ✈️ | Šiauliai 🇱🇹
+DESCRIPTION:Κύπελλο Λιθουανία
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240521-siauliai-suduva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240521
+DTEND;VALUE=DATE:20240522
+SUMMARY:Šiauliai 1-1 Sūduva
+DESCRIPTION:Κύπελλο Λιθουανία\nŠiauliai won 7–6 on penal
+ ties.
+END:VEVENT
+BEGIN:VEVENT
 UID:lithuaniancup-20260428-minija-suduva-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
 SUMMARY:SŪDUVA | Κύπελλο Λιθουανία | Φάση των 32 | 
@@ -18,7 +201,7 @@ DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Κύπελλο Λιθο
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260428-minija-suduva@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260428T150000Z
 DTEND:20260428T164500Z
 SUMMARY:Minija 2-2 Sūduva

@@ -7,8 +7,498 @@ X-WR-CALNAME:Kapaz · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Premier League.
 X-SPORTCAL-COMBINED:azerbaijancup,premierleagueaz
 BEGIN:VEVENT
+UID:azerbaijancup-20131204-neftchi-baku-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | ✈️ | Neftchi Baku 
+ 🇦🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20131204-neftchi-baku-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T100000Z
+DTEND:20131204T114500Z
+SUMMARY:Neftchi Baku 1-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151202-khazar-lankaran-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | ✈️ | Khazar Lankara
+ n 🇦🇿
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Lankaran City Stadium\, Lankaran
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151202-khazar-lankaran-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T130000Z
+DTEND:20151202T144500Z
+SUMMARY:Khazar Lankaran 1-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Lankaran City Stadium\, Lankaran
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161203-shahdag-qusar-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | ✈️ | Shahdag Qusar 
+ 🇦🇿
+DESCRIPTION:Kampstart: 10:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161203-shahdag-qusar-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161203T090000Z
+DTEND:20161203T104500Z
+SUMMARY:Shahdag Qusar 1-5 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161213-inter-baku-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161213
+DTEND;VALUE=DATE:20161214
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | ✈️ | Inter Baku 
+ 🇦🇿
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Inter Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161213-inter-baku-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161213T130000Z
+DTEND:20161213T144500Z
+SUMMARY:Inter Baku 2-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Inter Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161221-kapaz-inter-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161221
+DTEND;VALUE=DATE:20161222
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | 🏟️ | Inter Baku 
+ 🇦🇿
+DESCRIPTION:Kampstart: 10:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161221-kapaz-inter-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161221T090000Z
+DTEND:20161221T104500Z
+SUMMARY:Kapaz 0-0 Inter Baku
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-kapaz-bine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | 🏟️ | Bine 🇦🇿
+DESCRIPTION:Kampstart: 10:30 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-kapaz-bine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T093000Z
+DTEND:20171129T111500Z
+SUMMARY:Kapaz 3-0 Bine
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171210-kesla-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171210
+DTEND;VALUE=DATE:20171211
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | ✈️ | Keşla 🇦
+ 🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Inter Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171210-kesla-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171210T100000Z
+DTEND:20171210T114500Z
+SUMMARY:Keşla 2-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Inter Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171214-kapaz-kesla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171214
+DTEND;VALUE=DATE:20171215
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | 🏟️ | Keşla 🇦
+ 🇿
+DESCRIPTION:Aserbajdsjans pokal\nStadion: Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171214-kapaz-kesla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171214
+DTEND;VALUE=DATE:20171215
+SUMMARY:Kapaz 2-3 Keşla
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-kapaz-sabail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Første runde | 🏟️ | Sabail 🇦
+ 🇿
+DESCRIPTION:Kampstart: 10:30 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-kapaz-sabail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181206T093000Z
+DTEND:20181206T111500Z
+SUMMARY:Kapaz 0-4 Sabail
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210125-sabah-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210125
+DTEND;VALUE=DATE:20210126
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Første runde | ✈️ | Sabah 🇦
+ 🇿
+DESCRIPTION:Kampstart: 14:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210125-sabah-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210125T130000Z
+DTEND:20210125T144500Z
+SUMMARY:Sabah 1-2 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210202-kesla-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210202
+DTEND;VALUE=DATE:20210203
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | ✈️ | Keşla 🇦
+ 🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210202-kesla-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210202T120000Z
+DTEND:20210202T134500Z
+SUMMARY:Keşla 1-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210207-kapaz-kesla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | 🏟️ | Keşla 🇦
+ 🇿
+DESCRIPTION:Kampstart: 11:30 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210207-kapaz-kesla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210207T103000Z
+DTEND:20210207T121500Z
+SUMMARY:Kapaz 0-2 Keşla
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Ganja City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20211211-sabah-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211211
+DTEND;VALUE=DATE:20211212
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Første runde | ✈️ | Sabah 🇦
+ 🇿
+DESCRIPTION:Kampstart: 15:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20211211-sabah-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211211T140000Z
+DTEND:20211211T154500Z
+SUMMARY:Sabah 3-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-kapaz-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221123
+DTEND;VALUE=DATE:20221124
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Første runde | 🏟️ | Sumgayit 
+ 🇦🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-kapaz-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221123T100000Z
+DTEND:20221123T114500Z
+SUMMARY:Kapaz 1-0 Sumgayit
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221209-kapaz-turan-tovuz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221209
+DTEND;VALUE=DATE:20221210
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | 🏟️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221209-kapaz-turan-tovuz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221209T100000Z
+DTEND:20221209T114500Z
+SUMMARY:Kapaz 1-2 Turan Tovuz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221220-turan-tovuz-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | ✈️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221220-turan-tovuz-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T100000Z
+DTEND:20221220T114500Z
+SUMMARY:Turan Tovuz 2-2 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231129-kapaz-baku-sporting-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231129
+DTEND;VALUE=DATE:20231130
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | 🏟️ | Baku Sporting
+  🇦🇿
+DESCRIPTION:Kampstart: 10:30 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231129-kapaz-baku-sporting@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231129T093000Z
+DTEND:20231129T111500Z
+SUMMARY:Kapaz 2-0 Baku Sporting
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231218-kapaz-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231218
+DTEND;VALUE=DATE:20231219
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Last 16 | 🏟️ | Sabah 🇦🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231218-kapaz-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231218T100000Z
+DTEND:20231218T114500Z
+SUMMARY:Kapaz 3-4 Sabah
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241029-agdas-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | ✈️ | Ağdaş 🇦
+ 🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Tovuz City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241029-agdas-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T120000Z
+DTEND:20241029T134500Z
+SUMMARY:Ağdaş 0-6 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Tovuz City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241204-kapaz-imisli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Last 16 | 🏟️ | İmişli 🇦🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241204-kapaz-imisli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T120000Z
+DTEND:20241204T134500Z
+SUMMARY:Kapaz 1-0 İmişli
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-kapaz-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | 🏟️ | Neftçi 🇦
+ 🇿
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-kapaz-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250205T120000Z
+DTEND:20250205T134500Z
+SUMMARY:Kapaz 0-2 Neftçi
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250228-neftci-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | ✈️ | Neftçi 🇦
+ 🇿
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250228-neftci-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250228T153000Z
+DTEND:20250228T171500Z
+SUMMARY:Neftçi 1-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251028-kapaz-aghstafa-genjlari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | 🏟️ | Aghstafa Genj
+ lari 🇦🇿
+DESCRIPTION:Kampstart: 11:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251028-kapaz-aghstafa-genjlari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T100000Z
+DTEND:20251028T114500Z
+SUMMARY:Kapaz 6-1 Aghstafa Genjlari
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251204-araz-naxc-van-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Last 16 | ✈️ | Araz-Naxçıvan 
+ 🇦🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251204-araz-naxc-van-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251204T150000Z
+DTEND:20251204T164500Z
+SUMMARY:Araz-Naxçıvan 0-1 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260205-turan-tovuz-kapaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | ✈️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: Azersun Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260205-turan-tovuz-kapaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260205T150000Z
+DTEND:20260205T164500Z
+SUMMARY:Turan Tovuz 1-0 Kapaz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:Azersun Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260305-kapaz-turan-tovuz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:KAPAZ | Aserbajdsjans pokal | Kvartfinaler | 🏟️ | Turan Tovuz 
+ 🇦🇿
+DESCRIPTION:Kampstart: 11:30 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
+ n: City Stadium\, Yevlakh
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260305-kapaz-turan-tovuz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260305T103000Z
+DTEND:20260305T121500Z
+SUMMARY:Kapaz 0-2 Turan Tovuz
+DESCRIPTION:Aserbajdsjans pokal
+LOCATION:City Stadium\, Yevlakh
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueaz-20260815-sabah-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KAPAZ | Belaruss Premier League | S1 | ✈️ | Sabah 🇦🇿
@@ -17,7 +507,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: Bank Respublika Arena\,
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260815-sabah-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Sabah 2-0 Kapaz
@@ -26,7 +516,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260830-kapaz-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:KAPAZ | Belaruss Premier League | S3 | 🏟️ | Turan Tovuz 🇦
@@ -35,7 +525,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260830-kapaz-turan-tovuz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Kapaz 1-0 Turan Tovuz
@@ -44,7 +534,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260904-kapaz-shamakhi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:KAPAZ | Belaruss Premier League | S4 | 🏟️ | Shamakhi 🇦🇿
@@ -52,7 +542,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260904-kapaz-shamakhi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Kapaz 1-4 Shamakhi
@@ -61,7 +551,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260912-kapaz-qabala-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:KAPAZ | Belaruss Premier League | S5 | 🏟️ | Qabala 🇦🇿
@@ -69,7 +559,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260912-kapaz-qabala@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Kapaz 1-0 Qabala
@@ -78,7 +568,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260920-kapaz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KAPAZ | Belaruss Premier League | S6 | 🏟️ | Sumgayit 🇦🇿
@@ -86,7 +576,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260920-kapaz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kapaz 1-1 Sumgayit
@@ -95,7 +585,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261009-araz-naxc-van-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:KAPAZ | Belaruss Premier League | S7 | ✈️ | Araz-Naxçıvan 
@@ -104,7 +594,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261009-araz-naxc-van-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Araz-Naxçıvan 0-2 Kapaz
@@ -113,7 +603,7 @@ LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261018-kapaz-zira-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KAPAZ | Belaruss Premier League | S8 | 🏟️ | Zira 🇦🇿
@@ -121,7 +611,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261018-kapaz-zira@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kapaz 1-1 Zira
@@ -130,7 +620,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261024-shafa-baku-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:KAPAZ | Belaruss Premier League | S9 | ✈️ | Shafa Baku 🇦🇿
@@ -139,7 +629,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: Kapital Bank Arena\, Sum
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261024-shafa-baku-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Shafa Baku 1-2 Kapaz
@@ -148,7 +638,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261028-kapaz-baku-sporting-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:KAPAZ | Aserbajdsjans pokal | Anden runde | 🏟️ | Baku Sporting
@@ -158,7 +648,7 @@ DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261028-kapaz-baku-sporting@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T150000Z
 DTEND:20261028T164500Z
 SUMMARY:Kapaz 3-1 Baku Sporting
@@ -167,7 +657,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261101-kapaz-imishli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:KAPAZ | Belaruss Premier League | S10 | 🏟️ | Imishli 🇦🇿
@@ -175,7 +665,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261101-kapaz-imishli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Kapaz 1-0 Imishli
@@ -184,7 +674,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261106-neftci-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:KAPAZ | Belaruss Premier League | S11 | ✈️ | Neftçi 🇦🇿
@@ -192,7 +682,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261106-neftci-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Neftçi 1-0 Kapaz
@@ -201,7 +691,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261122-kapaz-qarabag-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:KAPAZ | Belaruss Premier League | S12 | 🏟️ | Qarabağ 🇦🇿
@@ -209,7 +699,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261122-kapaz-qarabag@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Kapaz 0-0 Qarabağ
@@ -218,7 +708,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261128-turan-tovuz-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:KAPAZ | Belaruss Premier League | S13 | ✈️ | Turan Tovuz 🇦
@@ -227,7 +717,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261128-turan-tovuz-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Turan Tovuz 2-1 Kapaz
@@ -236,7 +726,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261201-turan-tovuz-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:KAPAZ | Aserbajdsjans pokal | Last 16 | ✈️ | Turan Tovuz 🇦
@@ -246,7 +736,7 @@ DESCRIPTION:Kampstart: 16:00 (Europe/Madrid) · Aserbajdsjans pokal\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261201-turan-tovuz-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261201T150000Z
 DTEND:20261201T164500Z
 SUMMARY:Turan Tovuz 2-0 Kapaz
@@ -255,7 +745,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261206-shamakhi-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:KAPAZ | Belaruss Premier League | S14 | ✈️ | Shamakhi 🇦🇿
@@ -263,7 +753,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261206-shamakhi-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Shamakhi 2-1 Kapaz
@@ -272,7 +762,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261211-qabala-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:KAPAZ | Belaruss Premier League | S15 | ✈️ | Qabala 🇦🇿
@@ -280,7 +770,7 @@ DESCRIPTION:Aserbajdsjans Premier League\nStadion: City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261211-qabala-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Qabala 1-0 Kapaz
@@ -289,7 +779,7 @@ LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261217-qarabag-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:KAPAZ | Belaruss Premier League | S2 | ✈️ | Qarabağ 🇦🇿
@@ -297,7 +787,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261217-qarabag-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Qarabağ - Kapaz · TBD
@@ -307,7 +797,7 @@ LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261222-sumgayit-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:KAPAZ | Belaruss Premier League | S16 | ✈️ | Sumgayit 🇦🇿
@@ -315,7 +805,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261222-sumgayit-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Sumgayit - Kapaz · TBD
@@ -325,7 +815,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270122-kapaz-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:KAPAZ | Belaruss Premier League | S17 | 🏟️ | Araz-Naxçıvan 
@@ -334,7 +824,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270122-kapaz-araz-naxc-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Kapaz - Araz-Naxçıvan · TBD
@@ -344,7 +834,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-zira-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:KAPAZ | Belaruss Premier League | S18 | ✈️ | Zira 🇦🇿
@@ -352,7 +842,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-zira-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Zira - Kapaz · TBD
@@ -362,7 +852,7 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-kapaz-shafa-baku-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:KAPAZ | Belaruss Premier League | S19 | 🏟️ | Shafa Baku 🇦
@@ -371,7 +861,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-kapaz-shafa-baku@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Kapaz - Shafa Baku · TBD
@@ -381,7 +871,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-imishli-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:KAPAZ | Belaruss Premier League | S20 | ✈️ | Imishli 🇦🇿
@@ -389,7 +879,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-imishli-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Imishli - Kapaz · TBD
@@ -399,7 +889,7 @@ LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-kapaz-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:KAPAZ | Belaruss Premier League | S21 | 🏟️ | Neftçi 🇦🇿
@@ -407,7 +897,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-kapaz-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Kapaz - Neftçi · TBD
@@ -417,7 +907,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-kapaz-sabah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:KAPAZ | Belaruss Premier League | S22 | 🏟️ | Sabah 🇦🇿
@@ -425,7 +915,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-kapaz-sabah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kapaz - Sabah · TBD
@@ -435,7 +925,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-shamakhi-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:KAPAZ | Belaruss Premier League | S23 | ✈️ | Shamakhi 🇦🇿
@@ -443,7 +933,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-shamakhi-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Shamakhi - Kapaz · TBD
@@ -453,7 +943,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-kapaz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:KAPAZ | Belaruss Premier League | S24 | 🏟️ | Sumgayit 🇦🇿
@@ -461,7 +951,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-kapaz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Kapaz - Sumgayit · TBD
@@ -471,7 +961,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-sabah-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KAPAZ | Belaruss Premier League | S25 | ✈️ | Sabah 🇦🇿
@@ -479,7 +969,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-sabah-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Sabah - Kapaz · TBD
@@ -489,7 +979,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-turan-tovuz-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:KAPAZ | Belaruss Premier League | S26 | ✈️ | Turan Tovuz 🇦
@@ -498,7 +988,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-turan-tovuz-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Turan Tovuz - Kapaz · TBD
@@ -508,7 +998,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-kapaz-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:KAPAZ | Belaruss Premier League | S27 | 🏟️ | Araz-Naxçıvan 
@@ -517,7 +1007,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-kapaz-araz-naxc-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Kapaz - Araz-Naxçıvan · TBD
@@ -527,7 +1017,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-qabala-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:KAPAZ | Belaruss Premier League | S28 | ✈️ | Qabala 🇦🇿
@@ -535,7 +1025,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-qabala-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Qabala - Kapaz · TBD
@@ -545,7 +1035,7 @@ LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-kapaz-shafa-baku-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KAPAZ | Belaruss Premier League | S29 | 🏟️ | Shafa Baku 🇦
@@ -554,7 +1044,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-kapaz-shafa-baku@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Kapaz - Shafa Baku · TBD
@@ -564,7 +1054,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-qarabag-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:KAPAZ | Belaruss Premier League | S30 | ✈️ | Qarabağ 🇦🇿
@@ -572,7 +1062,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-qarabag-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Qarabağ - Kapaz · TBD
@@ -582,7 +1072,7 @@ LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-kapaz-imishli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:KAPAZ | Belaruss Premier League | S31 | 🏟️ | Imishli 🇦🇿
@@ -590,7 +1080,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-kapaz-imishli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Kapaz - Imishli · TBD
@@ -600,7 +1090,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-neftci-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:KAPAZ | Belaruss Premier League | S32 | ✈️ | Neftçi 🇦🇿
@@ -608,7 +1098,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-neftci-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Neftçi - Kapaz · TBD
@@ -618,7 +1108,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-kapaz-zira-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:KAPAZ | Belaruss Premier League | S33 | 🏟️ | Zira 🇦🇿
@@ -626,7 +1116,7 @@ DESCRIPTION:Tidspunkt afventer bekræftelse · Aserbajdsjans Premier League
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-kapaz-zira@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Kapaz - Zira · TBD

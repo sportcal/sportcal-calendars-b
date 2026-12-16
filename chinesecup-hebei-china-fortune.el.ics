@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hebei China Fortune · Κύπελλο Αγγλίας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20150708-hebei-china-fortune-jiangsu-guoxin-sainty-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150708
+DTEND;VALUE=DATE:20150709
+SUMMARY:HEBEI CHINA FORTUNE | Κύπελλο Αγγλίας | Τέταρτ
+ ος γύρος | 🏟️ | Jiangsu Guoxin-Sainty 🇨🇳
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150708-hebei-china-fortune-jiangsu-guoxin-sainty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150708T120000Z
+DTEND:20150708T134500Z
+SUMMARY:Hebei China Fortune 1-2 Jiangsu Guoxin-Sainty
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:HEBEI CHINA FORTUNE | Κύπελλο Αγγλίας | Δεύτερ
+ ος γύρος | ✈️ | Guangxi Longguida 🇨🇳
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Guangxi Sports Center\, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T120000Z
+DTEND:20160415T134500Z
+SUMMARY:Guangxi Longguida 0-2 Hebei China Fortune
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Guangxi Sports Center\, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-hebei-china-fortune-shanghai-shenxin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160513
+DTEND;VALUE=DATE:20160514
+SUMMARY:HEBEI CHINA FORTUNE | Κύπελλο Αγγλίας | Τρίτος 
+ γύρος | 🏟️ | Shanghai Shenxin 🇨🇳
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-hebei-china-fortune-shanghai-shenxin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160513T120000Z
+DTEND:20160513T134500Z
+SUMMARY:Hebei China Fortune 0-0 Shanghai Shenxin
+DESCRIPTION:Κύπελλο Κίνας\nHebei China Fortune won 2–1 on pen
+ alties.
+LOCATION:Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shenzhen-fc-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:HEBEI CHINA FORTUNE | Κύπελλο Αγγλίας | Τρίτος 
+ γύρος | ✈️ | Shenzhen FC 🇨🇳
+DESCRIPTION:Έναρξη: 13:30 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Shenzhen Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shenzhen-fc-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T113000Z
+DTEND:20170502T131500Z
+SUMMARY:Shenzhen FC 0-1 Hebei China Fortune
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Shenzhen Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-guangzhou-evergrande-taobao-hebei-china-fortune-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170621
+DTEND;VALUE=DATE:20170622
+SUMMARY:HEBEI CHINA FORTUNE | Κύπελλο Αγγλίας | Τέταρτ
+ ος γύρος | ✈️ | Guangzhou Evergrande Taobao 🇨🇳
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-guangzhou-evergrande-taobao-hebei-china-fortune@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170621T120000Z
+DTEND:20170621T134500Z
+SUMMARY:Guangzhou Evergrande Taobao 1-0 Hebei China Fortune
+DESCRIPTION:Κύπελλο Κίνας
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200919-wuhan-zall-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200919
+DTEND;VALUE=DATE:20200920
+SUMMARY:HEBEI CHINA FORTUNE | Κύπελλο Αγγλίας | Πρώτος 
+ γύρος | ✈️ | Wuhan Zall 🇨🇳
+DESCRIPTION:Έναρξη: 12:00 (Europe/Madrid) · Κύπελλο Κίνα
+ ς\nΣτάδιο: Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200919-wuhan-zall-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200919T100000Z
+DTEND:20200919T114500Z
+SUMMARY:Wuhan Zall 1-1 Hebei China Fortune
+DESCRIPTION:Κύπελλο Κίνας\nWuhan Zall won 4–3 on penalties.
+LOCATION:Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+END:VCALENDAR

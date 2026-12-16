@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guaymallén · کوپا آرژانتینا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110908-huracan-lh-guaymallen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110908
+DTEND;VALUE=DATE:20110909
+SUMMARY:GUAYMALLÉN | کوپا آرژانتینا | Interior Zone | ✈️ 
+ | Huracán (LH) 🇦🇷
+DESCRIPTION:شروع: 02:30 (Europe/Madrid) · کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110908-huracan-lh-guaymallen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110908T003000Z
+DTEND:20110908T021500Z
+SUMMARY:Huracán (LH) 1-2 Guaymallén
+DESCRIPTION:کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-deportivo-maipu-guaymallen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:GUAYMALLÉN | کوپا آرژانتینا | دور سوم | ✈️ 
+ | Deportivo Maipú 🇦🇷
+DESCRIPTION:کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-deportivo-maipu-guaymallen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Deportivo Maipú 0-1 Guaymallén
+DESCRIPTION:کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20111005-deportivo-roca-guaymallen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:GUAYMALLÉN | کوپا آرژانتینا | دور چهارم | ✈
+ ️ | Deportivo Roca 🇦🇷
+DESCRIPTION:کوپا آرژانتینا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20111005-deportivo-roca-guaymallen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:Deportivo Roca 0-0 Guaymallén
+DESCRIPTION:کوپا آرژانتینا\nGuaymallén won 4–1 on penalties
+ .
+END:VEVENT
+END:VCALENDAR

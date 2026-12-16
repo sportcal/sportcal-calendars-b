@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Islandmagee (NL) · Κύπελλο Northern Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20230812-markethill-swifts-nl-islandmagee-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Πρώτος 
+ γύρος | ✈️ | Markethill Swifts (NL) 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-markethill-swifts-nl-islandmagee-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:Markethill Swifts (NL) 1-4 Islandmagee (NL)
+DESCRIPTION:Κύπελλο Northern Ireland\nΜετά την παράτασ
+ η.
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-immaculata-nl-islandmagee-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Δεύτερο
+ ς γύρος | ✈️ | Immaculata (NL) 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-immaculata-nl-islandmagee-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Immaculata (NL) 4-2 Islandmagee (NL)
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240810-colin-valley-nl-islandmagee-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Πρώτος 
+ γύρος | ✈️ | Colin Valley (NL) 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240810-colin-valley-nl-islandmagee-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:Colin Valley (NL) 1-2 Islandmagee (NL)
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-islandmagee-nl-heights-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Δεύτερο
+ ς γύρος | 🏟️ | Heights (NL) 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-islandmagee-nl-heights-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Islandmagee (NL) 2-2 Heights (NL)
+DESCRIPTION:Κύπελλο Northern Ireland\nIslandmagee (NL) won 4–3 on 
+ penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-islandmagee-nl-desertmartin-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Τρίτος 
+ γύρος | 🏟️ | Desertmartin (NL) 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-islandmagee-nl-desertmartin-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Islandmagee (NL) 4-3 Desertmartin (NL)
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241130-islandmagee-nl-ballymacash-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Τέταρτο
+ ς γύρος | 🏟️ | Ballymacash Rangers 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241130-islandmagee-nl-ballymacash-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:Islandmagee (NL) 0-4 Ballymacash Rangers
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-islandmagee-nl-sirocco-works-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:ISLANDMAGEE (NL) | Κύπελλο Northern Ireland | Πρώτος 
+ γύρος | 🏟️ | Sirocco Works (NL) 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-islandmagee-nl-sirocco-works-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:Islandmagee (NL) 2-4 Sirocco Works (NL)
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+END:VCALENDAR

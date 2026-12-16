@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Greystones United · Pohár Irsko
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20170412-crumlin-united-greystones-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:GREYSTONES UNITED | Pohár Irsko | První kolo | ✈️ | Crumlin U
+ nited 🇮🇪
+DESCRIPTION:Výkop: 21:00 (Europe/Madrid) · Pohár Irsko\nStadion: Pearse 
+ Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170412-crumlin-united-greystones-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170412T190000Z
+DTEND:20170412T204500Z
+SUMMARY:Crumlin United 1-0 Greystones United
+DESCRIPTION:Pohár Irsko
+LOCATION:Pearse Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-greystones-united-sheriff-y-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:GREYSTONES UNITED | Pohár Irsko | Předkolo | 🏟️ | Sheriff Y.
+ C. 🇮🇪
+DESCRIPTION:Pohár Irsko
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-greystones-united-sheriff-y-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:Greystones United 0-3 Sheriff Y.C.
+DESCRIPTION:Pohár Irsko
+END:VEVENT
+END:VCALENDAR

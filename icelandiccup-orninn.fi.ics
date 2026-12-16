@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Örninn · Islantin cup
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20140503-elli-i-orninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:ÖRNINN | Islantin cup | Ensimmäinen kierros | ✈️ | Elliði 
+ 🇮🇸
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Islantin cup\nStadion: F
+ ylkisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-elli-i-orninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T150000Z
+DTEND:20140503T164500Z
+SUMMARY:Elliði 2-1 Örninn
+DESCRIPTION:Islantin cup
+LOCATION:Fylkisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-ih-orninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:ÖRNINN | Islantin cup | Ensimmäinen kierros | ✈️ | ÍH 🇮
+ 🇸
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Islantin cup\nStadion: K
+ aplakrikavöllur\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-ih-orninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T150000Z
+DTEND:20150502T164500Z
+SUMMARY:ÍH 0-2 Örninn
+DESCRIPTION:Islantin cup
+LOCATION:Kaplakrikavöllur\, Hafnarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150519-orninn-kari-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150519
+DTEND;VALUE=DATE:20150520
+SUMMARY:ÖRNINN | Islantin cup | Toinen kierros | 🏟️ | Kári 🇮🇸
+DESCRIPTION:Ottelun alku: 23:00 (Europe/Madrid) · Islantin cup\nStadion: K
+ órinn Gervigrasvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150519-orninn-kari@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150519T210000Z
+DTEND:20150519T224500Z
+SUMMARY:Örninn 2-4 Kári
+DESCRIPTION:Islantin cup
+LOCATION:Kórinn Gervigrasvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-ymir-orninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:ÖRNINN | Islantin cup | Ensimmäinen kierros | ✈️ | Ýmir 🇮
+ 🇸
+DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Islantin cup\nStadion: K
+ órinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-ymir-orninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T130000Z
+DTEND:20160430T144500Z
+SUMMARY:Ýmir 0-4 Örninn
+DESCRIPTION:Islantin cup
+LOCATION:Kórinn\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-orninn-grindavik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:ÖRNINN | Islantin cup | Toinen kierros | 🏟️ | Grindavík 🇮
+ 🇸
+DESCRIPTION:Islantin cup
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-orninn-grindavik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:Örninn 0-1 Grindavík
+DESCRIPTION:Islantin cup
+END:VEVENT
+END:VCALENDAR

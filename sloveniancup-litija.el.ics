@@ -7,8 +7,149 @@ X-WR-CALNAME:Litija · Κύπελλο Σλοβενίας
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220913-dren-vrhnika-litija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220913
+DTEND;VALUE=DATE:20220914
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | MNZ Ljubljana | ✈️
+  | Dren Vrhnika 🇸🇮
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Κύπελλο Σλοβ
+ ενίας\nΣτάδιο: Vrhnika Sports Park\, Vrhnika
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220913-dren-vrhnika-litija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220913T143000Z
+DTEND:20220913T161500Z
+SUMMARY:Dren Vrhnika 0-2 Litija
+DESCRIPTION:Κύπελλο Σλοβενίας
+LOCATION:Vrhnika Sports Park\, Vrhnika
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221019-krka-litija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | MNZ Ljubljana | ✈️
+  | Krka 🇸🇮
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Σλοβ
+ ενίας\nΣτάδιο: Portoval\, Novo Mesto
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20221019-krka-litija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T130000Z
+DTEND:20221019T144500Z
+SUMMARY:Krka 8-0 Litija
+DESCRIPTION:Κύπελλο Σλοβενίας
+LOCATION:Portoval\, Novo Mesto
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-slovan-litija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | Προκριματικ
+ ός γύρος | ✈️ | Slovan 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-slovan-litija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Slovan 3-0 Litija
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240814-dragomer-litija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | Προκριματικ
+ ός γύρος | ✈️ | Dragomer 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240814-dragomer-litija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:Dragomer 2-5 Litija
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-litija-kresnice-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | Πρώτος γύρο
+ ς | 🏟️ | Kresnice 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-litija-kresnice@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Litija 1-0 Kresnice
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240918-litija-ilirija-1911-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | Δεύτερος γύ
+ ρος | 🏟️ | Ilirija 1911 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240918-litija-ilirija-1911@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:Litija 0-1 Ilirija 1911
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250813-ihan-litija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | MNZ Ljubljana | ✈️
+  | Ihan 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250813-ihan-litija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:Ihan 1-7 Litija
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-zagorje-litija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:LITIJA | Κύπελλο Σλοβενίας | MNZ Ljubljana | ✈️
+  | Zagorje 🇸🇮
+DESCRIPTION:Κύπελλο Σλοβενίας
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-zagorje-litija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Zagorje 2-2 Litija
+DESCRIPTION:Κύπελλο Σλοβενίας\nZagorje won 7–6 on penalti
+ es.
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260909-jevnica-litija-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:LITIJA | Κύπελλο Σλοβενίας | Δεύτερος γύ
@@ -18,7 +159,7 @@ DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Κύπελλο Σλοβ
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260909-jevnica-litija@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260909T143000Z
 DTEND:20260909T161500Z
 SUMMARY:Jevnica 0-5 Litija
@@ -27,7 +168,7 @@ LOCATION:ŠRC Jevnica\, Litija
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261024-litija-svoboda-ljubljana-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:LITIJA | Κύπελλο Σλοβενίας | Φάση των 32 | 
@@ -36,7 +177,7 @@ DESCRIPTION:Κύπελλο Σλοβενίας
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20261024-litija-svoboda-ljubljana@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Litija 0-1 Svoboda Ljubljana

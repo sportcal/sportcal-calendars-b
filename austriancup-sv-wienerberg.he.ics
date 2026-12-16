@@ -7,8 +7,27 @@ X-WR-CALNAME:SV Wienerberg · גביע אוסטריה
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20160715-sku-amstetten-sv-wienerberg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160715
+DTEND;VALUE=DATE:20160716
+SUMMARY:WIENERBERG | גביע אוסטריה | סיבוב ראשון | ✈
+ ️ | SKU Amstetten 🇦🇹
+DESCRIPTION:שריקת פתיחה: 19:30 (Europe/Madrid) · גביע אוס
+ טריה\nאצטדיון: Ertl Glas Stadion\, Amstetten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160715-sku-amstetten-sv-wienerberg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160715T173000Z
+DTEND:20160715T191500Z
+SUMMARY:SKU Amstetten 3-0 SV Wienerberg
+DESCRIPTION:גביע אוסטריה
+LOCATION:Ertl Glas Stadion\, Amstetten
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260726-sv-wienerberg-sk-rapid-wien-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:WIENERBERG | גביע אוסטריה | סיבוב ראשון | 🏟
@@ -18,7 +37,7 @@ DESCRIPTION:שריקת פתיחה: 20:30 (Europe/Madrid) · גביע אוס
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260726-sv-wienerberg-sk-rapid-wien@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T183000Z
 DTEND:20260726T201500Z
 SUMMARY:SV Wienerberg 0-3 SK Rapid Wien

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unirea Urziceni · סופר קאפ רומני
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:supercuparomaniei-20100718-cfr-cluj-unirea-urziceni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:UNIREA URZICENI | סופר קאפ רומני | גמר | ✈️ | CF
+ R Cluj 🇷🇴
+DESCRIPTION:שריקת פתיחה: 19:30 (Europe/Madrid) · סופר קאפ
+  רומני\nאצטדיון: Stadionul Dr. Constantin Rădulescu\, Cluj-Na
+ poca
+END:VEVENT
+BEGIN:VEVENT
+UID:supercuparomaniei-20100718-cfr-cluj-unirea-urziceni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100718T173000Z
+DTEND:20100718T191500Z
+SUMMARY:CFR Cluj 2-2 Unirea Urziceni
+DESCRIPTION:סופר קאפ רומני\nCFR Cluj won 2–0 on penalties.
+LOCATION:Stadionul Dr. Constantin Rădulescu\, Cluj-Napoca
+END:VEVENT
+END:VCALENDAR

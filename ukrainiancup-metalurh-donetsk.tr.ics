@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metalurh Donetsk · Ukrayna Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-pfc-oleksandria-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Son 32 turu | ✈️ | PFC Ole
+ ksandria 🇺🇦
+DESCRIPTION:Ukrayna Kupası\nStadyum: Nika\, Oleksandriya\, Kirovohrad Obla
+ st
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-pfc-oleksandria-metalurh-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:PFC Oleksandria 0-0 Metalurh Donetsk
+DESCRIPTION:Ukrayna Kupası\nPFC Oleksandria won 5–3 on penalties.
+LOCATION:Nika\, Oleksandriya\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-metalurh-donetsk-tavriya-simferopol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Son 32 turu | 🏟️ | Tavriy
+ a Simferopol 🇺🇦
+DESCRIPTION:Ukrayna Kupası\nStadyum: Metalurh\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-metalurh-donetsk-tavriya-simferopol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Metalurh Donetsk 2-0 Tavriya Simferopol
+DESCRIPTION:Ukrayna Kupası
+LOCATION:Metalurh\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-metalurh-donetsk-kryvbas-kryvyi-rih-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Son 16 turu | 🏟️ | Kryvba
+ s Kryvyi Rih 🇺🇦
+DESCRIPTION:Ukrayna Kupası\nStadyum: Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-metalurh-donetsk-kryvbas-kryvyi-rih@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:Metalurh Donetsk 4-0 Kryvbas Kryvyi Rih
+DESCRIPTION:Ukrayna Kupası
+LOCATION:Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-zorya-luhansk-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Çeyrek finaller | ✈️ | Zo
+ rya Luhansk 🇺🇦
+DESCRIPTION:Ukrayna Kupası\nStadyum: Avanhard Stadium\, Luhansk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-zorya-luhansk-metalurh-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:Zorya Luhansk 0-1 Metalurh Donetsk
+DESCRIPTION:Ukrayna Kupası
+LOCATION:Avanhard Stadium\, Luhansk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120428-metalurh-donetsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Yarı finaller | 🏟️ | Kar
+ paty Lviv 🇺🇦
+DESCRIPTION:Ukrayna Kupası\nStadyum: Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120428-metalurh-donetsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:Metalurh Donetsk 0-0 Karpaty Lviv
+DESCRIPTION:Ukrayna Kupası\nMetalurh Donetsk won 7–6 on penalties.
+LOCATION:Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120506-metalurh-donetsk-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Final | 🏟️ | Shakhtar Don
+ etsk 🇺🇦
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Ukrayna Kupası\nStadyum: NS
+ C Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120506-metalurh-donetsk-shakhtar-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120506T163000Z
+DTEND:20120506T181500Z
+SUMMARY:Metalurh Donetsk 1-2 Shakhtar Donetsk
+DESCRIPTION:Ukrayna Kupası
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120922-chornomorets-odesa-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120922
+DTEND;VALUE=DATE:20120923
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Son 32 turu | ✈️ | Chornom
+ orets Odesa 🇺🇦
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Ukrayna Kupası\nStadyum: Ch
+ ornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120922-chornomorets-odesa-metalurh-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120922T160000Z
+DTEND:20120922T174500Z
+SUMMARY:Chornomorets Odesa 2-0 Metalurh Donetsk
+DESCRIPTION:Ukrayna Kupası
+LOCATION:Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-dynamo-kyiv-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Son 32 turu | ✈️ | Dynamo 
+ Kyiv 🇺🇦
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Ukrayna Kupası\nStadyum: NS
+ C Olimpiyskyi\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-dynamo-kyiv-metalurh-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T160000Z
+DTEND:20130925T174500Z
+SUMMARY:Dynamo Kyiv 3-2 Metalurh Donetsk
+DESCRIPTION:Ukrayna Kupası
+LOCATION:NSC Olimpiyskyi\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-fc-poltava-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:METALURH DONETSK | Ukrayna Kupası | Son 32 turu | ✈️ | FC Polt
+ ava 🇺🇦
+DESCRIPTION:Başlama: 15:30 (Europe/Madrid) · Ukrayna Kupası\nStadyum: Lo
+ komotov\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-fc-poltava-metalurh-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T133000Z
+DTEND:20140823T151500Z
+SUMMARY:FC Poltava 2-1 Metalurh Donetsk
+DESCRIPTION:Ukrayna Kupası
+LOCATION:Lokomotov\, Poltava
+END:VEVENT
+END:VCALENDAR

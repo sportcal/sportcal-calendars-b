@@ -7,8 +7,276 @@ X-WR-CALNAME:Bangor · Кубок Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20121208-bangor-crumlin-star-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:BANGOR | Кубок Northern Ireland | Четвёртый раун
+ д | 🏟️ | Crumlin Star 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-bangor-crumlin-star@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Bangor 3-0 Crumlin Star
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-ballyclare-comrades-bangor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:BANGOR | Кубок Northern Ireland | Пятый раунд | ✈
+ ️ | Ballyclare Comrades 🇬🇧
+DESCRIPTION:Кубок Northern Ireland\nСтадион: Dixon Park\, Bally
+ clare
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130112-ballyclare-comrades-bangor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130112
+DTEND;VALUE=DATE:20130113
+SUMMARY:Ballyclare Comrades 2-3 Bangor
+DESCRIPTION:Кубок Northern Ireland
+LOCATION:Dixon Park\, Ballyclare
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130209-bangor-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130209
+DTEND;VALUE=DATE:20130210
+SUMMARY:BANGOR | Кубок Northern Ireland | Шестой раунд | 
+ 🏟️ | Glentoran 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130209-bangor-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130209
+DTEND;VALUE=DATE:20130210
+SUMMARY:Bangor 2-5 Glentoran
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-bangor-knockbreda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:BANGOR | Кубок Northern Ireland | Четвёртый раун
+ д | 🏟️ | Knockbreda 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-bangor-knockbreda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Bangor 5-2 Knockbreda
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-bangor-glebe-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140111
+DTEND;VALUE=DATE:20140112
+SUMMARY:BANGOR | Кубок Northern Ireland | Пятый раунд | 🏟
+ ️ | Glebe Rangers 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Northern Irel
+ and\nСтадион: Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140111-bangor-glebe-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140111T150000Z
+DTEND:20140111T164500Z
+SUMMARY:Bangor 7-1 Glebe Rangers
+DESCRIPTION:Кубок Northern Ireland
+LOCATION:Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140208-warrenpoint-town-bangor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140208
+DTEND;VALUE=DATE:20140209
+SUMMARY:BANGOR | Кубок Northern Ireland | Шестой раунд | 
+ ✈️ | Warrenpoint Town 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Northern Irel
+ and\nСтадион: Milltown\, Warrenpoint
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140208-warrenpoint-town-bangor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140208T150000Z
+DTEND:20140208T164500Z
+SUMMARY:Warrenpoint Town 0-0 Bangor
+DESCRIPTION:Кубок Northern Ireland
+LOCATION:Milltown\, Warrenpoint
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140217-bangor-warrenpoint-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140217
+DTEND;VALUE=DATE:20140218
+SUMMARY:BANGOR | Кубок Northern Ireland | Replays | 🏟️ | Warrenpo
+ int Town 🇬🇧
+DESCRIPTION:Начало: 20:45 (Europe/Madrid) · Кубок Northern Irel
+ and\nСтадион: Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140217-bangor-warrenpoint-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140217T194500Z
+DTEND:20140217T213000Z
+SUMMARY:Bangor 1-0 Warrenpoint Town
+DESCRIPTION:Кубок Northern Ireland
+LOCATION:Clandeboye Park\, Bangor
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140301-queen-s-university-bangor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140301
+DTEND;VALUE=DATE:20140302
+SUMMARY:BANGOR | Кубок Northern Ireland | Четвертьфиналы
+  | ✈️ | Queen's University 🇬🇧
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Кубок Northern Irel
+ and\nСтадион: Upper Malone\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20140301-queen-s-university-bangor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140301T150000Z
+DTEND:20140301T164500Z
+SUMMARY:Queen's University 3-2 Bangor
+DESCRIPTION:Кубок Northern Ireland
+LOCATION:Upper Malone\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-bangor-dergview-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:BANGOR | Кубок Northern Ireland | Пятый раунд | 🏟
+ ️ | Dergview 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240106-bangor-dergview@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:Bangor 3-1 Dergview
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240203-portadown-bangor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+SUMMARY:BANGOR | Кубок Northern Ireland | Шестой раунд | 
+ ✈️ | Portadown 🇬🇧
+DESCRIPTION:Кубок Northern Ireland\nСтадион: Shamrock Park\, Po
+ rtadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240203-portadown-bangor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+SUMMARY:Portadown 2-1 Bangor
+DESCRIPTION:Кубок Northern Ireland
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-bangor-newington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:BANGOR | Кубок Northern Ireland | Пятый раунд | 🏟
+ ️ | Newington 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250104-bangor-newington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:Bangor 2-1 Newington
+DESCRIPTION:Кубок Northern Ireland\nПосле дополнитель
+ ного времени.
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-bangor-annagh-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:BANGOR | Кубок Northern Ireland | Шестой раунд | 
+ 🏟️ | Annagh United 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250201-bangor-annagh-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:Bangor 3-0 Annagh United
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250228-bangor-glentoran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:BANGOR | Кубок Northern Ireland | Четвертьфиналы
+  | 🏟️ | Glentoran 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250228-bangor-glentoran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:Bangor 3-1 Glentoran
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250329-bangor-dungannon-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:BANGOR | Кубок Northern Ireland | Полуфиналы | 🏟
+ ️ | Dungannon Swifts 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250329-bangor-dungannon-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:Bangor 0-2 Dungannon Swifts
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260110-linfield-bangor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:BANGOR | Кубок Northern Ireland | Пятый раунд | ✈
+ ️ | Linfield 🇬🇧
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260110-linfield-bangor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Linfield 1-0 Bangor
+DESCRIPTION:Кубок Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20270109-rathfriland-rangers-bangor-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BANGOR | Кубок Northern Ireland | Шестой раунд | 
@@ -18,7 +286,7 @@ DESCRIPTION:Время ожидает подтверждения · Куб
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-rathfriland-rangers-bangor@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Rathfriland Rangers - Bangor · TBD

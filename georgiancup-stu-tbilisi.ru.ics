@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STU Tbilisi · Кубок Грузия
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20120829-dinamo-tbilisi-stu-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:STU TBILISI | Кубок Грузия | First Legs | ✈️ | Dinam
+ o Tbilisi 🇬🇪
+DESCRIPTION:Начало: 12:00 (Europe/Madrid) · Кубок Грузия\
+ nСтадион: Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-dinamo-tbilisi-stu-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T100000Z
+DTEND:20120829T114500Z
+SUMMARY:Dinamo Tbilisi 8-0 STU Tbilisi
+DESCRIPTION:Кубок Грузия
+LOCATION:Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-stu-tbilisi-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:STU TBILISI | Кубок Грузия | Second Legs | 🏟️ | Din
+ amo Tbilisi 🇬🇪
+DESCRIPTION:Начало: 10:30 (Europe/Madrid) · Кубок Грузия\
+ nСтадион: Dinamos Dighmis Satsvrtneli Baza\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-stu-tbilisi-dinamo-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:STU Tbilisi 1-6 Dinamo Tbilisi
+DESCRIPTION:Кубок Грузия
+LOCATION:Dinamos Dighmis Satsvrtneli Baza\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130821-sioni-bolnisi-stu-tbilisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:STU TBILISI | Кубок Грузия | First legs | ✈️ | Sioni
+  Bolnisi 🇬🇪
+DESCRIPTION:Кубок Грузия\nСтадион: Tamaz Stepania Stadium
+ \, Bolnisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130821-sioni-bolnisi-stu-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:Sioni Bolnisi 6-1 STU Tbilisi
+DESCRIPTION:Кубок Грузия
+LOCATION:Tamaz Stepania Stadium\, Bolnisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-stu-tbilisi-sioni-bolnisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:STU TBILISI | Кубок Грузия | Second legs | 🏟️ | Sio
+ ni Bolnisi 🇬🇪
+DESCRIPTION:Кубок Грузия\nСтадион: Stadioni Tamaz Stepani
+ a\, Bolnisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-stu-tbilisi-sioni-bolnisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:STU Tbilisi 2-5 Sioni Bolnisi
+DESCRIPTION:Кубок Грузия
+LOCATION:Stadioni Tamaz Stepania\, Bolnisi
+END:VEVENT
+END:VCALENDAR

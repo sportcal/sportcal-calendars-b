@@ -7,8 +7,46 @@ X-WR-CALNAME:Wiltz 71 · جام لوکزامبورگ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20231001-jeunesse-junglinster-wiltz-71-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:WILTZ 71 | جام لوکزامبورگ | دور دوم | ✈️ | J
+ eunesse Junglinster 🇱🇺
+DESCRIPTION:جام لوکزامبورگ\nورزشگاه: Terrain Route de L
+ uxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-jeunesse-junglinster-wiltz-71@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Jeunesse Junglinster 0-4 Wiltz 71
+DESCRIPTION:جام لوکزامبورگ
+LOCATION:Terrain Route de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-jeunesse-canach-wiltz-71-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:WILTZ 71 | جام لوکزامبورگ | مرحله یک‌شانز
+ دهم نهایی | ✈️ | Jeunesse Canach 🇱🇺
+DESCRIPTION:جام لوکزامبورگ\nورزشگاه: Stade Rue de Lenni
+ ngen
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-jeunesse-canach-wiltz-71@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:Jeunesse Canach 4-3 Wiltz 71
+DESCRIPTION:جام لوکزامبورگ\nپس از وقت اضافه.
+LOCATION:Stade Rue de Lenningen
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:WILTZ 71 | جام لوکزامبورگ | دور دوم | ✈️ | S
@@ -18,7 +56,7 @@ DESCRIPTION:جام لوکزامبورگ\nورزشگاه: Stade Norbert Hüb
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
@@ -27,7 +65,7 @@ LOCATION:Stade Norbert Hübsch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WILTZ 71 | جام لوکزامبورگ | مرحله یک‌شانز
@@ -36,7 +74,7 @@ DESCRIPTION:جام لوکزامبورگ\nورزشگاه: Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
@@ -45,7 +83,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:WILTZ 71 | جام لوکزامبورگ | مرحله یک‌هشتم
@@ -54,7 +92,7 @@ DESCRIPTION:جام لوکزامبورگ\nورزشگاه: Stade John Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Mondorf-les-Bains 4-3 Wiltz 71

@@ -7,8 +7,726 @@ X-WR-CALNAME:Sumgayit · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Premier League.
 X-SPORTCAL-COMBINED:azerbaijancup,premierleagueaz
 BEGIN:VEVENT
+UID:azerbaijancup-20131204-baku-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | ✈️ | Baku 🇦🇿
+DESCRIPTION:Başlama: 10:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Tofik Bakhramov Stadium Training Ground\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20131204-baku-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T090000Z
+DTEND:20131204T104500Z
+SUMMARY:Baku 2-1 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Tofik Bakhramov Stadium Training Ground\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20141203-sumgayit-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | 🏟️ | Baku 🇦
+ 🇿
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20141203-sumgayit-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T110000Z
+DTEND:20141203T124500Z
+SUMMARY:Sumgayit 0-0 Baku
+DESCRIPTION:Azerbaycan Kupası\nBaku won 4–3 on penalties.
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151202-neftchala-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | ✈️ | Neftchala 
+ 🇦🇿
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Nariman Narimanov Stadium\, Neftçala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151202-neftchala-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T100000Z
+DTEND:20151202T114500Z
+SUMMARY:Neftchala 0-1 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Nariman Narimanov Stadium\, Neftçala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20160302-qarabag-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Qaraba
+ ğ 🇦🇿
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Azersun Arena 1\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20160302-qarabag-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160302T130000Z
+DTEND:20160302T144500Z
+SUMMARY:Qarabağ 2-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Azersun Arena 1\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20160309-sumgayit-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160309
+DTEND;VALUE=DATE:20160310
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Qaraba
+ ğ 🇦🇿
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20160309-sumgayit-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160309T110000Z
+DTEND:20160309T124500Z
+SUMMARY:Sumgayit 1-4 Qarabağ
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161202-moik-baku-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161202
+DTEND;VALUE=DATE:20161203
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | ✈️ | MOIK Baku 
+ 🇦🇿
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161202-moik-baku-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161202T100000Z
+DTEND:20161202T114500Z
+SUMMARY:MOIK Baku 0-2 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161213-qarabag-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161213
+DTEND;VALUE=DATE:20161214
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Qaraba
+ ğ 🇦🇿
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Azersun Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161213-qarabag-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161213T140000Z
+DTEND:20161213T154500Z
+SUMMARY:Qarabağ 6-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Azersun Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161221-sumgayit-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161221
+DTEND;VALUE=DATE:20161222
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Qaraba
+ ğ 🇦🇿
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161221-sumgayit-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161221T110000Z
+DTEND:20161221T124500Z
+SUMMARY:Sumgayit 2-5 Qarabağ
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-sumgayit-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | 🏟️ | Sabah 🇦
+ 🇿
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumgayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-sumgayit-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T120000Z
+DTEND:20171129T134500Z
+SUMMARY:Sumgayit 3-0 Sabah
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumgayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171211-qarabag-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171211
+DTEND;VALUE=DATE:20171212
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Qaraba
+ ğ 🇦🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Azersun Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171211-qarabag-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171211T150000Z
+DTEND:20171211T164500Z
+SUMMARY:Qarabağ 2-1 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Azersun Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171215-sumgayit-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171215
+DTEND;VALUE=DATE:20171216
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Qaraba
+ ğ 🇦🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171215-sumgayit-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171215T150000Z
+DTEND:20171215T164500Z
+SUMMARY:Sumgayit 2-0 Qarabağ
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20180412-kesla-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180412
+DTEND;VALUE=DATE:20180413
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Yarı finaller | ✈️ | Keşla 
+ 🇦🇿
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Inter Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20180412-kesla-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180412T120000Z
+DTEND:20180412T134500Z
+SUMMARY:Keşla 1-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Inter Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20180418-sumgayit-kesla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Yarı finaller | 🏟️ | Keşla 
+ 🇦🇿
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20180418-sumgayit-kesla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T130000Z
+DTEND:20180418T144500Z
+SUMMARY:Sumgayit 1-1 Keşla
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-qaradag-lokbatan-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Birinci tur | ✈️ | Qaradağ Lö
+ kbatan 🇦🇿
+DESCRIPTION:Başlama: 10:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Lökbatan Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-qaradag-lokbatan-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181206T093000Z
+DTEND:20181206T111500Z
+SUMMARY:Qaradağ Lökbatan 0-4 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Lökbatan Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181215-neftchi-baku-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181215
+DTEND;VALUE=DATE:20181216
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Neftchi
+  Baku 🇦🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181215-neftchi-baku-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181215T150000Z
+DTEND:20181215T164500Z
+SUMMARY:Neftchi Baku 0-2 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181219-sumgayit-neftchi-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Neftch
+ i Baku 🇦🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181219-sumgayit-neftchi-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T150000Z
+DTEND:20181219T164500Z
+SUMMARY:Sumgayit 0-1 Neftchi Baku
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20190423-sumgayit-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190423
+DTEND;VALUE=DATE:20190424
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Yarı finaller | 🏟️ | Zira 
+ 🇦🇿
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20190423-sumgayit-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190423T143000Z
+DTEND:20190423T161500Z
+SUMMARY:Sumgayit 0-0 Zira
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20190501-zira-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Yarı finaller | ✈️ | Zira 🇦
+ 🇿
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20190501-zira-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Zira 3-3 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Dalga Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20190519-gabala-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190519
+DTEND;VALUE=DATE:20190520
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Final | ✈️ | Gabala 🇦🇿
+DESCRIPTION:Başlama: 14:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Nakhchivan City Stadium\, Nakhchivan
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20190519-gabala-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190519T123000Z
+DTEND:20190519T141500Z
+SUMMARY:Gabala 1-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Nakhchivan City Stadium\, Nakhchivan
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210201-sumgayit-sabail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210201
+DTEND;VALUE=DATE:20210202
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Sabail
+  🇦🇿
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210201-sumgayit-sabail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210201T120000Z
+DTEND:20210201T134500Z
+SUMMARY:Sumgayit 0-1 Sabail
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210206-sabail-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210206
+DTEND;VALUE=DATE:20210207
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Sabail 
+ 🇦🇿
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Bayil Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210206-sabail-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210206T140000Z
+DTEND:20210206T154500Z
+SUMMARY:Sabail 1-2 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Bayil Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210421-sumgayit-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Yarı finaller | 🏟️ | Qarabağ
+  🇦🇿
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210421-sumgayit-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210421T163000Z
+DTEND:20210421T181500Z
+SUMMARY:Sumgayit 0-0 Qarabağ
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumqayit
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210429-qarabag-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210429
+DTEND;VALUE=DATE:20210430
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Yarı finaller | ✈️ | Qarabağ 
+ 🇦🇿
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210429-qarabag-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210429T130000Z
+DTEND:20210429T144500Z
+SUMMARY:Qarabağ 0-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası\nSumgayit won 5–4 on penalties.
+LOCATION:Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210524-sumgayit-kesla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210524
+DTEND;VALUE=DATE:20210525
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Final | 🏟️ | Keşla 🇦🇿
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210524-sumgayit-kesla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210524T153000Z
+DTEND:20210524T171500Z
+SUMMARY:Sumgayit 1-2 Keşla
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220202-sumgayit-gabala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220202
+DTEND;VALUE=DATE:20220203
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Gabala
+  🇦🇿
+DESCRIPTION:Başlama: 16:15 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220202-sumgayit-gabala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220202T151500Z
+DTEND:20220202T170000Z
+SUMMARY:Sumgayit 0-1 Gabala
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220213-gabala-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220213
+DTEND;VALUE=DATE:20220214
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Gabala 
+ 🇦🇿
+DESCRIPTION:Başlama: 12:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Gabala City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20220213-gabala-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220213T110000Z
+DTEND:20220213T124500Z
+SUMMARY:Gabala 1-1 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Gabala City Stadium\, Qabala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-kapaz-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221123
+DTEND;VALUE=DATE:20221124
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Birinci tur | ✈️ | Kapaz 🇦
+ 🇿
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-kapaz-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221123T100000Z
+DTEND:20221123T114500Z
+SUMMARY:Kapaz 1-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231129-lerik-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231129
+DTEND;VALUE=DATE:20231130
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | ✈️ | Lerik 🇦
+ 🇿
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231129-lerik-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231129T140000Z
+DTEND:20231129T154500Z
+SUMMARY:Lerik 0-6 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231218-sumgayit-karvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231218
+DTEND;VALUE=DATE:20231219
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Last 16 | 🏟️ | Karvan 🇦🇿
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231218-sumgayit-karvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231218T130000Z
+DTEND:20231218T144500Z
+SUMMARY:Sumgayit 3-1 Karvan
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240131-sumgayit-neftci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240131
+DTEND;VALUE=DATE:20240201
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Neftç
+ i 🇦🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240131-sumgayit-neftci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240131T150000Z
+DTEND:20240131T164500Z
+SUMMARY:Sumgayit 2-3 Neftçi
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240209-neftci-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240209
+DTEND;VALUE=DATE:20240210
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Neftçi
+  🇦🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20240209-neftci-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240209T150000Z
+DTEND:20240209T164500Z
+SUMMARY:Neftçi 1-1 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Neftçi Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241204-sumgayit-moik-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Last 16 | 🏟️ | MOIK Baku 🇦
+ 🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241204-sumgayit-moik-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T150000Z
+DTEND:20241204T164500Z
+SUMMARY:Sumgayit 3-1 MOIK Baku
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-sabah-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Sabah 
+ 🇦🇿
+DESCRIPTION:Başlama: 15:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250205-sabah-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250205T143000Z
+DTEND:20250205T161500Z
+SUMMARY:Sabah 0-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Bank Respublika Arena\, Masazır
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250227-sumgayit-sabah-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Sabah 
+ 🇦🇿
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20250227-sumgayit-sabah@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T153000Z
+DTEND:20250227T171500Z
+SUMMARY:Sumgayit 0-4 Sabah
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-zagatala-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | ✈️ | Zagatala 🇦
+ 🇿
+DESCRIPTION:Başlama: 11:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  City Stadium\, Zaqatala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-zagatala-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T100000Z
+DTEND:20251029T114500Z
+SUMMARY:Zagatala 0-3 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:City Stadium\, Zaqatala
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251204-difai-agsu-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Last 16 | ✈️ | Difai Ağsu 🇦
+ 🇿
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251204-difai-agsu-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251204T150000Z
+DTEND:20251204T164500Z
+SUMMARY:Difai Ağsu 1-3 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260204-sumgayit-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | 🏟️ | Zira 
+ 🇦🇿
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260204-sumgayit-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260204T130000Z
+DTEND:20260204T144500Z
+SUMMARY:Sumgayit 0-0 Zira
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260303-zira-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:SUMGAYIT | Azerbaycan Kupası | Çeyrek finaller | ✈️ | Zira 
+ 🇦🇿
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
+  Zira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260303-zira-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260303T120000Z
+DTEND:20260303T134500Z
+SUMMARY:Zira 2-0 Sumgayit
+DESCRIPTION:Azerbaycan Kupası
+LOCATION:Zira Olympic Sport Complex Stadium\, Zirə
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueaz-20260816-sumgayit-neftci-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H1 | 🏟️ | Neftçi 🇦🇿
@@ -16,7 +734,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260816-sumgayit-neftci@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Sumgayit 1-3 Neftçi
@@ -25,7 +743,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260831-sumgayit-qarabag-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H3 | 🏟️ | Qarabağ 🇦🇿
@@ -33,7 +751,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260831-sumgayit-qarabag@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Sumgayit 0-1 Qarabağ
@@ -42,7 +760,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260906-turan-tovuz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H4 | ✈️ | Turan Tovuz 🇦
@@ -51,7 +769,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260906-turan-tovuz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Turan Tovuz 2-1 Sumgayit
@@ -60,7 +778,7 @@ LOCATION:City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260912-sumgayit-shamakhi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H5 | 🏟️ | Shamakhi 🇦🇿
@@ -68,7 +786,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260912-sumgayit-shamakhi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Sumgayit 1-1 Shamakhi
@@ -77,7 +795,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260920-kapaz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H6 | ✈️ | Kapaz 🇦🇿
@@ -85,7 +803,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20260920-kapaz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kapaz 1-1 Sumgayit
@@ -94,7 +812,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261010-sumgayit-qabala-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H7 | 🏟️ | Qabala 🇦🇿
@@ -102,7 +820,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261010-sumgayit-qabala@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Sumgayit 4-1 Qabala
@@ -111,7 +829,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261016-sumgayit-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H8 | 🏟️ | Araz-Naxçıvan 
@@ -120,7 +838,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261016-sumgayit-araz-naxc-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Sumgayit 2-1 Araz-Naxçıvan
@@ -129,7 +847,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261023-zira-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H9 | ✈️ | Zira 🇦🇿
@@ -138,7 +856,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: Zira Olympic Sport Complex St
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261023-zira-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Zira 3-2 Sumgayit
@@ -147,7 +865,7 @@ LOCATION:Zira Olympic Sport Complex Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261027-kur-araz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:SUMGAYIT | Azerbaycan Kupası | Ikinci tur | ✈️ | Kür-Araz 
@@ -157,7 +875,7 @@ DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261027-kur-araz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T130000Z
 DTEND:20261027T144500Z
 SUMMARY:Kür-Araz 0-11 Sumgayit
@@ -166,7 +884,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261102-sumgayit-shafa-baku-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H10 | 🏟️ | Shafa Baku 🇦
@@ -175,7 +893,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261102-sumgayit-shafa-baku@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Sumgayit 1-1 Shafa Baku
@@ -184,7 +902,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261108-imishli-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H11 | ✈️ | Imishli 🇦🇿
@@ -192,7 +910,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261108-imishli-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Imishli 0-0 Sumgayit
@@ -201,7 +919,7 @@ LOCATION:City Stadium\, Yevlakh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261120-sumgayit-sabah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H12 | 🏟️ | Sabah 🇦🇿
@@ -209,7 +927,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261120-sumgayit-sabah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Sumgayit 1-5 Sabah
@@ -218,7 +936,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261129-qarabag-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H13 | ✈️ | Qarabağ 🇦🇿
@@ -226,7 +944,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261129-qarabag-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Qarabağ 4-2 Sumgayit
@@ -235,7 +953,7 @@ LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261202-sumgayit-qarabag-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:SUMGAYIT | Azerbaycan Kupası | Last 16 | 🏟️ | Qarabağ 🇦
@@ -245,7 +963,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Azerbaycan Kupası\nStadyum:
 END:VEVENT
 BEGIN:VEVENT
 UID:azerbaijancup-20261202-sumgayit-qarabag@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T150000Z
 DTEND:20261202T164500Z
 SUMMARY:Sumgayit 2-3 Qarabağ
@@ -254,7 +972,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261206-sumgayit-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H14 | 🏟️ | Turan Tovuz 🇦
@@ -263,7 +981,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261206-sumgayit-turan-tovuz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Sumgayit 1-2 Turan Tovuz
@@ -272,7 +990,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261211-shamakhi-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H15 | ✈️ | Shamakhi 🇦🇿
@@ -280,7 +998,7 @@ DESCRIPTION:Azerbaycan Premier Ligi\nStadyum: ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261211-shamakhi-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Shamakhi 0-3 Sumgayit
@@ -289,7 +1007,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261217-sabah-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H2 | ✈️ | Sabah 🇦🇿
@@ -297,7 +1015,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261217-sabah-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Sabah - Sumgayit · TBD
@@ -307,7 +1025,7 @@ LOCATION:Bank Respublika Arena\, Masazır
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261222-sumgayit-kapaz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H16 | 🏟️ | Kapaz 🇦🇿
@@ -315,7 +1033,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20261222-sumgayit-kapaz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Sumgayit - Kapaz · TBD
@@ -325,7 +1043,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270122-qabala-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H17 | ✈️ | Qabala 🇦🇿
@@ -333,7 +1051,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270122-qabala-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Qabala - Sumgayit · TBD
@@ -343,7 +1061,7 @@ LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-araz-naxc-van-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H18 | ✈️ | Araz-Naxçıvan 
@@ -352,7 +1070,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270130-araz-naxc-van-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Araz-Naxçıvan - Sumgayit · TBD
@@ -362,7 +1080,7 @@ LOCATION:City Stadium\, Shamkir
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-sumgayit-zira-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H19 | 🏟️ | Zira 🇦🇿
@@ -370,7 +1088,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270206-sumgayit-zira@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Sumgayit - Zira · TBD
@@ -380,7 +1098,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-shafa-baku-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H20 | ✈️ | Shafa Baku 🇦
@@ -389,7 +1107,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270213-shafa-baku-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Shafa Baku - Sumgayit · TBD
@@ -399,7 +1117,7 @@ LOCATION:Kapital Bank Arena\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-sumgayit-imishli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H21 | 🏟️ | Imishli 🇦🇿
@@ -407,7 +1125,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270220-sumgayit-imishli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Sumgayit - Imishli · TBD
@@ -417,7 +1135,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-neftci-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H22 | ✈️ | Neftçi 🇦🇿
@@ -425,7 +1143,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270227-neftci-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Neftçi - Sumgayit · TBD
@@ -435,7 +1153,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-sumgayit-sabah-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H23 | 🏟️ | Sabah 🇦🇿
@@ -443,7 +1161,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270306-sumgayit-sabah@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Sumgayit - Sabah · TBD
@@ -453,7 +1171,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-kapaz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H24 | ✈️ | Kapaz 🇦🇿
@@ -461,7 +1179,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270313-kapaz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Kapaz - Sumgayit · TBD
@@ -471,7 +1189,7 @@ LOCATION:City Stadium\, Ganja
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-sumgayit-araz-naxc-van-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H25 | 🏟️ | Araz-Naxçıvan 
@@ -480,7 +1198,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270320-sumgayit-araz-naxc-van@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Sumgayit - Araz-Naxçıvan · TBD
@@ -490,7 +1208,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-qabala-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H26 | ✈️ | Qabala 🇦🇿
@@ -498,7 +1216,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270403-qabala-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Qabala - Sumgayit · TBD
@@ -508,7 +1226,7 @@ LOCATION:City Stadium\, Qabala
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-sumgayit-shafa-baku-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H27 | 🏟️ | Shafa Baku 🇦
@@ -517,7 +1235,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270410-sumgayit-shafa-baku@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sumgayit - Shafa Baku · TBD
@@ -527,7 +1245,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-qarabag-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H28 | ✈️ | Qarabağ 🇦🇿
@@ -535,7 +1253,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270417-qarabag-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Qarabağ - Sumgayit · TBD
@@ -545,7 +1263,7 @@ LOCATION:Azersun Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-sumgayit-imishli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H29 | 🏟️ | Imishli 🇦🇿
@@ -553,7 +1271,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270424-sumgayit-imishli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Sumgayit - Imishli · TBD
@@ -563,7 +1281,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-neftci-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H30 | ✈️ | Neftçi 🇦🇿
@@ -571,7 +1289,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270501-neftci-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Neftçi - Sumgayit · TBD
@@ -581,7 +1299,7 @@ LOCATION:Neftçi Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-sumgayit-zira-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H31 | 🏟️ | Zira 🇦🇿
@@ -589,7 +1307,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270508-sumgayit-zira@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Sumgayit - Zira · TBD
@@ -599,7 +1317,7 @@ LOCATION:City Stadium\, Sumgait
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-shamakhi-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H32 | ✈️ | Shamakhi 🇦🇿
@@ -607,7 +1325,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270515-shamakhi-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Shamakhi - Sumgayit · TBD
@@ -617,7 +1335,7 @@ LOCATION:ASK Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-turan-tovuz-sumgayit-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:SUMGAYIT | Belarus Premier Ligi | H33 | ✈️ | Turan Tovuz 🇦
@@ -626,7 +1344,7 @@ DESCRIPTION:Saat onay bekliyor · Azerbaycan Premier Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueaz-20270522-turan-tovuz-sumgayit@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Turan Tovuz - Sumgayit · TBD

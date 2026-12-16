@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Imereti Khoni · Gürcistan Kupası
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20120829-baia-zugdidi-imereti-khoni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:IMERETI KHONI | Gürcistan Kupası | First Legs | ✈️ | Baia Zug
+ didi 🇬🇪
+DESCRIPTION:Başlama: 11:30 (Europe/Madrid) · Gürcistan Kupası\nStadyum:
+  Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-baia-zugdidi-imereti-khoni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T093000Z
+DTEND:20120829T111500Z
+SUMMARY:Baia Zugdidi 4-1 Imereti Khoni
+DESCRIPTION:Gürcistan Kupası
+LOCATION:Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-imereti-khoni-baia-zugdidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:IMERETI KHONI | Gürcistan Kupası | Second Legs | 🏟️ | Baia Z
+ ugdidi 🇬🇪
+DESCRIPTION:Başlama: 10:30 (Europe/Madrid) · Gürcistan Kupası\nStadyum:
+  Tsentraluri Stadioni\, Khoni
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-imereti-khoni-baia-zugdidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:Imereti Khoni 2-3 Baia Zugdidi
+DESCRIPTION:Gürcistan Kupası
+LOCATION:Tsentraluri Stadioni\, Khoni
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-fc-zugdidi-imereti-khoni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:IMERETI KHONI | Gürcistan Kupası | First legs | ✈️ | FC Zugdi
+ di 🇬🇪
+DESCRIPTION:Gürcistan Kupası\nStadyum: Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-fc-zugdidi-imereti-khoni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:FC Zugdidi 2-1 Imereti Khoni
+DESCRIPTION:Gürcistan Kupası
+LOCATION:Baias satsvrtneli Baza\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-imereti-khoni-fc-zugdidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:IMERETI KHONI | Gürcistan Kupası | Second legs | 🏟️ | FC Zug
+ didi 🇬🇪
+DESCRIPTION:Gürcistan Kupası\nStadyum: Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-imereti-khoni-fc-zugdidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:Imereti Khoni 0-0 FC Zugdidi
+DESCRIPTION:Gürcistan Kupası
+LOCATION:Tsentraluri Stadioni\, Martvili
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160815-skuri-tsalenjikha-imereti-khoni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160815
+DTEND;VALUE=DATE:20160816
+SUMMARY:IMERETI KHONI | Gürcistan Kupası | Ön eleme turu | ✈️ | Skur
+ i Tsalenjikha 🇬🇪
+DESCRIPTION:Gürcistan Kupası\nStadyum: Stadioni Sasha Kvaratskhelia\, Tsa
+ lenjikha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160815-skuri-tsalenjikha-imereti-khoni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160815
+DTEND;VALUE=DATE:20160816
+SUMMARY:Skuri Tsalenjikha 0-2 Imereti Khoni
+DESCRIPTION:Gürcistan Kupası
+LOCATION:Stadioni Sasha Kvaratskhelia\, Tsalenjikha
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-imereti-khoni-sioni-bolnisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:IMERETI KHONI | Gürcistan Kupası | Birinci tur | 🏟️ | Sioni 
+ Bolnisi 🇬🇪
+DESCRIPTION:Gürcistan Kupası\nStadyum: Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-imereti-khoni-sioni-bolnisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:Imereti Khoni 1-2 Sioni Bolnisi
+DESCRIPTION:Gürcistan Kupası
+LOCATION:Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,376 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swindon Town · كأس الاتحاد الإنجليزي لل
+ سيدات
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-chichester-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | ✈️ | Chichester City 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Oaklands Park\, Chichester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-chichester-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Chichester City 1-4 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Oaklands Park\, Chichester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-exeter-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Exeter City 2-3 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Coach Road\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Third round proper | 🏟️ | Gillingham 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Swindon Town 0-1 Gillingham
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-larkhall-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | ✈️ | Larkhall Athletic 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: The Plain Ham Ground\, Larkhall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-larkhall-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Larkhall Athletic 0-0 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nSwindo
+ n Town won 5–4 on penalties.
+LOCATION:The Plain Ham Ground\, Larkhall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-swindon-town-carshalton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | 🏟️ | Carshalton Athletic 🇬🇧
+DESCRIPTION:الموعد بانتظار التأكيد · كأس الاتح
+ اد الإنجليزي للسيدات
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-swindon-town-carshalton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Swindon Town - Carshalton Athletic · TBD
+DESCRIPTION:بانتظار التأكيد: موعد الانطلاق غير
+  رسمي بعد. · كأس الاتحاد الإنجليزي للسيدا
+ ت
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | ✈️ | Actonians 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-actonians-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Actonians 0-1 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Brunel University\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-swindon-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | 🏟️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: New Gerard Buxton Sports Ground\, Royal Wootton Bassett
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160124-swindon-town-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:Swindon Town 1-4 Tottenham Hotspur
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:New Gerard Buxton Sports Ground\, Royal Wootton Bassett
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161211-southampton-women-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | ✈️ | Southampton Women 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161211-southampton-women-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:Southampton Women 2-0 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | ✈️ | Brislington 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Brislington Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Brislington 3-2 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Brislington Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-southampton-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | ✈️ | Southampton 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-southampton-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Southampton 1-0 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Testwood Stadium\, Totton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-swindon-town-frampton-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | 🏟️ | Frampton Rangers 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Sem Stadium\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-swindon-town-frampton-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Swindon Town 3-0 Frampton Rangers
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Sem Stadium\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | 🏟️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-swindon-town-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Swindon Town 0-3 Plymouth Argyle
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-swindon-town-sherborne-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | 🏟️ | Sherborne Town 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: Foundation Park\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-swindon-town-sherborne-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Swindon Town 6-0 Sherborne Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Foundation Park\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-swindon-town-afc-bournemouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | 🏟️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات\nالم
+ لعب: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-swindon-town-afc-bournemouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Swindon Town 1-2 AFC Bournemouth
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-gwalia-united-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | ✈️ | Gwalia United 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: Newport Stadium\
+ , Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-gwalia-united-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Gwalia United 4-1 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Newport Stadium\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  First round proper | 🏟️ | Dulwich Hamlet 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: County Ground\, 
+ Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-swindon-town-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Swindon Town 1-0 Dulwich Hamlet
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Second round proper | ✈️ | Oxford City 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: Court Place Farm
+ \, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-oxford-city-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T150000Z
+DTEND:20251123T164500Z
+SUMMARY:Oxford City 0-3 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:Court Place Farm\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leafield-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  Third round proper | ✈️ | Leafield Athletic 🇬🇧
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: The Dominos Aren
+ a\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leafield-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T150000Z
+DTEND:20251214T164500Z
+SUMMARY:Leafield Athletic 2-3 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:The Dominos Arena\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-charlton-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:SWINDON | كأس الاتحاد الإنجليزي للسيدات |
+  الدور الرابع | ✈️ | Charlton Athletic 🇬🇧
+DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
+ تحاد الإنجليزي للسيدات\nالملعب: The Valley\, Cha
+ rlton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20260118-charlton-athletic-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260118T140000Z
+DTEND:20260118T154500Z
+SUMMARY:Charlton Athletic 10-0 Swindon Town
+DESCRIPTION:كأس الاتحاد الإنجليزي للسيدات
+LOCATION:The Valley\, Charlton
+END:VEVENT
+END:VCALENDAR

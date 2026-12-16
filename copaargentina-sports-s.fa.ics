@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sports (S) · کوپا آرژانتینا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131030-defensores-de-salto-sports-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:SPORTS (S) | کوپا آرژانتینا | Regional Preliminary Rou
+ nd I | ✈️ | Defensores de Salto 🇦🇷
+DESCRIPTION:کوپا آرژانتینا\nورزشگاه: Carlos Testa\, Sal
+ to\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-defensores-de-salto-sports-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Defensores de Salto 0-1 Sports (S)
+DESCRIPTION:کوپا آرژانتینا
+LOCATION:Carlos Testa\, Salto\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-sports-s-everton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:SPORTS (S) | کوپا آرژانتینا | Regional Preliminary Rou
+ nd II | 🏟️ | Everton 🇦🇷
+DESCRIPTION:کوپا آرژانتینا\nورزشگاه: Esteban Chiari\, S
+ alto\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-sports-s-everton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Sports (S) 0-0 Everton
+DESCRIPTION:کوپا آرژانتینا\nSports (S) won 4–2 on penalties.
+LOCATION:Esteban Chiari\, Salto\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-sarmiento-a-sports-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:SPORTS (S) | کوپا آرژانتینا | Regional Preliminary Rou
+ nd III | ✈️ | Sarmiento (A) 🇦🇷
+DESCRIPTION:کوپا آرژانتینا\nورزشگاه: Municipal de Ayacu
+ cho\, Ayacucho\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-sarmiento-a-sports-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Sarmiento (A) 3-1 Sports (S)
+DESCRIPTION:کوپا آرژانتینا
+LOCATION:Municipal de Ayacucho\, Ayacucho\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-sports-s-defensores-de-salto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:SPORTS (S) | کوپا آرژانتینا | Round I | 🏟️ | Defe
+ nsores de Salto 🇦🇷
+DESCRIPTION:شروع: 02:00 (Europe/Madrid) · کوپا آرژانتینا\
+ nورزشگاه: Esteban Chiari\, Salto\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-sports-s-defensores-de-salto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141016T000000Z
+DTEND:20141016T014500Z
+SUMMARY:Sports (S) 1-1 Defensores de Salto
+DESCRIPTION:کوپا آرژانتینا\nSports (S) won 4–3 on penalties.
+LOCATION:Esteban Chiari\, Salto\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-sports-s-atletico-camioneros-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141105
+DTEND;VALUE=DATE:20141106
+SUMMARY:SPORTS (S) | کوپا آرژانتینا | Round II | 🏟️ | Atl
+ ético Camioneros 🇦🇷
+DESCRIPTION:شروع: 23:30 (Europe/Madrid) · کوپا آرژانتینا\
+ nورزشگاه: Esteban Chiari\, Salto\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-sports-s-atletico-camioneros@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141105T223000Z
+DTEND:20141106T001500Z
+SUMMARY:Sports (S) 0-0 Atlético Camioneros
+DESCRIPTION:کوپا آرژانتینا\nAtlético Camioneros won 4–2 on 
+ penalties.
+LOCATION:Esteban Chiari\, Salto\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

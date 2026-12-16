@@ -7,8 +7,325 @@ X-WR-CALNAME:Crumlin United · גביע אירלנד
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20110417-st-michael-s-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | ✈️
+  | St. Michael's 🇮🇪
+DESCRIPTION:גביע אירלנד\nאצטדיון: Frank Cooke Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110417-st-michael-s-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:St. Michael's 0-2 Crumlin United
+DESCRIPTION:גביע אירלנד
+LOCATION:Frank Cooke Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-crumlin-united-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שלישי | 
+ 🏟️ | St Patrick's Athletic 🇮🇪
+DESCRIPTION:גביע אירלנד\nאצטדיון: Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-crumlin-united-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Crumlin United 0-3 St Patrick's Athletic
+DESCRIPTION:גביע אירלנד
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120330-crumlin-united-kilbarrack-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120330
+DTEND;VALUE=DATE:20120331
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
+ 🏟️ | Kilbarrack United 🇮🇪
+DESCRIPTION:גביע אירלנד\nאצטדיון: Christian Brothers Schoo
+ l Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120330-crumlin-united-kilbarrack-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120330
+DTEND;VALUE=DATE:20120331
+SUMMARY:Crumlin United 1-0 Kilbarrack United
+DESCRIPTION:גביע אירלנד
+LOCATION:Christian Brothers School Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120527-crumlin-united-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120527
+DTEND;VALUE=DATE:20120528
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | 🏟
+ ️ | St. Patrick's Athletic 🇮🇪
+DESCRIPTION:גביע אירלנד\nאצטדיון: Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120527-crumlin-united-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120527
+DTEND;VALUE=DATE:20120528
+SUMMARY:Crumlin United 0-3 St. Patrick's Athletic
+DESCRIPTION:גביע אירלנד
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160830-dundalk-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160830
+DTEND;VALUE=DATE:20160831
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שלישי | 
+ ✈️ | Dundalk 🇮🇪
+DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20160830-dundalk-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160830T184500Z
+DTEND:20160830T203000Z
+SUMMARY:Dundalk 5-0 Crumlin United
+DESCRIPTION:גביע אירלנד
+LOCATION:Oriel Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170412-crumlin-united-greystones-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
+ 🏟️ | Greystones United 🇮🇪
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Pearse Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170412-crumlin-united-greystones-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170412T190000Z
+DTEND:20170412T204500Z
+SUMMARY:Crumlin United 1-0 Greystones United
+DESCRIPTION:גביע אירלנד
+LOCATION:Pearse Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170521-finn-harps-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170521
+DTEND;VALUE=DATE:20170522
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | ✈️
+  | Finn Harps 🇮🇪
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Finn Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170521-finn-harps-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170521T190000Z
+DTEND:20170521T204500Z
+SUMMARY:Finn Harps 0-1 Crumlin United
+DESCRIPTION:גביע אירלנד
+LOCATION:Finn Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-wexford-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
+ ✈️ | Wexford 🇮🇪
+DESCRIPTION:גביע אירלנד
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170811-wexford-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:Wexford 1-2 Crumlin United
+DESCRIPTION:גביע אירלנד
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170826-crumlin-united-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | 🏟
+ ️ | Dundalk 🇮🇪
+DESCRIPTION:גביע אירלנד
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170826-crumlin-united-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:Crumlin United 1-3 Dundalk
+DESCRIPTION:גביע אירלנד
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-inchicore-athletic-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב מוקדמות 
+ | ✈️ | Inchicore Athletic 🇮🇪
+DESCRIPTION:שריקת פתיחה: 20:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Pearse Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-inchicore-athletic-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180421T180000Z
+DTEND:20180421T194500Z
+SUMMARY:Inchicore Athletic 1-1 Crumlin United
+DESCRIPTION:גביע אירלנד\nInchicore Athletic won 4–3 on penaltie
+ s.
+LOCATION:Pearse Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-crumlin-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
+ 🏟️ | Malahide United 🇮🇪
+DESCRIPTION:שריקת פתיחה: 19:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-crumlin-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190810T170000Z
+DTEND:20190810T184500Z
+SUMMARY:Crumlin United 3-1 Malahide United
+DESCRIPTION:גביע אירלנד
+LOCATION:Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190825-crumlin-united-lucan-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | 🏟
+ ️ | Lucan United 🇮🇪
+DESCRIPTION:שריקת פתיחה: 15:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: CBS Captain's Road\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190825-crumlin-united-lucan-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T130000Z
+DTEND:20190825T144500Z
+SUMMARY:Crumlin United 3-1 Lucan United
+DESCRIPTION:גביע אירלנד
+LOCATION:CBS Captain's Road\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190916-crumlin-united-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190916
+DTEND;VALUE=DATE:20190917
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | רבעי גמר | 🏟️ 
+ | Bohemians 🇮🇪
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Richmond Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190916-crumlin-united-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190916T190000Z
+DTEND:20190916T204500Z
+SUMMARY:Crumlin United 0-2 Bohemians
+DESCRIPTION:גביע אירלנד
+LOCATION:Richmond Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210710-ringmahon-rangers-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב מוקדמות 
+ | ✈️ | Ringmahon Rangers 🇮🇪
+DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Ringmahon Park\, Mahon\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210710-ringmahon-rangers-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210710T140000Z
+DTEND:20210710T154500Z
+SUMMARY:Ringmahon Rangers 1-1 Crumlin United
+DESCRIPTION:גביע אירלנד\nCrumlin United won 4–1 on penalties.
+LOCATION:Ringmahon Park\, Mahon\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210725-crumlin-united-st-mochta-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
+ 🏟️ | St Mochta's 🇮🇪
+DESCRIPTION:שריקת פתיחה: 15:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: VEC Captains Road\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20210725-crumlin-united-st-mochta-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T130000Z
+DTEND:20210725T144500Z
+SUMMARY:Crumlin United 1-2 St Mochta's
+DESCRIPTION:גביע אירלנד
+LOCATION:VEC Captains Road\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250516-crumlin-united-lucan-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250516
+DTEND;VALUE=DATE:20250517
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
+ 🏟️ | Lucan United 🇮🇪
+DESCRIPTION:שריקת פתיחה: 21:00 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Pearse Park\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250516-crumlin-united-lucan-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250516T190000Z
+DTEND:20250516T204500Z
+SUMMARY:Crumlin United 4-2 Lucan United
+DESCRIPTION:גביע אירלנד
+LOCATION:Pearse Park\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-drogheda-united-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250718
+DTEND;VALUE=DATE:20250719
+SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | ✈️
+  | Drogheda United 🇮🇪
+DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · גביע איר
+ לנד\nאצטדיון: Sullivan and Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250718-drogheda-united-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250718T184500Z
+DTEND:20250718T203000Z
+SUMMARY:Drogheda United 5-0 Crumlin United
+DESCRIPTION:גביע אירלנד
+LOCATION:Sullivan and Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260523-crumlin-united-salthill-devon-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב ראשון | 
@@ -18,7 +335,7 @@ DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · גביע איר
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260523-crumlin-united-salthill-devon@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260523T160000Z
 DTEND:20260523T174500Z
 SUMMARY:Crumlin United 4-0 Salthill Devon
@@ -27,7 +344,7 @@ LOCATION:Pearse Park\, Crumlin\, Dublin 12
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-galway-united-crumlin-united-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:CRUMLIN UNITED | גביע אירלנד | סיבוב שני | ✈️
@@ -37,7 +354,7 @@ DESCRIPTION:שריקת פתיחה: 20:45 (Europe/Madrid) · גביע איר
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260717-galway-united-crumlin-united@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260717T184500Z
 DTEND:20260717T203000Z
 SUMMARY:Galway United 4-0 Crumlin United

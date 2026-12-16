@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vitesse · Ασπίδα Γιόχαν Κρόιφ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cruyffshield-20170805-feyenoord-vitesse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170805
+DTEND;VALUE=DATE:20170806
+SUMMARY:VITESSE | Ασπίδα Γιόχαν Κρόιφ | Τελικός | 
+ ✈️ | Feyenoord 🇳🇱
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Ασπίδα Γιόχα
+ ν Κρόιφ\nΣτάδιο: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cruyffshield-20170805-feyenoord-vitesse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170805T160000Z
+DTEND:20170805T174500Z
+SUMMARY:Feyenoord 1-1 Vitesse
+DESCRIPTION:Ασπίδα Γιόχαν Κρόιφ\nFeyenoord won 4–2 on pe
+ nalties.
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+END:VCALENDAR

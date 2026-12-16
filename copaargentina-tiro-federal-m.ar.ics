@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tiro Federal (M) · كوبا أرجنتينا
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110908-tiro-federal-m-9-de-julio-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110908
+DTEND;VALUE=DATE:20110909
+SUMMARY:TIRO FEDERAL (M) | كوبا أرجنتينا | Interior Zone | 🏟
+ ️ | 9 de Julio (M) 🇦🇷
+DESCRIPTION:ضربة البداية: 02:30 (Europe/Madrid) · كوبا أر
+ جنتينا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110908-tiro-federal-m-9-de-julio-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110908T003000Z
+DTEND:20110908T021500Z
+SUMMARY:Tiro Federal (M) 0-0 9 de Julio (M)
+DESCRIPTION:كوبا أرجنتينا\nTiro Federal (M) won 5–4 on penalt
+ ies.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110913-sportivo-belgrano-tiro-federal-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:TIRO FEDERAL (M) | كوبا أرجنتينا | الدور الثا
+ لث | ✈️ | Sportivo Belgrano 🇦🇷
+DESCRIPTION:كوبا أرجنتينا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110913-sportivo-belgrano-tiro-federal-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:Sportivo Belgrano 4-2 Tiro Federal (M)
+DESCRIPTION:كوبا أرجنتينا
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-9-de-julio-m-tiro-federal-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:TIRO FEDERAL (M) | كوبا أرجنتينا | Regional Preliminary
+  Round II | ✈️ | 9 de Julio (M) 🇦🇷
+DESCRIPTION:كوبا أرجنتينا\nالملعب: La Villa de Los Deport
+ es\, Morteros\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-9-de-julio-m-tiro-federal-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:9 de Julio (M) 3-0 Tiro Federal (M)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:La Villa de Los Deportes\, Morteros\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-tiro-federal-m-9-de-julio-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:TIRO FEDERAL (M) | كوبا أرجنتينا | Round I | 🏟️ | 
+ 9 de Julio (M) 🇦🇷
+DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Bautista Monetti\, Morteros\, Pcia. de Córdob
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-tiro-federal-m-9-de-julio-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T190000Z
+DTEND:20141022T204500Z
+SUMMARY:Tiro Federal (M) 1-1 9 de Julio (M)
+DESCRIPTION:كوبا أرجنتينا\n9 de Julio (M) won 6–5 on penaltie
+ s.
+LOCATION:Bautista Monetti\, Morteros\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170204-tiro-federal-m-estudiantes-rc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170204
+DTEND;VALUE=DATE:20170205
+SUMMARY:TIRO FEDERAL (M) | كوبا أرجنتينا | Round I - مبارا
+ ة الذهاب | 🏟️ | Estudiantes (RC) 🇦🇷
+DESCRIPTION:ضربة البداية: 01:00 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Bautista Monetti\, Morteros\, Pcia. de Córdob
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170204-tiro-federal-m-estudiantes-rc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170204T000000Z
+DTEND:20170204T014500Z
+SUMMARY:Tiro Federal (M) 1-0 Estudiantes (RC)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Bautista Monetti\, Morteros\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170208-estudiantes-rc-tiro-federal-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:TIRO FEDERAL (M) | كوبا أرجنتينا | Round I - مبارا
+ ة الإياب | ✈️ | Estudiantes (RC) 🇦🇷
+DESCRIPTION:ضربة البداية: 01:30 (Europe/Madrid) · كوبا أر
+ جنتينا\nالملعب: Ciudad de Río Cuarto\, Río Cuarto\, Pcia. de
+  Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170208-estudiantes-rc-tiro-federal-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170208T003000Z
+DTEND:20170208T021500Z
+SUMMARY:Estudiantes (RC) 5-0 Tiro Federal (M)
+DESCRIPTION:كوبا أرجنتينا
+LOCATION:Ciudad de Río Cuarto\, Río Cuarto\, Pcia. de Córdoba
+END:VEVENT
+END:VCALENDAR

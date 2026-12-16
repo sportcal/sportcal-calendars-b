@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ardglass · Puchar Northern Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20130907-brantwood-ardglass-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:ARDGLASS | Puchar Northern Ireland | Pierwsza runda | ✈️ | Bran
+ twood 🇬🇧
+DESCRIPTION:Puchar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-brantwood-ardglass@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:Brantwood 2-3 Ardglass
+DESCRIPTION:Puchar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-ardglass-banbridge-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:ARDGLASS | Puchar Northern Ireland | Druga runda | 🏟️ | Banbri
+ dge Rangers 🇬🇧
+DESCRIPTION:Puchar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-ardglass-banbridge-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Ardglass 4-3 Banbridge Rangers
+DESCRIPTION:Puchar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-carniny-amateurs-ardglass-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:ARDGLASS | Puchar Northern Ireland | Trzecia runda | ✈️ | Carni
+ ny Amateurs 🇬🇧
+DESCRIPTION:Puchar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-carniny-amateurs-ardglass@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:Carniny Amateurs 3-5 Ardglass
+DESCRIPTION:Puchar Northern Ireland\nPo dogrywce.
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-glebe-rangers-ardglass-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:ARDGLASS | Puchar Northern Ireland | Czwarta runda | ✈️ | Glebe
+  Rangers 🇬🇧
+DESCRIPTION:Puchar Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131207-glebe-rangers-ardglass@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:Glebe Rangers 3-2 Ardglass
+DESCRIPTION:Puchar Northern Ireland\nPo dogrywce.
+END:VEVENT
+END:VCALENDAR

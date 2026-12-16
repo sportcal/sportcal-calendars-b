@@ -7,8 +7,401 @@ X-WR-CALNAME:Eyüpspor · Puchar Turcji
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20170921-eyupspor-sakaryaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:EYÜPSPOR | Puchar Turcji | Trzecia runda | 🏟️ | Sakaryaspor 
+ 🇹🇷
+DESCRIPTION:Puchar Turcji
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170921-eyupspor-sakaryaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:Eyüpspor 2-1 Sakaryaspor
+DESCRIPTION:Puchar Turcji
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-eyupspor-gumushanespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:EYÜPSPOR | Puchar Turcji | Czwarta runda | 🏟️ | Gümüşhanes
+ por 🇹🇷
+DESCRIPTION:Puchar Turcji
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-eyupspor-gumushanespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:Eyüpspor 4-2 Gümüşhanespor
+DESCRIPTION:Puchar Turcji\nPo dogrywce.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171130-kayserispor-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171130
+DTEND;VALUE=DATE:20171201
+SUMMARY:EYÜPSPOR | Puchar Turcji | Piąta runda - Pierwszy mecz | ✈️ |
+  Kayserispor 🇹🇷
+DESCRIPTION:Rozpoczęcie: 18:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Büyükşehir Belediyesi Kadir Has\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171130-kayserispor-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171130T173000Z
+DTEND:20171130T191500Z
+SUMMARY:Kayserispor 3-2 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Büyükşehir Belediyesi Kadir Has\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171214-eyupspor-kayserispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171214
+DTEND;VALUE=DATE:20171215
+SUMMARY:EYÜPSPOR | Puchar Turcji | Piąta runda - Rewanż | 🏟️ | Kays
+ erispor 🇹🇷
+DESCRIPTION:Rozpoczęcie: 11:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Esenler\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171214-eyupspor-kayserispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171214T103000Z
+DTEND:20171214T121500Z
+SUMMARY:Eyüpspor 0-2 Kayserispor
+DESCRIPTION:Puchar Turcji
+LOCATION:Esenler\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-eyupspor-pazarspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:EYÜPSPOR | Puchar Turcji | Trzecia runda | 🏟️ | Pazarspor 
+ 🇹🇷
+DESCRIPTION:Puchar Turcji
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-eyupspor-pazarspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:Eyüpspor 1-3 Pazarspor
+DESCRIPTION:Puchar Turcji
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-corum-fk-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:EYÜPSPOR | Puchar Turcji | Trzecia runda | ✈️ | Çorum FK 🇹
+ 🇷
+DESCRIPTION:Rozpoczęcie: 11:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Çorum Şehir\, Corum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-corum-fk-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201105T100000Z
+DTEND:20201105T114500Z
+SUMMARY:Çorum FK 3-0 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Çorum Şehir\, Corum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-eyupspor-1928-bucaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:EYÜPSPOR | Puchar Turcji | Trzecia runda | 🏟️ | 1928 Bucaspor
+  🇹🇷
+DESCRIPTION:Rozpoczęcie: 13:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Eyüp\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-eyupspor-1928-bucaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T110000Z
+DTEND:20211026T124500Z
+SUMMARY:Eyüpspor 2-0 1928 Bucaspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Eyüp\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-hatayspor-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:EYÜPSPOR | Puchar Turcji | Czwarta runda | ✈️ | Hatayspor 🇹
+ 🇷
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Yeni Hatay\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211201-hatayspor-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T180000Z
+DTEND:20211201T194500Z
+SUMMARY:Hatayspor 1-1 Eyüpspor
+DESCRIPTION:Puchar Turcji\nHatayspor won 5–4 on penalties.
+LOCATION:Yeni Hatay\, Hatay
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-eyupspor-duzcespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:EYÜPSPOR | Puchar Turcji | Czwarta runda | 🏟️ | Düzcespor 
+ 🇹🇷
+DESCRIPTION:Rozpoczęcie: 12:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221109-eyupspor-duzcespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T110000Z
+DTEND:20221109T124500Z
+SUMMARY:Eyüpspor 2-1 Düzcespor
+DESCRIPTION:Puchar Turcji
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221221-alanyaspor-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221221
+DTEND;VALUE=DATE:20221222
+SUMMARY:EYÜPSPOR | Puchar Turcji | Piąta runda | ✈️ | Alanyaspor 🇹
+ 🇷
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Kırbıyık Holding\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221221-alanyaspor-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221221T140000Z
+DTEND:20221221T154500Z
+SUMMARY:Alanyaspor 3-2 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Kırbıyık Holding\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-eyupspor-ankara-demirspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:EYÜPSPOR | Puchar Turcji | Czwarta runda | 🏟️ | Ankara Demirs
+ por 🇹🇷
+DESCRIPTION:Rozpoczęcie: 12:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Eyüp\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-eyupspor-ankara-demirspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Eyüpspor 3-1 Ankara Demirspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Eyüp\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240116-besiktas-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240116
+DTEND;VALUE=DATE:20240117
+SUMMARY:EYÜPSPOR | Puchar Turcji | Piąta runda | ✈️ | Beşiktaş 🇹
+ 🇷
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Beşiktaş Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240116-besiktas-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240116T180000Z
+DTEND:20240116T194500Z
+SUMMARY:Beşiktaş 4-0 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Beşiktaş Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241217-eyupspor-etimesgut-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241217
+DTEND;VALUE=DATE:20241218
+SUMMARY:EYÜPSPOR | Puchar Turcji | Piąta runda | 🏟️ | Etimesgut Bele
+ diyespor 🇹🇷
+DESCRIPTION:Rozpoczęcie: 11:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241217-eyupspor-etimesgut-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241217T100000Z
+DTEND:20241217T114500Z
+SUMMARY:Eyüpspor 4-1 Etimesgut Belediyespor
+DESCRIPTION:Puchar Turcji
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250108-eyupspor-boluspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250108
+DTEND;VALUE=DATE:20250109
+SUMMARY:EYÜPSPOR | Puchar Turcji | Faza grupowa - Grupa C | 🏟️ | Bolu
+ spor 🇹🇷
+DESCRIPTION:Rozpoczęcie: 13:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250108-eyupspor-boluspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250108T123000Z
+DTEND:20250108T141500Z
+SUMMARY:Eyüpspor 1-0 Boluspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250204-konyaspor-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250204
+DTEND;VALUE=DATE:20250205
+SUMMARY:EYÜPSPOR | Puchar Turcji | Faza grupowa - Grupa C | ✈️ | Konya
+ spor 🇹🇷
+DESCRIPTION:Rozpoczęcie: 16:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250204-konyaspor-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250204T153000Z
+DTEND:20250204T171500Z
+SUMMARY:Konyaspor 3-1 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-eyupspor-istanbul-basaksehir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:EYÜPSPOR | Puchar Turcji | Faza grupowa - Grupa C | 🏟️ | İst
+ anbul Başakşehir 🇹🇷
+DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Spoint İnşaat Ümraniyespor\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-eyupspor-istanbul-basaksehir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T160000Z
+DTEND:20250227T174500Z
+SUMMARY:Eyüpspor 0-0 İstanbul Başakşehir
+DESCRIPTION:Puchar Turcji
+LOCATION:Spoint İnşaat Ümraniyespor\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-eyupspor-cankaya-sk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:EYÜPSPOR | Puchar Turcji | Czwarta runda | 🏟️ | Çankaya SK 
+ 🇹🇷
+DESCRIPTION:Rozpoczęcie: 11:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-eyupspor-cankaya-sk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T103000Z
+DTEND:20251203T121500Z
+SUMMARY:Eyüpspor 6-1 Çankaya SK
+DESCRIPTION:Puchar Turcji
+LOCATION:Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251224-samsunspor-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:EYÜPSPOR | Puchar Turcji | Groups - Grupa B | ✈️ | Samsunspor 
+ 🇹🇷
+DESCRIPTION:Rozpoczęcie: 18:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251224-samsunspor-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251224T173000Z
+DTEND:20251224T191500Z
+SUMMARY:Samsunspor 2-1 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260115-eyupspor-igd-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:EYÜPSPOR | Puchar Turcji | Groups - Grupa B | 🏟️ | Iğdır 
+ 🇹🇷
+DESCRIPTION:Rozpoczęcie: 13:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Pendik Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260115-eyupspor-igd-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260115T123000Z
+DTEND:20260115T141500Z
+SUMMARY:Eyüpspor 2-1 Iğdır
+DESCRIPTION:Puchar Turcji
+LOCATION:Pendik Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260204-genclerbirligi-eyupspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:EYÜPSPOR | Puchar Turcji | Groups - Grupa B | ✈️ | Gençlerbir
+ liği 🇹🇷
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Eryaman Stadium\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260204-genclerbirligi-eyupspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260204T150000Z
+DTEND:20260204T164500Z
+SUMMARY:Gençlerbirliği 2-2 Eyüpspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Eryaman Stadium\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260305-eyupspor-konyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:EYÜPSPOR | Puchar Turcji | Groups - Grupa B | 🏟️ | Konyaspor 
+ 🇹🇷
+DESCRIPTION:Rozpoczęcie: 18:30 (Europe/Madrid) · Puchar Turcji\nStadion: 
+ Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260305-eyupspor-konyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260305T173000Z
+DTEND:20260305T191500Z
+SUMMARY:Eyüpspor 0-1 Konyaspor
+DESCRIPTION:Puchar Turcji
+LOCATION:Recep Tayyip Erdoğan Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261104-fethiyespor-eyupspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:EYÜPSPOR | Puchar Turcji | Trzecia runda | ✈️ | Fethiyespor 
@@ -18,7 +411,7 @@ DESCRIPTION:Rozpoczęcie: 11:00 (Europe/Madrid) · Puchar Turcji\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261104-fethiyespor-eyupspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261104T100000Z
 DTEND:20261104T114500Z
 SUMMARY:Fethiyespor 2-4 Eyüpspor
@@ -27,7 +420,7 @@ LOCATION:Fethiye İlçe\, Muğla
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-eyupspor-musspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:EYÜPSPOR | Puchar Turcji | Czwarta runda | 🏟️ | Muşspor 🇹
@@ -37,7 +430,7 @@ DESCRIPTION:Rozpoczęcie: 13:30 (Europe/Madrid) · Puchar Turcji\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261203-eyupspor-musspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261203T123000Z
 DTEND:20261203T141500Z
 SUMMARY:Eyüpspor 1-2 Muşspor

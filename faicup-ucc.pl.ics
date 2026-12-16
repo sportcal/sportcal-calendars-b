@@ -7,8 +7,117 @@ X-WR-CALNAME:UCC · Puchar Irlandia
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20150427-swilly-rovers-ucc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150427
+DTEND;VALUE=DATE:20150428
+SUMMARY:UCC | Puchar Irlandia | Pierwsza runda | ✈️ | Swilly Rovers 
+ 🇮🇪
+DESCRIPTION:Rozpoczęcie: 12:00 (Europe/Madrid) · Puchar Irlandia
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150427-swilly-rovers-ucc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150427T100000Z
+DTEND:20150427T114500Z
+SUMMARY:Swilly Rovers 1-2 UCC
+DESCRIPTION:Puchar Irlandia
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150608-ucc-st-michael-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150608
+DTEND;VALUE=DATE:20150609
+SUMMARY:UCC | Puchar Irlandia | Druga runda | 🏟️ | St. Michael's 🇮
+ 🇪
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Irlandia\nStadion
+ : The Farm
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150608-ucc-st-michael-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150608T140000Z
+DTEND:20150608T154500Z
+SUMMARY:UCC 0-0 St. Michael's
+DESCRIPTION:Puchar Irlandia
+LOCATION:The Farm
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150615-st-michael-s-ucc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150615
+DTEND;VALUE=DATE:20150616
+SUMMARY:UCC | Puchar Irlandia | Replay | ✈️ | St. Michael's 🇮🇪
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Irlandia
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150615-st-michael-s-ucc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150615T140000Z
+DTEND:20150615T154500Z
+SUMMARY:St. Michael's 4-2 UCC
+DESCRIPTION:Puchar Irlandia
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-ucc-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190420
+DTEND;VALUE=DATE:20190421
+SUMMARY:UCC | Puchar Irlandia | Runda kwalifikacyjna | 🏟️ | Malahide U
+ nited 🇮🇪
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Irlandia\nStadion
+ : The Farm\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190420-ucc-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190420T140000Z
+DTEND:20190420T154500Z
+SUMMARY:UCC 0-2 Malahide United
+DESCRIPTION:Puchar Irlandia
+LOCATION:The Farm\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250517-ringmahon-rangers-ucc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:UCC | Puchar Irlandia | Pierwsza runda | ✈️ | Ringmahon Rangers
+  🇮🇪
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Irlandia\nStadion
+ : Ringmahon Park\, Mahon\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250517-ringmahon-rangers-ucc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250517T140000Z
+DTEND:20250517T154500Z
+SUMMARY:Ringmahon Rangers 1-3 UCC
+DESCRIPTION:Puchar Irlandia
+LOCATION:Ringmahon Park\, Mahon\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250720-st-patrick-s-athletic-ucc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250720
+DTEND;VALUE=DATE:20250721
+SUMMARY:UCC | Puchar Irlandia | Druga runda | ✈️ | St Patrick's Athleti
+ c 🇮🇪
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Puchar Irlandia\nStadion
+ : Richmond Park\, Inchicore\, Dublin 8
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250720-st-patrick-s-athletic-ucc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250720T170000Z
+DTEND:20250720T184500Z
+SUMMARY:St Patrick's Athletic 8-0 UCC
+DESCRIPTION:Puchar Irlandia
+LOCATION:Richmond Park\, Inchicore\, Dublin 8
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260517-lucan-united-ucc-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:UCC | Puchar Irlandia | Pierwsza runda | ✈️ | Lucan United 🇮
@@ -18,7 +127,7 @@ DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Irlandia\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260517-lucan-united-ucc@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260517T130000Z
 DTEND:20260517T144500Z
 SUMMARY:Lucan United 5-2 UCC

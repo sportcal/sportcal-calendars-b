@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bangor Swifts · Κύπελλο Northern Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20120915-ballywalter-recreation-bangor-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:BANGOR SWIFTS | Κύπελλο Northern Ireland | Πρώτος γύ
+ ρος | ✈️ | Ballywalter Recreation 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20120915-ballywalter-recreation-bangor-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:Ballywalter Recreation 0-5 Bangor Swifts
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-dunmurry-rec-bangor-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:BANGOR SWIFTS | Κύπελλο Northern Ireland | Δεύτερος 
+ γύρος | ✈️ | Dunmurry Rec. 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-dunmurry-rec-bangor-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:Dunmurry Rec. 4-2 Bangor Swifts
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-bangor-swifts-groomsport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:BANGOR SWIFTS | Κύπελλο Northern Ireland | Πρώτος γύ
+ ρος | 🏟️ | Groomsport 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-bangor-swifts-groomsport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:Bangor Swifts 6-1 Groomsport
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-shorts-bangor-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:BANGOR SWIFTS | Κύπελλο Northern Ireland | Δεύτερος 
+ γύρος | ✈️ | Shorts 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-shorts-bangor-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Shorts 0-3 Bangor Swifts
+DESCRIPTION:Κύπελλο Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-rathfriland-rangers-bangor-swifts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:BANGOR SWIFTS | Κύπελλο Northern Ireland | Τρίτος γύ
+ ρος | ✈️ | Rathfriland Rangers 🇬🇧
+DESCRIPTION:Κύπελλο Northern Ireland\nΣτάδιο: Iveagh Park\, Ra
+ thfriland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-rathfriland-rangers-bangor-swifts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:Rathfriland Rangers 4-1 Bangor Swifts
+DESCRIPTION:Κύπελλο Northern Ireland
+LOCATION:Iveagh Park\, Rathfriland
+END:VEVENT
+END:VCALENDAR

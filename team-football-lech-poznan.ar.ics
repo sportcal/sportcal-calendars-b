@@ -9,8 +9,28 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Ekstraklasa\, Euro
 X-SPORTCAL-COMBINED:conference,ekstraklasa,europa,polishsupercup,pucharpols
  ki
 BEGIN:VEVENT
+UID:polishsupercup-20100801-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100801
+DTEND;VALUE=DATE:20100802
+SUMMARY:LECH | كأس السوبر البولندي | النهائي | 🏟
+ ️ | Jagiellonia Białystok 🇵🇱
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: Stadion im. Kazimierza Górskiego\,
+  Płock
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20100801-lech-poznan-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100801T150000Z
+DTEND:20100801T164500Z
+SUMMARY:Lech Poznań 0-1 Jagiellonia Białystok
+DESCRIPTION:كأس السوبر البولندي
+LOCATION:Stadion im. Kazimierza Górskiego\, Płock
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-juventus-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:LECH | الدوري الأوروبي | ج1 | ✈️ | Juventus 🇮
@@ -20,7 +40,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-juventus-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Juventus 3-3 Lech Poznań
@@ -28,8 +48,27 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:Stadio Olimpico\, Turin
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20100921-gks-tychy-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100921
+DTEND;VALUE=DATE:20100922
+SUMMARY:LECH | كأس بولندا | الدور 2 | ✈️ | GKS Tychy 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Tychy City Stadium\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100921-gks-tychy-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100921T140000Z
+DTEND:20100921T154500Z
+SUMMARY:GKS Tychy 0-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Tychy City Stadium\, Tychy
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100930-lech-poznan-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:LECH | الدوري الأوروبي | ج2 | 🏟️ | RB Salzburg 
@@ -39,7 +78,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-lech-poznan-rb-salzburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:Lech Poznań 2-0 RB Salzburg
@@ -48,7 +87,7 @@ LOCATION:Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-manchester-city-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:LECH | الدوري الأوروبي | ج3 | ✈️ | Manchester Ci
@@ -58,7 +97,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-manchester-city-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Manchester City 3-1 Lech Poznań
@@ -66,8 +105,27 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:City of Manchester Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20101027-cracovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:LECH | كأس بولندا | الدور 3 | ✈️ | Cracovia 🇵
+ 🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101027-cracovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T163000Z
+DTEND:20101027T181500Z
+SUMMARY:Cracovia 1-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101104-lech-poznan-manchester-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:LECH | الدوري الأوروبي | ج4 | 🏟️ | Manchester C
@@ -77,7 +135,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-lech-poznan-manchester-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:Lech Poznań 3-1 Manchester City
@@ -86,7 +144,7 @@ LOCATION:Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-lech-poznan-juventus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:LECH | الدوري الأوروبي | ج5 | 🏟️ | Juventus 
@@ -96,7 +154,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-lech-poznan-juventus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101201T200500Z
 DTEND:20101201T215000Z
 SUMMARY:Lech Poznań 1-1 Juventus
@@ -105,7 +163,7 @@ LOCATION:Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-rb-salzburg-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:LECH | الدوري الأوروبي | ج6 | ✈️ | RB Salzburg 
@@ -115,7 +173,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-rb-salzburg-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101216T180000Z
 DTEND:20101216T194500Z
 SUMMARY:RB Salzburg 0-1 Lech Poznań
@@ -124,7 +182,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-lech-poznan-sporting-braga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:LECH | الدوري الأوروبي | دور الـ32 | 🏟️ | 
@@ -134,7 +192,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-lech-poznan-sporting-braga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110217T180000Z
 DTEND:20110217T194500Z
 SUMMARY:Lech Poznań 1-0 Sporting Braga
@@ -142,8 +200,27 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20110220-lech-poznan-polonia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110220
+DTEND;VALUE=DATE:20110221
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الذهاب | 🏟️ | Polonia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110220-lech-poznan-polonia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110220T143000Z
+DTEND:20110220T161500Z
+SUMMARY:Lech Poznań 0-1 Polonia Warsaw
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20110224-sporting-braga-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110224
 DTEND;VALUE=DATE:20110225
 SUMMARY:LECH | الدوري الأوروبي | دور الـ32 | ✈️ | S
@@ -153,7 +230,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-sporting-braga-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110224T200500Z
 DTEND:20110224T215000Z
 SUMMARY:Sporting Braga 2-0 Lech Poznań
@@ -161,8 +238,395 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:Estádio Municipal\, Braga
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20110302-polonia-warsaw-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الإياب | ✈️ | Polonia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Polonii\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110302-polonia-warsaw-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110302T193000Z
+DTEND:20110302T211500Z
+SUMMARY:Polonia Warsaw 1-2 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Polonii\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110405-lech-poznan-podbeskidzie-bielsko-bia-a-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110405
+DTEND;VALUE=DATE:20110406
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الذهاب | 🏟️ | Podbeskidzie Bielsko-Biała 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110405-lech-poznan-podbeskidzie-bielsko-bia-a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110405T160000Z
+DTEND:20110405T174500Z
+SUMMARY:Lech Poznań 1-1 Podbeskidzie Bielsko-Biała
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110419-podbeskidzie-bielsko-bia-a-lech-poznan-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110419
+DTEND;VALUE=DATE:20110420
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الإياب | ✈️ | Podbeskidzie Bielsko-Biała 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski w Bielsku-Białej\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110419-podbeskidzie-bielsko-bia-a-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110419T183000Z
+DTEND:20110419T201500Z
+SUMMARY:Podbeskidzie Bielsko-Biała 2-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski w Bielsku-Białej\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110503-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110503
+DTEND;VALUE=DATE:20110504
+SUMMARY:LECH | كأس بولندا | النهائي | 🏟️ | Legia Warsa
+ w 🇵🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion im. Zdzisława Krzyszkowiaka\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110503-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110503T163000Z
+DTEND:20110503T181500Z
+SUMMARY:Lech Poznań 1-1 Legia Warsaw
+DESCRIPTION:كأس بولندا\nLegia Warsaw won 5–4 on penalties.
+LOCATION:Stadion im. Zdzisława Krzyszkowiaka\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110920-chrobry-g-ogow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:LECH | كأس بولندا | الدور 2 | ✈️ | Chrobry Głog
+ ów 🇵🇱
+DESCRIPTION:ضربة البداية: 15:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion GOS\, Głogów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110920-chrobry-g-ogow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110920T133000Z
+DTEND:20110920T151500Z
+SUMMARY:Chrobry Głogów 0-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion GOS\, Głogów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111025-polonia-bytom-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:LECH | كأس بولندا | الدور 3 | ✈️ | Polonia Bytom 
+ 🇵🇱
+DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Edward Szymkowiak Stadium\, Bytom
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111025-polonia-bytom-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111025T173000Z
+DTEND:20111025T191500Z
+SUMMARY:Polonia Bytom 1-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Edward Szymkowiak Stadium\, Bytom
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120313-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120313
+DTEND;VALUE=DATE:20120314
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الذهاب | 🏟️ | Wisła Kraków 🇵🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120313-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120313T173000Z
+DTEND:20120313T191500Z
+SUMMARY:Lech Poznań 0-1 Wisła Kraków
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120320-wis-a-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120320
+DTEND;VALUE=DATE:20120321
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الإياب | ✈️ | Wisła Kraków 🇵🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120320-wis-a-krakow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120320T173000Z
+DTEND:20120320T191500Z
+SUMMARY:Wisła Kraków 1-0 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120812-olimpia-grudziadz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Olimpia Gru
+ dziądz 🇵🇱
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Centralny\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120812-olimpia-grudziadz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120812T150000Z
+DTEND:20120812T164500Z
+SUMMARY:Olimpia Grudziądz 2-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Centralny\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130818-termalica-bruk-bet-nieciecza-lech-poznan-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130818
+DTEND;VALUE=DATE:20130819
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Termalica B
+ ruk-Bet Nieciecza 🇵🇱
+DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Niecieczy KS\, Nieciecza
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130818-termalica-bruk-bet-nieciecza-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130818T110000Z
+DTEND:20130818T124500Z
+SUMMARY:Termalica Bruk-Bet Nieciecza 0-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Niecieczy KS\, Nieciecza
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131106-miedz-legnica-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:LECH | كأس بولندا | دور الـ16 | ✈️ | Miedź Legn
+ ica 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion im. Orła Białego\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131106-miedz-legnica-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131106T170000Z
+DTEND:20131106T184500Z
+SUMMARY:Miedź Legnica 2-0 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion im. Orła Białego\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:LECH | كأس بولندا | دور الـ32 | 🏟️ | Wisła Kra
+ ków 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadium\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T184500Z
+DTEND:20140924T203000Z
+SUMMARY:Lech Poznań 2-0 Wisła Kraków
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadium\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:LECH | كأس بولندا | دور الـ16 | 🏟️ | Jagielloni
+ a Białystok 🇵🇱
+DESCRIPTION:ضربة البداية: 17:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-lech-poznan-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T164500Z
+DTEND:20141030T183000Z
+SUMMARY:Lech Poznań 4-2 Jagiellonia Białystok
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150303-znicz-pruszkow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الذهاب | ✈️ | Znicz Pruszków 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Znicza\, Pruszków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150303-znicz-pruszkow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T170000Z
+DTEND:20150303T184500Z
+SUMMARY:Znicz Pruszków 1-5 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Znicza\, Pruszków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150318-lech-poznan-znicz-pruszkow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150318
+DTEND;VALUE=DATE:20150319
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الإياب | 🏟️ | Znicz Pruszków 🇵🇱
+DESCRIPTION:ضربة البداية: 17:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadium\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150318-lech-poznan-znicz-pruszkow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150318T164500Z
+DTEND:20150318T183000Z
+SUMMARY:Lech Poznań 1-0 Znicz Pruszków
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadium\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150401-b-ekitni-stargard-szczecinski-lech-poznan-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150401
+DTEND;VALUE=DATE:20150402
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الذهاب | ✈️ | Błękitni Stargard Szczeciński 🇵🇱
+DESCRIPTION:ضربة البداية: 16:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Stargard Szczeciński
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150401-b-ekitni-stargard-szczecinski-lech-poznan@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20150401T143000Z
+DTEND:20150401T161500Z
+SUMMARY:Błękitni Stargard Szczeciński 3-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Stargard Szczeciński
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150409-lech-poznan-b-ekitni-stargard-szczecinski-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150409
+DTEND;VALUE=DATE:20150410
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الإياب | 🏟️ | Błękitni Stargard Szczeciński 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150409-lech-poznan-b-ekitni-stargard-szczecinski@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20150409T184500Z
+DTEND:20150409T203000Z
+SUMMARY:Lech Poznań 5-1 Błękitni Stargard Szczeciński
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150502-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:LECH | كأس بولندا | النهائي | 🏟️ | Legia Warsa
+ w 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150502-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T140000Z
+DTEND:20150502T154500Z
+SUMMARY:Lech Poznań 1-2 Legia Warsaw
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20150710-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150710
+DTEND;VALUE=DATE:20150711
+SUMMARY:LECH | كأس السوبر البولندي | النهائي | 🏟
+ ️ | Legia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20150710-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150710T181500Z
+DTEND:20150710T200000Z
+SUMMARY:Lech Poznań 3-1 Legia Warsaw
+DESCRIPTION:كأس السوبر البولندي
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150811-olimpia-grudziadz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150811
+DTEND;VALUE=DATE:20150812
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Olimpia Gru
+ dziądz 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150811-olimpia-grudziadz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150811T160000Z
+DTEND:20150811T174500Z
+SUMMARY:Olimpia Grudziądz 0-2 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20150917-lech-poznan-belenenses-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:LECH | الدوري الأوروبي | ج1 | 🏟️ | Belenenses
@@ -171,7 +635,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-lech-poznan-belenenses@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150917T190500Z
 DTEND:20150917T205000Z
 SUMMARY:Lech Poznań 0-0 Belenenses
@@ -179,8 +643,27 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:INEA Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20150923-lech-poznan-ruch-chorzow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:LECH | كأس بولندا | دور الـ16 | 🏟️ | Ruch Chorz
+ ów 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150923-lech-poznan-ruch-chorzow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:Lech Poznań 1-0 Ruch Chorzów
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20151001-fc-basel-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:LECH | الدوري الأوروبي | ج2 | ✈️ | FC Basel
@@ -189,7 +672,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-fc-basel-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151001T170000Z
 DTEND:20151001T184500Z
 SUMMARY:FC Basel 2-0 Lech Poznań
@@ -198,7 +681,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-acf-fiorentina-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:LECH | الدوري الأوروبي | ج3 | ✈️ | ACF Fiorentin
@@ -208,7 +691,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-acf-fiorentina-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151022T170000Z
 DTEND:20151022T184500Z
 SUMMARY:ACF Fiorentina 1-2 Lech Poznań
@@ -216,8 +699,27 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:Stadio Artemio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20151028-zag-ebie-lubin-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الذهاب | ✈️ | Zagłębie Lubin 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Zagłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151028-zag-ebie-lubin-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T193000Z
+DTEND:20151028T211500Z
+SUMMARY:Zagłębie Lubin 0-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Zagłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20151105-lech-poznan-acf-fiorentina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:LECH | الدوري الأوروبي | ج4 | 🏟️ | ACF Fiorenti
@@ -227,7 +729,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-lech-poznan-acf-fiorentina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151105T200500Z
 DTEND:20151105T215000Z
 SUMMARY:Lech Poznań 0-2 ACF Fiorentina
@@ -235,8 +737,27 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:INEA Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20151119-lech-poznan-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151119
+DTEND;VALUE=DATE:20151120
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الإياب | 🏟️ | Zagłębie Lubin 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151119-lech-poznan-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151119T194500Z
+DTEND:20151119T213000Z
+SUMMARY:Lech Poznań 1-0 Zagłębie Lubin
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20151126-belenenses-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:LECH | الدوري الأوروبي | ج5 | ✈️ | Belenenses
@@ -245,7 +766,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-belenenses-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151126T180000Z
 DTEND:20151126T194500Z
 SUMMARY:Belenenses 0-0 Lech Poznań
@@ -254,7 +775,7 @@ LOCATION:Estádio do Restelo\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-lech-poznan-fc-basel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:LECH | الدوري الأوروبي | ج6 | 🏟️ | FC Basel
@@ -263,7 +784,7 @@ DESCRIPTION:ضربة البداية: 21:05 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-lech-poznan-fc-basel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151210T200500Z
 DTEND:20151210T215000Z
 SUMMARY:Lech Poznań 0-1 FC Basel
@@ -271,8 +792,377 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:INEA Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20160315-lech-poznan-zag-ebie-sosnowiec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160315
+DTEND;VALUE=DATE:20160316
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الذهاب | 🏟️ | Zagłębie Sosnowiec 🇵🇱
+DESCRIPTION:ضربة البداية: 18:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160315-lech-poznan-zag-ebie-sosnowiec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160315T173000Z
+DTEND:20160315T191500Z
+SUMMARY:Lech Poznań 1-0 Zagłębie Sosnowiec
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160405-zag-ebie-sosnowiec-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160405
+DTEND;VALUE=DATE:20160406
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الإياب | ✈️ | Zagłębie Sosnowiec 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160405-zag-ebie-sosnowiec-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160405T160000Z
+DTEND:20160405T174500Z
+SUMMARY:Zagłębie Sosnowiec 1-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160502-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160502
+DTEND;VALUE=DATE:20160503
+SUMMARY:LECH | كأس بولندا | النهائي | 🏟️ | Legia Warsa
+ w 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160502-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160502T140000Z
+DTEND:20160502T154500Z
+SUMMARY:Lech Poznań 0-1 Legia Warsaw
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20160707-legia-warsaw-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160707
+DTEND;VALUE=DATE:20160708
+SUMMARY:LECH | كأس السوبر البولندي | النهائي | ✈
+ ️ | Legia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20160707-legia-warsaw-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160707T153000Z
+DTEND:20160707T171500Z
+SUMMARY:Legia Warsaw 1-4 Lech Poznań
+DESCRIPTION:كأس السوبر البولندي
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-podbeskidzie-bielsko-bia-a-lech-poznan-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Podbeskidzi
+ e Bielsko-Biała 🇵🇱
+DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-podbeskidzie-bielsko-bia-a-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160809T170000Z
+DTEND:20160809T184500Z
+SUMMARY:Podbeskidzie Bielsko-Biała 0-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160921-ruch-chorzow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:LECH | كأس بولندا | دور الـ16 | ✈️ | Ruch Chorz
+ ów 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160921-ruch-chorzow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T184500Z
+DTEND:20160921T203000Z
+SUMMARY:Ruch Chorzów 0-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161025-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الذهاب | 🏟️ | Wisła Kraków 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161025-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161025T184500Z
+DTEND:20161025T203000Z
+SUMMARY:Lech Poznań 1-1 Wisła Kraków
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161130-wis-a-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:LECH | كأس بولندا | ربع النهائي - مباراة 
+ الإياب | ✈️ | Wisła Kraków 🇵🇱
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161130-wis-a-krakow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161130T193000Z
+DTEND:20161130T211500Z
+SUMMARY:Wisła Kraków 2-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170301-lech-poznan-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170301
+DTEND;VALUE=DATE:20170302
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الذهاب | 🏟️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170301-lech-poznan-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170301T190000Z
+DTEND:20170301T204500Z
+SUMMARY:Lech Poznań 3-0 Pogoń Szczecin
+DESCRIPTION:كأس بولندا
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170405-pogon-szczecin-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:LECH | كأس بولندا | نصف النهائي - مباراة 
+ الإياب | ✈️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Florian Krygier\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170405-pogon-szczecin-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T184500Z
+DTEND:20170405T203000Z
+SUMMARY:Pogoń Szczecin 0-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Florian Krygier\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170502-lech-poznan-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:LECH | كأس بولندا | النهائي | 🏟️ | Arka Gdynia
+  🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170502-lech-poznan-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T140000Z
+DTEND:20170502T154500Z
+SUMMARY:Lech Poznań 1-2 Arka Gdynia
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-pogon-szczecin-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Pogoń Szcz
+ ecin 🇵🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-pogon-szczecin-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T180000Z
+DTEND:20170809T194500Z
+SUMMARY:Pogoń Szczecin 3-0 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180925-ks-odz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:LECH | كأس بولندا | دور الـ64 | ✈️ | ŁKS Łód
+ ź 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180925-ks-odz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:ŁKS Łódź 0-1 Lech Poznań
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-rakow-czestochowa-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Raków Czę
+ stochowa 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-rakow-czestochowa-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Raków Częstochowa 1-0 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-chrobry-g-ogow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:LECH | كأس بولندا | دور الـ64 | ✈️ | Chrobry Gł
+ ogów 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-chrobry-g-ogow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:Chrobry Głogów 0-2 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191029-resovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Resovia 
+ 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191029-resovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:Resovia 0-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191204-stal-stalowa-wola-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:LECH | كأس بولندا | دور الـ16 | ✈️ | Stal Stalow
+ a Wola 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191204-stal-stalowa-wola-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:Stal Stalowa Wola 0-2 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200311-stal-mielec-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:LECH | كأس بولندا | ربع النهائي | ✈️ | Stal 
+ Mielec 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200311-stal-mielec-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:Stal Mielec 1-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200527-stal-mielec-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200527
+DTEND;VALUE=DATE:20200528
+SUMMARY:LECH | كأس بولندا | ربع النهائي | ✈️ | Stal 
+ Mielec 🇵🇱
+DESCRIPTION:ضربة البداية: 21:10 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Stali Mielec\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200527-stal-mielec-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200527T191000Z
+DTEND:20200527T205500Z
+SUMMARY:Stal Mielec 1-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Stali Mielec\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200708-lech-poznan-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200708
+DTEND;VALUE=DATE:20200709
+SUMMARY:LECH | كأس بولندا | نصف النهائي | 🏟️ | Lech
+ ia Gdańsk 🇵🇱
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200708-lech-poznan-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200708T180000Z
+DTEND:20200708T194500Z
+SUMMARY:Lech Poznań 1-1 Lechia Gdańsk
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20201022-lech-poznan-benfica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:LECH | الدوري الأوروبي | ج1 | 🏟️ | Benfica 🇵
@@ -282,7 +1172,7 @@ DESCRIPTION:ضربة البداية: 18:55 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-lech-poznan-benfica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:Lech Poznań 2-4 Benfica
@@ -291,7 +1181,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-rangers-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:LECH | الدوري الأوروبي | ج2 | ✈️ | Rangers
@@ -300,7 +1190,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-rangers-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Rangers 1-0 Lech Poznań
@@ -308,7 +1198,7 @@ DESCRIPTION:الدوري الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-lech-poznan-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:LECH | الدوري الأوروبي | ج3 | 🏟️ | Standard Li
@@ -318,7 +1208,7 @@ DESCRIPTION:ضربة البداية: 18:55 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-lech-poznan-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201105T175500Z
 DTEND:20201105T194000Z
 SUMMARY:Lech Poznań 3-1 Standard Liège
@@ -327,7 +1217,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-standard-liege-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:LECH | الدوري الأوروبي | ج4 | ✈️ | Standard Liè
@@ -337,7 +1227,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-standard-liege-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T200000Z
 DTEND:20201126T214500Z
 SUMMARY:Standard Liège 2-1 Lech Poznań
@@ -345,7 +1235,7 @@ DESCRIPTION:الدوري الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-benfica-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:LECH | الدوري الأوروبي | ج5 | ✈️ | Benfica 🇵
@@ -355,7 +1245,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-benfica-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Benfica 4-0 Lech Poznań
@@ -364,7 +1254,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-lech-poznan-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:LECH | الدوري الأوروبي | ج6 | 🏟️ | Rangers
@@ -373,7 +1263,7 @@ DESCRIPTION:ضربة البداية: 18:55 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-lech-poznan-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:Lech Poznań 0-2 Rangers
@@ -381,8 +1271,141 @@ DESCRIPTION:الدوري الأوروبي
 LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20210928-skra-czestochowa-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210928
+DTEND;VALUE=DATE:20210929
+SUMMARY:LECH | كأس بولندا | دور الـ64 | ✈️ | Skra Częst
+ ochowa 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210928-skra-czestochowa-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210928T140000Z
+DTEND:20210928T154500Z
+SUMMARY:Skra Częstochowa 0-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211026-unia-skierniewice-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Unia Skiern
+ iewice 🇵🇱
+DESCRIPTION:ضربة البداية: 13:30 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Miejski\, Skierniewice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211026-unia-skierniewice-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T113000Z
+DTEND:20211026T131500Z
+SUMMARY:Unia Skierniewice 0-2 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Miejski\, Skierniewice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-garbarnia-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:LECH | كأس بولندا | دور الـ16 | ✈️ | Garbarnia K
+ raków 🇵🇱
+DESCRIPTION:ضربة البداية: 11:45 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion RKS Garbarnia\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-garbarnia-krakow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T104500Z
+DTEND:20211201T123000Z
+SUMMARY:Garbarnia Kraków 0-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion RKS Garbarnia\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220302-gornik-zabrze-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:LECH | كأس بولندا | ربع النهائي | ✈️ | Górn
+ ik Zabrze 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Arena Zabrze\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220302-gornik-zabrze-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T170000Z
+DTEND:20220302T184500Z
+SUMMARY:Górnik Zabrze 0-2 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Arena Zabrze\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220405-olimpia-grudziadz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220405
+DTEND;VALUE=DATE:20220406
+SUMMARY:LECH | كأس بولندا | نصف النهائي | ✈️ | Olimp
+ ia Grudziądz 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220405-olimpia-grudziadz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220405T160000Z
+DTEND:20220405T174500Z
+SUMMARY:Olimpia Grudziądz 0-3 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220502-lech-poznan-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220502
+DTEND;VALUE=DATE:20220503
+SUMMARY:LECH | كأس بولندا | النهائي | 🏟️ | Raków Czę
+ stochowa 🇵🇱
+DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220502-lech-poznan-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220502T140000Z
+DTEND:20220502T154500Z
+SUMMARY:Lech Poznań 1-3 Raków Częstochowa
+DESCRIPTION:كأس بولندا
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20220709-lech-poznan-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:LECH | كأس السوبر البولندي | النهائي | 🏟
+ ️ | Raków Częstochowa 🇵🇱
+DESCRIPTION:ضربة البداية: 20:10 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: Stadion Poznań\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20220709-lech-poznan-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220709T181000Z
+DTEND:20220709T195500Z
+SUMMARY:Lech Poznań 0-2 Raków Częstochowa
+DESCRIPTION:كأس السوبر البولندي
+LOCATION:Stadion Poznań\, Poznań
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20220908-villarreal-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج1 | ✈️ | Vi
@@ -392,7 +1415,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-villarreal-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220908T164500Z
 DTEND:20220908T183000Z
 SUMMARY:Villarreal 4-3 Lech Poznań
@@ -400,7 +1423,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-lech-poznan-austria-wien-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج2 | 🏟️ | A
@@ -410,7 +1433,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-lech-poznan-austria-wien@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220915T190000Z
 DTEND:20220915T204500Z
 SUMMARY:Lech Poznań 4-1 Austria Wien
@@ -418,7 +1441,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-lech-poznan-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج3 | 🏟️ | H
@@ -428,7 +1451,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-lech-poznan-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221006T164500Z
 DTEND:20221006T183000Z
 SUMMARY:Lech Poznań 0-0 Hapoel Be'er Sheva
@@ -436,7 +1459,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-hapoel-be-er-sheva-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج4 | ✈️ | Ha
@@ -446,15 +1469,32 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-hapoel-be-er-sheva-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221013T190000Z
 DTEND:20221013T204500Z
 SUMMARY:Hapoel Be'er Sheva 1-1 Lech Poznań
 DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20221019-lech-poznan-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:LECH | كأس بولندا | دور الـ32 | 🏟️ | Śląsk Wr
+ ocław 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-lech-poznan-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:Lech Poznań 1-3 Śląsk Wrocław
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20221027-austria-wien-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج5 | ✈️ | Au
@@ -464,7 +1504,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-austria-wien-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221027T164500Z
 DTEND:20221027T183000Z
 SUMMARY:Austria Wien 1-1 Lech Poznań
@@ -472,7 +1512,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-lech-poznan-villarreal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج6 | 🏟️ | V
@@ -482,7 +1522,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-lech-poznan-villarreal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221103T200000Z
 DTEND:20221103T214500Z
 SUMMARY:Lech Poznań 3-0 Villarreal
@@ -490,7 +1530,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230216-bod-glimt-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230216
 DTEND;VALUE=DATE:20230217
 SUMMARY:LECH | دوري المؤتمر الأوروبي | الملحق | 
@@ -500,7 +1540,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230216-bod-glimt-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230216T174500Z
 DTEND:20230216T193000Z
 SUMMARY:Bodø/Glimt 0-0 Lech Poznań
@@ -508,7 +1548,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230223-lech-poznan-bod-glimt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230223
 DTEND;VALUE=DATE:20230224
 SUMMARY:LECH | دوري المؤتمر الأوروبي | الملحق | 
@@ -518,7 +1558,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230223-lech-poznan-bod-glimt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230223T200000Z
 DTEND:20230223T214500Z
 SUMMARY:Lech Poznań 1-0 Bodø/Glimt
@@ -526,7 +1566,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-lech-poznan-djurgarden-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:LECH | دوري المؤتمر الأوروبي | دور الـ16 |
@@ -536,7 +1576,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-lech-poznan-djurgarden@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230309T200000Z
 DTEND:20230309T214500Z
 SUMMARY:Lech Poznań 2-0 Djurgården
@@ -544,7 +1584,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230316-djurgarden-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:LECH | دوري المؤتمر الأوروبي | دور الـ16 |
@@ -554,7 +1594,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230316-djurgarden-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230316T174500Z
 DTEND:20230316T193000Z
 SUMMARY:Djurgården 0-3 Lech Poznań
@@ -562,7 +1602,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230413-lech-poznan-acf-fiorentina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230413
 DTEND;VALUE=DATE:20230414
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ربع النها
@@ -572,7 +1612,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230413-lech-poznan-acf-fiorentina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230413T190000Z
 DTEND:20230413T204500Z
 SUMMARY:Lech Poznań 1-4 ACF Fiorentina
@@ -580,7 +1620,7 @@ DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230420-acf-fiorentina-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230420
 DTEND;VALUE=DATE:20230421
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ربع النها
@@ -590,15 +1630,104 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230420-acf-fiorentina-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230420T164500Z
 DTEND:20230420T183000Z
 SUMMARY:ACF Fiorentina 2-3 Lech Poznań
 DESCRIPTION:دوري المؤتمر الأوروبي
 END:VEVENT
 BEGIN:VEVENT
+UID:pucharpolski-20231031-zawisza-bydgoszcz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Zawisza Byd
+ goszcz 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231031-zawisza-bydgoszcz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Zawisza Bydgoszcz 0-4 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231207-arka-gdynia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:LECH | كأس بولندا | دور الـ16 | ✈️ | Arka Gdynia
+  🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231207-arka-gdynia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:Arka Gdynia 0-1 Lech Poznań
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240227-lech-poznan-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:LECH | كأس بولندا | ربع النهائي | 🏟️ | Pogo
+ ń Szczecin 🇵🇱
+DESCRIPTION:كأس بولندا
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240227-lech-poznan-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:Lech Poznań 0-1 Pogoń Szczecin
+DESCRIPTION:كأس بولندا\nبعد الوقت الإضافي.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240926-resovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:LECH | كأس بولندا | الدور الأول | ✈️ | Resov
+ ia 🇵🇱
+DESCRIPTION:ضربة البداية: 17:00 (Europe/Madrid) · كأس بول
+ ندا\nالملعب: Stal Rzeszów Municipal Stadium\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240926-resovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240926T150000Z
+DTEND:20240926T164500Z
+SUMMARY:Resovia 1-0 Lech Poznań
+DESCRIPTION:كأس بولندا
+LOCATION:Stal Rzeszów Municipal Stadium\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20250713-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:LECH | كأس السوبر البولندي | النهائي | 🏟
+ ️ | Legia Warsaw 🇵🇱
+DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · كأس الس
+ وبر البولندي\nالملعب: Enea Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:polishsupercup-20250713-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250713T160000Z
+DTEND:20250713T174500Z
+SUMMARY:Lech Poznań 1-2 Legia Warsaw
+DESCRIPTION:كأس السوبر البولندي
+LOCATION:Enea Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20251002-lech-poznan-rapid-wien-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج1 | 🏟️ | R
@@ -608,7 +1737,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-lech-poznan-rapid-wien@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251002T164500Z
 DTEND:20251002T183000Z
 SUMMARY:Lech Poznań 4-1 Rapid Wien
@@ -617,7 +1746,7 @@ LOCATION:Poznań Stadium\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-lincoln-red-imps-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج2 | ✈️ | Li
@@ -627,7 +1756,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-lincoln-red-imps-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251023T190000Z
 DTEND:20251023T204500Z
 SUMMARY:Lincoln Red Imps 2-1 Lech Poznań
@@ -636,7 +1765,7 @@ LOCATION:Europa Sports Park\, Gibraltar
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-rayo-vallecano-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج3 | ✈️ | Ra
@@ -647,7 +1776,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-rayo-vallecano-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Rayo Vallecano 3-2 Lech Poznań
@@ -656,7 +1785,7 @@ LOCATION:Campo de Fútbol de Vallecas\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-lech-poznan-lausanne-sport-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج4 | 🏟️ | L
@@ -666,7 +1795,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-lech-poznan-lausanne-sport@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251127T174500Z
 DTEND:20251127T193000Z
 SUMMARY:Lech Poznań 2-0 Lausanne-Sport
@@ -675,7 +1804,7 @@ LOCATION:Poznań Stadium\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-lech-poznan-mainz-05-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج5 | 🏟️ | M
@@ -685,7 +1814,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-lech-poznan-mainz-05@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251211T200000Z
 DTEND:20251211T214500Z
 SUMMARY:Lech Poznań 1-1 Mainz 05
@@ -694,7 +1823,7 @@ LOCATION:Poznań Stadium\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-sigma-olomouc-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:LECH | دوري المؤتمر الأوروبي | ج6 | ✈️ | Si
@@ -704,7 +1833,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-sigma-olomouc-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251218T200000Z
 DTEND:20251218T214500Z
 SUMMARY:Sigma Olomouc 1-2 Lech Poznań
@@ -713,7 +1842,7 @@ LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-kups-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:LECH | دوري المؤتمر الأوروبي | الملحق | 
@@ -723,7 +1852,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-kups-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260219T174500Z
 DTEND:20260219T193000Z
 SUMMARY:KuPS 0-2 Lech Poznań
@@ -732,7 +1861,7 @@ LOCATION:Tammelan Stadion\, Tampere
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-lech-poznan-kups-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:LECH | دوري المؤتمر الأوروبي | الملحق | 
@@ -742,7 +1871,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-lech-poznan-kups@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260226T200000Z
 DTEND:20260226T214500Z
 SUMMARY:Lech Poznań 1-0 KuPS
@@ -751,7 +1880,7 @@ LOCATION:Poznań Stadium\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260312-lech-poznan-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:LECH | دوري المؤتمر الأوروبي | دور الـ16 |
@@ -761,7 +1890,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260312-lech-poznan-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260312T174500Z
 DTEND:20260312T193000Z
 SUMMARY:Lech Poznań 1-3 Shakhtar Donetsk
@@ -770,7 +1899,7 @@ LOCATION:Poznań Stadium\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260319-shakhtar-donetsk-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:LECH | دوري المؤتمر الأوروبي | دور الـ16 |
@@ -781,7 +1910,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · دوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260319-shakhtar-donetsk-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260319T200000Z
 DTEND:20260319T214500Z
 SUMMARY:Shakhtar Donetsk 1-2 Lech Poznań
@@ -790,7 +1919,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków\, Poland
 END:VEVENT
 BEGIN:VEVENT
 UID:polishsupercup-20260716-lech-poznan-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:LECH | كأس السوبر البولندي | النهائي | 🏟
@@ -800,7 +1929,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · كأس الس
 END:VEVENT
 BEGIN:VEVENT
 UID:polishsupercup-20260716-lech-poznan-gornik-zabrze@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260716T170000Z
 DTEND:20260716T184500Z
 SUMMARY:Lech Poznań 3-1 Górnik Zabrze
@@ -809,7 +1938,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-lech-poznan-cracovia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LECH | إكستراكلاسا | ج1 | 🏟️ | Cracovia 🇵🇱
@@ -818,7 +1947,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-lech-poznan-cracovia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T181500Z
 DTEND:20260725T200000Z
 SUMMARY:Lech Poznań 0-0 Cracovia
@@ -827,7 +1956,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260801-wieczysta-krakow-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:LECH | إكستراكلاسا | ج2 | ✈️ | Wieczysta Kraków 
@@ -837,7 +1966,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260801-wieczysta-krakow-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260801T153000Z
 DTEND:20260801T171500Z
 SUMMARY:Wieczysta Kraków 1-2 Lech Poznań
@@ -846,7 +1975,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-lech-poznan-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:LECH | إكستراكلاسا | ج3 | 🏟️ | Piast Gliwice 🇵
@@ -856,7 +1985,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-lech-poznan-piast-gliwice@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T153000Z
 DTEND:20260809T171500Z
 SUMMARY:Lech Poznań 3-0 Piast Gliwice
@@ -865,7 +1994,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-widzew-odz-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LECH | إكستراكلاسا | ج6 | ✈️ | Widzew Łódź 🇵
@@ -875,7 +2004,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-widzew-odz-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260830T181500Z
 DTEND:20260830T200000Z
 SUMMARY:Widzew Łódź 2-3 Lech Poznań
@@ -884,7 +2013,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:LECH | إكستراكلاسا | ج5 | 🏟️ | Jagiellonia Białys
@@ -894,7 +2023,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260903T183000Z
 DTEND:20260903T201500Z
 SUMMARY:Lech Poznań 2-1 Jagiellonia Białystok
@@ -903,7 +2032,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-lech-poznan-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:LECH | إكستراكلاسا | ج7 | 🏟️ | Raków Częstochowa
@@ -913,7 +2042,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-lech-poznan-rakow-czestochowa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260906T153000Z
 DTEND:20260906T171500Z
 SUMMARY:Lech Poznań 1-0 Raków Częstochowa
@@ -922,7 +2051,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-gornik-zabrze-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LECH | إكستراكلاسا | ج8 | ✈️ | Górnik Zabrze 🇵
@@ -932,7 +2061,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-gornik-zabrze-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T153000Z
 DTEND:20260912T171500Z
 SUMMARY:Górnik Zabrze 2-1 Lech Poznań
@@ -941,7 +2070,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-crystal-palace-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:LECH | الدوري الأوروبي | ج1 | ✈️ | Crystal Palac
@@ -951,7 +2080,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-crystal-palace-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Crystal Palace 4-0 Lech Poznań
@@ -960,7 +2089,7 @@ LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-lech-poznan-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LECH | إكستراكلاسا | ج9 | 🏟️ | Radomiak Radom 🇵
@@ -970,7 +2099,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-lech-poznan-radomiak-radom@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260920T181500Z
 DTEND:20260920T200000Z
 SUMMARY:Lech Poznań 5-1 Radomiak Radom
@@ -979,7 +2108,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:LECH | إكستراكلاسا | ج10 | ✈️ | Śląsk Wrocław 
@@ -989,7 +2118,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261010T153000Z
 DTEND:20261010T171500Z
 SUMMARY:Śląsk Wrocław 1-4 Lech Poznań
@@ -998,7 +2127,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-lech-poznan-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LECH | الدوري الأوروبي | ج2 | 🏟️ | Bayer Leverk
@@ -1008,7 +2137,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-lech-poznan-bayer-leverkusen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Lech Poznań 0-4 Bayer Leverkusen
@@ -1017,7 +2146,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261018-lech-poznan-korona-kielce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:LECH | إكستراكلاسا | ج11 | 🏟️ | Korona Kielce 🇵
@@ -1027,7 +2156,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261018-lech-poznan-korona-kielce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Lech Poznań 6-1 Korona Kielce
@@ -1036,7 +2165,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-lech-poznan-sunderland-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LECH | الدوري الأوروبي | ج3 | 🏟️ | Sunderland 
@@ -1046,7 +2175,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-lech-poznan-sunderland@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:Lech Poznań 1-1 Sunderland
@@ -1055,7 +2184,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-legia-warsaw-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:LECH | إكستراكلاسا | ج12 | ✈️ | Legia Warsaw 🇵
@@ -1065,7 +2194,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-legia-warsaw-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:Legia Warsaw 1-2 Lech Poznań
@@ -1074,7 +2203,7 @@ LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:LECH | كأس بولندا | دور الـ32 | ✈️ | Siarka Tarn
@@ -1084,7 +2213,7 @@ DESCRIPTION:ضربة البداية: 12:30 (Europe/Madrid) · كأس بول
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T113000Z
 DTEND:20261028T131500Z
 SUMMARY:Siarka Tarnobrzeg 1-0 Lech Poznań
@@ -1093,7 +2222,7 @@ LOCATION:Stadion Miejski\, Tarnobrzeg
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-lech-poznan-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LECH | إكستراكلاسا | ج13 | 🏟️ | Wisła Kraków 
@@ -1103,7 +2232,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-lech-poznan-wis-a-krakow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T163000Z
 DTEND:20261031T181500Z
 SUMMARY:Lech Poznań 3-1 Wisła Kraków
@@ -1112,7 +2241,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-benfica-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LECH | الدوري الأوروبي | ج4 | ✈️ | Benfica 🇵
@@ -1122,7 +2251,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-benfica-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Benfica 3-1 Lech Poznań
@@ -1131,7 +2260,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-lech-poznan-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LECH | إكستراكلاسا | ج14 | 🏟️ | Zagłębie Lubin 
@@ -1141,7 +2270,7 @@ DESCRIPTION:ضربة البداية: 20:15 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-lech-poznan-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261108T191500Z
 DTEND:20261108T210000Z
 SUMMARY:Lech Poznań 2-2 Zagłębie Lubin
@@ -1150,7 +2279,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LECH | إكستراكلاسا | ج15 | ✈️ | GKS Katowice 🇵
@@ -1160,7 +2289,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261122T134500Z
 DTEND:20261122T153000Z
 SUMMARY:GKS Katowice 0-1 Lech Poznań
@@ -1169,7 +2298,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-union-saint-gilloise-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LECH | الدوري الأوروبي | ج5 | ✈️ | Union Saint-G
@@ -1179,7 +2308,7 @@ DESCRIPTION:ضربة البداية: 18:45 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-union-saint-gilloise-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Union Saint-Gilloise 2-2 Lech Poznań
@@ -1188,7 +2317,7 @@ LOCATION:Joseph Marien Stadium\, Forest
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-lech-poznan-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:LECH | إكستراكلاسا | ج16 | 🏟️ | Pogoń Szczecin 
@@ -1198,7 +2327,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-lech-poznan-pogon-szczecin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T134500Z
 DTEND:20261129T153000Z
 SUMMARY:Lech Poznań 0-3 Pogoń Szczecin
@@ -1207,7 +2336,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-motor-lublin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LECH | إكستراكلاسا | ج17 | ✈️ | Motor Lublin 🇵
@@ -1217,7 +2346,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-motor-lublin-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T163000Z
 DTEND:20261205T181500Z
 SUMMARY:Motor Lublin 2-2 Lech Poznań
@@ -1226,7 +2355,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-lech-poznan-ferencvarosi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LECH | الدوري الأوروبي | ج6 | 🏟️ | Ferencvarosi
@@ -1236,7 +2365,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-lech-poznan-ferencvarosi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Lech Poznań 2-1 Ferencvarosi
@@ -1245,7 +2374,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-cracovia-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:LECH | إكستراكلاسا | ج18 | ✈️ | Cracovia 🇵🇱
@@ -1254,7 +2383,7 @@ DESCRIPTION:ضربة البداية: 14:45 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-cracovia-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T134500Z
 DTEND:20261213T153000Z
 SUMMARY:Cracovia 1-4 Lech Poznań
@@ -1263,7 +2392,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261217-wis-a-p-ock-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:LECH | إكستراكلاسا | ج4 | ✈️ | Wisła Płock 🇵
@@ -1273,7 +2402,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261217-wis-a-p-ock-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Wisła Płock - Lech Poznań · TBD
@@ -1283,7 +2412,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LECH | الدوري الأوروبي | ج7 | 🏟️ | Torreense 
@@ -1293,7 +2422,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Lech Poznań - Torreense
@@ -1302,7 +2431,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-ofi-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LECH | الدوري الأوروبي | ج8 | ✈️ | OFI 🇬🇷
@@ -1311,7 +2440,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-ofi-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:OFI - Lech Poznań
@@ -1320,7 +2449,7 @@ LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270131-lech-poznan-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:LECH | إكستراكلاسا | ج19 | 🏟️ | Wieczysta Kraków 
@@ -1330,7 +2459,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · إكسترا
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270131-lech-poznan-wieczysta-krakow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270131T163000Z
 DTEND:20270131T181500Z
 SUMMARY:Lech Poznań - Wieczysta Kraków
@@ -1339,7 +2468,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-piast-gliwice-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LECH | إكستراكلاسا | ج20 | ✈️ | Piast Gliwice 🇵
@@ -1349,7 +2478,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-piast-gliwice-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Piast Gliwice - Lech Poznań · TBD
@@ -1359,7 +2488,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-lech-poznan-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LECH | إكستراكلاسا | ج21 | 🏟️ | Wisła Płock 🇵
@@ -1369,7 +2498,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-lech-poznan-wis-a-p-ock@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Lech Poznań - Wisła Płock · TBD
@@ -1379,7 +2508,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LECH | إكستراكلاسا | ج22 | ✈️ | Jagiellonia Białys
@@ -1389,7 +2518,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Jagiellonia Białystok - Lech Poznań · TBD
@@ -1399,7 +2528,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-lech-poznan-widzew-odz-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LECH | إكستراكلاسا | ج23 | 🏟️ | Widzew Łódź 
@@ -1409,7 +2538,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-lech-poznan-widzew-odz@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Lech Poznań - Widzew Łódź · TBD
@@ -1419,7 +2548,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-rakow-czestochowa-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LECH | إكستراكلاسا | ج24 | ✈️ | Raków Częstochowa
@@ -1429,7 +2558,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-rakow-czestochowa-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Raków Częstochowa - Lech Poznań · TBD
@@ -1439,7 +2568,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-lech-poznan-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LECH | إكستراكلاسا | ج25 | 🏟️ | Górnik Zabrze 
@@ -1449,7 +2578,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-lech-poznan-gornik-zabrze@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Lech Poznań - Górnik Zabrze · TBD
@@ -1459,7 +2588,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-radomiak-radom-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LECH | إكستراكلاسا | ج26 | ✈️ | Radomiak Radom 🇵
@@ -1469,7 +2598,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-radomiak-radom-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Radomiak Radom - Lech Poznań · TBD
@@ -1479,7 +2608,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LECH | إكستراكلاسا | ج27 | 🏟️ | Śląsk Wrocław 
@@ -1489,7 +2618,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Lech Poznań - Śląsk Wrocław · TBD
@@ -1499,7 +2628,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-korona-kielce-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LECH | إكستراكلاسا | ج28 | ✈️ | Korona Kielce 🇵
@@ -1509,7 +2638,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-korona-kielce-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Korona Kielce - Lech Poznań · TBD
@@ -1519,7 +2648,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-lech-poznan-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LECH | إكستراكلاسا | ج29 | 🏟️ | Legia Warsaw 🇵
@@ -1529,7 +2658,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-lech-poznan-legia-warsaw@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Lech Poznań - Legia Warsaw · TBD
@@ -1539,7 +2668,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-wis-a-krakow-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:LECH | إكستراكلاسا | ج30 | ✈️ | Wisła Kraków 🇵
@@ -1549,7 +2678,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-wis-a-krakow-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Wisła Kraków - Lech Poznań · TBD
@@ -1559,7 +2688,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-zag-ebie-lubin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:LECH | إكستراكلاسا | ج31 | ✈️ | Zagłębie Lubin 
@@ -1569,7 +2698,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-zag-ebie-lubin-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Zagłębie Lubin - Lech Poznań · TBD
@@ -1579,7 +2708,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:LECH | إكستراكلاسا | ج32 | 🏟️ | GKS Katowice 🇵
@@ -1589,7 +2718,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Lech Poznań - GKS Katowice · TBD
@@ -1599,7 +2728,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-pogon-szczecin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LECH | إكستراكلاسا | ج33 | ✈️ | Pogoń Szczecin 
@@ -1609,7 +2738,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-pogon-szczecin-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Pogoń Szczecin - Lech Poznań · TBD
@@ -1619,7 +2748,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-lech-poznan-motor-lublin-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:LECH | إكستراكلاسا | ج34 | 🏟️ | Motor Lublin 🇵
@@ -1629,7 +2758,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · إكستراكل
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-lech-poznan-motor-lublin@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Lech Poznań - Motor Lublin · TBD

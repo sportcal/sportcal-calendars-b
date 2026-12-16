@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liniers · Кубок Аргентини
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110907-argentino-m-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:LINIERS | Кубок Аргентини | Metropolitan Zone | ✈
+ ️ | Argentino (M) 🇦🇷
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110907-argentino-m-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:Argentino (M) 3-1 Liniers
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121031-liniers-argentino-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:LINIERS | Кубок Аргентини | Перший раунд |
+  🏟️ | Argentino (R) 🇦🇷
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121031-liniers-argentino-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:Liniers 2-0 Argentino (R)
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121106-comunicaciones-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121106
+DTEND;VALUE=DATE:20121107
+SUMMARY:LINIERS | Кубок Аргентини | Другий раунд |
+  ✈️ | Comunicaciones 🇦🇷
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121106-comunicaciones-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121106
+DTEND;VALUE=DATE:20121107
+SUMMARY:Comunicaciones 0-1 Liniers
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121121-platense-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121121
+DTEND;VALUE=DATE:20121122
+SUMMARY:LINIERS | Кубок Аргентини | Четвертий рау
+ нд | ✈️ | Platense 🇦🇷
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121121-platense-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121121
+DTEND;VALUE=DATE:20121122
+SUMMARY:Platense 1-0 Liniers
+DESCRIPTION:Кубок Аргентини
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-lujan-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:LINIERS | Кубок Аргентини | Metropolitan Initial Roun
+ d I | ✈️ | Luján 🇦🇷
+DESCRIPTION:Кубок Аргентини\nСтадіон: Municipal de Luj
+ án\, Luján\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-lujan-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Luján 2-2 Liniers
+DESCRIPTION:Кубок Аргентини\nLuján won 3–2 on penalties.
+LOCATION:Municipal de Luján\, Luján\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141123-defensores-unidos-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141123
+DTEND;VALUE=DATE:20141124
+SUMMARY:LINIERS | Кубок Аргентини | Round I | ✈️ | Defens
+ ores Unidos 🇦🇷
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Gigante de Villa Fox\, Zárate\, Pcia. de Buenos
+  Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141123-defensores-unidos-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141123T200000Z
+DTEND:20141123T214500Z
+SUMMARY:Defensores Unidos 1-2 Liniers
+DESCRIPTION:Кубок Аргентини
+LOCATION:Gigante de Villa Fox\, Zárate\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150319-liniers-defensores-de-cambaceres-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150319
+DTEND;VALUE=DATE:20150320
+SUMMARY:LINIERS | Кубок Аргентини | Round II | 🏟️ | Defe
+ nsores de Cambaceres 🇦🇷
+DESCRIPTION:Початок: 20:00 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Juan Antonio Arias\, La Matanza\, Greater Buenos
+  Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150319-liniers-defensores-de-cambaceres@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150319T190000Z
+DTEND:20150319T204500Z
+SUMMARY:Liniers 2-1 Defensores de Cambaceres
+DESCRIPTION:Кубок Аргентини
+LOCATION:Juan Antonio Arias\, La Matanza\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150402-comunicaciones-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150402
+DTEND;VALUE=DATE:20150403
+SUMMARY:LINIERS | Кубок Аргентини | Metropolitan Final Stage 
+ | ✈️ | Comunicaciones 🇦🇷
+DESCRIPTION:Початок: 20:00 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Alfredo Ramos\, Agronomía\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150402-comunicaciones-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150402T180000Z
+DTEND:20150402T194500Z
+SUMMARY:Comunicaciones 0-0 Liniers
+DESCRIPTION:Кубок Аргентини\nComunicaciones won 3–2 on pena
+ lties.
+LOCATION:Alfredo Ramos\, Agronomía\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210219-san-lorenzo-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210219
+DTEND;VALUE=DATE:20210220
+SUMMARY:LINIERS | Кубок Аргентини | 1/32 фіналу | ✈
+ ️ | San Lorenzo 🇦🇷
+DESCRIPTION:Початок: 01:10 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: José María Minella\, Mar del Plata\, Pcia. de 
+ Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210219-san-lorenzo-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210219T001000Z
+DTEND:20210219T015500Z
+SUMMARY:San Lorenzo 3-0 Liniers
+DESCRIPTION:Кубок Аргентини
+LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220526-gimnasia-y-esgrima-lp-liniers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:LINIERS | Кубок Аргентини | 1/32 фіналу | ✈
+ ️ | Gimnasia y Esgrima (LP) 🇦🇷
+DESCRIPTION:Початок: 22:10 (Europe/Madrid) · Кубок Арген
+ тини\nСтадіон: Ciudad de Caseros\, Caseros\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220526-gimnasia-y-esgrima-lp-liniers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220526T201000Z
+DTEND:20220526T215500Z
+SUMMARY:Gimnasia y Esgrima (LP) 1-0 Liniers
+DESCRIPTION:Кубок Аргентини
+LOCATION:Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

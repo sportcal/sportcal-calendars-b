@@ -4,11 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Barrow · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
 BEGIN:VEVENT
 UID:facup-20111112-barrow-rotherham-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111112
 DTEND;VALUE=DATE:20111113
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -18,7 +18,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20111112-barrow-rotherham-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111112T150000Z
 DTEND:20111112T164500Z
 SUMMARY:Barrow 1-2 Rotherham United
@@ -27,7 +27,7 @@ LOCATION:Holker Street\, Barrow
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121103-guiseley-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121103
 DTEND;VALUE=DATE:20121104
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -37,7 +37,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121103-guiseley-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121103T150000Z
 DTEND:20121103T164500Z
 SUMMARY:Guiseley 2-2 Barrow
@@ -46,7 +46,7 @@ LOCATION:Nethermoor Park\, Guiseley
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121113-barrow-guiseley-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121113
 DTEND;VALUE=DATE:20121114
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -57,7 +57,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121113-barrow-guiseley@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121113T194500Z
 DTEND:20121113T213000Z
 SUMMARY:Barrow 1-0 Guiseley
@@ -66,7 +66,7 @@ LOCATION:Furness Building Society Stadium\, Barrow
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121218-barrow-macclesfield-town-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121218
 DTEND;VALUE=DATE:20121219
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -77,7 +77,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121218-barrow-macclesfield-town@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121218T194500Z
 DTEND:20121218T213000Z
 SUMMARY:Barrow 1-1 Macclesfield Town
@@ -86,7 +86,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121229-macclesfield-town-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121229
 DTEND;VALUE=DATE:20121230
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -96,7 +96,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20121229-macclesfield-town-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121229T150000Z
 DTEND:20121229T164500Z
 SUMMARY:Macclesfield Town 4-1 Barrow
@@ -105,7 +105,7 @@ LOCATION:Moss Rose\, Macclesfield
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20161106-taunton-town-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161106
 DTEND;VALUE=DATE:20161107
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -115,7 +115,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20161106-taunton-town-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161106T140000Z
 DTEND:20161106T154500Z
 SUMMARY:Taunton Town 2-2 Barrow
@@ -124,7 +124,7 @@ LOCATION:Wordsworth Drive\, Taunton
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20161115-barrow-taunton-town-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161115
 DTEND;VALUE=DATE:20161116
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -135,7 +135,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20161115-barrow-taunton-town@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161115T194500Z
 DTEND:20161115T213000Z
 SUMMARY:Barrow 2-1 Taunton Town
@@ -144,7 +144,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20161204-bristol-rovers-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161204
 DTEND;VALUE=DATE:20161205
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -154,7 +154,7 @@ DESCRIPTION:ضربة البداية: 15:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20161204-bristol-rovers-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161204T140000Z
 DTEND:20161204T154500Z
 SUMMARY:Bristol Rovers 1-2 Barrow
@@ -163,7 +163,7 @@ LOCATION:Memorial Stadium\, Bristol
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20170107-barrow-rochdale-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170107
 DTEND;VALUE=DATE:20170108
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -174,7 +174,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20170107-barrow-rochdale@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170107T150000Z
 DTEND:20170107T164500Z
 SUMMARY:Barrow 0-2 Rochdale
@@ -183,7 +183,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20200905-derby-county-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200905
 DTEND;VALUE=DATE:20200906
 SUMMARY:BARROW | كأس الرابطة | الدور الأول - القسم
@@ -193,7 +193,7 @@ DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20200905-derby-county-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200905T110000Z
 DTEND:20200905T124500Z
 SUMMARY:Derby County 0-0 Barrow
@@ -201,8 +201,70 @@ DESCRIPTION:كأس الرابطة\nDerby County won 3–2 on penalties.
 LOCATION:Pride Park Stadium\, Derby
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20200908-blackpool-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200908
+DTEND;VALUE=DATE:20200909
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | ✈️ | Blackpool 🇬
+ 🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20200908-blackpool-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200908T180000Z
+DTEND:20200908T194500Z
+SUMMARY:Blackpool 0-0 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية\nBlack
+ pool won 5–3 on penalties.
+LOCATION:Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20201005-barrow-leeds-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201005
+DTEND;VALUE=DATE:20201006
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | 🏟️ | Leeds United U
+ 21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20201005-barrow-leeds-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201005T184500Z
+DTEND:20201005T203000Z
+SUMMARY:Barrow 2-2 Leeds United U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية\nBarro
+ w won 4–3 on penalties.
+LOCATION:Holker Street
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20201110-barrow-accrington-stanley-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201110
+DTEND;VALUE=DATE:20201111
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | 🏟️ | Accrington Sta
+ nley 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20201110-barrow-accrington-stanley@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201110T194500Z
+DTEND:20201110T213000Z
+SUMMARY:Barrow 0-1 Accrington Stanley
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20201126-barrow-afc-wimbledon-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -213,7 +275,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20201126-barrow-afc-wimbledon@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T194500Z
 DTEND:20201126T213000Z
 SUMMARY:Barrow 0-0 AFC Wimbledon
@@ -223,7 +285,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20210810-barrow-scunthorpe-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210810
 DTEND;VALUE=DATE:20210811
 SUMMARY:BARROW | كأس الرابطة | الدور الأول - القسم
@@ -233,7 +295,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20210810-barrow-scunthorpe-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210810T184500Z
 DTEND:20210810T203000Z
 SUMMARY:Barrow 1-0 Scunthorpe United
@@ -242,7 +304,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20210824-barrow-aston-villa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210824
 DTEND;VALUE=DATE:20210825
 SUMMARY:BARROW | كأس الرابطة | الدور الثاني - القس
@@ -252,7 +314,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20210824-barrow-aston-villa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210824T184500Z
 DTEND:20210824T203000Z
 SUMMARY:Barrow 0-6 Aston Villa
@@ -260,8 +322,51 @@ DESCRIPTION:كأس الرابطة
 LOCATION:Progression Solicitors Stadium\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20210831-accrington-stanley-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210831
+DTEND;VALUE=DATE:20210901
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | ✈️ | Accrington Stan
+ ley 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Crown Ground\, 
+ Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20210831-accrington-stanley-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210831T184500Z
+DTEND:20210831T203000Z
+SUMMARY:Accrington Stanley 2-2 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية\nAccri
+ ngton Stanley won 5–4 on penalties.
+LOCATION:Crown Ground\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211005-barrow-fleetwood-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211005
+DTEND;VALUE=DATE:20211006
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | 🏟️ | Fleetwood Town
+  🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211005-barrow-fleetwood-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211005T184500Z
+DTEND:20211005T203000Z
+SUMMARY:Barrow 1-3 Fleetwood Town
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20211106-banbury-united-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211106
 DTEND;VALUE=DATE:20211107
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -271,7 +376,7 @@ DESCRIPTION:ضربة البداية: 18:15 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20211106-banbury-united-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211106T171500Z
 DTEND:20211106T190000Z
 SUMMARY:Banbury United 0-4 Barrow
@@ -279,8 +384,29 @@ DESCRIPTION:كأس الاتحاد الإنجليزي
 LOCATION:Spencer Stadium\, Banbury
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20211109-barrow-leicester-city-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211109
+DTEND;VALUE=DATE:20211110
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | 🏟️ | Leicester City
+  U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20211109-barrow-leicester-city-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211109T194500Z
+DTEND:20211109T213000Z
+SUMMARY:Barrow 1-0 Leicester City U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20211204-ipswich-town-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211204
 DTEND;VALUE=DATE:20211205
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -290,7 +416,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20211204-ipswich-town-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211204T150000Z
 DTEND:20211204T164500Z
 SUMMARY:Ipswich Town 0-0 Barrow
@@ -299,7 +425,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20211215-barrow-ipswich-town-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211215
 DTEND;VALUE=DATE:20211216
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -310,7 +436,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20211215-barrow-ipswich-town@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211215T194500Z
 DTEND:20211215T213000Z
 SUMMARY:Barrow 2-0 Ipswich Town
@@ -319,7 +445,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20220108-barnsley-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220108
 DTEND;VALUE=DATE:20220109
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -329,7 +455,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20220108-barnsley-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220108T150000Z
 DTEND:20220108T164500Z
 SUMMARY:Barnsley 5-4 Barrow
@@ -338,7 +464,7 @@ LOCATION:Oakwell\, Barnsley
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20220809-blackpool-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220809
 DTEND;VALUE=DATE:20220810
 SUMMARY:BARROW | كأس الرابطة | الدور الأول - القسم
@@ -348,7 +474,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20220809-blackpool-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220809T184500Z
 DTEND:20220809T203000Z
 SUMMARY:Blackpool 0-0 Barrow
@@ -357,7 +483,7 @@ LOCATION:Bloomfield Road\, Blackpool
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20220823-barrow-lincoln-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220823
 DTEND;VALUE=DATE:20220824
 SUMMARY:BARROW | كأس الرابطة | الدور الثاني - القس
@@ -367,7 +493,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20220823-barrow-lincoln-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220823T184500Z
 DTEND:20220823T203000Z
 SUMMARY:Barrow 2-2 Lincoln City FC
@@ -375,8 +501,72 @@ DESCRIPTION:كأس الرابطة\nLincoln City FC won 3–1 on penalties.
 LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20220830-fleetwood-town-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | ✈️ | Fleetwood Town 
+ 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Highbury Stadiu
+ m\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20220830-fleetwood-town-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T180000Z
+DTEND:20220830T194500Z
+SUMMARY:Fleetwood Town 1-1 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية\nBarro
+ w won 4–3 on penalties.
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221004-barrow-manchester-united-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221004
+DTEND;VALUE=DATE:20221005
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | 🏟️ | Manchester Uni
+ ted U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221004-barrow-manchester-united-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221004T183000Z
+DTEND:20221004T201500Z
+SUMMARY:Barrow 1-2 Manchester United U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221018-barrow-carlisle-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي - المجموعة G | 🏟️ | Carlisle Unite
+ d 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221018-barrow-carlisle-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T180000Z
+DTEND:20221018T194500Z
+SUMMARY:Barrow 2-0 Carlisle United
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20221105-barrow-mansfield-town-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221105
 DTEND;VALUE=DATE:20221106
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -387,7 +577,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20221105-barrow-mansfield-town@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221105T150000Z
 DTEND:20221105T164500Z
 SUMMARY:Barrow 0-1 Mansfield Town
@@ -395,8 +585,28 @@ DESCRIPTION:كأس الاتحاد الإنجليزي
 LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20221122-bolton-wanderers-fc-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221122
+DTEND;VALUE=DATE:20221123
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  القسم الشمالي | ✈️ | Bolton Wanderers FC 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: University of B
+ olton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20221122-bolton-wanderers-fc-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221122T194500Z
+DTEND:20221122T213000Z
+SUMMARY:Bolton Wanderers FC 3-2 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:University of Bolton Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20230808-bolton-wanderers-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230808
 DTEND;VALUE=DATE:20230809
 SUMMARY:BARROW | كأس الرابطة | الدور الأول - القسم
@@ -406,7 +616,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20230808-bolton-wanderers-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230808T184500Z
 DTEND:20230808T203000Z
 SUMMARY:Bolton Wanderers FC 1-0 Barrow
@@ -414,8 +624,50 @@ DESCRIPTION:كأس الرابطة
 LOCATION:Toughsheet Community Stadium\, Horwich
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20230905-barrow-blackpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230905
+DTEND;VALUE=DATE:20230906
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة A | 🏟️ | Blackpool 🇬
+ 🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20230905-barrow-blackpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230905T180000Z
+DTEND:20230905T194500Z
+SUMMARY:Barrow 0-2 Blackpool
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231010-morecambe-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231010
+DTEND;VALUE=DATE:20231011
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة A | ✈️ | Morecambe 🇬
+ 🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Mazuma Stadium\
+ , Morecambe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231010-morecambe-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231010T180000Z
+DTEND:20231010T194500Z
+SUMMARY:Morecambe 3-1 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Mazuma Stadium\, Morecambe
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20231104-northampton-town-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231104
 DTEND;VALUE=DATE:20231105
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -425,7 +677,7 @@ DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20231104-northampton-town-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231104T133000Z
 DTEND:20231104T151500Z
 SUMMARY:Northampton Town 1-3 Barrow
@@ -433,8 +685,29 @@ DESCRIPTION:كأس الاتحاد الإنجليزي
 LOCATION:Sixfields Stadium\, Northampton
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20231107-barrow-liverpool-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231107
+DTEND;VALUE=DATE:20231108
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة A | 🏟️ | Liverpool U21 
+ 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20231107-barrow-liverpool-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231107T190000Z
+DTEND:20231107T204500Z
+SUMMARY:Barrow 2-1 Liverpool U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20231202-maidstone-united-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231202
 DTEND;VALUE=DATE:20231203
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -444,7 +717,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20231202-maidstone-united-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231202T150000Z
 DTEND:20231202T164500Z
 SUMMARY:Maidstone United 2-1 Barrow
@@ -453,7 +726,7 @@ LOCATION:Gallagher Stadium\, Maidstone
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20240813-barrow-port-vale-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240813
 DTEND;VALUE=DATE:20240814
 SUMMARY:BARROW | كأس الرابطة | الدور الأول - القسم
@@ -463,7 +736,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20240813-barrow-port-vale@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240813T184500Z
 DTEND:20240813T203000Z
 SUMMARY:Barrow 3-2 Port Vale
@@ -472,7 +745,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20240827-barrow-derby-county-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240827
 DTEND;VALUE=DATE:20240828
 SUMMARY:BARROW | كأس الرابطة | الدور الثاني - القس
@@ -482,7 +755,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20240827-barrow-derby-county@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240827T184500Z
 DTEND:20240827T203000Z
 SUMMARY:Barrow 0-0 Derby County
@@ -490,8 +763,29 @@ DESCRIPTION:كأس الرابطة\nBarrow won 3–2 on penalties.
 LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20240903-barrow-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة D | 🏟️ | Bolton Wandere
+ rs FC 🇬🇧
+DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20240903-barrow-bolton-wanderers-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T184500Z
+DTEND:20240903T203000Z
+SUMMARY:Barrow 2-3 Bolton Wanderers FC
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20240924-chelsea-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240924
 DTEND;VALUE=DATE:20240925
 SUMMARY:BARROW | كأس الرابطة | الدور الثالث | ✈️ |
@@ -501,7 +795,7 @@ DESCRIPTION:ضربة البداية: 20:45 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20240924-chelsea-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240924T184500Z
 DTEND:20240924T203000Z
 SUMMARY:Chelsea 5-0 Barrow
@@ -509,8 +803,29 @@ DESCRIPTION:كأس الرابطة
 LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20241008-fleetwood-town-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة D | ✈️ | Fleetwood Town 
+ 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Highbury Stadiu
+ m\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20241008-fleetwood-town-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241008T180000Z
+DTEND:20241008T194500Z
+SUMMARY:Fleetwood Town 3-0 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20241102-barrow-doncaster-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -521,7 +836,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20241102-barrow-doncaster-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241102T150000Z
 DTEND:20241102T164500Z
 SUMMARY:Barrow 0-1 Doncaster Rovers
@@ -529,8 +844,29 @@ DESCRIPTION:كأس الاتحاد الإنجليزي
 LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20241112-barrow-aston-villa-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241112
+DTEND;VALUE=DATE:20241113
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة D | 🏟️ | Aston Villa U2
+ 1 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20241112-barrow-aston-villa-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241112T190000Z
+DTEND:20241112T204500Z
+SUMMARY:Barrow 3-0 Aston Villa U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20250812-barrow-preston-north-end-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250812
 DTEND;VALUE=DATE:20250813
 SUMMARY:BARROW | كأس الرابطة | الدور الأول - القسم
@@ -540,7 +876,7 @@ DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس الر
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20250812-barrow-preston-north-end@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250812T183000Z
 DTEND:20250812T201500Z
 SUMMARY:Barrow 0-1 Preston North End FC
@@ -548,8 +884,71 @@ DESCRIPTION:كأس الرابطة
 LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
+UID:efltrophy-20250916-blackpool-barrow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250916
+DTEND;VALUE=DATE:20250917
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة B | ✈️ | Blackpool 🇬
+ 🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Bloomfield Road
+ \, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20250916-blackpool-barrow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250916T180000Z
+DTEND:20250916T194500Z
+SUMMARY:Blackpool 5-0 Barrow
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Bloomfield Road\, Blackpool
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251007-barrow-tranmere-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251007
+DTEND;VALUE=DATE:20251008
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة B | 🏟️ | Tranmere Rover
+ s 🇬🇧
+DESCRIPTION:ضربة البداية: 20:30 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251007-barrow-tranmere-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251007T183000Z
+DTEND:20251007T201500Z
+SUMMARY:Barrow 1-2 Tranmere Rovers
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251028-barrow-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:BARROW | كأس رابطة كرة القدم الإنجليزية |
+  دور المجموعات - المجموعة B | 🏟️ | Nottingham For
+ est U21 🇬🇧
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس راب
+ طة كرة القدم الإنجليزية\nالملعب: Holker Street\,
+  Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20251028-barrow-nottingham-forest-u21@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T190000Z
+DTEND:20251028T204500Z
+SUMMARY:Barrow 2-0 Nottingham Forest U21
+DESCRIPTION:كأس رابطة كرة القدم الإنجليزية
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20251101-spennymoor-town-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251101
 DTEND;VALUE=DATE:20251102
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -559,7 +958,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20251101-spennymoor-town-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251101T150000Z
 DTEND:20251101T164500Z
 SUMMARY:Spennymoor Town 0-2 Barrow
@@ -568,7 +967,7 @@ LOCATION:Brewery Field\, Spennymoor
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20251206-wigan-athletic-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251206
 DTEND;VALUE=DATE:20251207
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -578,7 +977,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20251206-wigan-athletic-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251206T150000Z
 DTEND:20251206T164500Z
 SUMMARY:Wigan Athletic 2-2 Barrow
@@ -588,7 +987,7 @@ LOCATION:Brick Community Stadium\, Wigan
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-gillingham-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -599,7 +998,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-gillingham-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Gillingham 0-1 Barrow
@@ -608,7 +1007,7 @@ LOCATION:Priestfield Stadium\, Gillingham
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-barrow-kidderminster-harriers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -619,7 +1018,7 @@ DESCRIPTION:ضربة البداية: 21:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-barrow-kidderminster-harriers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T200000Z
 DTEND:20261205T214500Z
 SUMMARY:Barrow 3-3 Kidderminster Harriers
@@ -628,7 +1027,7 @@ LOCATION:Holker Street\, Barrow-in-Furness
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270110-coventry-city-barrow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:BARROW | كأس الاتحاد الإنجليزي | الدور ال
@@ -639,7 +1038,7 @@ DESCRIPTION:ضربة البداية: 13:00 (Europe/Madrid) · كأس الا
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270110-coventry-city-barrow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270110T120000Z
 DTEND:20270110T134500Z
 SUMMARY:Coventry City - Barrow

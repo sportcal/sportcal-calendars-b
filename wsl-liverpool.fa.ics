@@ -1,0 +1,506 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liverpool · سوپر لیگ زنان
+X-WR-CALDESC:Women's Super League (England) fixtures and results. Compiled 
+ by Momentum from official WSL Football fixture facts (CC0)\; cross-checked
+  vs Wikipedia (CC BY-SA). Kick-off times Europe/London\; unannounced kick-
+ offs are date-only.
+BEGIN:VEVENT
+UID:wsl-20260906-charlton-athletic-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه1 | ✈️ | Charlton Athl
+ etic 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260906-charlton-athletic-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260906T130000Z
+DTEND:20260906T144500Z
+SUMMARY:Charlton Athletic 0-4 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260913-liverpool-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه2 | 🏟️ | Tottenham Ho
+ tspur 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260913-liverpool-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260913T130000Z
+DTEND:20260913T144500Z
+SUMMARY:Liverpool 1-1 Tottenham Hotspur
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260918-manchester-city-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه3 | ✈️ | Manchester Ci
+ ty 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260918-manchester-city-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260918T180000Z
+DTEND:20260918T194500Z
+SUMMARY:Manchester City 4-2 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260927-liverpool-everton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه4 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260927-liverpool-everton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260927T130000Z
+DTEND:20260927T144500Z
+SUMMARY:Liverpool 2-0 Everton
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261003-manchester-united-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه5 | ✈️ | Manchester Un
+ ited 🇬🇧
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261003-manchester-united-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261003T123000Z
+DTEND:20261003T141500Z
+SUMMARY:Manchester United 1-0 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261018-aston-villa-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه6 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261018-aston-villa-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261018T130000Z
+DTEND:20261018T144500Z
+SUMMARY:Aston Villa 2-1 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261025-liverpool-london-city-lionesses-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه7 | 🏟️ | London City 
+ Lionesses 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261025-liverpool-london-city-lionesses@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261025T140000Z
+DTEND:20261025T154500Z
+SUMMARY:Liverpool 2-2 London City Lionesses
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261101-west-ham-united-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه8 | ✈️ | West Ham Unit
+ ed 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Victoria Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261101-west-ham-united-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261101T140000Z
+DTEND:20261101T154500Z
+SUMMARY:West Ham United 4-1 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Victoria Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261108-liverpool-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه9 | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261108-liverpool-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261108T120000Z
+DTEND:20261108T134500Z
+SUMMARY:Liverpool 1-2 Arsenal
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261114-brighton-hove-albion-fc-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه10 | ✈️ | Brighton & H
+ ove Albion FC 🇬🇧
+DESCRIPTION:شروع: 18:15 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261114-brighton-hove-albion-fc-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261114T171500Z
+DTEND:20261114T190000Z
+SUMMARY:Brighton & Hove Albion FC 0-3 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261121-liverpool-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه11 | 🏟️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:شروع: 13:45 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261121-liverpool-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261121T124500Z
+DTEND:20261121T143000Z
+SUMMARY:Liverpool 0-0 Chelsea
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261213-birmingham-city-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه12 | ✈️ | Birmingham C
+ ity 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261213-birmingham-city-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261213T140000Z
+DTEND:20261213T154500Z
+SUMMARY:Birmingham City 2-4 Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261220-liverpool-crystal-palace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه13 | 🏟️ | Crystal Pal
+ ace 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261220-liverpool-crystal-palace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261220T140000Z
+DTEND:20261220T154500Z
+SUMMARY:Liverpool - Crystal Palace
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270110-tottenham-hotspur-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه14 | ✈️ | Tottenham Ho
+ tspur 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Brisbane Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270110-tottenham-hotspur-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270110T140000Z
+DTEND:20270110T154500Z
+SUMMARY:Tottenham Hotspur - Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Brisbane Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270121-arsenal-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه15 | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270121-arsenal-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270121T190000Z
+DTEND:20270121T204500Z
+SUMMARY:Arsenal - Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270124-liverpool-west-ham-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه16 | 🏟️ | West Ham Un
+ ited 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270124-liverpool-west-ham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270124T140000Z
+DTEND:20270124T154500Z
+SUMMARY:Liverpool - West Ham United
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270131-liverpool-brighton-hove-albion-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه17 | 🏟️ | Brighton & 
+ Hove Albion FC 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270131-liverpool-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270131T140000Z
+DTEND:20270131T154500Z
+SUMMARY:Liverpool - Brighton & Hove Albion FC
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270207-chelsea-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه18 | ✈️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270207-chelsea-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270207T140000Z
+DTEND:20270207T154500Z
+SUMMARY:Chelsea - Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270214-liverpool-birmingham-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه19 | 🏟️ | Birmingham 
+ City 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270214-liverpool-birmingham-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270214T140000Z
+DTEND:20270214T154500Z
+SUMMARY:Liverpool - Birmingham City
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270314-london-city-lionesses-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه20 | ✈️ | London City 
+ Lionesses 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Hayes Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270314-london-city-lionesses-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270314T140000Z
+DTEND:20270314T154500Z
+SUMMARY:London City Lionesses - Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Hayes Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270317-liverpool-manchester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه21 | 🏟️ | Manchester 
+ United 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270317-liverpool-manchester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270317T190000Z
+DTEND:20270317T204500Z
+SUMMARY:Liverpool - Manchester United
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270328-everton-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه22 | ✈️ | Everton 🇬
+ 🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270328-everton-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270328T130000Z
+DTEND:20270328T144500Z
+SUMMARY:Everton - Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270404-liverpool-aston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه23 | 🏟️ | Aston Villa
+  🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270404-liverpool-aston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270404T130000Z
+DTEND:20270404T144500Z
+SUMMARY:Liverpool - Aston Villa
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270502-liverpool-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه24 | 🏟️ | Charlton At
+ hletic 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270502-liverpool-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270502T130000Z
+DTEND:20270502T144500Z
+SUMMARY:Liverpool - Charlton Athletic
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270509-crystal-palace-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه25 | ✈️ | Crystal Pala
+ ce 🇬🇧
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · سوپر لیگ زنان\nو
+ رزشگاه: Gander Green Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270509-crystal-palace-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270509T130000Z
+DTEND:20270509T144500Z
+SUMMARY:Crystal Palace - Liverpool
+DESCRIPTION:سوپر لیگ زنان
+LOCATION:Gander Green Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270522-liverpool-manchester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:LIVERPOOL | سوپر لیگ زنان | ه26 | 🏟️ | Manchester 
+ City 🇬🇧
+DESCRIPTION:زمان در انتظار تأیید · سوپر لیگ زنا
+ ن
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270522-liverpool-manchester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Liverpool - Manchester City · TBD
+DESCRIPTION:در انتظار تأیید: زمان شروع هنوز رسم
+ ی نیست. · سوپر لیگ زنان
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+END:VCALENDAR

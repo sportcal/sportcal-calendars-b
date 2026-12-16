@@ -1,0 +1,201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aris Avato · Κύπελλο Ελλάδας
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20180826-aris-avato-ethnikos-neo-keramidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180826
+DTEND;VALUE=DATE:20180827
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ 🏟️ | Ethnikos Neo Keramidi 🇬🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180826-aris-avato-ethnikos-neo-keramidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180826T140000Z
+DTEND:20180826T154500Z
+SUMMARY:Aris Avato 1-0 Ethnikos Neo Keramidi
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-aris-avato-platanias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180916
+DTEND;VALUE=DATE:20180917
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ 🏟️ | Platanias 🇬🇷
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-aris-avato-platanias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180916T153000Z
+DTEND:20180916T171500Z
+SUMMARY:Aris Avato 1-1 Platanias
+DESCRIPTION:Κύπελλο Ελλάδας\nAris Avato won 5–4 on penaltie
+ s.
+LOCATION:Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180927-aris-avato-panachaiki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Φάση ομίλων 
+ - Όμιλος E | 🏟️ | Panachaiki 🇬🇷
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180927-aris-avato-panachaiki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180927T133000Z
+DTEND:20180927T151500Z
+SUMMARY:Aris Avato 0-1 Panachaiki
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20181030-levadiakos-aris-avato-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Φάση ομίλων 
+ - Όμιλος E | ✈️ | Levadiakos 🇬🇷
+DESCRIPTION:Έναρξη: 16:15 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Levadia Municipal Stadium\, Levadia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20181030-levadiakos-aris-avato@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181030T151500Z
+DTEND:20181030T170000Z
+SUMMARY:Levadiakos 4-0 Aris Avato
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Levadia Municipal Stadium\, Levadia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20181219-aris-avato-olympiacos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Φάση ομίλων 
+ - Όμιλος E | 🏟️ | Olympiacos 🇬🇷
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20181219-aris-avato-olympiacos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T130000Z
+DTEND:20181219T144500Z
+SUMMARY:Aris Avato 1-2 Olympiacos
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Xanthi FC Arena\, Xanthi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-anagennisi-giannitsa-aris-avato-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ ✈️ | Anagennisi Giannitsa 🇬🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Giannitsa Municipal Stadium\, Giannitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-anagennisi-giannitsa-aris-avato@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Anagennisi Giannitsa 1-2 Aris Avato
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Giannitsa Municipal Stadium\, Giannitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-edessaikos-aris-avato-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ ✈️ | Edessaikos 🇬🇷
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-edessaikos-aris-avato@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210912T130000Z
+DTEND:20210912T144500Z
+SUMMARY:Edessaikos 3-0 Aris Avato
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240901-vyron-kavala-aris-avato-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ ✈️ | Vyron Kavala 🇬🇷
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Veroulio Stadium\, Ilioupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240901-vyron-kavala-aris-avato@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240901T140000Z
+DTEND:20240901T154500Z
+SUMMARY:Vyron Kavala 0-1 Aris Avato
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Veroulio Stadium\, Ilioupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-aris-avato-kilkisiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ 🏟️ | Kilkisiakos 🇬🇷
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Municipal Stadium of Feloni\, Feloni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-aris-avato-kilkisiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T133000Z
+DTEND:20240908T151500Z
+SUMMARY:Aris Avato 1-0 Kilkisiakos
+DESCRIPTION:Κύπελλο Ελλάδας
+LOCATION:Municipal Stadium of Feloni\, Feloni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-aris-avato-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:ARIS AVATO | Κύπελλο Ελλάδας | Qualifying rounds | 
+ 🏟️ | Zakynthos 🇬🇷
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Κύπελλο Ελλά
+ δας\nΣτάδιο: Municipal Stadium of Feloni\, Feloni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-aris-avato-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240915T133000Z
+DTEND:20240915T151500Z
+SUMMARY:Aris Avato 1-1 Zakynthos
+DESCRIPTION:Κύπελλο Ελλάδας\nZakynthos won 4–1 on penalties
+ .
+LOCATION:Municipal Stadium of Feloni\, Feloni
+END:VEVENT
+END:VCALENDAR

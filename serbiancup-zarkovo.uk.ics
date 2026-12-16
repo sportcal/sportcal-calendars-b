@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Žarkovo · Кубок Сербії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20160907-zarkovo-loznica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160907
+DTEND;VALUE=DATE:20160908
+SUMMARY:ŽARKOVO | Кубок Сербії | Попередній раун
+ д | 🏟️ | Loznica 🇷🇸
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Stadion Kralj Petar I\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160907-zarkovo-loznica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160907T140000Z
+DTEND:20160907T154500Z
+SUMMARY:Žarkovo 1-1 Loznica
+DESCRIPTION:Кубок Сербії\nŽarkovo won 4–3 on penalties.
+LOCATION:Stadion Kralj Petar I\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160921-zarkovo-metalac-gornji-milanovac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:ŽARKOVO | Кубок Сербії | 1/16 фіналу | 🏟️ | 
+ Metalac Gornji Milanovac 🇷🇸
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Stadion Kralj Petar I\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20160921-zarkovo-metalac-gornji-milanovac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T140000Z
+DTEND:20160921T154500Z
+SUMMARY:Žarkovo 2-2 Metalac Gornji Milanovac
+DESCRIPTION:Кубок Сербії\nŽarkovo won 5–4 on penalties.
+LOCATION:Stadion Kralj Petar I\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20161025-zarkovo-partizan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:ŽARKOVO | Кубок Сербії | 1/8 фіналу | 🏟️ | P
+ artizan 🇷🇸
+DESCRIPTION:Початок: 13:00 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Stadion Kralj Petar I\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20161025-zarkovo-partizan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161025T110000Z
+DTEND:20161025T124500Z
+SUMMARY:Žarkovo 0-2 Partizan
+DESCRIPTION:Кубок Сербії
+LOCATION:Stadion Kralj Petar I\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190925-cukaricki-zarkovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:ŽARKOVO | Кубок Сербії | 1/16 фіналу | ✈️ | 
+ Čukarički 🇷🇸
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Čukarički Stadium\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20190925-cukaricki-zarkovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T160000Z
+DTEND:20190925T174500Z
+SUMMARY:Čukarički 3-1 Žarkovo
+DESCRIPTION:Кубок Сербії
+LOCATION:Čukarički Stadium\, Belgrade\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201020-napredak-krusevac-zarkovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201020
+DTEND;VALUE=DATE:20201021
+SUMMARY:ŽARKOVO | Кубок Сербії | 1/16 фіналу | ✈️ | N
+ apredak Kruševac 🇷🇸
+DESCRIPTION:Початок: 14:30 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Mladost Stadium\, Kruševac\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201020-napredak-krusevac-zarkovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201020T123000Z
+DTEND:20201020T141500Z
+SUMMARY:Napredak Kruševac 2-1 Žarkovo
+DESCRIPTION:Кубок Сербії
+LOCATION:Mladost Stadium\, Kruševac\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-borac-paracin-zarkovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:ŽARKOVO | Кубок Сербії | Попередній раун
+ д | ✈️ | Borac Paraćin 🇷🇸
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Sport Centre Borac\, Paraćin\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-borac-paracin-zarkovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210908T140000Z
+DTEND:20210908T154500Z
+SUMMARY:Borac Paraćin 0-2 Žarkovo
+DESCRIPTION:Кубок Сербії
+LOCATION:Sport Centre Borac\, Paraćin\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20211014-metalac-gornji-milanovac-zarkovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211014
+DTEND;VALUE=DATE:20211015
+SUMMARY:ŽARKOVO | Кубок Сербії | 1/16 фіналу | ✈️ | M
+ etalac Gornji Milanovac 🇷🇸
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Сербі
+ ї\nСтадіон: Stadion Metalac\, Gornji Milanovac\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20211014-metalac-gornji-milanovac-zarkovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211014T150000Z
+DTEND:20211014T164500Z
+SUMMARY:Metalac Gornji Milanovac 3-2 Žarkovo
+DESCRIPTION:Кубок Сербії
+LOCATION:Stadion Metalac\, Gornji Milanovac\, Serbia
+END:VEVENT
+END:VCALENDAR

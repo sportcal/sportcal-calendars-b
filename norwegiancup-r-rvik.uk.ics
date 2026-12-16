@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rørvik · Кубок Норвегії
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20190501-r-rvik-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:RØRVIK | Кубок Норвегії | Перший раунд | 
+ 🏟️ | Rosenborg 🇳🇴
+DESCRIPTION:Початок: 16:00 (Europe/Madrid) · Кубок Норве
+ гії\nСтадіон: Rørvik kunstgress\, Rørvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-r-rvik-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T140000Z
+DTEND:20190501T154500Z
+SUMMARY:Rørvik 1-3 Rosenborg
+DESCRIPTION:Кубок Норвегії
+LOCATION:Rørvik kunstgress\, Rørvik
+END:VEVENT
+END:VCALENDAR

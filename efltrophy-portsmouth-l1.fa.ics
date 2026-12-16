@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Portsmouth (L1) · جام ای‌اف‌ال
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20181204-portsmouth-l1-arsenal-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:PORTSMOUTH (L1) | جام ای‌اف‌ال | بخش جنوبی | 
+ 🏟️ | Arsenal U21 (ACA) 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181204-portsmouth-l1-arsenal-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T194500Z
+DTEND:20181204T213000Z
+SUMMARY:Portsmouth (L1) 2-1 Arsenal U21 (ACA)
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-southend-united-l1-portsmouth-l1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:PORTSMOUTH (L1) | جام ای‌اف‌ال | بخش جنوبی | 
+ ✈️ | Southend United (L1) 🇬🇧
+DESCRIPTION:جام ای‌اف‌ال\nورزشگاه: Roots Hall\, Southen
+ d-on-Sea
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-southend-united-l1-portsmouth-l1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:Southend United (L1) 0-2 Portsmouth (L1)
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Roots Hall\, Southend-on-Sea
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-portsmouth-l1-peterborough-united-l1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190122
+DTEND;VALUE=DATE:20190123
+SUMMARY:PORTSMOUTH (L1) | جام ای‌اف‌ال | Round 4 / Quarter-fin
+ als | 🏟️ | Peterborough United (L1) 🇬🇧
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-portsmouth-l1-peterborough-united-l1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190122T190000Z
+DTEND:20190122T204500Z
+SUMMARY:Portsmouth (L1) 1-0 Peterborough United (L1)
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190226-bury-l2-portsmouth-l1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190226
+DTEND;VALUE=DATE:20190227
+SUMMARY:PORTSMOUTH (L1) | جام ای‌اف‌ال | نیمه‌نهایی
+  | ✈️ | Bury (L2) 🇬🇧
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · جام ای‌اف‌ال\n
+ ورزشگاه: Gigg Lane\, Bury
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190226-bury-l2-portsmouth-l1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190226T194500Z
+DTEND:20190226T213000Z
+SUMMARY:Bury (L2) 0-3 Portsmouth (L1)
+DESCRIPTION:جام ای‌اف‌ال
+LOCATION:Gigg Lane\, Bury
+END:VEVENT
+END:VCALENDAR
