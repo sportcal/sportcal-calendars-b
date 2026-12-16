@@ -4,12 +4,1106 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Omonia Nicosia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, First Division\, C
- ypriot Cup\, Europa League.
-X-SPORTCAL-COMBINED:conference,cyfirstdiv,cypriotcup,europa
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, First 
+ Division\, Cypriot Cup\, Europa League.
+X-SPORTCAL-COMBINED:champions,conference,cyfirstdiv,cypriotcup,europa
+BEGIN:VEVENT
+UID:champions-19660920-1860-munich-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660920
+DTEND;VALUE=DATE:19660921
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | 1860 Munich
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660920-1860-munich-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660920
+DTEND;VALUE=DATE:19660921
+SUMMARY:1860 Munich 8-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660925-omonia-nicosia-1860-munich-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660925
+DTEND;VALUE=DATE:19660926
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | 1860 Munich
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Rottal-Stadion an der Keltenst
+ raße\, Pocking
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660925-omonia-nicosia-1860-munich@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660925
+DTEND;VALUE=DATE:19660926
+SUMMARY:Omonia Nicosia 1-2 1860 Munich
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Rottal-Stadion an der Keltenstraße\, Pocking
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720913-waterford-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Waterford
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Kilcohan Park\, Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720913-waterford-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Waterford 2-1 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Kilcohan Park\, Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720927-omonia-nicosia-waterford-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Waterford
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19720927-omonia-nicosia-waterford@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Omonia Nicosia 2-0 Waterford
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19721024-bayern-munchen-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19721024
+DTEND;VALUE=DATE:19721025
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | ✈️ | Bayern München 
+ 🇩🇪
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19721024-bayern-munchen-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19721024
+DTEND;VALUE=DATE:19721025
+SUMMARY:Bayern München 9-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19721026-omonia-nicosia-bayern-munchen-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19721026
+DTEND;VALUE=DATE:19721027
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | 🏟️ | Bayern München
+  🇩🇪
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Rosenaustadion\, Augsburg\, We
+ st Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19721026-omonia-nicosia-bayern-munchen@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19721026
+DTEND;VALUE=DATE:19721027
+SUMMARY:Omonia Nicosia 0-4 Bayern München
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Rosenaustadion\, Augsburg\, West Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750921-omonia-nicosia-ia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19750921
+DTEND;VALUE=DATE:19750922
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | ÍA
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750921-omonia-nicosia-ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19750921
+DTEND;VALUE=DATE:19750922
+SUMMARY:Omonia Nicosia 2-1 ÍA
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750928-ia-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19750928
+DTEND;VALUE=DATE:19750929
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | ÍA
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750928-ia-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19750928
+DTEND;VALUE=DATE:19750929
+SUMMARY:ÍA 4-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760915-omonia-nicosia-paok-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | PAOK 🇬🇷
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760915-omonia-nicosia-paok@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Omonia Nicosia 0-2 PAOK
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760929-paok-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | PAOK 🇬🇷
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760929-paok-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:PAOK 1-1 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770914-omonia-nicosia-juventus-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Juventus 🇮
+ 🇹
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770914-omonia-nicosia-juventus@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Omonia Nicosia 0-3 Juventus
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770928-juventus-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Juventus 🇮
+ 🇹
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770928-juventus-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Juventus 2-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780913-omonia-nicosia-bohemians-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Bohemians
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780913-omonia-nicosia-bohemians@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Omonia Nicosia 2-1 Bohemians
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780927-bohemians-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Bohemians
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Flower Lodge\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780927-bohemians-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Bohemians 1-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Flower Lodge\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790919-red-boys-differdange-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Red Boys Differ
+ dange
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Stade du Thillenberg\, Differd
+ ange
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790919-red-boys-differdange-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Red Boys Differdange 2-1 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Stade du Thillenberg\, Differdange
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791003-omonia-nicosia-red-boys-differdange-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Red Boys Diffe
+ rdange
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791003-omonia-nicosia-red-boys-differdange@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Omonia Nicosia 6-1 Red Boys Differdange
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791024-ajax-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | ✈️ | Ajax 🇳🇱
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: De Meer Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791024-ajax-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Ajax 10-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:De Meer Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791107-omonia-nicosia-ajax-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791107-omonia-nicosia-ajax@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:Omonia Nicosia 4-0 Ajax
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810916-benfica-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Benfica 🇵
+ 🇹
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810916-benfica-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:Benfica 3-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810930-omonia-nicosia-benfica-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Benfica 🇵
+ 🇹
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19810930-omonia-nicosia-benfica@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:Omonia Nicosia 0-1 Benfica
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-omonia-nicosia-hjk-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | HJK
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-omonia-nicosia-hjk@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:Omonia Nicosia 2-0 HJK
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-hjk-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | HJK
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Stadikka\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-hjk-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:HJK 3-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Stadikka\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-cska-sofia-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | CSKA Sofia 🇧
+ 🇬
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Natsionalen Stadion Vasil Levs
+ ki\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-cska-sofia-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:CSKA Sofia 3-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Natsionalen Stadion Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-omonia-nicosia-cska-sofia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | CSKA Sofia 
+ 🇧🇬
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-omonia-nicosia-cska-sofia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:Omonia Nicosia 4-1 CSKA Sofia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840919-dinamo-bucuresti-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Dinamo Bucureș
+ ti
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840919-dinamo-bucuresti-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19840919T140000Z
+DTEND:19840919T154500Z
+SUMMARY:Dinamo București 4-1 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841003-omonia-nicosia-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Dinamo Bucure
+ ști
+DESCRIPTION:Başlama: 18:30 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Makario Stadio\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841003-omonia-nicosia-dinamo-bucuresti@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19841003T173000Z
+DTEND:19841003T191500Z
+SUMMARY:Omonia Nicosia 2-1 Dinamo București
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadio\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19850918-rabat-ajax-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Rabat Ajax
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Grawnd Nazzjonali Ta' Qali\, T
+ a' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19850918-rabat-ajax-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Rabat Ajax 0-5 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Grawnd Nazzjonali Ta' Qali\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851002-omonia-nicosia-rabat-ajax-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Rabat Ajax
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: GSP Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851002-omonia-nicosia-rabat-ajax@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Omonia Nicosia 5-0 Rabat Ajax
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:GSP Stadium\, Nikosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851023-rsc-anderlecht-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | ✈️ | RSC Anderlecht 
+ 🇧🇪
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Constant Vanden Stock Stadium\
+ , Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851023-rsc-anderlecht-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:RSC Anderlecht 1-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851106-omonia-nicosia-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | 🏟️ | RSC Anderlecht 
+ 🇧🇪
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851106-omonia-nicosia-rsc-anderlecht@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:Omonia Nicosia 1-3 RSC Anderlecht
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-shamrock-rovers-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Shamrock Rovers
+DESCRIPTION:Başlama: 20:30 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-shamrock-rovers-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19870916T183000Z
+DTEND:19870916T201500Z
+SUMMARY:Shamrock Rovers 0-1 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-omonia-nicosia-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Shamrock Rover
+ s
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-omonia-nicosia-shamrock-rovers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19870930T170000Z
+DTEND:19870930T184500Z
+SUMMARY:Omonia Nicosia 0-0 Shamrock Rovers
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871021-fcsb-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | ✈️ | FCSB
+DESCRIPTION:Başlama: 13:00 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871021-fcsb-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19871021T120000Z
+DTEND:19871021T134500Z
+SUMMARY:FCSB 3-1 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871104-omonia-nicosia-fcsb-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ikinci tur | 🏟️ | FCSB
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19871104-omonia-nicosia-fcsb@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19871104T180000Z
+DTEND:19871104T194500Z
+SUMMARY:Omonia Nicosia 0-2 FCSB
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-wacker-innsbruck-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | ✈️ | Wacker Innsbruc
+ k
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Tivoli-Stadion\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-wacker-innsbruck-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:Wacker Innsbruck 6-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Tivoli-Stadion\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-omonia-nicosia-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:OMONIA | Şampiyonlar Ligi | Birinci tur | 🏟️ | Wacker Innsbru
+ ck
+DESCRIPTION:UEFA Şampiyonlar Ligi\nStadyum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-omonia-nicosia-wacker-innsbruck@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:Omonia Nicosia 2-3 Wacker Innsbruck
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930818-omonia-nicosia-aarau-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930818
+DTEND;VALUE=DATE:19930819
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ön eleme turu | 🏟️ | Aarau
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930818-omonia-nicosia-aarau@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930818T170000Z
+DTEND:19930818T184500Z
+SUMMARY:Omonia Nicosia 2-1 Aarau
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-aarau-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930901
+DTEND;VALUE=DATE:19930902
+SUMMARY:OMONIA | Şampiyonlar Ligi | Ön eleme turu | ✈️ | Aarau
+DESCRIPTION:Başlama: 20:00 (Europe/Madrid) · UEFA Şampiyonlar Ligi\nStad
+ yum: Stadion Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-aarau-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930901T180000Z
+DTEND:19930901T194500Z
+SUMMARY:Aarau 2-0 Omonia Nicosia
+DESCRIPTION:UEFA Şampiyonlar Ligi
+LOCATION:Stadion Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-nikos-sokratis-erimis-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:OMONIA | Kıbrıs Kupası | Birinci tur | ✈️ | Nikos & Sokratis
+  Erimis 🇨🇾
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: E
+ rimi Municipal Stadium\, Erimi
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-nikos-sokratis-erimis-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Nikos & Sokratis Erimis 0-4 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Erimi Municipal Stadium\, Erimi
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140115-omonia-nicosia-aris-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140115
+DTEND;VALUE=DATE:20140116
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - İlk maç | 🏟️ | Aris
+  Limassol 🇨🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140115-omonia-nicosia-aris-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140115T160000Z
+DTEND:20140115T174500Z
+SUMMARY:Omonia Nicosia 1-0 Aris Limassol
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140129-aris-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140129
+DTEND;VALUE=DATE:20140130
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - Rövanş maçı | ✈️ |
+  Aris Limassol 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: T
+ sirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140129-aris-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140129T150000Z
+DTEND:20140129T164500Z
+SUMMARY:Aris Limassol 1-1 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140212-omonia-nicosia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140212
+DTEND;VALUE=DATE:20140213
+SUMMARY:OMONIA | Kıbrıs Kupası | Çeyrek finaller - İlk maç | 🏟️ 
+ | Apollon Limassol 🇨🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140212-omonia-nicosia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140212T160000Z
+DTEND:20140212T174500Z
+SUMMARY:Omonia Nicosia 2-1 Apollon Limassol
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140219-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:OMONIA | Kıbrıs Kupası | Çeyrek finaller - Rövanş maçı | 
+ ✈️ | Apollon Limassol 🇨🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: T
+ sirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140219-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140219T140000Z
+DTEND:20140219T154500Z
+SUMMARY:Apollon Limassol 1-0 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-omonia-nicosia-paeek-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:OMONIA | Kıbrıs Kupası | Birinci tur | 🏟️ | PAEEK 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-omonia-nicosia-paeek@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20151028T150000Z
+DTEND:20151028T164500Z
+SUMMARY:Omonia Nicosia 2-0 PAEEK
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160106-omonia-nicosia-ethnikos-achna-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160106
+DTEND;VALUE=DATE:20160107
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - İlk maç | 🏟️ | Ethn
+ ikos Achna 🇨🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160106-omonia-nicosia-ethnikos-achna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160106T140000Z
+DTEND:20160106T154500Z
+SUMMARY:Omonia Nicosia 2-0 Ethnikos Achna
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-ethnikos-achna-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - Rövanş maçı | ✈️ |
+  Ethnikos Achna 🇨🇾
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: D
+ asaki Stadium\, Achna
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-ethnikos-achna-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160120T170000Z
+DTEND:20160120T184500Z
+SUMMARY:Ethnikos Achna 1-3 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Dasaki Stadium\, Achna
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160203-omonia-nicosia-pafos-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160203
+DTEND;VALUE=DATE:20160204
+SUMMARY:OMONIA | Kıbrıs Kupası | Çeyrek finaller - İlk maç | 🏟️ 
+ | Pafos 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160203-omonia-nicosia-pafos@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160203T150000Z
+DTEND:20160203T164500Z
+SUMMARY:Omonia Nicosia 4-0 Pafos
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160217-pafos-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160217
+DTEND;VALUE=DATE:20160218
+SUMMARY:OMONIA | Kıbrıs Kupası | Çeyrek finaller - Rövanş maçı | 
+ ✈️ | Pafos 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: P
+ afiako Stadium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160217-pafos-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160217T150000Z
+DTEND:20160217T164500Z
+SUMMARY:Pafos 0-4 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Pafiako Stadium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160406-aek-larnaca-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:OMONIA | Kıbrıs Kupası | Yarı finaller - İlk maç | ✈️ | A
+ EK Larnaca 🇨🇾
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160406-aek-larnaca-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160406T170000Z
+DTEND:20160406T184500Z
+SUMMARY:AEK Larnaca 0-0 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160420-omonia-nicosia-aek-larnaca-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:OMONIA | Kıbrıs Kupası | Yarı finaller - Rövanş maçı | 🏟
+ ️ | AEK Larnaca 🇨🇾
+DESCRIPTION:Başlama: 19:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160420-omonia-nicosia-aek-larnaca@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160420T170000Z
+DTEND:20160420T184500Z
+SUMMARY:Omonia Nicosia 0-0 AEK Larnaca
+DESCRIPTION:Kıbrıs Kupası\nOmonia Nicosia won 5–3 on penalties.
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160518-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160518
+DTEND;VALUE=DATE:20160519
+SUMMARY:OMONIA | Kıbrıs Kupası | Final | ✈️ | Apollon Limassol 🇨
+ 🇾
+DESCRIPTION:Başlama: 17:30 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: T
+ sirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160518-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160518T153000Z
+DTEND:20160518T171500Z
+SUMMARY:Apollon Limassol 2-1 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170111-omonia-nicosia-ethnikos-achna-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170111
+DTEND;VALUE=DATE:20170112
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - İlk maç | 🏟️ | Ethn
+ ikos Achna 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170111-omonia-nicosia-ethnikos-achna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170111T150000Z
+DTEND:20170111T164500Z
+SUMMARY:Omonia Nicosia 0-0 Ethnikos Achna
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170118-ethnikos-achna-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170118
+DTEND;VALUE=DATE:20170119
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - Rövanş maçı | ✈️ |
+  Ethnikos Achna 🇨🇾
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: D
+ asaki Stadium\, Achna
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170118-ethnikos-achna-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170118T130000Z
+DTEND:20170118T144500Z
+SUMMARY:Ethnikos Achna 1-1 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Dasaki Stadium\, Achna
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170215-omonia-nicosia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170215
+DTEND;VALUE=DATE:20170216
+SUMMARY:OMONIA | Kıbrıs Kupası | Çeyrek finaller - İlk maç | 🏟️ 
+ | Apollon Limassol 🇨🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170215-omonia-nicosia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170215T140000Z
+DTEND:20170215T154500Z
+SUMMARY:Omonia Nicosia 2-2 Apollon Limassol
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170222-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170222
+DTEND;VALUE=DATE:20170223
+SUMMARY:OMONIA | Kıbrıs Kupası | Çeyrek finaller - Rövanş maçı | 
+ ✈️ | Apollon Limassol 🇨🇾
+DESCRIPTION:Başlama: 14:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: T
+ sirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170222-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170222T130000Z
+DTEND:20170222T144500Z
+SUMMARY:Apollon Limassol 3-0 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180214-omonia-nicosia-doxa-katokopias-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180214
+DTEND;VALUE=DATE:20180215
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - İlk maç | 🏟️ | Doxa
+  Katokopias 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180214-omonia-nicosia-doxa-katokopias@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180214T150000Z
+DTEND:20180214T164500Z
+SUMMARY:Omonia Nicosia 2-3 Doxa Katokopias
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180221-doxa-katokopias-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180221
+DTEND;VALUE=DATE:20180222
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - Rövanş maçı | ✈️ |
+  Doxa Katokopias 🇨🇾
+DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: M
+ akario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180221-doxa-katokopias-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180221T150000Z
+DTEND:20180221T164500Z
+SUMMARY:Doxa Katokopias 1-1 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-omonia-nicosia-onisilos-sotira-2014-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:OMONIA | Kıbrıs Kupası | Birinci tur | 🏟️ | Onisilos Sotira
+  2014 🇨🇾
+DESCRIPTION:Başlama: 15:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-omonia-nicosia-onisilos-sotira-2014@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20181205T140000Z
+DTEND:20181205T154500Z
+SUMMARY:Omonia Nicosia 3-0 Onisilos Sotira 2014
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190102-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190102
+DTEND;VALUE=DATE:20190103
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - İlk maç | ✈️ | Apoll
+ on Limassol 🇨🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: T
+ sirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190102-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190102T160000Z
+DTEND:20190102T174500Z
+SUMMARY:Apollon Limassol 1-0 Omonia Nicosia
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190116-omonia-nicosia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190116
+DTEND;VALUE=DATE:20190117
+SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur - Rövanş maçı | 🏟️ 
+ | Apollon Limassol 🇨🇾
+DESCRIPTION:Başlama: 17:00 (Europe/Madrid) · Kıbrıs Kupası\nStadyum: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190116-omonia-nicosia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190116T160000Z
+DTEND:20190116T174500Z
+SUMMARY:Omonia Nicosia 1-1 Apollon Limassol
+DESCRIPTION:Kıbrıs Kupası
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-paok-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:OMONIA | Avrupa Ligi | H1 | ✈️ | PAOK 🇬🇷
@@ -17,7 +1111,7 @@ DESCRIPTION:Başlama: 18:55 (Europe/Madrid) · UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-paok-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:PAOK 1-1 Omonia Nicosia
@@ -25,7 +1119,7 @@ DESCRIPTION:UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-omonia-nicosia-psv-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:OMONIA | Avrupa Ligi | H2 | 🏟️ | PSV 🇳🇱
@@ -34,7 +1128,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-omonia-nicosia-psv@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Omonia Nicosia 1-2 PSV
@@ -43,7 +1137,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-omonia-nicosia-granada-cf-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:OMONIA | Avrupa Ligi | H3 | 🏟️ | Granada CF
@@ -52,7 +1146,7 @@ DESCRIPTION:Başlama: 18:55 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-omonia-nicosia-granada-cf@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201105T175500Z
 DTEND:20201105T194000Z
 SUMMARY:Omonia Nicosia 0-2 Granada CF
@@ -61,7 +1155,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-granada-cf-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:OMONIA | Avrupa Ligi | H4 | ✈️ | Granada CF
@@ -69,7 +1163,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-granada-cf-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201126T200000Z
 DTEND:20201126T214500Z
 SUMMARY:Granada CF 2-1 Omonia Nicosia
@@ -77,7 +1171,7 @@ DESCRIPTION:UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-omonia-nicosia-paok-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:OMONIA | Avrupa Ligi | H5 | 🏟️ | PAOK 🇬🇷
@@ -86,7 +1180,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-omonia-nicosia-paok@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Omonia Nicosia 2-1 PAOK
@@ -95,7 +1189,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-psv-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:OMONIA | Avrupa Ligi | H6 | ✈️ | PSV 🇳🇱
@@ -103,7 +1197,7 @@ DESCRIPTION:Başlama: 18:55 (Europe/Madrid) · UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-psv-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:PSV 4-0 Omonia Nicosia
@@ -111,7 +1205,7 @@ DESCRIPTION:UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-kairat-almaty-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:OMONIA | Konferans Ligi | H1 | ✈️ | Kairat Almaty 🇰🇿
@@ -120,7 +1214,7 @@ DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-kairat-almaty-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20210916T143000Z
 DTEND:20210916T161500Z
 SUMMARY:Kairat Almaty 0-0 Omonia Nicosia
@@ -129,7 +1223,7 @@ LOCATION:Almaty Central Stadium\, Almaty
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-omonia-nicosia-qarabag-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:OMONIA | Konferans Ligi | H2 | 🏟️ | Qarabağ
@@ -137,7 +1231,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-omonia-nicosia-qarabag@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20210930T190000Z
 DTEND:20210930T204500Z
 SUMMARY:Omonia Nicosia 1-4 Qarabağ
@@ -145,7 +1239,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-fc-basel-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:OMONIA | Konferans Ligi | H3 | ✈️ | FC Basel
@@ -153,7 +1247,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-fc-basel-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:FC Basel 3-1 Omonia Nicosia
@@ -161,7 +1255,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-omonia-nicosia-fc-basel-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:OMONIA | Konferans Ligi | H4 | 🏟️ | FC Basel
@@ -169,7 +1263,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-omonia-nicosia-fc-basel@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Omonia Nicosia 1-1 FC Basel
@@ -177,7 +1271,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-qarabag-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:OMONIA | Konferans Ligi | H5 | ✈️ | Qarabağ
@@ -185,7 +1279,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-qarabag-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211125T174500Z
 DTEND:20211125T193000Z
 SUMMARY:Qarabağ 2-2 Omonia Nicosia
@@ -193,7 +1287,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-omonia-nicosia-kairat-almaty-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:OMONIA | Konferans Ligi | H6 | 🏟️ | Kairat Almaty 🇰🇿
@@ -201,7 +1295,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-omonia-nicosia-kairat-almaty@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211209T200000Z
 DTEND:20211209T214500Z
 SUMMARY:Omonia Nicosia 0-0 Kairat Almaty
@@ -209,7 +1303,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-omonia-nicosia-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:OMONIA | Avrupa Ligi | H1 | 🏟️ | Sheriff Tiraspol
@@ -218,7 +1312,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-omonia-nicosia-sheriff-tiraspol@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Omonia Nicosia 0-3 Sheriff Tiraspol
@@ -227,7 +1321,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-real-sociedad-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:OMONIA | Avrupa Ligi | H2 | ✈️ | Real Sociedad 🇪🇸
@@ -236,7 +1330,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: R
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-real-sociedad-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:Real Sociedad 2-1 Omonia Nicosia
@@ -245,7 +1339,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-omonia-nicosia-manchester-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:OMONIA | Avrupa Ligi | H3 | 🏟️ | Manchester United 🇬🇧
@@ -254,7 +1348,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-omonia-nicosia-manchester-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221006T164500Z
 DTEND:20221006T183000Z
 SUMMARY:Omonia Nicosia 2-3 Manchester United
@@ -263,7 +1357,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-manchester-united-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:OMONIA | Avrupa Ligi | H4 | ✈️ | Manchester United 🇬🇧
@@ -271,7 +1365,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-manchester-united-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221013T190000Z
 DTEND:20221013T204500Z
 SUMMARY:Manchester United 1-0 Omonia Nicosia
@@ -279,7 +1373,7 @@ DESCRIPTION:UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-omonia-nicosia-real-sociedad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:OMONIA | Avrupa Ligi | H5 | 🏟️ | Real Sociedad 🇪🇸
@@ -288,7 +1382,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-omonia-nicosia-real-sociedad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Omonia Nicosia 0-2 Real Sociedad
@@ -297,7 +1391,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-sheriff-tiraspol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:OMONIA | Avrupa Ligi | H6 | ✈️ | Sheriff Tiraspol
@@ -305,7 +1399,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-sheriff-tiraspol-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Sheriff Tiraspol 1-0 Omonia Nicosia
@@ -313,7 +1407,7 @@ DESCRIPTION:UEFA Avrupa Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-omonia-nicosia-vikingur-reykjavik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:OMONIA | Konferans Ligi | H1 | 🏟️ | Víkingur Reykjavík
@@ -321,7 +1415,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-omonia-nicosia-vikingur-reykjavik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:Omonia Nicosia 4-0 Víkingur Reykjavík
@@ -329,7 +1423,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-heart-of-midlothian-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:OMONIA | Konferans Ligi | H2 | ✈️ | Heart of Midlothian 🇬
@@ -339,7 +1433,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-heart-of-midlothian-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Heart of Midlothian 2-0 Omonia Nicosia
@@ -348,7 +1442,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-kaa-gent-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:OMONIA | Konferans Ligi | H3 | ✈️ | KAA Gent 🇧🇪
@@ -357,7 +1451,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-kaa-gent-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241107T174500Z
 DTEND:20241107T193000Z
 SUMMARY:KAA Gent 1-0 Omonia Nicosia
@@ -366,7 +1460,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-omonia-nicosia-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:OMONIA | Konferans Ligi | H4 | 🏟️ | Legia Warszawa
@@ -374,7 +1468,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-omonia-nicosia-legia-warszawa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:Omonia Nicosia 0-3 Legia Warszawa
@@ -382,7 +1476,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-omonia-nicosia-rapid-wien-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:OMONIA | Konferans Ligi | H5 | 🏟️ | Rapid Wien
@@ -390,7 +1484,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-omonia-nicosia-rapid-wien@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:Omonia Nicosia 3-1 Rapid Wien
@@ -398,7 +1492,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-borac-banja-luka-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:OMONIA | Konferans Ligi | H6 | ✈️ | Borac Banja Luka 🇧🇦
@@ -407,7 +1501,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-borac-banja-luka-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Borac Banja Luka 0-0 Omonia Nicosia
@@ -416,7 +1510,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-omonia-nicosia-pafos-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:OMONIA | Konferans Ligi | Play-off maçları | 🏟️ | Pafos 🇨
@@ -425,7 +1519,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-omonia-nicosia-pafos@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250213T200000Z
 DTEND:20250213T214500Z
 SUMMARY:Omonia Nicosia 1-1 Pafos
@@ -433,7 +1527,7 @@ DESCRIPTION:UEFA Konferans Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-pafos-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:OMONIA | Konferans Ligi | Play-off maçları | ✈️ | Pafos 🇨
@@ -443,7 +1537,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-pafos-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250220T174500Z
 DTEND:20250220T193000Z
 SUMMARY:Pafos 2-1 Omonia Nicosia
@@ -452,7 +1546,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-omonia-nicosia-mainz-05-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:OMONIA | Konferans Ligi | H1 | 🏟️ | Mainz 05
@@ -461,7 +1555,7 @@ DESCRIPTION:Başlama: 17:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-omonia-nicosia-mainz-05@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251002T154500Z
 DTEND:20251002T173000Z
 SUMMARY:Omonia Nicosia 0-1 Mainz 05
@@ -470,7 +1564,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-drita-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:OMONIA | Konferans Ligi | H2 | ✈️ | Drita
@@ -479,7 +1573,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-drita-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:Drita 1-1 Omonia Nicosia
@@ -488,7 +1582,7 @@ LOCATION:Fadil Vokrri Stadium\, Pristina
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-lausanne-sport-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:OMONIA | Konferans Ligi | H3 | ✈️ | Lausanne-Sport
@@ -497,7 +1591,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-lausanne-sport-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Lausanne-Sport 1-1 Omonia Nicosia
@@ -506,7 +1600,7 @@ LOCATION:Stade de la Tuilière\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-omonia-nicosia-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:OMONIA | Konferans Ligi | H4 | 🏟️ | Dynamo Kyiv
@@ -515,7 +1609,7 @@ DESCRIPTION:Başlama: 17:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-omonia-nicosia-dynamo-kyiv@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251127T164500Z
 DTEND:20251127T183000Z
 SUMMARY:Omonia Nicosia 2-0 Dynamo Kyiv
@@ -524,7 +1618,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-rapid-wien-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:OMONIA | Konferans Ligi | H5 | ✈️ | Rapid Wien
@@ -533,7 +1627,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-rapid-wien-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251211T200000Z
 DTEND:20251211T214500Z
 SUMMARY:Rapid Wien 0-1 Omonia Nicosia
@@ -542,7 +1636,7 @@ LOCATION:Allianz Stadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-omonia-nicosia-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:OMONIA | Konferans Ligi | H6 | 🏟️ | Raków Częstochowa
@@ -551,7 +1645,7 @@ DESCRIPTION:Başlama: 20:00 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-omonia-nicosia-rakow-czestochowa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251218T190000Z
 DTEND:20251218T204500Z
 SUMMARY:Omonia Nicosia 0-1 Raków Częstochowa
@@ -560,7 +1654,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-omonia-nicosia-rijeka-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:OMONIA | Konferans Ligi | Play-off maçları | 🏟️ | Rijeka
@@ -569,7 +1663,7 @@ DESCRIPTION:Başlama: 20:00 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260219-omonia-nicosia-rijeka@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260219T190000Z
 DTEND:20260219T204500Z
 SUMMARY:Omonia Nicosia 0-1 Rijeka
@@ -578,7 +1672,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-rijeka-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:OMONIA | Konferans Ligi | Play-off maçları | ✈️ | Rijeka
@@ -587,7 +1681,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Konferans Ligi\nStadyum
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20260226-rijeka-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260226T174500Z
 DTEND:20260226T193000Z
 SUMMARY:Rijeka 3-1 Omonia Nicosia
@@ -596,7 +1690,7 @@ LOCATION:Stadion Rujevica\, Rijeka
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260831-omonia-nicosia-omonia-aradippou-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:OMONIA | Birinci Lig | H1 | 🏟️ | Omonia Aradippou 🇨🇾
@@ -604,7 +1698,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260831-omonia-nicosia-omonia-aradippou@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Omonia Nicosia 0-0 Omonia Aradippou
@@ -613,7 +1707,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260907-aris-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:OMONIA | Birinci Lig | H2 | ✈️ | Aris Limassol 🇨🇾
@@ -621,7 +1715,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260907-aris-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:Aris Limassol 1-4 Omonia Nicosia
@@ -630,7 +1724,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-omonia-nicosia-apollon-limassol-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:OMONIA | Birinci Lig | H3 | 🏟️ | Apollon Limassol 🇨🇾
@@ -638,7 +1732,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-omonia-nicosia-apollon-limassol@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Omonia Nicosia 0-0 Apollon Limassol
@@ -647,7 +1741,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-omonia-nicosia-celta-de-vigo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:OMONIA | Avrupa Ligi | H1 | 🏟️ | Celta de Vigo 🇪🇸
@@ -656,7 +1750,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-omonia-nicosia-celta-de-vigo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260916T164500Z
 DTEND:20260916T183000Z
 SUMMARY:Omonia Nicosia 1-0 Celta de Vigo
@@ -665,7 +1759,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260920-omonia-nicosia-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:OMONIA | Birinci Lig | H4 | 🏟️ | Krasava ENY Ypsonas 🇨🇾
@@ -673,7 +1767,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260920-omonia-nicosia-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Omonia Nicosia 4-1 Krasava ENY Ypsonas
@@ -683,7 +1777,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261009-karmiotissa-pano-polemidia-omonia-nicosia-dia@sport
  cal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:OMONIA | Birinci Lig | H5 | ✈️ | Karmiotissa Pano Polemidia 
@@ -693,7 +1787,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: Ammochostos Epistrofi Stadium\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261009-karmiotissa-pano-polemidia-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:Karmiotissa Pano Polemidia 0-3 Omonia Nicosia
@@ -702,7 +1796,7 @@ LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-celje-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:OMONIA | Avrupa Ligi | H2 | ✈️ | Celje 🇸🇮
@@ -711,7 +1805,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: S
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-celje-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Celje 0-3 Omonia Nicosia
@@ -720,7 +1814,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-omonia-nicosia-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:OMONIA | Birinci Lig | H6 | 🏟️ | Olympiakos Nicosia 🇨🇾
@@ -728,7 +1822,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261019-omonia-nicosia-olympiakos-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Omonia Nicosia 2-2 Olympiakos Nicosia
@@ -737,7 +1831,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-omonia-nicosia-benfica-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:OMONIA | Avrupa Ligi | H3 | 🏟️ | Benfica 🇵🇹
@@ -746,7 +1840,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-omonia-nicosia-benfica@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Omonia Nicosia 1-4 Benfica
@@ -755,7 +1849,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261026-aek-larnaca-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:OMONIA | Birinci Lig | H7 | ✈️ | AEK Larnaca 🇨🇾
@@ -763,7 +1857,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261026-aek-larnaca-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:AEK Larnaca 2-0 Omonia Nicosia
@@ -772,7 +1866,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-omonia-nicosia-ael-limassol-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:OMONIA | Birinci Lig | H8 | 🏟️ | AEL Limassol 🇨🇾
@@ -780,7 +1874,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-omonia-nicosia-ael-limassol@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Omonia Nicosia 2-0 AEL Limassol
@@ -789,7 +1883,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-n-e-c-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:OMONIA | Avrupa Ligi | H4 | ✈️ | N.E.C. 🇳🇱
@@ -798,7 +1892,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-n-e-c-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:N.E.C. 3-1 Omonia Nicosia
@@ -807,7 +1901,7 @@ LOCATION:Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:OMONIA | Birinci Lig | H9 | ✈️ | Anorthosis Famagusta 🇨🇾
@@ -815,7 +1909,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Anorthosis Famagusta 0-2 Omonia Nicosia
@@ -824,7 +1918,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-nicosia-apoel-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:OMONIA | Birinci Lig | H10 | 🏟️ | APOEL 🇨🇾
@@ -832,7 +1926,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261121-omonia-nicosia-apoel@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Omonia Nicosia 1-1 APOEL
@@ -841,7 +1935,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-juventus-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:OMONIA | Avrupa Ligi | H5 | ✈️ | Juventus 🇮🇹
@@ -850,7 +1944,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: A
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-juventus-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Juventus 4-1 Omonia Nicosia
@@ -859,7 +1953,7 @@ LOCATION:Allianz Stadium\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261130-nea-salamis-famagusta-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:OMONIA | Birinci Lig | H11 | ✈️ | Nea Salamis Famagusta 🇨
@@ -868,7 +1962,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261130-nea-salamis-famagusta-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Nea Salamis Famagusta 0-2 Omonia Nicosia
@@ -877,7 +1971,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-omonia-nicosia-pafos-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:OMONIA | Birinci Lig | H12 | 🏟️ | Pafos 🇨🇾
@@ -885,7 +1979,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261203-omonia-nicosia-pafos@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Omonia Nicosia 0-0 Pafos
@@ -894,7 +1988,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-omonia-29m-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:OMONIA | Birinci Lig | H13 | ✈️ | Omonia 29M 🇨🇾
@@ -902,7 +1996,7 @@ DESCRIPTION:Kıbrıs Birinci Ligi\nStadyum: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-omonia-29m-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Omonia 29M 1-6 Omonia Nicosia
@@ -911,7 +2005,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-omonia-nicosia-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:OMONIA | Avrupa Ligi | H6 | 🏟️ | Celtic 🇬🇧
@@ -920,7 +2014,7 @@ DESCRIPTION:Başlama: 18:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-omonia-nicosia-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:Omonia Nicosia 2-3 Celtic
@@ -929,7 +2023,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261215-omonia-aradippou-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:OMONIA | Birinci Lig | H14 | ✈️ | Omonia Aradippou 🇨🇾
@@ -938,7 +2032,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261215-omonia-aradippou-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261215T170000Z
 DTEND:20261215T184500Z
 SUMMARY:Omonia Aradippou 2-2 Omonia Nicosia
@@ -947,7 +2041,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-omonia-nicosia-aris-limassol-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:OMONIA | Birinci Lig | H15 | 🏟️ | Aris Limassol 🇨🇾
@@ -956,7 +2050,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261220-omonia-nicosia-aris-limassol@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261220T150000Z
 DTEND:20261220T164500Z
 SUMMARY:Omonia Nicosia - Aris Limassol
@@ -965,7 +2059,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-apollon-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:OMONIA | Birinci Lig | H16 | ✈️ | Apollon Limassol 🇨🇾
@@ -974,7 +2068,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-apollon-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270103T170000Z
 DTEND:20270103T184500Z
 SUMMARY:Apollon Limassol - Omonia Nicosia
@@ -983,7 +2077,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:OMONIA | Kıbrıs Kupası | Ikinci tur | 🏟️ | Olympiakos Nicos
@@ -992,7 +2086,7 @@ DESCRIPTION:Saat onay bekliyor · Kıbrıs Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270106-omonia-nicosia-olympiakos-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Omonia Nicosia - Olympiakos Nicosia · TBD
@@ -1002,7 +2096,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270110-krasava-eny-ypsonas-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:OMONIA | Birinci Lig | H17 | ✈️ | Krasava ENY Ypsonas 🇨🇾
@@ -1011,7 +2105,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270110-krasava-eny-ypsonas-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270110T170000Z
 DTEND:20270110T184500Z
 SUMMARY:Krasava ENY Ypsonas - Omonia Nicosia
@@ -1021,7 +2115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270114-omonia-nicosia-karmiotissa-pano-polemidia-dia@sport
  cal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:OMONIA | Birinci Lig | H18 | 🏟️ | Karmiotissa Pano Polemidia 
@@ -1031,7 +2125,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270114-omonia-nicosia-karmiotissa-pano-polemidia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270114T170000Z
 DTEND:20270114T184500Z
 SUMMARY:Omonia Nicosia - Karmiotissa Pano Polemidia
@@ -1040,7 +2134,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270118-olympiakos-nicosia-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:OMONIA | Birinci Lig | H19 | ✈️ | Olympiakos Nicosia 🇨🇾
@@ -1049,7 +2143,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270118-olympiakos-nicosia-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270118T170000Z
 DTEND:20270118T184500Z
 SUMMARY:Olympiakos Nicosia - Omonia Nicosia
@@ -1058,7 +2152,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-stade-rennais-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:OMONIA | Avrupa Ligi | H7 | ✈️ | Stade Rennais 🇫🇷
@@ -1067,7 +2161,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: R
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-stade-rennais-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Stade Rennais - Omonia Nicosia
@@ -1076,7 +2170,7 @@ LOCATION:Roazhon Park\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270125-omonia-nicosia-aek-larnaca-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:OMONIA | Birinci Lig | H20 | 🏟️ | AEK Larnaca 🇨🇾
@@ -1085,7 +2179,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270125-omonia-nicosia-aek-larnaca@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270125T170000Z
 DTEND:20270125T184500Z
 SUMMARY:Omonia Nicosia - AEK Larnaca
@@ -1094,7 +2188,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-omonia-nicosia-besiktas-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:OMONIA | Avrupa Ligi | H8 | 🏟️ | Beşiktaş 🇹🇷
@@ -1103,7 +2197,7 @@ DESCRIPTION:Başlama: 21:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: G
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-omonia-nicosia-besiktas@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Omonia Nicosia - Beşiktaş
@@ -1112,7 +2206,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270201-ael-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:OMONIA | Birinci Lig | H21 | ✈️ | AEL Limassol 🇨🇾
@@ -1121,7 +2215,7 @@ DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · Kıbrıs Birinci Ligi\nStady
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270201-ael-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270201T170000Z
 DTEND:20270201T184500Z
 SUMMARY:AEL Limassol - Omonia Nicosia
@@ -1130,7 +2224,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:OMONIA | Birinci Lig | H22 | 🏟️ | Anorthosis Famagusta 🇨
@@ -1139,7 +2233,7 @@ DESCRIPTION:Saat onay bekliyor · Kıbrıs Birinci Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Omonia Nicosia - Anorthosis Famagusta · TBD
@@ -1149,7 +2243,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-apoel-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:OMONIA | Birinci Lig | H23 | ✈️ | APOEL 🇨🇾
@@ -1157,7 +2251,7 @@ DESCRIPTION:Saat onay bekliyor · Kıbrıs Birinci Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-apoel-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:APOEL - Omonia Nicosia · TBD
@@ -1167,7 +2261,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-omonia-nicosia-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:OMONIA | Birinci Lig | H24 | 🏟️ | Nea Salamis Famagusta 🇨
@@ -1176,7 +2270,7 @@ DESCRIPTION:Saat onay bekliyor · Kıbrıs Birinci Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-omonia-nicosia-nea-salamis-famagusta@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Omonia Nicosia - Nea Salamis Famagusta · TBD
@@ -1186,7 +2280,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-pafos-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:OMONIA | Birinci Lig | H25 | ✈️ | Pafos 🇨🇾
@@ -1194,7 +2288,7 @@ DESCRIPTION:Saat onay bekliyor · Kıbrıs Birinci Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-pafos-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Pafos - Omonia Nicosia · TBD
@@ -1204,7 +2298,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-omonia-nicosia-omonia-29m-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:OMONIA | Birinci Lig | H26 | 🏟️ | Omonia 29M 🇨🇾
@@ -1212,7 +2306,7 @@ DESCRIPTION:Saat onay bekliyor · Kıbrıs Birinci Ligi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-omonia-nicosia-omonia-29m@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Omonia Nicosia - Omonia 29M · TBD

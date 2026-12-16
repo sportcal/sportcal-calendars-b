@@ -7,8 +7,1308 @@ X-WR-CALNAME:Cittadella · Serie C · Girone A
 X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:serieca-20150906-cittadella-cuneo-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20150906
+DTEND;VALUE=DATE:20150907
+SUMMARY:CITTADELLA | Serie C · Girone A | 1η | 🏟️ | Cuneo 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20150906-cittadella-cuneo@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20150906
+DTEND;VALUE=DATE:20150907
+SUMMARY:Cittadella 2-1 Cuneo
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20150919-renate-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20150919
+DTEND;VALUE=DATE:20150920
+SUMMARY:CITTADELLA | Serie C · Girone A | 3η | ✈️ | Renate 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Città di Meda
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20150919-renate-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20150919
+DTEND;VALUE=DATE:20150920
+SUMMARY:Renate 0-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Città di Meda
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20150927-cittadella-pro-piacenza-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20150927
+DTEND;VALUE=DATE:20150928
+SUMMARY:CITTADELLA | Serie C · Girone A | 4η | 🏟️ | Pro Piacenza 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20150927-cittadella-pro-piacenza@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20150927
+DTEND;VALUE=DATE:20150928
+SUMMARY:Cittadella 1-1 Pro Piacenza
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151003-pavia-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151003
+DTEND;VALUE=DATE:20151004
+SUMMARY:CITTADELLA | Serie C · Girone A | 5η | ✈️ | Pavia 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151003-pavia-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151003
+DTEND;VALUE=DATE:20151004
+SUMMARY:Pavia 1-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151010-cittadella-padova-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151010
+DTEND;VALUE=DATE:20151011
+SUMMARY:CITTADELLA | Serie C · Girone A | 6η | 🏟️ | Padova 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151010-cittadella-padova@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151010
+DTEND;VALUE=DATE:20151011
+SUMMARY:Cittadella 3-1 Padova
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151014-pro-patria-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:CITTADELLA | Serie C · Girone A | 2η | ✈️ | Pro Patria 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151014-pro-patria-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:Pro Patria 1-3 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151018-cittadella-giana-erminio-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151018
+DTEND;VALUE=DATE:20151019
+SUMMARY:CITTADELLA | Serie C · Girone A | 7η | 🏟️ | Giana Erminio 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151018-cittadella-giana-erminio@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151018
+DTEND;VALUE=DATE:20151019
+SUMMARY:Cittadella 1-0 Giana Erminio
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151024-albinoleffe-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151024
+DTEND;VALUE=DATE:20151025
+SUMMARY:CITTADELLA | Serie C · Girone A | 8η | ✈️ | AlbinoLeffe 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Atleti Azzurri 
+ d'Italia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151024-albinoleffe-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151024
+DTEND;VALUE=DATE:20151025
+SUMMARY:AlbinoLeffe 2-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Atleti Azzurri d'Italia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151031-cittadella-alessandria-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151031
+DTEND;VALUE=DATE:20151101
+SUMMARY:CITTADELLA | Serie C · Girone A | 9η | 🏟️ | Alessandria 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151031-cittadella-alessandria@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151031
+DTEND;VALUE=DATE:20151101
+SUMMARY:Cittadella 2-1 Alessandria
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151107-lumezzane-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:CITTADELLA | Serie C · Girone A | 10η | ✈️ | Lumezzane 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Tullio Saleri
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151107-lumezzane-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:Lumezzane 1-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Tullio Saleri
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151115-cittadella-mantova-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:CITTADELLA | Serie C · Girone A | 11η | 🏟️ | Mantova 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151115-cittadella-mantova@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:Cittadella 0-0 Mantova
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151122-bassano-virtus-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151122
+DTEND;VALUE=DATE:20151123
+SUMMARY:CITTADELLA | Serie C · Girone A | 12η | ✈️ | Bassano Virtus 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151122-bassano-virtus-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151122
+DTEND;VALUE=DATE:20151123
+SUMMARY:Bassano Virtus 1-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151128-cittadella-reggiana-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151128
+DTEND;VALUE=DATE:20151129
+SUMMARY:CITTADELLA | Serie C · Girone A | 13η | 🏟️ | Reggiana 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151128-cittadella-reggiana@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151128
+DTEND;VALUE=DATE:20151129
+SUMMARY:Cittadella 2-1 Reggiana
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151205-pordenone-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:CITTADELLA | Serie C · Girone A | 14η | ✈️ | Pordenone 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151205-pordenone-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:Pordenone 1-3 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151213-cittadella-feralpisalo-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:CITTADELLA | Serie C · Girone A | 15η | 🏟️ | FeralpiSalò 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151213-cittadella-feralpisalo@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:Cittadella 0-2 FeralpiSalò
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151220-cremonese-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151220
+DTEND;VALUE=DATE:20151221
+SUMMARY:CITTADELLA | Serie C · Girone A | 16η | ✈️ | Cremonese 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20151220-cremonese-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20151220
+DTEND;VALUE=DATE:20151221
+SUMMARY:Cremonese 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160109-cittadella-sudtirol-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:CITTADELLA | Serie C · Girone A | 17η | 🏟️ | Südtirol 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160109-cittadella-sudtirol@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:Cittadella 2-3 Südtirol
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160117-cuneo-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160117
+DTEND;VALUE=DATE:20160118
+SUMMARY:CITTADELLA | Serie C · Girone A | 18η | ✈️ | Cuneo 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160117-cuneo-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160117
+DTEND;VALUE=DATE:20160118
+SUMMARY:Cuneo 0-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160123-cittadella-pro-patria-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160123
+DTEND;VALUE=DATE:20160124
+SUMMARY:CITTADELLA | Serie C · Girone A | 19η | 🏟️ | Pro Patria 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160123-cittadella-pro-patria@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160123
+DTEND;VALUE=DATE:20160124
+SUMMARY:Cittadella 2-1 Pro Patria
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160130-cittadella-renate-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160130
+DTEND;VALUE=DATE:20160131
+SUMMARY:CITTADELLA | Serie C · Girone A | 20η | 🏟️ | Renate 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160130-cittadella-renate@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160130
+DTEND;VALUE=DATE:20160131
+SUMMARY:Cittadella 4-2 Renate
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160206-pro-piacenza-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160206
+DTEND;VALUE=DATE:20160207
+SUMMARY:CITTADELLA | Serie C · Girone A | 21η | ✈️ | Pro Piacenza 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160206-pro-piacenza-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160206
+DTEND;VALUE=DATE:20160207
+SUMMARY:Pro Piacenza 1-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160215-cittadella-pavia-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160215
+DTEND;VALUE=DATE:20160216
+SUMMARY:CITTADELLA | Serie C · Girone A | 22η | 🏟️ | Pavia 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160215-cittadella-pavia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160215
+DTEND;VALUE=DATE:20160216
+SUMMARY:Cittadella 3-2 Pavia
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160221-padova-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160221
+DTEND;VALUE=DATE:20160222
+SUMMARY:CITTADELLA | Serie C · Girone A | 23η | ✈️ | Padova 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160221-padova-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160221
+DTEND;VALUE=DATE:20160222
+SUMMARY:Padova 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160228-giana-erminio-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160228
+DTEND;VALUE=DATE:20160229
+SUMMARY:CITTADELLA | Serie C · Girone A | 24η | ✈️ | Giana Erminio 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio comunale Città
+  di Gorgonzola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160228-giana-erminio-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160228
+DTEND;VALUE=DATE:20160229
+SUMMARY:Giana Erminio 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio comunale Città di Gorgonzola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160305-cittadella-albinoleffe-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160305
+DTEND;VALUE=DATE:20160306
+SUMMARY:CITTADELLA | Serie C · Girone A | 25η | 🏟️ | AlbinoLeffe 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160305-cittadella-albinoleffe@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160305
+DTEND;VALUE=DATE:20160306
+SUMMARY:Cittadella 1-0 AlbinoLeffe
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160314-alessandria-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160314
+DTEND;VALUE=DATE:20160315
+SUMMARY:CITTADELLA | Serie C · Girone A | 26η | ✈️ | Alessandria 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160314-alessandria-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160314
+DTEND;VALUE=DATE:20160315
+SUMMARY:Alessandria 1-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160320-cittadella-lumezzane-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160320
+DTEND;VALUE=DATE:20160321
+SUMMARY:CITTADELLA | Serie C · Girone A | 27η | 🏟️ | Lumezzane 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160320-cittadella-lumezzane@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160320
+DTEND;VALUE=DATE:20160321
+SUMMARY:Cittadella 1-0 Lumezzane
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160324-mantova-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160324
+DTEND;VALUE=DATE:20160325
+SUMMARY:CITTADELLA | Serie C · Girone A | 28η | ✈️ | Mantova 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160324-mantova-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160324
+DTEND;VALUE=DATE:20160325
+SUMMARY:Mantova 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160404-cittadella-bassano-virtus-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160404
+DTEND;VALUE=DATE:20160405
+SUMMARY:CITTADELLA | Serie C · Girone A | 29η | 🏟️ | Bassano Virtus 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160404-cittadella-bassano-virtus@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160404
+DTEND;VALUE=DATE:20160405
+SUMMARY:Cittadella 0-2 Bassano Virtus
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160410-reggiana-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160410
+DTEND;VALUE=DATE:20160411
+SUMMARY:CITTADELLA | Serie C · Girone A | 30η | ✈️ | Reggiana 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160410-reggiana-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160410
+DTEND;VALUE=DATE:20160411
+SUMMARY:Reggiana 2-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160418-cittadella-pordenone-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160418
+DTEND;VALUE=DATE:20160419
+SUMMARY:CITTADELLA | Serie C · Girone A | 31η | 🏟️ | Pordenone 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160418-cittadella-pordenone@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160418
+DTEND;VALUE=DATE:20160419
+SUMMARY:Cittadella 3-1 Pordenone
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160424-feralpisalo-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160424
+DTEND;VALUE=DATE:20160425
+SUMMARY:CITTADELLA | Serie C · Girone A | 32η | ✈️ | FeralpiSalò 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160424-feralpisalo-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160424
+DTEND;VALUE=DATE:20160425
+SUMMARY:FeralpiSalò 1-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160430-cittadella-cremonese-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:CITTADELLA | Serie C · Girone A | 33η | 🏟️ | Cremonese 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160430-cittadella-cremonese@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:Cittadella 3-3 Cremonese
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160508-sudtirol-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160508
+DTEND;VALUE=DATE:20160509
+SUMMARY:CITTADELLA | Serie C · Girone A | 34η | ✈️ | Südtirol 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20160508-sudtirol-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20160508
+DTEND;VALUE=DATE:20160509
+SUMMARY:Südtirol 2-3 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250824-virtus-verona-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:CITTADELLA | Serie C · Girone A | 1η | ✈️ | Virtus Verona 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250824-virtus-verona-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:Virtus Verona 1-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250829-cittadella-alcione-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:CITTADELLA | Serie C · Girone A | 2η | 🏟️ | Alcione 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250829-cittadella-alcione@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:Cittadella 1-0 Alcione
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250906-pergolettese-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:CITTADELLA | Serie C · Girone A | 3η | ✈️ | Pergolettese 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Giuseppe Voltin
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250906-pergolettese-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Pergolettese 3-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Giuseppe Voltini
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250915-cittadella-l-r-vicenza-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250915
+DTEND;VALUE=DATE:20250916
+SUMMARY:CITTADELLA | Serie C · Girone A | 4η | 🏟️ | L.R. Vicenza 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250915-cittadella-l-r-vicenza@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250915
+DTEND;VALUE=DATE:20250916
+SUMMARY:Cittadella 0-1 L.R. Vicenza
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250921-albinoleffe-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:CITTADELLA | Serie C · Girone A | 5η | ✈️ | AlbinoLeffe 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Atleti Azzurri 
+ d'Italia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250921-albinoleffe-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:AlbinoLeffe 2-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Atleti Azzurri d'Italia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250925-cittadella-lumezzane-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250925
+DTEND;VALUE=DATE:20250926
+SUMMARY:CITTADELLA | Serie C · Girone A | 6η | 🏟️ | Lumezzane 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250925-cittadella-lumezzane@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250925
+DTEND;VALUE=DATE:20250926
+SUMMARY:Cittadella 0-1 Lumezzane
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250929-cittadella-pro-patria-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250929
+DTEND;VALUE=DATE:20250930
+SUMMARY:CITTADELLA | Serie C · Girone A | 7η | 🏟️ | Pro Patria 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20250929-cittadella-pro-patria@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20250929
+DTEND;VALUE=DATE:20250930
+SUMMARY:Cittadella 0-0 Pro Patria
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251004-renate-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:CITTADELLA | Serie C · Girone A | 8η | ✈️ | Renate 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Città di Meda
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251004-renate-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:Renate 0-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Città di Meda
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251012-cittadella-triestina-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:CITTADELLA | Serie C · Girone A | 9η | 🏟️ | Triestina 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251012-cittadella-triestina@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:Cittadella 1-0 Triestina
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251018-ospitaletto-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251018
+DTEND;VALUE=DATE:20251019
+SUMMARY:CITTADELLA | Serie C · Girone A | 10η | ✈️ | Ospitaletto 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Gino Corioni
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251018-ospitaletto-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251018
+DTEND;VALUE=DATE:20251019
+SUMMARY:Ospitaletto 1-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Gino Corioni
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251027-inter-u23-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251027
+DTEND;VALUE=DATE:20251028
+SUMMARY:CITTADELLA | Serie C · Girone A | 11η | ✈️ | Inter U23 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251027-inter-u23-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251027
+DTEND;VALUE=DATE:20251028
+SUMMARY:Inter U23 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251102-cittadella-pro-vercelli-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+SUMMARY:CITTADELLA | Serie C · Girone A | 12η | 🏟️ | Pro Vercelli 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251102-cittadella-pro-vercelli@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+SUMMARY:Cittadella 2-1 Pro Vercelli
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251108-dolomiti-bellunesi-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:CITTADELLA | Serie C · Girone A | 13η | ✈️ | Dolomiti Bellune
+ si 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Zugni Tauro (Feltre)
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251108-dolomiti-bellunesi-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:Dolomiti Bellunesi 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Zugni Tauro (Feltre)
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251115-cittadella-arzignano-valchiampo-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:CITTADELLA | Serie C · Girone A | 14η | 🏟️ | Arzignano Valch
+ iampo 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251115-cittadella-arzignano-valchiampo@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:Cittadella 1-0 Arzignano Valchiampo
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251123-lecco-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:CITTADELLA | Serie C · Girone A | 15η | ✈️ | Lecco 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Rigamonti
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251123-lecco-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:Lecco 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Rigamonti
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251201-cittadella-union-brescia-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:CITTADELLA | Serie C · Girone A | 16η | 🏟️ | Union Brescia 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251201-cittadella-union-brescia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+SUMMARY:Cittadella 1-1 Union Brescia
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251205-trento-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251205
+DTEND;VALUE=DATE:20251206
+SUMMARY:CITTADELLA | Serie C · Girone A | 17η | ✈️ | Trento 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Briamasco
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251205-trento-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251205
+DTEND;VALUE=DATE:20251206
+SUMMARY:Trento 1-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Briamasco
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251214-cittadella-novara-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:CITTADELLA | Serie C · Girone A | 18η | 🏟️ | Novara 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251214-cittadella-novara@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:Cittadella 2-2 Novara
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251221-giana-erminio-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:CITTADELLA | Serie C · Girone A | 19η | ✈️ | Giana Erminio 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio comunale Città
+  di Gorgonzola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20251221-giana-erminio-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:Giana Erminio 0-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio comunale Città di Gorgonzola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260103-cittadella-virtus-verona-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:CITTADELLA | Serie C · Girone A | 20η | 🏟️ | Virtus Verona 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260103-cittadella-virtus-verona@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:Cittadella 4-1 Virtus Verona
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260111-alcione-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:CITTADELLA | Serie C · Girone A | 21η | ✈️ | Alcione 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Ferruccio (Seregno)
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260111-alcione-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:Alcione 2-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Ferruccio (Seregno)
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260117-cittadella-pergolettese-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:CITTADELLA | Serie C · Girone A | 22η | 🏟️ | Pergolettese 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260117-cittadella-pergolettese@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:Cittadella 3-3 Pergolettese
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260126-l-r-vicenza-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:CITTADELLA | Serie C · Girone A | 23η | ✈️ | L.R. Vicenza 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260126-l-r-vicenza-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:L.R. Vicenza 4-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260201-cittadella-albinoleffe-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:CITTADELLA | Serie C · Girone A | 24η | 🏟️ | AlbinoLeffe 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260201-cittadella-albinoleffe@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Cittadella 0-1 AlbinoLeffe
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260207-lumezzane-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:CITTADELLA | Serie C · Girone A | 25η | ✈️ | Lumezzane 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Tullio Saleri
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260207-lumezzane-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:Lumezzane 1-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Tullio Saleri
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260211-pro-patria-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:CITTADELLA | Serie C · Girone A | 26η | ✈️ | Pro Patria 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260211-pro-patria-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:Pro Patria 1-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260216-cittadella-renate-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:CITTADELLA | Serie C · Girone A | 27η | 🏟️ | Renate 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260216-cittadella-renate@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Cittadella 2-1 Renate
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260221-triestina-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:CITTADELLA | Serie C · Girone A | 28η | ✈️ | Triestina 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260221-triestina-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:Triestina 2-3 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260227-cittadella-ospitaletto-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:CITTADELLA | Serie C · Girone A | 29η | 🏟️ | Ospitaletto 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260227-cittadella-ospitaletto@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:Cittadella 2-2 Ospitaletto
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260303-cittadella-inter-u23-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:CITTADELLA | Serie C · Girone A | 30η | 🏟️ | Inter U23 🇮
+ 🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260303-cittadella-inter-u23@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:Cittadella 1-1 Inter U23
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260307-pro-vercelli-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:CITTADELLA | Serie C · Girone A | 31η | ✈️ | Pro Vercelli 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Silvio Piola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260307-pro-vercelli-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:Pro Vercelli 0-2 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Silvio Piola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260315-cittadella-dolomiti-bellunesi-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:CITTADELLA | Serie C · Girone A | 32η | 🏟️ | Dolomiti Bellun
+ esi 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260315-cittadella-dolomiti-bellunesi@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:Cittadella 2-1 Dolomiti Bellunesi
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260322-arzignano-valchiampo-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:CITTADELLA | Serie C · Girone A | 33η | ✈️ | Arzignano Valchi
+ ampo 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Tommaso Dal Molin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260322-arzignano-valchiampo-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:Arzignano Valchiampo 1-0 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Tommaso Dal Molin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260329-cittadella-lecco-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:CITTADELLA | Serie C · Girone A | 34η | 🏟️ | Lecco 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260329-cittadella-lecco@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:Cittadella 2-1 Lecco
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260403-union-brescia-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:CITTADELLA | Serie C · Girone A | 35η | ✈️ | Union Brescia 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260403-union-brescia-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Union Brescia 2-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Mario Rigamonti
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260412-cittadella-trento-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:CITTADELLA | Serie C · Girone A | 36η | 🏟️ | Trento 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260412-cittadella-trento@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Cittadella 1-3 Trento
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260419-novara-cittadella-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:CITTADELLA | Serie C · Girone A | 37η | ✈️ | Novara 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Silvio Piola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260419-novara-cittadella@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:Novara 0-1 Cittadella
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Silvio Piola
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260426-cittadella-giana-erminio-dia@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:CITTADELLA | Serie C · Girone A | 38η | 🏟️ | Giana Erminio 
+ 🇮🇹
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
+ bolato
+END:VEVENT
+BEGIN:VEVENT
+UID:serieca-20260426-cittadella-giana-erminio@sportcal
+DTSTAMP:20261216T153748Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:Cittadella 0-2 Giana Erminio
+DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Pier Cesare Tombolato
+END:VEVENT
+BEGIN:VEVENT
 UID:serieca-20260822-cittadella-pergolettese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CITTADELLA | Serie C · Girone A | 1η | 🏟️ | Pergolettese 
@@ -18,7 +1318,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260822-cittadella-pergolettese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Cittadella 2-0 Pergolettese
@@ -27,23 +1327,24 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260831-renate-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:CITTADELLA | Serie C · Girone A | 2η | ✈️ | Renate 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Città di Meda
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260831-renate-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Renate 0-1 Cittadella
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Città di Meda
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-cittadella-lumezzane-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CITTADELLA | Serie C · Girone A | 3η | 🏟️ | Lumezzane 🇮
@@ -53,7 +1354,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260906-cittadella-lumezzane@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Cittadella 2-1 Lumezzane
@@ -62,7 +1363,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-carpi-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CITTADELLA | Serie C · Girone A | 4η | ✈️ | Carpi 🇮🇹
@@ -70,7 +1371,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260913-carpi-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Carpi 1-2 Cittadella
@@ -79,7 +1380,7 @@ LOCATION:Stadio Alberto Braglia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-cittadella-juventus-next-gen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:CITTADELLA | Serie C · Girone A | 5η | 🏟️ | Juventus Next Ge
@@ -89,7 +1390,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260917-cittadella-juventus-next-gen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Cittadella 2-0 Juventus Next Gen
@@ -98,7 +1399,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-ospitaletto-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CITTADELLA | Serie C · Girone A | 6η | ✈️ | Ospitaletto 🇮
@@ -107,7 +1408,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260920-ospitaletto-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Ospitaletto 0-1 Cittadella
@@ -116,7 +1417,7 @@ LOCATION:Gino Corioni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260926-cittadella-lecco-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CITTADELLA | Serie C · Girone A | 7η | 🏟️ | Lecco 🇮🇹
@@ -125,7 +1426,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20260926-cittadella-lecco@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Cittadella 3-0 Lecco
@@ -134,7 +1435,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261003-cittadella-albinoleffe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CITTADELLA | Serie C · Girone A | 8η | 🏟️ | AlbinoLeffe 🇮
@@ -144,7 +1445,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261003-cittadella-albinoleffe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Cittadella 1-2 AlbinoLeffe
@@ -153,7 +1454,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261010-novara-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:CITTADELLA | Serie C · Girone A | 9η | ✈️ | Novara 🇮🇹
@@ -161,7 +1462,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261010-novara-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Novara 0-2 Cittadella
@@ -170,7 +1471,7 @@ LOCATION:Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261019-cittadella-arzignano-valchiampo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:CITTADELLA | Serie C · Girone A | 10η | 🏟️ | Arzignano Valch
@@ -180,7 +1481,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261019-cittadella-arzignano-valchiampo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Cittadella 1-0 Arzignano Valchiampo
@@ -189,7 +1490,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-union-brescia-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CITTADELLA | Serie C · Girone A | 11η | ✈️ | Union Brescia 
@@ -198,7 +1499,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261024-union-brescia-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Union Brescia 2-1 Cittadella
@@ -207,7 +1508,7 @@ LOCATION:Stadio Mario Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-cittadella-treviso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CITTADELLA | Serie C · Girone A | 12η | 🏟️ | Treviso 🇮
@@ -217,7 +1518,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261101-cittadella-treviso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Cittadella 1-0 Treviso
@@ -226,7 +1527,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261108-giana-erminio-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CITTADELLA | Serie C · Girone A | 13η | ✈️ | Giana Erminio 
@@ -236,7 +1537,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio comunale Città
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261108-giana-erminio-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Giana Erminio 0-0 Cittadella
@@ -245,7 +1546,7 @@ LOCATION:Stadio comunale Città di Gorgonzola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261115-cittadella-folgore-caratese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:CITTADELLA | Serie C · Girone A | 14η | 🏟️ | Folgore Carates
@@ -255,7 +1556,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261115-cittadella-folgore-caratese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Cittadella 2-2 Folgore Caratese
@@ -264,23 +1565,24 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261120-trento-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:CITTADELLA | Serie C · Girone A | 15η | ✈️ | Trento 🇮🇹
-DESCRIPTION:Σέριε Γ · Girone A
+DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Briamasco
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261120-trento-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Trento 1-0 Cittadella
 DESCRIPTION:Σέριε Γ · Girone A
+LOCATION:Stadio Briamasco
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261129-cittadella-pro-vercelli-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:CITTADELLA | Serie C · Girone A | 16η | 🏟️ | Pro Vercelli 
@@ -290,7 +1592,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261129-cittadella-pro-vercelli@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Cittadella 0-0 Pro Vercelli
@@ -299,7 +1601,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261205-dolomiti-bellunesi-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CITTADELLA | Serie C · Girone A | 17η | ✈️ | Dolomiti Bellune
@@ -308,7 +1610,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261205-dolomiti-bellunesi-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Dolomiti Bellunesi 2-2 Cittadella
@@ -317,7 +1619,7 @@ LOCATION:Zugni Tauro (Feltre)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-cittadella-alcione-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CITTADELLA | Serie C · Girone A | 18η | 🏟️ | Alcione 🇮
@@ -327,7 +1629,7 @@ DESCRIPTION:Σέριε Γ · Girone A\nΣτάδιο: Stadio Pier Cesare Tom
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261213-cittadella-alcione@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Cittadella 1-0 Alcione
@@ -336,7 +1638,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-desenzano-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:CITTADELLA | Serie C · Girone A | 19η | ✈️ | Desenzano 🇮
@@ -346,7 +1648,7 @@ DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20261220-desenzano-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART:20261220T113000Z
 DTEND:20261220T131500Z
 SUMMARY:Desenzano - Cittadella
@@ -355,7 +1657,7 @@ LOCATION:Tre Stelle-Francesco Ghizzi
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-pergolettese-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CITTADELLA | Serie C · Girone A | 20η | ✈️ | Pergolettese 
@@ -365,7 +1667,7 @@ DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270103-pergolettese-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Pergolettese - Cittadella
@@ -374,7 +1676,7 @@ LOCATION:Stadio Giuseppe Voltini
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-cittadella-renate-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CITTADELLA | Serie C · Girone A | 21η | 🏟️ | Renate 🇮🇹
@@ -383,7 +1685,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270110-cittadella-renate@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Cittadella - Renate · TBD
@@ -394,7 +1696,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-lumezzane-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CITTADELLA | Serie C · Girone A | 22η | ✈️ | Lumezzane 🇮
@@ -404,17 +1706,18 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270117-lumezzane-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Lumezzane - Cittadella · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Σέριε Γ · Girone
   A
+LOCATION:Stadio Tullio Saleri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-cittadella-carpi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CITTADELLA | Serie C · Girone A | 23η | 🏟️ | Carpi 🇮🇹
@@ -423,7 +1726,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270124-cittadella-carpi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Cittadella - Carpi · TBD
@@ -434,7 +1737,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-juventus-next-gen-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CITTADELLA | Serie C · Girone A | 24η | ✈️ | Juventus Next Ge
@@ -444,7 +1747,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270131-juventus-next-gen-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Juventus Next Gen - Cittadella · TBD
@@ -455,7 +1758,7 @@ LOCATION:Stadio Giuseppe Moccagatta
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-cittadella-ospitaletto-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:CITTADELLA | Serie C · Girone A | 25η | 🏟️ | Ospitaletto 
@@ -465,7 +1768,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270207-cittadella-ospitaletto@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Cittadella - Ospitaletto · TBD
@@ -476,7 +1779,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-lecco-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CITTADELLA | Serie C · Girone A | 26η | ✈️ | Lecco 🇮🇹
@@ -485,7 +1788,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270210-lecco-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Lecco - Cittadella · TBD
@@ -496,7 +1799,7 @@ LOCATION:Stadio Rigamonti
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-albinoleffe-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CITTADELLA | Serie C · Girone A | 27η | ✈️ | AlbinoLeffe 🇮
@@ -506,7 +1809,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270214-albinoleffe-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:AlbinoLeffe - Cittadella · TBD
@@ -517,7 +1820,7 @@ LOCATION:Stadio Atleti Azzurri d'Italia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-cittadella-novara-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CITTADELLA | Serie C · Girone A | 28η | 🏟️ | Novara 🇮🇹
@@ -526,7 +1829,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270221-cittadella-novara@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Cittadella - Novara · TBD
@@ -537,7 +1840,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-arzignano-valchiampo-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CITTADELLA | Serie C · Girone A | 29η | ✈️ | Arzignano Valchi
@@ -547,7 +1850,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270228-arzignano-valchiampo-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Arzignano Valchiampo - Cittadella · TBD
@@ -558,7 +1861,7 @@ LOCATION:Tommaso Dal Molin
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-cittadella-union-brescia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CITTADELLA | Serie C · Girone A | 30η | 🏟️ | Union Brescia 
@@ -568,7 +1871,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270303-cittadella-union-brescia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Cittadella - Union Brescia · TBD
@@ -579,7 +1882,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-treviso-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:CITTADELLA | Serie C · Girone A | 31η | ✈️ | Treviso 🇮🇹
@@ -588,7 +1891,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270307-treviso-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Treviso - Cittadella · TBD
@@ -599,7 +1902,7 @@ LOCATION:Stadio Omobono Tenni
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-cittadella-giana-erminio-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CITTADELLA | Serie C · Girone A | 32η | 🏟️ | Giana Erminio 
@@ -609,7 +1912,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270314-cittadella-giana-erminio@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Cittadella - Giana Erminio · TBD
@@ -620,7 +1923,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-folgore-caratese-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CITTADELLA | Serie C · Girone A | 33η | ✈️ | Folgore Caratese
@@ -630,7 +1933,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270321-folgore-caratese-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Folgore Caratese - Cittadella · TBD
@@ -641,7 +1944,7 @@ LOCATION:XXV Aprile
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-cittadella-trento-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:CITTADELLA | Serie C · Girone A | 34η | 🏟️ | Trento 🇮🇹
@@ -650,7 +1953,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270327-cittadella-trento@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Cittadella - Trento · TBD
@@ -661,7 +1964,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-pro-vercelli-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:CITTADELLA | Serie C · Girone A | 35η | ✈️ | Pro Vercelli 
@@ -671,7 +1974,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270404-pro-vercelli-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Pro Vercelli - Cittadella · TBD
@@ -682,7 +1985,7 @@ LOCATION:Stadio Silvio Piola
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-cittadella-dolomiti-bellunesi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CITTADELLA | Serie C · Girone A | 36η | 🏟️ | Dolomiti Bellun
@@ -692,7 +1995,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270411-cittadella-dolomiti-bellunesi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cittadella - Dolomiti Bellunesi · TBD
@@ -703,7 +2006,7 @@ LOCATION:Stadio Pier Cesare Tombolato
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-alcione-cittadella-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:CITTADELLA | Serie C · Girone A | 37η | ✈️ | Alcione 🇮🇹
@@ -712,7 +2015,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270418-alcione-cittadella@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Alcione - Cittadella · TBD
@@ -723,7 +2026,7 @@ LOCATION:Ferruccio (Seregno)
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-cittadella-desenzano-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CITTADELLA | Serie C · Girone A | 38η | 🏟️ | Desenzano 🇮
@@ -733,7 +2036,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Σέριε Γ · Girone
 END:VEVENT
 BEGIN:VEVENT
 UID:serieca-20270425-cittadella-desenzano@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153748Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Cittadella - Desenzano · TBD

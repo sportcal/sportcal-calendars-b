@@ -7,8 +7,1426 @@ X-WR-CALNAME:Campobasso · Serie C · Girone B
 X-WR-CALDESC:Data from Wikipedia (it.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:seriecb-20240825-arezzo-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج1 | ✈️ | Arezzo 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240825-arezzo-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:Arezzo 1-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240831-campobasso-legnago-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج2 | 🏟️ | Legnago 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240831-campobasso-legnago@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:Campobasso 2-0 Legnago
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240908-pianese-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج3 | ✈️ | Pianese 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240908-pianese-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:Pianese 2-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240914-campobasso-torres-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج4 | 🏟️ | Torres 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240914-campobasso-torres@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Campobasso 0-1 Torres
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240920-gubbio-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج5 | ✈️ | Gubbio 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Pietro Barbetti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240920-gubbio-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+SUMMARY:Gubbio 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Pietro Barbetti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240926-campobasso-vis-pesaro-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج6 | 🏟️ | Vis Pesaro 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240926-campobasso-vis-pesaro@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:Campobasso 3-2 Vis Pesaro
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240929-pontedera-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج7 | ✈️ | Pontedera 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20240929-pontedera-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:Pontedera 1-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241007-ternana-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241007
+DTEND;VALUE=DATE:20241008
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج8 | ✈️ | Ternana 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241007-ternana-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241007
+DTEND;VALUE=DATE:20241008
+SUMMARY:Ternana 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241013-campobasso-spal-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج9 | 🏟️ | SPAL 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241013-campobasso-spal@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:Campobasso 4-0 SPAL
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241021-pineto-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241021
+DTEND;VALUE=DATE:20241022
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج10 | ✈️ | Pineto 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241021-pineto-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241021
+DTEND;VALUE=DATE:20241022
+SUMMARY:Pineto 0-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241026-campobasso-sestri-levante-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج11 | 🏟️ | Sestri Levante 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241026-campobasso-sestri-levante@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Campobasso 0-0 Sestri Levante
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241030-ascoli-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج12 | ✈️ | Ascoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241030-ascoli-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:Ascoli 1-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241103-campobasso-lucchese-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج13 | 🏟️ | Lucchese 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241103-campobasso-lucchese@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:Campobasso 3-0 Lucchese
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241110-carpi-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج14 | ✈️ | Carpi 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241110-carpi-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:Carpi 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241124-virtus-entella-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج16 | ✈️ | Virtus Entella 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241124-virtus-entella-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:Virtus Entella 3-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241201-campobasso-rimini-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج17 | 🏟️ | Rimini 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241201-campobasso-rimini@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:Campobasso 1-2 Rimini
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241205-campobasso-milan-futuro-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج15 | 🏟️ | Milan Futuro 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241205-campobasso-milan-futuro@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:Campobasso 1-1 Milan Futuro
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241209-perugia-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241209
+DTEND;VALUE=DATE:20241210
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج18 | ✈️ | Perugia 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241209-perugia-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241209
+DTEND;VALUE=DATE:20241210
+SUMMARY:Perugia 2-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241214-campobasso-pescara-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج19 | 🏟️ | Pescara 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241214-campobasso-pescara@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:Campobasso 2-2 Pescara
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241222-campobasso-arezzo-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج20 | 🏟️ | Arezzo 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20241222-campobasso-arezzo@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:Campobasso 0-1 Arezzo
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250105-legnago-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج21 | ✈️ | Legnago 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250105-legnago-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:Legnago 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250112-campobasso-pianese-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج22 | 🏟️ | Pianese 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250112-campobasso-pianese@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:Campobasso 0-2 Pianese
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250119-torres-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج23 | ✈️ | Torres 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Vanni Sanna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250119-torres-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:Torres 2-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Vanni Sanna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250125-campobasso-gubbio-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج24 | 🏟️ | Gubbio 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250125-campobasso-gubbio@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:Campobasso 1-1 Gubbio
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250131-vis-pesaro-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج25 | ✈️ | Vis Pesaro 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250131-vis-pesaro-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:Vis Pesaro 1-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250209-campobasso-pontedera-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج26 | 🏟️ | Pontedera 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250209-campobasso-pontedera@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:Campobasso 0-2 Pontedera
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250216-campobasso-ternana-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج27 | 🏟️ | Ternana 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250216-campobasso-ternana@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:Campobasso 1-0 Ternana
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250222-spal-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج28 | ✈️ | SPAL 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250222-spal-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:SPAL 1-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250302-campobasso-pineto-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج29 | 🏟️ | Pineto 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250302-campobasso-pineto@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:Campobasso 1-3 Pineto
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250308-sestri-levante-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج30 | ✈️ | Sestri Levante 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250308-sestri-levante-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:Sestri Levante 2-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250311-campobasso-ascoli-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250311
+DTEND;VALUE=DATE:20250312
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج31 | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250311-campobasso-ascoli@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250311
+DTEND;VALUE=DATE:20250312
+SUMMARY:Campobasso 2-0 Ascoli
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250315-lucchese-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250315
+DTEND;VALUE=DATE:20250316
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج32 | ✈️ | Lucchese 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250315-lucchese-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250315
+DTEND;VALUE=DATE:20250316
+SUMMARY:Lucchese 2-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250322-campobasso-carpi-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج33 | 🏟️ | Carpi 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250322-campobasso-carpi@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:Campobasso 2-1 Carpi
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250329-milan-futuro-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج34 | ✈️ | Milan Futuro 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250329-milan-futuro-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:Milan Futuro 3-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250406-campobasso-virtus-entella-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج35 | 🏟️ | Virtus Entella 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250406-campobasso-virtus-entella@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:Campobasso 0-2 Virtus Entella
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250413-rimini-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج36 | ✈️ | Rimini 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250413-rimini-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:Rimini 1-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250423-campobasso-perugia-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج37 | 🏟️ | Perugia 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250423-campobasso-perugia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:Campobasso 2-1 Perugia
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250427-pescara-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج38 | ✈️ | Pescara 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250427-pescara-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:Pescara 3-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Adriatico
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250823-ravenna-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج1 | ✈️ | Ravenna 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Bruno Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250823-ravenna-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:Ravenna 3-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Bruno Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250830-campobasso-torres-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج2 | 🏟️ | Torres 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250830-campobasso-torres@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:Campobasso 2-1 Torres
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250906-carpi-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج3 | ✈️ | Carpi 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250906-carpi-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Carpi 2-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250913-campobasso-pineto-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج4 | 🏟️ | Pineto 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250913-campobasso-pineto@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:Campobasso 0-1 Pineto
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250919-pontedera-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج5 | ✈️ | Pontedera 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250919-pontedera-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:Pontedera 0-4 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250923-campobasso-gubbio-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج6 | 🏟️ | Gubbio 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250923-campobasso-gubbio@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:Campobasso 2-0 Gubbio
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250927-livorno-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج7 | ✈️ | Livorno 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Armando Picchi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20250927-livorno-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:Livorno 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Armando Picchi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251004-campobasso-vis-pesaro-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج8 | 🏟️ | Vis Pesaro 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251004-campobasso-vis-pesaro@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:Campobasso 2-2 Vis Pesaro
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251019-campobasso-ternana-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج10 | 🏟️ | Ternana 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251019-campobasso-ternana@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:Campobasso 0-1 Ternana
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251022-juventus-next-gen-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251022
+DTEND;VALUE=DATE:20251023
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج9 | ✈️ | Juventus Next Gen
+  🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251022-juventus-next-gen-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251022
+DTEND;VALUE=DATE:20251023
+SUMMARY:Juventus Next Gen 0-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251101-arezzo-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج12 | ✈️ | Arezzo 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251101-arezzo-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:Arezzo 5-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251107-campobasso-sambenedettese-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251107
+DTEND;VALUE=DATE:20251108
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج13 | 🏟️ | Sambenedettese 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251107-campobasso-sambenedettese@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251107
+DTEND;VALUE=DATE:20251108
+SUMMARY:Campobasso 1-1 Sambenedettese
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251114-forli-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251114
+DTEND;VALUE=DATE:20251115
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج14 | ✈️ | Forlì 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Tullo Morgagni
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251114-forli-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251114
+DTEND;VALUE=DATE:20251115
+SUMMARY:Forlì 2-3 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Tullo Morgagni
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251123-guidonia-montecelio-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج15 | ✈️ | Guidonia Montece
+ lio 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Città dell'Aria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251123-guidonia-montecelio-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:Guidonia Montecelio 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Città dell'Aria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251130-campobasso-pianese-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج16 | 🏟️ | Pianese 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251130-campobasso-pianese@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:Campobasso 1-1 Pianese
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251206-bra-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج17 | ✈️ | Bra 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251206-bra-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:Bra 2-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251213-campobasso-perugia-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج18 | 🏟️ | Perugia 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251213-campobasso-perugia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:Campobasso 1-0 Perugia
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251221-ascoli-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج19 | ✈️ | Ascoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20251221-ascoli-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:Ascoli 0-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260104-campobasso-ravenna-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج20 | 🏟️ | Ravenna 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260104-campobasso-ravenna@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:Campobasso 2-1 Ravenna
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260110-torres-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج21 | ✈️ | Torres 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Vanni Sanna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260110-torres-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Torres 2-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Vanni Sanna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260117-campobasso-carpi-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج22 | 🏟️ | Carpi 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260117-campobasso-carpi@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:Campobasso 2-0 Carpi
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260125-pineto-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج23 | ✈️ | Pineto 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260125-pineto-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:Pineto 1-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Pavone-Mariani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260131-campobasso-pontedera-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج24 | 🏟️ | Pontedera 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260131-campobasso-pontedera@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:Campobasso 3-2 Pontedera
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260208-gubbio-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج25 | ✈️ | Gubbio 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Pietro Barbetti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260208-gubbio-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:Gubbio 1-0 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Pietro Barbetti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260212-campobasso-livorno-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج26 | 🏟️ | Livorno 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260212-campobasso-livorno@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:Campobasso 1-2 Livorno
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260216-vis-pesaro-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج27 | ✈️ | Vis Pesaro 🇮
+ 🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260216-vis-pesaro-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Vis Pesaro 1-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Tonino Benelli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260222-campobasso-juventus-next-gen-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج28 | 🏟️ | Juventus Next G
+ en 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260222-campobasso-juventus-next-gen@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:Campobasso 2-1 Juventus Next Gen
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260301-ternana-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج29 | ✈️ | Ternana 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260301-ternana-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:Ternana 2-4 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260309-campobasso-arezzo-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج31 | 🏟️ | Arezzo 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260309-campobasso-arezzo@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:Campobasso 0-1 Arezzo
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260314-sambenedettese-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج32 | ✈️ | Sambenedettese 
+ 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Riviera delle Palme
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260314-sambenedettese-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:Sambenedettese 0-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Riviera delle Palme
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260321-campobasso-forli-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج33 | 🏟️ | Forlì 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260321-campobasso-forli@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Campobasso 2-0 Forlì
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260329-campobasso-guidonia-montecelio-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج34 | 🏟️ | Guidonia Montec
+ elio 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260329-campobasso-guidonia-montecelio@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:Campobasso 2-2 Guidonia Montecelio
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260404-pianese-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج35 | ✈️ | Pianese 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260404-pianese-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Pianese 0-2 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Comunale
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260411-campobasso-bra-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج36 | 🏟️ | Bra 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260411-campobasso-bra@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:Campobasso 0-0 Bra
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260418-perugia-campobasso-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج37 | ✈️ | Perugia 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260418-perugia-campobasso@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:Perugia 0-1 Campobasso
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Renato Curi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260426-campobasso-ascoli-dia@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:CAMPOBASSO | Serie C · Girone B | ج38 | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B\nالملعب: Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecb-20260426-campobasso-ascoli@sportcal
+DTSTAMP:20261216T153750Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:Campobasso 1-0 Ascoli
+DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
+ rone B
+LOCATION:Stadio Antonio Molinari
+END:VEVENT
+BEGIN:VEVENT
 UID:seriecb-20260823-campobasso-pianese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج1 | 🏟️ | Pianese 🇮🇹
@@ -17,7 +1435,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260823-campobasso-pianese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Campobasso 2-0 Pianese
@@ -27,7 +1445,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260829-spezia-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج2 | ✈️ | Spezia 🇮🇹
@@ -36,7 +1454,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260829-spezia-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Spezia 1-0 Campobasso
@@ -46,7 +1464,7 @@ LOCATION:Alberto Picco
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260905-campobasso-gubbio-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج3 | 🏟️ | Gubbio 🇮🇹
@@ -55,7 +1473,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260905-campobasso-gubbio@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Campobasso 2-4 Gubbio
@@ -65,7 +1483,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260912-vado-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج4 | ✈️ | Vado 🇮🇹
@@ -74,7 +1492,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260912-vado-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Vado 0-1 Campobasso
@@ -84,7 +1502,7 @@ LOCATION:Ferruccio Chittolina
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260916-grosseto-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج5 | ✈️ | Grosseto 🇮🇹
@@ -93,7 +1511,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260916-grosseto-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:Grosseto 2-2 Campobasso
@@ -103,7 +1521,7 @@ LOCATION:Stadio Olimpico Carlo Zecchini
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260920-campobasso-pineto-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج6 | 🏟️ | Pineto 🇮🇹
@@ -112,7 +1530,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260920-campobasso-pineto@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Campobasso 2-2 Pineto
@@ -122,7 +1540,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260926-sambenedettese-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج7 | ✈️ | Sambenedettese 
@@ -132,7 +1550,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20260926-sambenedettese-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Sambenedettese 1-2 Campobasso
@@ -142,7 +1560,7 @@ LOCATION:Stadio Riviera delle Palme
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261004-campobasso-torres-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج8 | 🏟️ | Torres 🇮🇹
@@ -151,7 +1569,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261004-campobasso-torres@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Campobasso 1-1 Torres
@@ -161,7 +1579,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261011-ravenna-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج9 | ✈️ | Ravenna 🇮🇹
@@ -170,7 +1588,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261011-ravenna-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Ravenna 3-1 Campobasso
@@ -180,7 +1598,7 @@ LOCATION:Bruno Benelli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261018-campobasso-perugia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج10 | 🏟️ | Perugia 🇮
@@ -190,7 +1608,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261018-campobasso-perugia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Campobasso 1-5 Perugia
@@ -200,7 +1618,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261024-atalanta-u23-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج11 | ✈️ | Atalanta U23 
@@ -210,7 +1628,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261024-atalanta-u23-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Atalanta U23 1-2 Campobasso
@@ -220,7 +1638,7 @@ LOCATION:Comunale (Caravaggio)
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261101-campobasso-forli-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج12 | 🏟️ | Forlì 🇮🇹
@@ -229,7 +1647,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261101-campobasso-forli@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Campobasso 2-0 Forlì
@@ -239,7 +1657,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261108-campobasso-livorno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج13 | 🏟️ | Livorno 🇮
@@ -249,7 +1667,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261108-campobasso-livorno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Campobasso 1-1 Livorno
@@ -259,25 +1677,26 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261113-latina-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج14 | ✈️ | Latina 🇮🇹
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
- rone B
+ rone B\nالملعب: Stadio Domenico Francioni
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261113-latina-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Latina 4-0 Campobasso
 DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
  rone B
+LOCATION:Stadio Domenico Francioni
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261121-campobasso-vis-pesaro-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج15 | 🏟️ | Vis Pesaro 🇮
@@ -287,7 +1706,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261121-campobasso-vis-pesaro@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Campobasso 3-3 Vis Pesaro
@@ -297,7 +1716,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261128-guidonia-montecelio-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج16 | ✈️ | Guidonia Montece
@@ -307,7 +1726,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261128-guidonia-montecelio-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Guidonia Montecelio 3-0 Campobasso
@@ -317,7 +1736,7 @@ LOCATION:Città dell'Aria
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261205-campobasso-pescara-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج17 | 🏟️ | Pescara 🇮
@@ -327,7 +1746,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261205-campobasso-pescara@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Campobasso 0-1 Pescara
@@ -337,7 +1756,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261212-ostiamare-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج18 | ✈️ | Ostiamare 🇮
@@ -347,7 +1766,7 @@ DESCRIPTION:الدوري الإيطالي الدرجة الثالثة · Gi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261212-ostiamare-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Ostiamare 1-1 Campobasso
@@ -357,7 +1776,7 @@ LOCATION:Pasquale Giannattasio
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261219-campobasso-reggiana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج19 | 🏟️ | Reggiana 🇮
@@ -368,7 +1787,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20261219-campobasso-reggiana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART:20261219T163000Z
 DTEND:20261219T181500Z
 SUMMARY:Campobasso - Reggiana
@@ -378,7 +1797,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270103-pianese-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج20 | ✈️ | Pianese 🇮🇹
@@ -388,7 +1807,7 @@ DESCRIPTION:ضربة البداية: 14:30 (Europe/Madrid) · الدوري
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270103-pianese-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART:20270103T133000Z
 DTEND:20270103T151500Z
 SUMMARY:Pianese - Campobasso
@@ -398,7 +1817,7 @@ LOCATION:Comunale
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270110-campobasso-spezia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج21 | 🏟️ | Spezia 🇮🇹
@@ -407,7 +1826,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270110-campobasso-spezia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Campobasso - Spezia · TBD
@@ -418,7 +1837,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270117-gubbio-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج22 | ✈️ | Gubbio 🇮🇹
@@ -427,7 +1846,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270117-gubbio-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Gubbio - Campobasso · TBD
@@ -438,7 +1857,7 @@ LOCATION:Pietro Barbetti
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270124-campobasso-vado-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج23 | 🏟️ | Vado 🇮🇹
@@ -447,7 +1866,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270124-campobasso-vado@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Campobasso - Vado · TBD
@@ -458,7 +1877,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270131-campobasso-grosseto-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج24 | 🏟️ | Grosseto 🇮
@@ -468,7 +1887,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270131-campobasso-grosseto@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Campobasso - Grosseto · TBD
@@ -479,7 +1898,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270207-pineto-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج25 | ✈️ | Pineto 🇮🇹
@@ -488,7 +1907,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270207-pineto-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Pineto - Campobasso · TBD
@@ -499,7 +1918,7 @@ LOCATION:Pavone-Mariani
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270210-campobasso-sambenedettese-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج26 | 🏟️ | Sambenedettese 
@@ -509,7 +1928,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270210-campobasso-sambenedettese@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Campobasso - Sambenedettese · TBD
@@ -520,7 +1939,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270214-torres-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج27 | ✈️ | Torres 🇮🇹
@@ -529,7 +1948,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270214-torres-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Torres - Campobasso · TBD
@@ -540,7 +1959,7 @@ LOCATION:Stadio Vanni Sanna
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270221-campobasso-ravenna-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج28 | 🏟️ | Ravenna 🇮
@@ -550,7 +1969,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270221-campobasso-ravenna@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Campobasso - Ravenna · TBD
@@ -561,7 +1980,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270228-perugia-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج29 | ✈️ | Perugia 🇮🇹
@@ -570,7 +1989,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270228-perugia-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Perugia - Campobasso · TBD
@@ -581,7 +2000,7 @@ LOCATION:Stadio Renato Curi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270303-campobasso-atalanta-u23-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج30 | 🏟️ | Atalanta U23 
@@ -591,7 +2010,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270303-campobasso-atalanta-u23@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Campobasso - Atalanta U23 · TBD
@@ -602,7 +2021,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270307-forli-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج31 | ✈️ | Forlì 🇮🇹
@@ -611,7 +2030,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270307-forli-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Forlì - Campobasso · TBD
@@ -622,7 +2041,7 @@ LOCATION:Tullo Morgagni
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270314-livorno-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج32 | ✈️ | Livorno 🇮🇹
@@ -631,7 +2050,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270314-livorno-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Livorno - Campobasso · TBD
@@ -642,7 +2061,7 @@ LOCATION:Armando Picchi
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270321-campobasso-latina-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج33 | 🏟️ | Latina 🇮🇹
@@ -651,7 +2070,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270321-campobasso-latina@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Campobasso - Latina · TBD
@@ -662,7 +2081,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270327-vis-pesaro-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج34 | ✈️ | Vis Pesaro 🇮
@@ -672,7 +2091,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270327-vis-pesaro-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Vis Pesaro - Campobasso · TBD
@@ -683,7 +2102,7 @@ LOCATION:Stadio Tonino Benelli
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270404-campobasso-guidonia-montecelio-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج35 | 🏟️ | Guidonia Montec
@@ -693,7 +2112,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270404-campobasso-guidonia-montecelio@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Campobasso - Guidonia Montecelio · TBD
@@ -704,7 +2123,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270411-pescara-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج36 | ✈️ | Pescara 🇮🇹
@@ -713,7 +2132,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270411-pescara-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Pescara - Campobasso · TBD
@@ -724,7 +2143,7 @@ LOCATION:Stadio Adriatico
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270418-campobasso-ostiamare-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج37 | 🏟️ | Ostiamare 🇮
@@ -734,7 +2153,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270418-campobasso-ostiamare@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Campobasso - Ostiamare · TBD
@@ -745,7 +2164,7 @@ LOCATION:Stadio Antonio Molinari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270425-reggiana-campobasso-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CAMPOBASSO | Serie C · Girone B | ج38 | ✈️ | Reggiana 🇮
@@ -755,7 +2174,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · الدوري ال
 END:VEVENT
 BEGIN:VEVENT
 UID:seriecb-20270425-reggiana-campobasso@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T153750Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Reggiana - Campobasso · TBD
