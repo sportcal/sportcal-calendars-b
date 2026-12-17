@@ -7,8 +7,44 @@ X-WR-CALNAME:Fram Reykjavík · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Icelandic Cup.
 X-SPORTCAL-COMBINED:cupwinnerscup,icelandiccup
 BEGIN:VEVENT
+UID:cupwinnerscup-19710828-hibernians-paola-fram-reykjavik-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710828
+DTEND;VALUE=DATE:19710829
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Ön eleme turu | ✈️ | Hibe
+ rnians Paola
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Empire Stadium\, Gzira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710828-hibernians-paola-fram-reykjavik@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710828
+DTEND;VALUE=DATE:19710829
+SUMMARY:Hibernians Paola 3-0 Fram Reykjavík
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Empire Stadium\, Gzira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710901-fram-reykjavik-hibernians-paola-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710901
+DTEND;VALUE=DATE:19710902
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Ön eleme turu | 🏟️ | Hib
+ ernians Paola
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Empire Stadium\, Gzira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710901-fram-reykjavik-hibernians-paola@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710901
+DTEND;VALUE=DATE:19710902
+SUMMARY:Fram Reykjavík 2-0 Hibernians Paola
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Empire Stadium\, Gzira
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19810916-fram-reykjavik-dundalk-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | 🏟️ | Dundal
@@ -18,7 +54,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810916-fram-reykjavik-dundalk@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:Fram Reykjavík 2-1 Dundalk
@@ -27,7 +63,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810930-dundalk-fram-reykjavik-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | ✈️ | Dundalk
@@ -35,7 +71,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Oriel Park\, Dundalk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810930-dundalk-fram-reykjavik@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:Dundalk 4-0 Fram Reykjavík
@@ -43,8 +79,120 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Oriel Park\, Dundalk
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19850918-fram-reykjavik-glentoran-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | 🏟️ | Glento
+ ran
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19850918-fram-reykjavik-glentoran@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Fram Reykjavík 3-1 Glentoran
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19851002-glentoran-fram-reykjavik-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | ✈️ | Glentor
+ an
+DESCRIPTION:European Cup Winners' Cup\nStadyum: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19851002-glentoran-fram-reykjavik@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Glentoran 1-0 Fram Reykjavík
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19851023-rapid-wien-fram-reykjavik-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Ikinci tur | ✈️ | Rapid Wi
+ en
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Gerhard-Hanappi-Stadion\, V
+ ienna
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19851023-rapid-wien-fram-reykjavik@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:Rapid Wien 3-0 Fram Reykjavík
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19851106-fram-reykjavik-rapid-wien-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Ikinci tur | 🏟️ | Rapid W
+ ien
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19851106-fram-reykjavik-rapid-wien@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:Fram Reykjavík 2-1 Rapid Wien
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19860916-fram-reykjavik-katowice-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | 🏟️ | Katowi
+ ce
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19860916-fram-reykjavik-katowice@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:Fram Reykjavík 0-3 Katowice
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861002-katowice-fram-reykjavik-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861002
+DTEND;VALUE=DATE:19861003
+SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | ✈️ | Katowic
+ e
+DESCRIPTION:European Cup Winners' Cup\nStadyum: Stadion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861002-katowice-fram-reykjavik@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861002
+DTEND;VALUE=DATE:19861003
+SUMMARY:Katowice 1-0 Fram Reykjavík
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19880907-fram-reykjavik-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | 🏟️ | FC Bar
@@ -54,7 +202,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880907-fram-reykjavik-fc-barcelona@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:Fram Reykjavík 0-2 FC Barcelona
@@ -63,7 +211,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881005-fc-barcelona-fram-reykjavik-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | ✈️ | FC Barc
@@ -72,7 +220,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881005-fc-barcelona-fram-reykjavik@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:FC Barcelona 5-0 Fram Reykjavík
@@ -81,7 +229,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-fram-reykjavik-djurgarden-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | 🏟️ | Djurg
@@ -91,7 +239,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-fram-reykjavik-djurgarden@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Fram Reykjavík 3-0 Djurgården
@@ -100,7 +248,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-djurgarden-fram-reykjavik-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Birinci tur | ✈️ | Djurgå
@@ -110,7 +258,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Råsunda fotbollsstadion\,
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-djurgarden-fram-reykjavik@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Djurgården 1-1 Fram Reykjavík
@@ -119,7 +267,7 @@ LOCATION:Råsunda fotbollsstadion\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901023-fram-reykjavik-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901023
 DTEND;VALUE=DATE:19901024
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Ikinci tur | 🏟️ | FC Barc
@@ -129,7 +277,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Laugardalsvöllur\, Reykjav
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901023-fram-reykjavik-fc-barcelona@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901023
 DTEND;VALUE=DATE:19901024
 SUMMARY:Fram Reykjavík 1-2 FC Barcelona
@@ -138,7 +286,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-fc-barcelona-fram-reykjavik-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:FRAM REYKJAVÍK | Cup Winners' Cup | Ikinci tur | ✈️ | FC Barce
@@ -148,7 +296,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadyum: Estadi del Futbol Club Barc
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901107-fc-barcelona-fram-reykjavik@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:FC Barcelona 3-0 Fram Reykjavík
@@ -157,7 +305,7 @@ LOCATION:Estadi del Futbol Club Barcelona\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140619-kv-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140618T221500Z
 DTEND:20140619T000000Z
 SUMMARY:KV 3-5 Fram Reykjavík
@@ -166,7 +314,7 @@ LOCATION:Egilshöll\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140619-kv-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140619
 DTEND;VALUE=DATE:20140620
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Dördüncü tur | ✈️ | KV 
@@ -176,7 +324,7 @@ DESCRIPTION:Başlama: 00:15 (Europe/Madrid) · İzlanda Kupası\nStadyum: E
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140707-fram-reykjavik-keflavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140706T221500Z
 DTEND:20140707T000000Z
 SUMMARY:Fram Reykjavík 1-3 Keflavík
@@ -185,7 +333,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20140707-fram-reykjavik-keflavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140707
 DTEND;VALUE=DATE:20140708
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Çeyrek finaller | 🏟️ | K
@@ -195,7 +343,7 @@ DESCRIPTION:Başlama: 00:15 (Europe/Madrid) · İzlanda Kupası\nStadyum: L
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160510-fram-reykjavik-afturelding-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160510
 DTEND;VALUE=DATE:20160511
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Ikinci tur | 🏟️ | Afturel
@@ -205,7 +353,7 @@ DESCRIPTION:Başlama: 22:00 (Europe/Madrid) · İzlanda Kupası\nStadyum: F
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160510-fram-reykjavik-afturelding@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160510T200000Z
 DTEND:20160510T214500Z
 SUMMARY:Fram Reykjavík 1-0 Afturelding
@@ -214,7 +362,7 @@ LOCATION:Framvöllur Úlfarsárdal\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160524-fram-reykjavik-hk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160524
 DTEND;VALUE=DATE:20160525
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Son 32 turu | 🏟️ | HK 
@@ -223,7 +371,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160524-fram-reykjavik-hk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160524
 DTEND;VALUE=DATE:20160525
 SUMMARY:Fram Reykjavík 2-0 HK
@@ -231,7 +379,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160608-vestri-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160608
 DTEND;VALUE=DATE:20160609
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Son 16 turu | ✈️ | Vestri 
@@ -240,7 +388,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160608-vestri-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160608
 DTEND;VALUE=DATE:20160609
 SUMMARY:Vestri 2-3 Fram Reykjavík
@@ -248,7 +396,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160705-fram-reykjavik-umf-selfoss-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160705
 DTEND;VALUE=DATE:20160706
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Çeyrek finaller | 🏟️ | U
@@ -257,7 +405,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20160705-fram-reykjavik-umf-selfoss@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160705
 DTEND;VALUE=DATE:20160706
 SUMMARY:Fram Reykjavík 0-2 UMF Selfoss
@@ -265,7 +413,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200606-alftaness-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200606
 DTEND;VALUE=DATE:20200607
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Birinci tur | ✈️ | Álftan
@@ -275,7 +423,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · İzlanda Kupası\nStadyum: B
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200606-alftaness-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200606T140000Z
 DTEND:20200606T154500Z
 SUMMARY:Álftaness 0-4 Fram Reykjavík
@@ -284,7 +432,7 @@ LOCATION:Bessastaðavöllur\, Álftanes
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200613-haukar-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200613
 DTEND;VALUE=DATE:20200614
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Ikinci tur | ✈️ | Haukar 
@@ -294,7 +442,7 @@ DESCRIPTION:Başlama: 16:00 (Europe/Madrid) · İzlanda Kupası\nStadyum:
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20200613-haukar-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200613T140000Z
 DTEND:20200613T154500Z
 SUMMARY:Haukar 1-2 Fram Reykjavík
@@ -303,7 +451,7 @@ LOCATION:Ásvellir\, Hafnarfjörður
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20210424-fram-reykjavik-hor-ur-isafir-i-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210424
 DTEND;VALUE=DATE:20210425
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Birinci tur | 🏟️ | Hörð
@@ -312,7 +460,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20210424-fram-reykjavik-hor-ur-isafir-i@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210424
 DTEND;VALUE=DATE:20210425
 SUMMARY:Fram Reykjavík 8-0 Hörður Ísafirði
@@ -320,7 +468,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20210501-vi-ir-gar-ur-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210502
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Ikinci tur | ✈️ | Víðir 
@@ -329,7 +477,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20210501-vi-ir-gar-ur-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210502
 SUMMARY:Víðir Garður 0-2 Fram Reykjavík
@@ -337,7 +485,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20210623-ia-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210623
 DTEND;VALUE=DATE:20210624
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Third round (round of 32) | 
@@ -346,7 +494,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20210623-ia-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210623
 DTEND;VALUE=DATE:20210624
 SUMMARY:ÍA 3-0 Fram Reykjavík
@@ -354,7 +502,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220526-fram-reykjavik-leiknir-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220526
 DTEND;VALUE=DATE:20220527
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Third round (round of 32) | 
@@ -363,7 +511,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220526-fram-reykjavik-leiknir-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220526
 DTEND;VALUE=DATE:20220527
 SUMMARY:Fram Reykjavík 3-2 Leiknir Reykjavík
@@ -371,7 +519,7 @@ DESCRIPTION:İzlanda Kupası\nUzatmaların ardından.
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220626-ka-fram-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220626
 DTEND;VALUE=DATE:20220627
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Fourth round (round of 16) | 
@@ -380,7 +528,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20220626-ka-fram-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220626
 DTEND;VALUE=DATE:20220627
 SUMMARY:KA 4-1 Fram Reykjavík
@@ -388,7 +536,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20230419-fram-reykjavik-rottur-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230419
 DTEND;VALUE=DATE:20230420
 SUMMARY:FRAM REYKJAVÍK | İzlanda Kupası | Üçüncü tur | 🏟️ | Þr
@@ -397,7 +545,7 @@ DESCRIPTION:İzlanda Kupası
 END:VEVENT
 BEGIN:VEVENT
 UID:icelandiccup-20230419-fram-reykjavik-rottur-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230419
 DTEND;VALUE=DATE:20230420
 SUMMARY:Fram Reykjavík 2-3 Þrottur Reykjavik
