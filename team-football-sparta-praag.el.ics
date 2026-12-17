@@ -124,7 +124,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661026-sparta-praag-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661026
 DTEND;VALUE=DATE:19661027
 SUMMARY:SPARTA PRAHA | Fairs Cup | Δεύτερος γύρος | 🏟️ | 
@@ -133,7 +133,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661026-sparta-praag-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661026
 DTEND;VALUE=DATE:19661027
 SUMMARY:Sparta Praag 2-2 Bologna
@@ -142,7 +142,7 @@ LOCATION:Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661127-bologna-sparta-praag-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661127
 DTEND;VALUE=DATE:19661128
 SUMMARY:SPARTA PRAHA | Fairs Cup | Δεύτερος γύρος | ✈️ | B
@@ -151,7 +151,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661127-bologna-sparta-praag@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661127
 DTEND;VALUE=DATE:19661128
 SUMMARY:Bologna 2-1 Sparta Praag
@@ -274,7 +274,7 @@ LOCATION:Stadion Dr. Václava Vacka\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-inter-sparta-praag-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:SPARTA PRAHA | Fairs Cup | Πρώτος γύρος | ✈️ | Inter
@@ -283,7 +283,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-inter-sparta-praag@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:Inter 3-0 Sparta Praag
@@ -292,7 +292,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-sparta-praag-inter-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:SPARTA PRAHA | Fairs Cup | Πρώτος γύρος | 🏟️ | Inte
@@ -301,7 +301,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-sparta-praag-inter@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Sparta Praag 0-1 Inter
@@ -310,7 +310,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-sparta-praag-athletic-bilbao-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:SPARTA PRAHA | Fairs Cup | Πρώτος γύρος | 🏟️ | Athl
@@ -320,7 +320,7 @@ DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Inter-Cities Fairs Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-sparta-praag-athletic-bilbao@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART:19700916T163000Z
 DTEND:19700916T181500Z
 SUMMARY:Sparta Praag 2-0 Athletic Club
@@ -329,7 +329,7 @@ LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-athletic-bilbao-sparta-praag-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:SPARTA PRAHA | Fairs Cup | Πρώτος γύρος | ✈️ | Athle
@@ -339,7 +339,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Inter-Cities Fairs Cup\n
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-athletic-bilbao-sparta-praag@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART:19700930T174500Z
 DTEND:19700930T193000Z
 SUMMARY:Athletic Club 1-1 Sparta Praag
@@ -348,7 +348,7 @@ LOCATION:Estadio San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701021-sparta-praag-dundee-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:SPARTA PRAHA | Fairs Cup | Δεύτερος γύρος | 🏟️ | 
@@ -357,7 +357,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701021-sparta-praag-dundee-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Sparta Praag 3-1 Dundee United
@@ -366,7 +366,7 @@ LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-dundee-united-sparta-praag-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:SPARTA PRAHA | Fairs Cup | Δεύτερος γύρος | ✈️ | D
@@ -375,7 +375,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Tannadice Park\, Dundee
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-dundee-united-sparta-praag@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Dundee United 1-0 Sparta Praag
@@ -384,7 +384,7 @@ LOCATION:Tannadice Park\, Dundee
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701202-leeds-united-sparta-praag-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701202
 DTEND;VALUE=DATE:19701203
 SUMMARY:SPARTA PRAHA | Fairs Cup | Τρίτος γύρος | ✈️ | Leeds
@@ -393,7 +393,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701202-leeds-united-sparta-praag@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701202
 DTEND;VALUE=DATE:19701203
 SUMMARY:Leeds United 6-0 Sparta Praag
@@ -402,7 +402,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-sparta-praag-leeds-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701209
 DTEND;VALUE=DATE:19701210
 SUMMARY:SPARTA PRAHA | Fairs Cup | Τρίτος γύρος | 🏟️ | Leed
@@ -411,12 +411,202 @@ DESCRIPTION:Inter-Cities Fairs Cup\nΣτάδιο: Letna Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-sparta-praag-leeds-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701209
 DTEND;VALUE=DATE:19701210
 SUMMARY:Sparta Praag 2-3 Leeds United
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Letna Stadium\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810915-neuchatel-xamax-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810915
+DTEND;VALUE=DATE:19810916
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Neuchâtel Xamax
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810915-neuchatel-xamax-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810915T180000Z
+DTEND:19810915T194500Z
+SUMMARY:Neuchâtel Xamax 4-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810929-sparta-praag-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810929
+DTEND;VALUE=DATE:19810930
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Neuchâtel Xamax
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810929-sparta-praag-neuchatel-xamax@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810929T150000Z
+DTEND:19810929T164500Z
+SUMMARY:Sparta Praag 3-2 Neuchâtel Xamax
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-sparta-praag-real-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-sparta-praag-real-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830914T150000Z
+DTEND:19830914T164500Z
+SUMMARY:Sparta Praag 3-2 Real Madrid
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-real-madrid-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-real-madrid-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830928T190000Z
+DTEND:19830928T204500Z
+SUMMARY:Real Madrid 1-1 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-widzew-odz-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Δεύτερος γύρ
+ ος | ✈️ | Widzew Łódź
+DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Hetman Stadium\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-widzew-odz-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831019T113000Z
+DTEND:19831019T131500Z
+SUMMARY:Widzew Łódź 1-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Hetman Stadium\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-sparta-praag-widzew-odz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Δεύτερος γύρ
+ ος | 🏟️ | Widzew Łódź
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-sparta-praag-widzew-odz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831102T153000Z
+DTEND:19831102T171500Z
+SUMMARY:Sparta Praag 3-0 Widzew Łódź
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831123-watford-fc-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831123
+DTEND;VALUE=DATE:19831124
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Τρίτος γύρος 
+ | ✈️ | Watford FC
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831123-watford-fc-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831123T194500Z
+DTEND:19831123T213000Z
+SUMMARY:Watford FC 2-3 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831207-sparta-praag-watford-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831207
+DTEND;VALUE=DATE:19831208
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Τρίτος γύρος 
+ | 🏟️ | Watford FC
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831207-sparta-praag-watford-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831207T160000Z
+DTEND:19831207T174500Z
+SUMMARY:Sparta Praag 4-0 Watford FC
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840307-sparta-praag-hajduk-split-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19840307
+DTEND;VALUE=DATE:19840308
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Προημιτελικο
+ ί | 🏟️ | Hajduk Split 🇭🇷
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840307-sparta-praag-hajduk-split@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19840307T160000Z
+DTEND:19840307T174500Z
+SUMMARY:Sparta Praag 1-0 Hajduk Split
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840321-hajduk-split-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19840321
+DTEND;VALUE=DATE:19840322
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Προημιτελικο
+ ί | ✈️ | Hajduk Split 🇭🇷
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Poljud\, Split
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840321-hajduk-split-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19840321T163000Z
+DTEND:19840321T181500Z
+SUMMARY:Hajduk Split 2-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-valerenga-sparta-praag-dia@sportcal
@@ -569,6 +759,44 @@ DTEND;VALUE=DATE:19851003
 SUMMARY:FC Barcelona 0-1 Sparta Praag
 DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
 LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-sparta-praag-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Vitória Guimarães
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-sparta-praag-vitoria-guimaraes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860917T153000Z
+DTEND:19860917T171500Z
+SUMMARY:Sparta Praag 1-1 Vitória Guimarães
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-vitoria-guimaraes-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Vitória Guimarães
+DESCRIPTION:Έναρξη: 15:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-vitoria-guimaraes-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T143000Z
+DTEND:19861001T161500Z
+SUMMARY:Vitória Guimarães 2-1 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870916-fram-sparta-praag-dia@sportcal
@@ -1180,6 +1408,158 @@ DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
 LOCATION:Stade Constant Vanden Stock\, Brussels
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19950808-sparta-praag-galatasaray-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Προκριματικό
+ ς γύρος | 🏟️ | Galatasaray 🇹🇷
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-sparta-praag-galatasaray@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T180000Z
+DTEND:19950808T194500Z
+SUMMARY:Sparta Praag 3-1 Galatasaray
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-galatasaray-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Προκριματικό
+ ς γύρος | ✈️ | Galatasaray 🇹🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-galatasaray-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T170000Z
+DTEND:19950822T184500Z
+SUMMARY:Galatasaray 1-1 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-sparta-praag-silkeborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Silkeborg
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-sparta-praag-silkeborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T181500Z
+DTEND:19950912T200000Z
+SUMMARY:Sparta Praag 0-1 Silkeborg
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-silkeborg-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Silkeborg
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Silkeborg Stadion\, Silkeborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-silkeborg-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T180000Z
+DTEND:19950926T194500Z
+SUMMARY:Silkeborg 1-2 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Silkeborg Stadion\, Silkeborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-sparta-praag-zimbru-chisinau-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951017
+DTEND;VALUE=DATE:19951018
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Δεύτερος γύρ
+ ος | 🏟️ | Zimbru Chișinău
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Stadion Let
+ ná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-sparta-praag-zimbru-chisinau@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951017
+DTEND;VALUE=DATE:19951018
+SUMMARY:Sparta Praag 4-3 Zimbru Chișinău
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951031-zimbru-chisinau-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951031
+DTEND;VALUE=DATE:19951101
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Δεύτερος γύρ
+ ος | ✈️ | Zimbru Chișinău
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadionul Republican\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951031-zimbru-chisinau-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951031T153000Z
+DTEND:19951031T171500Z
+SUMMARY:Zimbru Chișinău 0-2 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadionul Republican\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951123-ac-milan-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951123
+DTEND;VALUE=DATE:19951124
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Τρίτος γύρος 
+ | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951123-ac-milan-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951123T194500Z
+DTEND:19951123T213000Z
+SUMMARY:AC Milan 2-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951207-sparta-praag-ac-milan-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951207
+DTEND;VALUE=DATE:19951208
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Τρίτος γύρος 
+ | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951207-sparta-praag-ac-milan@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951207T191500Z
+DTEND:19951207T210000Z
+SUMMARY:Sparta Praag 0-0 AC Milan
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19960808-glentoran-sparta-praag-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19960808
@@ -1404,6 +1784,44 @@ DTEND:19971210T213000Z
 SUMMARY:Sparta Praag 0-3 Borussia Dortmund
 DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
 LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sparta-praag-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Real Sociedad 🇪🇸
+DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sparta-praag-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T191500Z
+DTEND:19980915T210000Z
+SUMMARY:Sparta Praag 2-4 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-real-sociedad-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Real Sociedad 🇪🇸
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-real-sociedad-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T190000Z
+DTEND:19980929T204500Z
+SUMMARY:Real Sociedad 1-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19990915-sparta-praag-bordeaux-dia@sportcal
@@ -1976,6 +2394,82 @@ DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
 LOCATION:AXA Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20020919-sparta-praag-siroki-brijeg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Široki Brijeg
+DESCRIPTION:Έναρξη: 20:35 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-sparta-praag-siroki-brijeg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T183500Z
+DTEND:20020919T202000Z
+SUMMARY:Sparta Praag 3-0 Široki Brijeg
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-siroki-brijeg-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Široki Brijeg
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Pecara\, Široki Brijeg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-siroki-brijeg-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T160000Z
+DTEND:20021003T174500Z
+SUMMARY:Široki Brijeg 0-1 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Pecara\, Široki Brijeg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-sparta-praag-denizlispor-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Δεύτερος γύρ
+ ος | 🏟️ | Denizlispor
+DESCRIPTION:Έναρξη: 17:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-sparta-praag-denizlispor@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021031T161500Z
+DTEND:20021031T180000Z
+SUMMARY:Sparta Praag 1-0 Denizlispor
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-denizlispor-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Δεύτερος γύρ
+ ος | ✈️ | Denizlispor
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Atatürk Stadium\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-denizlispor-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021114T160000Z
+DTEND:20021114T174500Z
+SUMMARY:Denizlispor 2-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atatürk Stadium\, Denizli
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20030916-sparta-praag-chelsea-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030916
@@ -2355,8 +2849,386 @@ DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
 LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20060914-heart-of-midlothian-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-heart-of-midlothian-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T184500Z
+DTEND:20060914T203000Z
+SUMMARY:Heart of Midlothian 0-2 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-sparta-praag-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-sparta-praag-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T190000Z
+DTEND:20060928T204500Z
+SUMMARY:Sparta Praag 0-0 Heart of Midlothian
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-sparta-praag-espanyol-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061019
+DTEND;VALUE=DATE:20061020
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | 🏟️ | Espanyol
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-sparta-praag-espanyol@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061019T181500Z
+DTEND:20061019T200000Z
+SUMMARY:Sparta Praag 0-2 Espanyol
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061102-zulte-waregem-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061102
+DTEND;VALUE=DATE:20061103
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | ✈️ | Zulte War
+ egem
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061102-zulte-waregem-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061102T193000Z
+DTEND:20061102T211500Z
+SUMMARY:Zulte Waregem 3-1 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061123-sparta-praag-ajax-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061123
+DTEND;VALUE=DATE:20061124
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | Ajax 
+ 🇳🇱
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061123-sparta-praag-ajax@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061123T173000Z
+DTEND:20061123T191500Z
+SUMMARY:Sparta Praag 0-0 Ajax
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061130-austria-wien-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061130
+DTEND;VALUE=DATE:20061201
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | Austria W
+ ien
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061130-austria-wien-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061130T194500Z
+DTEND:20061130T213000Z
+SUMMARY:Austria Wien 0-1 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-sparta-praag-odense-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Odense
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Generali Ar
+ ena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-sparta-praag-odense@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Sparta Praag 0-0 Odense
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-odense-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Odense
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: TRE-FOR Par
+ k\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-odense-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Odense 0-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nSparta Praag won 4–3 on
+  penalties.
+LOCATION:TRE-FOR Park\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-sparta-praag-fc-zurich-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071025
+DTEND;VALUE=DATE:20071026
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | 🏟️ | FC Zuric
+ h
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: AXA Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-sparta-praag-fc-zurich@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071025T164500Z
+DTEND:20071025T183000Z
+SUMMARY:Sparta Praag 1-2 FC Zurich
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:AXA Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-toulouse-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071108
+DTEND;VALUE=DATE:20071109
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | ✈️ | Toulouse
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadium Municipal\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-toulouse-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071108T193000Z
+DTEND:20071108T211500Z
+SUMMARY:Toulouse 2-3 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadium Municipal\, Toulouse
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-sparta-praag-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071129
+DTEND;VALUE=DATE:20071130
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | Spartak 
+ Moscow
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: AXA Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-sparta-praag-spartak-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071129T173000Z
+DTEND:20071129T191500Z
+SUMMARY:Sparta Praag 0-0 Spartak Moscow
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:AXA Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071206-bayer-leverkusen-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071206
+DTEND;VALUE=DATE:20071207
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | Bayer Lev
+ erkusen 🇩🇪
+DESCRIPTION:Έναρξη: 18:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071206-bayer-leverkusen-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071206T171500Z
+DTEND:20071206T190000Z
+SUMMARY:Bayer Leverkusen 1-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-dinamo-zagreb-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | ✈️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Maksimir Stadium\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-dinamo-zagreb-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T184500Z
+DTEND:20080918T203000Z
+SUMMARY:Dinamo Zagreb 0-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Maksimir Stadium\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-sparta-praag-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πρώτος γύρος 
+ | 🏟️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:Έναρξη: 20:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-sparta-praag-dinamo-zagreb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T181500Z
+DTEND:20081002T200000Z
+SUMMARY:Sparta Praag 3-3 Dinamo Zagreb
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090917-sparta-praag-psv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090917
+DTEND;VALUE=DATE:20090918
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | 🏟️ | PSV 🇳
+ 🇱
+DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090917-sparta-praag-psv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090917T190500Z
+DTEND:20090917T205000Z
+SUMMARY:Sparta Praag 2-2 PSV
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-fc-kopenhagen-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091001
+DTEND;VALUE=DATE:20091002
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | ✈️ | FC Kopenh
+ agen 🇩🇰
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-fc-kopenhagen-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091001T170000Z
+DTEND:20091001T184500Z
+SUMMARY:FC Kopenhagen 1-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-sparta-praag-cfr-cluj-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091022
+DTEND;VALUE=DATE:20091023
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | CFR Cluj
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-sparta-praag-cfr-cluj@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091022T170000Z
+DTEND:20091022T184500Z
+SUMMARY:Sparta Praag 2-0 CFR Cluj
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-cfr-cluj-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091105
+DTEND;VALUE=DATE:20091106
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | CFR Cluj
+DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadionul Dr. Constantin Rădulescu\, Cluj-Na
+ poca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-cfr-cluj-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091105T200500Z
+DTEND:20091105T215000Z
+SUMMARY:CFR Cluj 2-3 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadionul Dr. Constantin Rădulescu\, Cluj-Napoca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091203-psv-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091203
+DTEND;VALUE=DATE:20091204
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | ✈️ | PSV 🇳
+ 🇱
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091203-psv-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091203T180000Z
+DTEND:20091203T194500Z
+SUMMARY:PSV 1-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091216-sparta-praag-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091216
+DTEND;VALUE=DATE:20091217
+SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | 🏟️ | FC Kopen
+ hagen 🇩🇰
+DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091216-sparta-praag-fc-kopenhagen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091216T200500Z
+DTEND:20091216T215000Z
+SUMMARY:Sparta Praag 0-3 FC Kopenhagen
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Generali Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-sparta-praag-palermo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | 🏟️ | Palermo
@@ -2365,7 +3237,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-sparta-praag-palermo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Sparta Praag 3-2 Palermo
@@ -2374,7 +3246,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-cska-moscow-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | ✈️ | CSKA Mosc
@@ -2384,7 +3256,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-cska-moscow-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:CSKA Moscow 3-0 Sparta Praag
@@ -2393,7 +3265,7 @@ LOCATION:Arena Khimki\, Khimki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-sparta-praag-lausanne-sport-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | Lausanne
@@ -2403,7 +3275,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-sparta-praag-lausanne-sport@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Sparta Praag 3-3 Lausanne-Sport
@@ -2412,7 +3284,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-lausanne-sport-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | Lausanne-
@@ -2422,7 +3294,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-lausanne-sport-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:Lausanne-Sport 1-3 Sparta Praag
@@ -2431,7 +3303,7 @@ LOCATION:Stade Olympique de la Pontaise\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-palermo-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | ✈️ | Palermo
@@ -2440,7 +3312,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-palermo-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101202T200500Z
 DTEND:20101202T215000Z
 SUMMARY:Palermo 2-2 Sparta Praag
@@ -2449,7 +3321,7 @@ LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-sparta-praag-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | 🏟️ | CSKA Mos
@@ -2459,7 +3331,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-sparta-praag-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101215T180000Z
 DTEND:20101215T194500Z
 SUMMARY:Sparta Praag 1-1 CSKA Moscow
@@ -2468,7 +3340,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-sparta-praag-liverpool-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | 
@@ -2478,7 +3350,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-sparta-praag-liverpool@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110217T200500Z
 DTEND:20110217T215000Z
 SUMMARY:Sparta Praag 0-0 Liverpool
@@ -2487,7 +3359,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-liverpool-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110224
 DTEND;VALUE=DATE:20110225
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | ✈
@@ -2497,7 +3369,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-liverpool-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110224T180000Z
 DTEND:20110224T194500Z
 SUMMARY:Liverpool 1-0 Sparta Praag
@@ -2506,7 +3378,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-olympique-lyonnais-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | ✈️ | Olympique
@@ -2516,7 +3388,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-olympique-lyonnais-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120920T190500Z
 DTEND:20120920T205000Z
 SUMMARY:Olympique Lyonnais 2-1 Sparta Praag
@@ -2525,7 +3397,7 @@ LOCATION:Stade de Gerland\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-sparta-praag-athletic-bilbao-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | 🏟️ | Athletic
@@ -2535,7 +3407,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-sparta-praag-athletic-bilbao@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121004T170000Z
 DTEND:20121004T184500Z
 SUMMARY:Sparta Praag 3-1 Athletic Club
@@ -2544,7 +3416,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-sparta-praag-ironi-kiryat-shmona-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | Ironi Ki
@@ -2554,7 +3426,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-sparta-praag-ironi-kiryat-shmona@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121025T170000Z
 DTEND:20121025T184500Z
 SUMMARY:Sparta Praag 3-1 Ironi Kiryat Shmona
@@ -2563,7 +3435,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-ironi-kiryat-shmona-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | Ironi Kir
@@ -2573,7 +3445,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-ironi-kiryat-shmona-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121108T200500Z
 DTEND:20121108T215000Z
 SUMMARY:Ironi Kiryat Shmona 1-1 Sparta Praag
@@ -2582,7 +3454,7 @@ LOCATION:Kiryat Eliezer Stadium\, Haifa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-sparta-praag-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | 🏟️ | Olympiqu
@@ -2592,7 +3464,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-sparta-praag-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121122T180000Z
 DTEND:20121122T194500Z
 SUMMARY:Sparta Praag 1-1 Olympique Lyonnais
@@ -2601,7 +3473,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-athletic-bilbao-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | ✈️ | Athletic 
@@ -2611,7 +3483,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-athletic-bilbao-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121206T200500Z
 DTEND:20121206T215000Z
 SUMMARY:Athletic Club 0-0 Sparta Praag
@@ -2620,7 +3492,7 @@ LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-sparta-praag-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | 
@@ -2630,7 +3502,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-sparta-praag-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130214T180000Z
 DTEND:20130214T194500Z
 SUMMARY:Sparta Praag 0-1 Chelsea
@@ -2639,7 +3511,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-chelsea-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130221
 DTEND;VALUE=DATE:20130222
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | ✈
@@ -2649,7 +3521,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-chelsea-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130221T200500Z
 DTEND:20130221T215000Z
 SUMMARY:Chelsea 1-1 Sparta Praag
@@ -2658,7 +3530,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-napoli-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | ✈️ | Napoli 
@@ -2668,7 +3540,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-napoli-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:Napoli 3-1 Sparta Praag
@@ -2677,7 +3549,7 @@ LOCATION:Stadio San Paolo\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-sparta-praag-young-boys-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | 🏟️ | Young Bo
@@ -2687,7 +3559,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-sparta-praag-young-boys@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:Sparta Praag 3-1 Young Boys
@@ -2696,7 +3568,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-sk-slovan-bratislava-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | ✈️ | SK Slovan
@@ -2706,7 +3578,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-sk-slovan-bratislava-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141023T170000Z
 DTEND:20141023T184500Z
 SUMMARY:SK Slovan Bratislava 0-3 Sparta Praag
@@ -2715,7 +3587,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sparta-praag-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | 🏟️ | SK Slova
@@ -2725,7 +3597,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sparta-praag-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:Sparta Praag 4-0 SK Slovan Bratislava
@@ -2734,7 +3606,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-sparta-praag-napoli-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | 🏟️ | Napoli 
@@ -2744,7 +3616,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-sparta-praag-napoli@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:Sparta Praag 0-0 Napoli
@@ -2753,7 +3625,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-young-boys-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | ✈️ | Young Boy
@@ -2763,7 +3635,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-young-boys-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:Young Boys 2-0 Sparta Praag
@@ -2772,7 +3644,7 @@ LOCATION:Stade de Suisse\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-asteras-tripolis-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | ✈️ | Asteras T
@@ -2782,7 +3654,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-asteras-tripolis-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150917T190500Z
 DTEND:20150917T205000Z
 SUMMARY:Asteras Tripolis 1-1 Sparta Praag
@@ -2791,7 +3663,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-sparta-praag-apoel-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | 🏟️ | APOEL
@@ -2800,7 +3672,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-sparta-praag-apoel@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151001T170000Z
 DTEND:20151001T184500Z
 SUMMARY:Sparta Praag 2-0 APOEL
@@ -2809,7 +3681,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-schalke-04-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | ✈️ | Schalke 0
@@ -2819,7 +3691,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-schalke-04-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151022T170000Z
 DTEND:20151022T184500Z
 SUMMARY:Schalke 04 2-2 Sparta Praag
@@ -2828,7 +3700,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-sparta-praag-schalke-04-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | 🏟️ | Schalke 
@@ -2838,7 +3710,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-sparta-praag-schalke-04@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151105T200500Z
 DTEND:20151105T215000Z
 SUMMARY:Sparta Praag 1-1 Schalke 04
@@ -2847,7 +3719,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-sparta-praag-asteras-tripolis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | 🏟️ | Asteras 
@@ -2857,7 +3729,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-sparta-praag-asteras-tripolis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151126T180000Z
 DTEND:20151126T194500Z
 SUMMARY:Sparta Praag 1-0 Asteras Tripolis
@@ -2866,7 +3738,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-apoel-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | ✈️ | APOEL
@@ -2875,7 +3747,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-apoel-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151210T200500Z
 DTEND:20151210T215000Z
 SUMMARY:APOEL 1-3 Sparta Praag
@@ -2884,7 +3756,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160218-sparta-praag-krasnodar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160218
 DTEND;VALUE=DATE:20160219
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | 
@@ -2894,7 +3766,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160218-sparta-praag-krasnodar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160218T200500Z
 DTEND:20160218T215000Z
 SUMMARY:Sparta Praag 1-0 Krasnodar
@@ -2903,7 +3775,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160225-krasnodar-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160225
 DTEND;VALUE=DATE:20160226
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | ✈
@@ -2913,7 +3785,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160225-krasnodar-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160225T180000Z
 DTEND:20160225T194500Z
 SUMMARY:Krasnodar 0-3 Sparta Praag
@@ -2922,7 +3794,7 @@ LOCATION:Kuban Stadium\, Krasnodar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160310-sparta-praag-s-s-lazio-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160310
 DTEND;VALUE=DATE:20160311
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 16 | 
@@ -2932,7 +3804,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160310-sparta-praag-s-s-lazio@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160310T200500Z
 DTEND:20160310T215000Z
 SUMMARY:Sparta Praag 1-1 S.S. Lazio
@@ -2941,7 +3813,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160317-s-s-lazio-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160317
 DTEND;VALUE=DATE:20160318
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 16 | ✈
@@ -2951,7 +3823,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160317-s-s-lazio-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160317T180000Z
 DTEND:20160317T194500Z
 SUMMARY:S.S. Lazio 0-3 Sparta Praag
@@ -2960,7 +3832,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160407-villarreal-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160407
 DTEND;VALUE=DATE:20160408
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Προημιτελικο
@@ -2970,7 +3842,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160407-villarreal-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160407T190500Z
 DTEND:20160407T205000Z
 SUMMARY:Villarreal 2-1 Sparta Praag
@@ -2979,7 +3851,7 @@ LOCATION:El Madrigal\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160414-sparta-praag-villarreal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160414
 DTEND;VALUE=DATE:20160415
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Προημιτελικο
@@ -2989,7 +3861,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160414-sparta-praag-villarreal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160414T190500Z
 DTEND:20160414T205000Z
 SUMMARY:Sparta Praag 2-4 Villarreal
@@ -2998,7 +3870,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-southampton-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | ✈️ | Southampt
@@ -3008,7 +3880,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-southampton-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160915T190500Z
 DTEND:20160915T205000Z
 SUMMARY:Southampton 3-0 Sparta Praag
@@ -3017,7 +3889,7 @@ LOCATION:St Mary's Stadium\, Southampton
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-sparta-praag-inter-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | 🏟️ | Inter 
@@ -3027,7 +3899,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-sparta-praag-inter@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160929T170000Z
 DTEND:20160929T184500Z
 SUMMARY:Sparta Praag 3-1 Inter
@@ -3036,7 +3908,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-hapoel-be-er-sheva-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | ✈️ | Hapoel Be
@@ -3046,7 +3918,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-hapoel-be-er-sheva-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161020T170000Z
 DTEND:20161020T184500Z
 SUMMARY:Hapoel Be'er Sheva 0-1 Sparta Praag
@@ -3055,7 +3927,7 @@ LOCATION:Turner Stadium\, Be'er Sheva
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-sparta-praag-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | 🏟️ | Hapoel B
@@ -3065,7 +3937,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-sparta-praag-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161103T200500Z
 DTEND:20161103T215000Z
 SUMMARY:Sparta Praag 2-0 Hapoel Be'er Sheva
@@ -3074,7 +3946,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-sparta-praag-southampton-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | 🏟️ | Southamp
@@ -3084,7 +3956,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-sparta-praag-southampton@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161124T180000Z
 DTEND:20161124T194500Z
 SUMMARY:Sparta Praag 1-0 Southampton
@@ -3093,7 +3965,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-inter-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | ✈️ | Inter 
@@ -3103,7 +3975,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-inter-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161208T200500Z
 DTEND:20161208T215000Z
 SUMMARY:Inter 2-1 Sparta Praag
@@ -3112,7 +3984,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-rostov-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | ✈
@@ -3122,7 +3994,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-rostov-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170216T180000Z
 DTEND:20170216T194500Z
 SUMMARY:Rostov 4-0 Sparta Praag
@@ -3131,7 +4003,7 @@ LOCATION:Olimp-2\, Rostov-on-Don
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-sparta-praag-rostov-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170223
 DTEND;VALUE=DATE:20170224
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 32 | 
@@ -3141,7 +4013,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-sparta-praag-rostov@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170223T200500Z
 DTEND:20170223T215000Z
 SUMMARY:Sparta Praag 1-1 Rostov
@@ -3924,7 +4796,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-sparta-praag-lille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | 🏟️ | Lille 
@@ -3934,7 +4806,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-sparta-praag-lille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201022T190000Z
 DTEND:20201022T204500Z
 SUMMARY:Sparta Praag 1-4 Lille
@@ -3943,7 +4815,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-ac-milan-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | ✈️ | AC Milan 
@@ -3953,7 +4825,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-ac-milan-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201029T175500Z
 DTEND:20201029T194000Z
 SUMMARY:AC Milan 3-0 Sparta Praag
@@ -3962,7 +4834,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-celtic-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | ✈️ | Celtic 
@@ -3972,7 +4844,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-celtic-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201105T200000Z
 DTEND:20201105T214500Z
 SUMMARY:Celtic 1-4 Sparta Praag
@@ -4019,7 +4891,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-sparta-praag-celtic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | 🏟️ | Celtic 
@@ -4029,7 +4901,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-sparta-praag-celtic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201126T175500Z
 DTEND:20201126T194000Z
 SUMMARY:Sparta Praag 4-1 Celtic
@@ -4057,7 +4929,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-lille-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | ✈️ | Lille 
@@ -4067,7 +4939,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-lille-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201203T175500Z
 DTEND:20201203T194000Z
 SUMMARY:Lille 2-1 Sparta Praag
@@ -4094,7 +4966,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-sparta-praag-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | 🏟️ | AC Milan
@@ -4104,7 +4976,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-sparta-praag-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201210T200000Z
 DTEND:20201210T214500Z
 SUMMARY:Sparta Praag 0-1 AC Milan
@@ -4568,7 +5440,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-br-ndby-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | ✈️ | Brøndby
@@ -4577,7 +5449,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-br-ndby-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Brøndby 0-0 Sparta Praag
@@ -4585,7 +5457,7 @@ DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-sparta-praag-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | 🏟️ | Rangers
@@ -4594,7 +5466,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-sparta-praag-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Sparta Praag 1-0 Rangers
@@ -4603,7 +5475,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-sparta-praag-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | Olympiqu
@@ -4613,7 +5485,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-sparta-praag-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:Sparta Praag 3-4 Olympique Lyonnais
@@ -4622,7 +5494,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-olympique-lyonnais-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | Olympique
@@ -4632,7 +5504,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-olympique-lyonnais-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Olympique Lyonnais 3-0 Sparta Praag
@@ -4641,7 +5513,7 @@ LOCATION:Groupama Stadium\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-rangers-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | ✈️ | Rangers
@@ -4650,7 +5522,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-rangers-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Rangers 2-0 Sparta Praag
@@ -4658,7 +5530,7 @@ DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-sparta-praag-br-ndby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | 🏟️ | Brøndby
@@ -4667,7 +5539,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-sparta-praag-br-ndby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Sparta Praag 2-0 Brøndby
@@ -4863,7 +5735,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230921-sparta-praag-aris-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | 🏟️ | Aris Lim
@@ -4873,7 +5745,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230921-sparta-praag-aris-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230921T190000Z
 DTEND:20230921T204500Z
 SUMMARY:Sparta Praag 3-2 Aris Limassol
@@ -4920,7 +5792,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231005-real-betis-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | ✈️ | Real Beti
@@ -4930,7 +5802,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231005-real-betis-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231005T164500Z
 DTEND:20231005T183000Z
 SUMMARY:Real Betis 2-1 Sparta Praag
@@ -4976,7 +5848,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231026-sparta-praag-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | 🏟️ | Rangers
@@ -4985,7 +5857,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231026-sparta-praag-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231026T164500Z
 DTEND:20231026T183000Z
 SUMMARY:Sparta Praag 0-0 Rangers
@@ -5032,7 +5904,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231109-rangers-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | ✈️ | Rangers
@@ -5041,7 +5913,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231109-rangers-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:Rangers 2-1 Sparta Praag
@@ -5087,7 +5959,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231130-sparta-praag-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | 🏟️ | Real Bet
@@ -5097,7 +5969,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231130-sparta-praag-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231130T174500Z
 DTEND:20231130T193000Z
 SUMMARY:Sparta Praag 1-0 Real Betis
@@ -5144,7 +6016,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231214-aris-limassol-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | ✈️ | Aris Lima
@@ -5154,7 +6026,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231214-aris-limassol-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:Aris Limassol 1-3 Sparta Praag
@@ -5199,7 +6071,7 @@ DESCRIPTION:Πρώτη Λίγκα Τσεχίας
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240215-galatasaray-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240215
 DTEND;VALUE=DATE:20240216
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πλέι-οφ | ✈️ |
@@ -5209,7 +6081,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240215-galatasaray-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240215T174500Z
 DTEND:20240215T193000Z
 SUMMARY:Galatasaray 3-2 Sparta Praag
@@ -5236,7 +6108,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240222-sparta-praag-galatasaray-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240222
 DTEND;VALUE=DATE:20240223
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Πλέι-οφ | 🏟️ 
@@ -5246,7 +6118,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240222-sparta-praag-galatasaray@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240222T200000Z
 DTEND:20240222T214500Z
 SUMMARY:Sparta Praag 4-1 Galatasaray
@@ -5295,7 +6167,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240307-sparta-praag-liverpool-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240307
 DTEND;VALUE=DATE:20240308
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 16 | 
@@ -5305,7 +6177,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240307-sparta-praag-liverpool@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240307T174500Z
 DTEND:20240307T193000Z
 SUMMARY:Sparta Praag 1-5 Liverpool
@@ -5333,7 +6205,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240314-liverpool-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240314
 DTEND;VALUE=DATE:20240315
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | Φάση των 16 | ✈
@@ -5343,7 +6215,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240314-liverpool-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240314T200000Z
 DTEND:20240314T214500Z
 SUMMARY:Liverpool 6-1 Sparta Praag
@@ -6672,7 +7544,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-fc-ararat-armenia-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 1η | ✈️ | FC Ararat
@@ -6682,7 +7554,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-fc-ararat-armenia-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260916T164500Z
 DTEND:20260916T183000Z
 SUMMARY:FC Ararat-Armenia 1-4 Sparta Praag
@@ -6729,7 +7601,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-sparta-praag-lillestrom-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 2η | 🏟️ | Lillestr
@@ -6739,7 +7611,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-sparta-praag-lillestrom@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Sparta Praag 1-1 Lillestrom
@@ -6767,7 +7639,7 @@ LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-olympiakos-piraeus-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 3η | ✈️ | Olympiako
@@ -6777,7 +7649,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-olympiakos-piraeus-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Olympiakos Piraeus 1-0 Sparta Praag
@@ -6824,7 +7696,7 @@ LOCATION:Ďolíček\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-sparta-praag-afc-bournemouth-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 4η | 🏟️ | AFC Bour
@@ -6834,7 +7706,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-sparta-praag-afc-bournemouth@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:Sparta Praag 1-3 AFC Bournemouth
@@ -6881,7 +7753,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-sparta-praag-az-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 5η | 🏟️ | AZ 🇳
@@ -6891,7 +7763,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-sparta-praag-az@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Sparta Praag 2-4 AZ
@@ -6938,7 +7810,7 @@ LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-rb-salzburg-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 6η | ✈️ | RB Salzbu
@@ -6948,7 +7820,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-rb-salzburg-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:RB Salzburg 1-0 Sparta Praag
@@ -6976,7 +7848,7 @@ LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-crystal-palace-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 7η | ✈️ | Crystal P
@@ -6986,7 +7858,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-crystal-palace-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Crystal Palace - Sparta Praag
@@ -6995,7 +7867,7 @@ LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sparta-praag-stade-rennais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:SPARTA PRAHA | Γιουρόπα Λιγκ | 8η | 🏟️ | Stade Re
@@ -7005,7 +7877,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sparta-praag-stade-rennais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Sparta Praag - Stade Rennais

@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nordsjælland · Avrupa Ligi
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20030924-panionios-nordsj-lland-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:NORDSJÆLLAND | Avrupa Ligi | Birinci tur | ✈️ | Panionios
+DESCRIPTION:Başlama: 16:30 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: N
+ ea Smyrni Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-panionios-nordsj-lland@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T143000Z
+DTEND:20030924T161500Z
+SUMMARY:Panionios 2-1 Nordsjælland
+DESCRIPTION:UEFA Avrupa Ligi
+LOCATION:Nea Smyrni Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-nordsj-lland-panionios-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:NORDSJÆLLAND | Avrupa Ligi | Birinci tur | 🏟️ | Panionios
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: F
+ arum Park\, Farum
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-nordsj-lland-panionios@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T160000Z
+DTEND:20031015T174500Z
+SUMMARY:Nordsjælland 0-1 Panionios
+DESCRIPTION:UEFA Avrupa Ligi
+LOCATION:Farum Park\, Farum
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080916-nordsj-lland-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080916
+DTEND;VALUE=DATE:20080917
+SUMMARY:NORDSJÆLLAND | Avrupa Ligi | Birinci tur | 🏟️ | Olympiakos Pi
+ raeus 🇬🇷
+DESCRIPTION:Başlama: 18:00 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: F
+ arum Park\, Farum
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080916-nordsj-lland-olympiakos-piraeus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080916T160000Z
+DTEND:20080916T174500Z
+SUMMARY:Nordsjælland 0-2 Olympiakos Piraeus
+DESCRIPTION:UEFA Avrupa Ligi
+LOCATION:Farum Park\, Farum
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-olympiakos-piraeus-nordsj-lland-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:NORDSJÆLLAND | Avrupa Ligi | Birinci tur | ✈️ | Olympiakos Pir
+ aeus 🇬🇷
+DESCRIPTION:Başlama: 20:45 (Europe/Madrid) · UEFA Avrupa Ligi\nStadyum: K
+ araiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-olympiakos-piraeus-nordsj-lland@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T184500Z
+DTEND:20081002T203000Z
+SUMMARY:Olympiakos Piraeus 5-0 Nordsjælland
+DESCRIPTION:UEFA Avrupa Ligi
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+END:VCALENDAR

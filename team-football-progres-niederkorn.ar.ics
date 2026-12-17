@@ -4,12 +4,88 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Progrès Niederkorn · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Luxembourg Cup\, BGL Ligue.
-X-SPORTCAL-COMBINED:luxembourgcup,luxembourgnational
+X-WR-CALDESC:Totes les competicions: Europa League\, Luxembourg Cup\, BGL L
+ igue.
+X-SPORTCAL-COMBINED:europa,luxembourgcup,luxembourgnational
+BEGIN:VEVENT
+UID:europa-19790926-progres-niederkorn-grasshoppers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790926
+DTEND;VALUE=DATE:19790927
+SUMMARY:PROGRÈS | الدوري الأوروبي | الدور الأول | 
+ 🏟️ | Grasshoppers
+DESCRIPTION:الدوري الأوروبي\nالملعب: Stade du Thillenbe
+ rg\, Differdange
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790926-progres-niederkorn-grasshoppers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790926
+DTEND;VALUE=DATE:19790927
+SUMMARY:Progrès Niederkorn 0-2 Grasshoppers
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Stade du Thillenberg\, Differdange
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-grasshoppers-progres-niederkorn-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:PROGRÈS | الدوري الأوروبي | الدور الأول | 
+ ✈️ | Grasshoppers
+DESCRIPTION:الدوري الأوروبي\nالملعب: Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-grasshoppers-progres-niederkorn@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Grasshoppers 4-0 Progrès Niederkorn
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820908-progres-niederkorn-servette-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820908
+DTEND;VALUE=DATE:19820909
+SUMMARY:PROGRÈS | الدوري الأوروبي | الدور الأول | 
+ 🏟️ | Servette
+DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Stade Jos Haupert\, Niederkorn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820908-progres-niederkorn-servette@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820908T180000Z
+DTEND:19820908T194500Z
+SUMMARY:Progrès Niederkorn 0-1 Servette
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Stade Jos Haupert\, Niederkorn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-servette-progres-niederkorn-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:PROGRÈS | الدوري الأوروبي | الدور الأول | 
+ ✈️ | Servette
+DESCRIPTION:ضربة البداية: 19:30 (Europe/Madrid) · الدوري 
+ الأوروبي\nالملعب: Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-servette-progres-niederkorn@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T183000Z
+DTEND:19820929T201500Z
+SUMMARY:Servette 3-0 Progrès Niederkorn
+DESCRIPTION:الدوري الأوروبي
+LOCATION:Stade des Charmilles\, Geneva
+END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20231001-heiderscheid-eschdorf-progres-niederkorn-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | الدور الثاني | 
@@ -19,7 +95,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20231001-heiderscheid-eschdorf-progres-niederkorn@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:Heiderscheid/Eschdorf 0-11 Progrès Niederkorn
@@ -28,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20231029-residence-walferdange-progres-niederkorn-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ32 | ✈️ | R
@@ -38,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20231029-residence-walferdange-progres-niederkorn@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:Residence Walferdange 3-5 Progrès Niederkorn
@@ -47,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240403-alisontia-steinsel-progres-niederkorn-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240403
 DTEND;VALUE=DATE:20240404
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ16 | ✈️ | A
@@ -56,7 +132,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade Henri Bausch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240403-alisontia-steinsel-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240403
 DTEND;VALUE=DATE:20240404
 SUMMARY:Alisontia Steinsel 1-3 Progrès Niederkorn
@@ -65,7 +141,7 @@ LOCATION:Stade Henri Bausch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240424-progres-niederkorn-differdange-03-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | ربع النهائي | 🏟
@@ -75,7 +151,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade Jos Haupert\, Ni
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240424-progres-niederkorn-differdange-03@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
 SUMMARY:Progrès Niederkorn 2-0 Differdange 03
@@ -85,7 +161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240501-mondorf-les-bains-progres-niederkorn-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240501
 DTEND;VALUE=DATE:20240502
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | نصف النهائي | ✈
@@ -95,7 +171,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade John Grün\, Mon
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240501-mondorf-les-bains-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240501
 DTEND;VALUE=DATE:20240502
 SUMMARY:Mondorf-les-Bains 0-2 Progrès Niederkorn
@@ -104,7 +180,7 @@ LOCATION:Stade John Grün\, Mondorf-les-Bains
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240509-swift-hesperange-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240509
 DTEND;VALUE=DATE:20240510
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | النهائي | ✈️ | Sw
@@ -114,7 +190,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade de Luxembourg\,
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20240509-swift-hesperange-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240509
 DTEND;VALUE=DATE:20240510
 SUMMARY:Swift Hesperange 1-1 Progrès Niederkorn
@@ -124,7 +200,7 @@ LOCATION:Stade de Luxembourg\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20241006-red-boys-aspelt-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | الدور الثاني | 
@@ -133,7 +209,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20241006-red-boys-aspelt-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:Red Boys Aspelt 0-8 Progrès Niederkorn
@@ -142,7 +218,7 @@ LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20241110-rumelange-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ32 | ✈️ | R
@@ -151,7 +227,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20241110-rumelange-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:Rumelange 1-3 Progrès Niederkorn
@@ -159,7 +235,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250312-jeunesse-esch-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250312
 DTEND;VALUE=DATE:20250313
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ16 | ✈️ | J
@@ -168,7 +244,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250312-jeunesse-esch-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250312
 DTEND;VALUE=DATE:20250313
 SUMMARY:Jeunesse Esch 0-3 Progrès Niederkorn
@@ -176,7 +252,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250423-wiltz-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250423
 DTEND;VALUE=DATE:20250424
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | ربع النهائي | ✈
@@ -186,7 +262,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس لوك
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250423-wiltz-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250423T180000Z
 DTEND:20250423T194500Z
 SUMMARY:Wiltz 3-2 Progrès Niederkorn
@@ -195,7 +271,7 @@ LOCATION:Stade Am Pëtz\, Weidingen
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250919-syra-mensdorf-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250919
 DTEND;VALUE=DATE:20250920
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | الدور الثاني | 
@@ -204,7 +280,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250919-syra-mensdorf-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250919
 DTEND;VALUE=DATE:20250920
 SUMMARY:Syra Mensdorf 0-3 Progrès Niederkorn
@@ -212,7 +288,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20251107-progres-niederkorn-jeunesse-esch-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251107
 DTEND;VALUE=DATE:20251108
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ32 | 🏟️ | 
@@ -221,7 +297,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20251107-progres-niederkorn-jeunesse-esch@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251107
 DTEND;VALUE=DATE:20251108
 SUMMARY:Progrès Niederkorn 1-0 Jeunesse Esch
@@ -230,7 +306,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260304-wiltz-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ16 | ✈️ | W
@@ -239,7 +315,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260304-wiltz-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:Wiltz 0-1 Progrès Niederkorn
@@ -247,7 +323,7 @@ DESCRIPTION:كأس لوكسمبورغ
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260422-atert-bissen-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | ربع النهائي | ✈
@@ -256,7 +332,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade Klengbousbierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260422-atert-bissen-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:Atert Bissen 1-2 Progrès Niederkorn
@@ -265,7 +341,7 @@ LOCATION:Stade Klengbousbierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260513-progres-niederkorn-victoria-rosport-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | نصف النهائي | 🏟
@@ -275,7 +351,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · كأس لوك
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260513-progres-niederkorn-victoria-rosport@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260513T180000Z
 DTEND:20260513T194500Z
 SUMMARY:Progrès Niederkorn 2-2 Victoria Rosport
@@ -286,7 +362,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260801-progres-niederkorn-jeunesse-esch-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:PROGRÈS | BGL Ligue | ج1 | 🏟️ | Jeunesse Esch 🇱🇺
@@ -295,7 +371,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260801-progres-niederkorn-jeunesse-esch@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260801T170000Z
 DTEND:20260801T184500Z
 SUMMARY:Progrès Niederkorn 2-1 Jeunesse Esch
@@ -305,7 +381,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260809-residence-walferdange-progres-niederkorn-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:PROGRÈS | BGL Ligue | ج2 | ✈️ | Résidence Walferdange 🇱
@@ -316,7 +392,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260809-residence-walferdange-progres-niederkorn@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260809T140000Z
 DTEND:20260809T154500Z
 SUMMARY:Résidence Walferdange 0-1 Progrès Niederkorn
@@ -326,7 +402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260816-atert-bissen-progres-niederkorn-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:PROGRÈS | BGL Ligue | ج3 | ✈️ | Atert Bissen 🇱🇺
@@ -335,7 +411,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260816-atert-bissen-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260816T140000Z
 DTEND:20260816T154500Z
 SUMMARY:Atert Bissen 0-4 Progrès Niederkorn
@@ -345,7 +421,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260822-progres-niederkorn-una-strassen-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:PROGRÈS | BGL Ligue | ج4 | 🏟️ | UNA Strassen 🇱🇺
@@ -354,7 +430,7 @@ DESCRIPTION:ضربة البداية: 19:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260822-progres-niederkorn-una-strassen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260822T170000Z
 DTEND:20260822T184500Z
 SUMMARY:Progrès Niederkorn 0-1 UNA Strassen
@@ -364,7 +440,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260830-mondorf-les-bains-progres-niederkorn-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:PROGRÈS | BGL Ligue | ج5 | ✈️ | Mondorf-les-Bains 🇱🇺
@@ -374,7 +450,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260830-mondorf-les-bains-progres-niederkorn@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260830T140000Z
 DTEND:20260830T154500Z
 SUMMARY:Mondorf-les-Bains 2-1 Progrès Niederkorn
@@ -384,7 +460,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260906-progres-niederkorn-us-rumelange-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:PROGRÈS | BGL Ligue | ج6 | 🏟️ | US Rumelange 🇱🇺
@@ -393,7 +469,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260906-progres-niederkorn-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Progrès Niederkorn 3-0 US Rumelange
@@ -402,7 +478,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260912-wiltz-71-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:PROGRÈS | BGL Ligue | ج7 | ✈️ | Wiltz 71 🇱🇺
@@ -411,7 +487,7 @@ DESCRIPTION:ضربة البداية: 18:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260912-wiltz-71-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260912T160000Z
 DTEND:20260912T174500Z
 SUMMARY:Wiltz 71 1-2 Progrès Niederkorn
@@ -421,7 +497,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260916-progres-niederkorn-racing-union-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:PROGRÈS | BGL Ligue | ج8 | 🏟️ | Racing Union 🇱🇺
@@ -430,7 +506,7 @@ DESCRIPTION:ضربة البداية: 20:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260916-progres-niederkorn-racing-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260916T180000Z
 DTEND:20260916T194500Z
 SUMMARY:Progrès Niederkorn 0-0 Racing Union
@@ -439,7 +515,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-kopstal-33-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | الدور الثاني | 
@@ -448,7 +524,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade Josy Barthel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-kopstal-33-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kopstal 33 0-7 Progrès Niederkorn
@@ -457,7 +533,7 @@ LOCATION:Stade Josy Barthel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261011-hostert-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:PROGRÈS | BGL Ligue | ج9 | ✈️ | Hostert 🇱🇺
@@ -466,7 +542,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261011-hostert-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261011T140000Z
 DTEND:20261011T154500Z
 SUMMARY:Hostert 0-2 Progrès Niederkorn
@@ -475,7 +551,7 @@ LOCATION:Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261017-progres-niederkorn-kaerjeng-97-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:PROGRÈS | BGL Ligue | ج10 | 🏟️ | Käerjeng 97 🇱🇺
@@ -484,7 +560,7 @@ DESCRIPTION:ضربة البداية: 17:30 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261017-progres-niederkorn-kaerjeng-97@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261017T153000Z
 DTEND:20261017T171500Z
 SUMMARY:Progrès Niederkorn 1-2 Käerjeng 97
@@ -494,7 +570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261024-etzella-ettelbruck-progres-niederkorn-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:PROGRÈS | BGL Ligue | ج11 | ✈️ | Etzella Ettelbruck 🇱🇺
@@ -504,7 +580,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261024-etzella-ettelbruck-progres-niederkorn@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261024T160000Z
 DTEND:20261024T174500Z
 SUMMARY:Etzella Ettelbruck 2-0 Progrès Niederkorn
@@ -514,7 +590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261031-progres-niederkorn-swift-hesperange-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:PROGRÈS | BGL Ligue | ج12 | 🏟️ | Swift Hesperange 🇱🇺
@@ -524,7 +600,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261031-progres-niederkorn-swift-hesperange@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261031T170000Z
 DTEND:20261031T184500Z
 SUMMARY:Progrès Niederkorn 3-0 Swift Hesperange
@@ -533,7 +609,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:PROGRÈS | كأس لوكسمبورغ | دور الـ32 | 🏟️ | 
@@ -542,7 +618,7 @@ DESCRIPTION:كأس لوكسمبورغ\nالملعب: Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
@@ -552,7 +628,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261122-differdange-03-progres-niederkorn-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:PROGRÈS | BGL Ligue | ج13 | ✈️ | Differdange 03 🇱🇺
@@ -561,7 +637,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261122-differdange-03-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261122T150000Z
 DTEND:20261122T164500Z
 SUMMARY:Differdange 03 4-4 Progrès Niederkorn
@@ -571,7 +647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261129-progres-niederkorn-victoria-rosport-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:PROGRÈS | BGL Ligue | ج14 | 🏟️ | Victoria Rosport 🇱🇺
@@ -581,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261129-progres-niederkorn-victoria-rosport@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261129T150000Z
 DTEND:20261129T164500Z
 SUMMARY:Progrès Niederkorn 6-0 Victoria Rosport
@@ -591,7 +667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261206-f91-dudelange-progres-niederkorn-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:PROGRÈS | BGL Ligue | ج15 | ✈️ | F91 Dudelange 🇱🇺
@@ -600,7 +676,7 @@ DESCRIPTION:ضربة البداية: 16:00 (Europe/Madrid) · Luxembourg Na
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261206-f91-dudelange-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261206T150000Z
 DTEND:20261206T164500Z
 SUMMARY:F91 Dudelange 1-0 Progrès Niederkorn
@@ -610,7 +686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270207-progres-niederkorn-residence-walferdange-di
  a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:PROGRÈS | BGL Ligue | ج16 | 🏟️ | Résidence Walferdange 🇱
@@ -621,7 +697,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270207-progres-niederkorn-residence-walferdange@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Progrès Niederkorn - Résidence Walferdange · TBD
@@ -632,7 +708,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270214-progres-niederkorn-atert-bissen-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:PROGRÈS | BGL Ligue | ج17 | 🏟️ | Atert Bissen 🇱🇺
@@ -641,7 +717,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270214-progres-niederkorn-atert-bissen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Progrès Niederkorn - Atert Bissen · TBD
@@ -652,7 +728,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270221-una-strassen-progres-niederkorn-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:PROGRÈS | BGL Ligue | ج18 | ✈️ | UNA Strassen 🇱🇺
@@ -661,7 +737,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270221-una-strassen-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:UNA Strassen - Progrès Niederkorn · TBD
@@ -672,7 +748,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270228-progres-niederkorn-mondorf-les-bains-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:PROGRÈS | BGL Ligue | ج19 | 🏟️ | Mondorf-les-Bains 🇱🇺
@@ -682,7 +758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270228-progres-niederkorn-mondorf-les-bains@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Progrès Niederkorn - Mondorf-les-Bains · TBD
@@ -693,7 +769,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270307-us-rumelange-progres-niederkorn-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:PROGRÈS | BGL Ligue | ج20 | ✈️ | US Rumelange 🇱🇺
@@ -702,7 +778,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270307-us-rumelange-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:US Rumelange - Progrès Niederkorn · TBD
@@ -712,7 +788,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270314-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:PROGRÈS | BGL Ligue | ج21 | 🏟️ | Wiltz 71 🇱🇺
@@ -721,7 +797,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270314-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Progrès Niederkorn - Wiltz 71 · TBD
@@ -732,7 +808,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270321-racing-union-progres-niederkorn-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:PROGRÈS | BGL Ligue | ج22 | ✈️ | Racing Union 🇱🇺
@@ -741,7 +817,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270321-racing-union-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Racing Union - Progrès Niederkorn · TBD
@@ -751,7 +827,7 @@ LOCATION:Stade Achille Hammerel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270404-progres-niederkorn-hostert-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:PROGRÈS | BGL Ligue | ج23 | 🏟️ | Hostert 🇱🇺
@@ -760,7 +836,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270404-progres-niederkorn-hostert@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Progrès Niederkorn - Hostert · TBD
@@ -770,7 +846,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270411-kaerjeng-97-progres-niederkorn-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:PROGRÈS | BGL Ligue | ج24 | ✈️ | Käerjeng 97 🇱🇺
@@ -779,7 +855,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270411-kaerjeng-97-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Käerjeng 97 - Progrès Niederkorn · TBD
@@ -790,7 +866,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270418-progres-niederkorn-etzella-ettelbruck-dia@s
  portcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:PROGRÈS | BGL Ligue | ج25 | 🏟️ | Etzella Ettelbruck 🇱🇺
@@ -800,7 +876,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270418-progres-niederkorn-etzella-ettelbruck@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Progrès Niederkorn - Etzella Ettelbruck · TBD
@@ -811,7 +887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270425-swift-hesperange-progres-niederkorn-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:PROGRÈS | BGL Ligue | ج26 | ✈️ | Swift Hesperange 🇱🇺
@@ -821,7 +897,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270425-swift-hesperange-progres-niederkorn@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Swift Hesperange - Progrès Niederkorn · TBD
@@ -832,7 +908,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270502-progres-niederkorn-differdange-03-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:PROGRÈS | BGL Ligue | ج27 | 🏟️ | Differdange 03 🇱🇺
@@ -841,7 +917,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270502-progres-niederkorn-differdange-03@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Progrès Niederkorn - Differdange 03 · TBD
@@ -852,7 +928,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270509-victoria-rosport-progres-niederkorn-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:PROGRÈS | BGL Ligue | ج28 | ✈️ | Victoria Rosport 🇱🇺
@@ -862,7 +938,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270509-victoria-rosport-progres-niederkorn@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Victoria Rosport - Progrès Niederkorn · TBD
@@ -873,7 +949,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270515-progres-niederkorn-f91-dudelange-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:PROGRÈS | BGL Ligue | ج29 | 🏟️ | F91 Dudelange 🇱🇺
@@ -882,7 +958,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270515-progres-niederkorn-f91-dudelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Progrès Niederkorn - F91 Dudelange · TBD
@@ -893,7 +969,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270523-jeunesse-esch-progres-niederkorn-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:PROGRÈS | BGL Ligue | ج30 | ✈️ | Jeunesse Esch 🇱🇺
@@ -902,7 +978,7 @@ DESCRIPTION:الموعد بانتظار التأكيد · Luxembourg Nation
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270523-jeunesse-esch-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Jeunesse Esch - Progrès Niederkorn · TBD

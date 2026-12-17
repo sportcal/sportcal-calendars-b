@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kärnten · Eurooppa-liiga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20010920-karnten-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:KÄRNTEN | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | PAOK 
+ 🇬🇷
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Arnold Schwarzenegger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-karnten-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T183000Z
+DTEND:20010920T201500Z
+SUMMARY:Kärnten 0-0 PAOK
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Arnold Schwarzenegger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-paok-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:KÄRNTEN | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | PAOK 
+ 🇬🇷
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-paok-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T180000Z
+DTEND:20010927T194500Z
+SUMMARY:PAOK 4-0 Kärnten
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-karnten-hapoel-tel-aviv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:KÄRNTEN | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Hapoel
+  Tel Aviv 🇮🇱
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Wörthersee Stadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-karnten-hapoel-tel-aviv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T160000Z
+DTEND:20020919T174500Z
+SUMMARY:Kärnten 0-4 Hapoel Tel Aviv
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Wörthersee Stadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-hapoel-tel-aviv-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:KÄRNTEN | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Hapoel 
+ Tel Aviv 🇮🇱
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Georgi Asparuhov Stadium\, Sofia\, Bulgaria
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-hapoel-tel-aviv-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T170000Z
+DTEND:20021003T184500Z
+SUMMARY:Hapoel Tel Aviv 0-1 Kärnten
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Georgi Asparuhov Stadium\, Sofia\, Bulgaria
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030925-feyenoord-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030925
+DTEND;VALUE=DATE:20030926
+SUMMARY:KÄRNTEN | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Feyenoo
+ rd 🇳🇱
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030925-feyenoord-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030925T183000Z
+DTEND:20030925T201500Z
+SUMMARY:Feyenoord 2-1 Kärnten
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031016-karnten-feyenoord-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031016
+DTEND;VALUE=DATE:20031017
+SUMMARY:KÄRNTEN | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Feyeno
+ ord 🇳🇱
+DESCRIPTION:Ottelun alku: 20:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Wortherseestadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031016-karnten-feyenoord@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031016T183000Z
+DTEND:20031016T201500Z
+SUMMARY:Kärnten 0-1 Feyenoord
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Wortherseestadion\, Klagenfurt
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TPS · Eurooppa-liiga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19850918-spartak-moscow-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Spartak Mosc
+ ow
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Central Lenin Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-spartak-moscow-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Spartak Moscow 1-0 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Central Lenin Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-tps-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Spartak Mos
+ cow
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Kupittaan Jalkapallostadion\, T
+ urku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-tps-spartak-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:TPS 1-3 Spartak Moscow
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan Jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-tps-admira-wacker-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Admira/Wack
+ er
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Kupittaan jalkapallostadion\, T
+ urku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-tps-admira-wacker@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:TPS 0-1 Admira/Wacker
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-admira-wacker-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Admira/Wacke
+ r
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Bundesstadion Südstadt\, Maria
+  Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-admira-wacker-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Admira/Wacker 0-2 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-inter-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:TPS | Eurooppa-liiga | Toinen kierros | ✈️ | Inter 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-inter-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:Inter 0-1 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-tps-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:TPS | Eurooppa-liiga | Toinen kierros | 🏟️ | Inter 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Kupittaan jalkapallostadion\, T
+ urku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-tps-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:TPS 0-2 Inter
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-tps-linfield-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Linfield
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Kupittaan jalkapallostadion\, T
+ urku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-tps-linfield@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:TPS 0-0 Linfield
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-linfield-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Linfield
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-linfield-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Linfield 1-1 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-first-vienna-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:TPS | Eurooppa-liiga | Toinen kierros | ✈️ | First Vienna
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Stadion Hohe Warte\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-first-vienna-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:First Vienna 2-1 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadion Hohe Warte\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-tps-first-vienna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:TPS | Eurooppa-liiga | Toinen kierros | 🏟️ | First Vienna
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Kupittaan jalkapallostadion\, T
+ urku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-tps-first-vienna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:TPS 1-0 First Vienna
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-victoria-bucuresti-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:TPS | Eurooppa-liiga | Kolmas kierros | ✈️ | Victoria Bucureșt
+ i
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Stadionul Victoria\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-victoria-bucuresti-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:Victoria București 1-0 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadionul Victoria\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-tps-victoria-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:TPS | Eurooppa-liiga | Kolmas kierros | 🏟️ | Victoria Bucureș
+ ti
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Kupittaan jalkapallostadion\, T
+ urku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-tps-victoria-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:TPS 3-2 Victoria București
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-gks-katowice-tps-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | GKS Katowice
+DESCRIPTION:Ottelun alku: 17:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-gks-katowice-tps@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T153000Z
+DTEND:19900919T171500Z
+SUMMARY:GKS Katowice 3-0 TPS
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-tps-gks-katowice-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:TPS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | GKS Katowic
+ e
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-tps-gks-katowice@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T160000Z
+DTEND:19901003T174500Z
+SUMMARY:TPS 0-1 GKS Katowice
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+END:VCALENDAR

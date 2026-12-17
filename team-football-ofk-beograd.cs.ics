@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:OFK Beograd Mozzart Bet · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Fairs Cup\, Serbian
-  Cup\, SuperLiga.
-X-SPORTCAL-COMBINED:cupwinnerscup,fairscup,serbiancup,superligars
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Fai
+ rs Cup\, Serbian Cup\, SuperLiga.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,fairscup,serbiancup,superligars
 BEGIN:VEVENT
 UID:cupwinnerscup-19620905-ofk-beograd-chemie-halle-leuna-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -173,7 +173,7 @@ LOCATION:White Hart Lane\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631002-juventus-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631002
 DTEND;VALUE=DATE:19631003
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | ✈️ | Juventus 🇮🇹
@@ -181,7 +181,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Stadio Comunale\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631002-juventus-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631002
 DTEND;VALUE=DATE:19631003
 SUMMARY:Juventus 2-1 OFK Beograd
@@ -190,7 +190,7 @@ LOCATION:Stadio Comunale\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631016-ofk-beograd-juventus-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631016
 DTEND;VALUE=DATE:19631017
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | 🏟️ | Juventus 🇮🇹
@@ -198,7 +198,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631016-ofk-beograd-juventus@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631016
 DTEND;VALUE=DATE:19631017
 SUMMARY:OFK Beograd 2-1 Juventus
@@ -207,7 +207,7 @@ LOCATION:Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631113-juventus-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631113
 DTEND;VALUE=DATE:19631114
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | ✈️ | Juventus 🇮🇹
@@ -215,7 +215,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Trieste
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631113-juventus-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631113
 DTEND;VALUE=DATE:19631114
 SUMMARY:Juventus 1-0 OFK Beograd
@@ -224,7 +224,7 @@ LOCATION:Trieste
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-athletic-bilbao-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | ✈️ | Athletic Club 🇪
@@ -233,7 +233,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-athletic-bilbao-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:Athletic Club 2-2 OFK Beograd
@@ -241,7 +241,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640930-ofk-beograd-athletic-bilbao-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640930
 DTEND;VALUE=DATE:19641001
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | 🏟️ | Athletic Club 
@@ -250,7 +250,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640930-ofk-beograd-athletic-bilbao@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640930
 DTEND;VALUE=DATE:19641001
 SUMMARY:OFK Beograd 0-2 Athletic Club
@@ -295,7 +295,7 @@ LOCATION:Central Lenin Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680911-rapid-bucuresti-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680911
 DTEND;VALUE=DATE:19680912
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | ✈️ | Rapid București
@@ -304,7 +304,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Stadionul Republicii\, Buchare
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680911-rapid-bucuresti-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680911
 DTEND;VALUE=DATE:19680912
 SUMMARY:Rapid București 3-1 OFK Beograd
@@ -313,7 +313,7 @@ LOCATION:Stadionul Republicii\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-ofk-beograd-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:OFK BEOGRAD | Fairs Cup | První kolo | 🏟️ | Rapid București
@@ -321,7 +321,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Omladinski Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-ofk-beograd-rapid-bucuresti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:OFK Beograd 6-1 Rapid București
@@ -330,7 +330,7 @@ LOCATION:Omladinski Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681106-ofk-beograd-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681106
 DTEND;VALUE=DATE:19681107
 SUMMARY:OFK BEOGRAD | Fairs Cup | Druhé kolo | 🏟️ | Bologna
@@ -338,7 +338,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681106-ofk-beograd-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681106
 DTEND;VALUE=DATE:19681107
 SUMMARY:OFK Beograd 1-0 Bologna
@@ -347,7 +347,7 @@ LOCATION:Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681120-bologna-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681120
 DTEND;VALUE=DATE:19681121
 SUMMARY:OFK BEOGRAD | Fairs Cup | Druhé kolo | ✈️ | Bologna
@@ -355,7 +355,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681120-bologna-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681120
 DTEND;VALUE=DATE:19681121
 SUMMARY:Bologna 1-1 OFK Beograd
@@ -364,7 +364,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690122-ofk-beograd-goztepe-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690122
 DTEND;VALUE=DATE:19690123
 SUMMARY:OFK BEOGRAD | Fairs Cup | Třetí kolo | 🏟️ | Göztepe
@@ -372,7 +372,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690122-ofk-beograd-goztepe@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690122
 DTEND;VALUE=DATE:19690123
 SUMMARY:OFK Beograd 3-1 Göztepe
@@ -380,7 +380,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690129-goztepe-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690129
 DTEND;VALUE=DATE:19690130
 SUMMARY:OFK BEOGRAD | Fairs Cup | Třetí kolo | ✈️ | Göztepe
@@ -388,11 +388,297 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690129-goztepe-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690129
 DTEND;VALUE=DATE:19690130
 SUMMARY:Göztepe 2-0 OFK Beograd
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-ofk-beograd-djurgarden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:OFK BEOGRAD | Evropská liga | První kolo | 🏟️ | Djurgården
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-ofk-beograd-djurgarden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:OFK Beograd 4-1 Djurgården
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-djurgarden-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:OFK BEOGRAD | Evropská liga | První kolo | ✈️ | Djurgården
+DESCRIPTION:Evropská liga UEFA\nStadion: Stockholm Olympic Stadium\, Stock
+ holm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-djurgarden-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Djurgården 2-2 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Stockholm Olympic Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-ofk-beograd-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:OFK BEOGRAD | Evropská liga | Druhé kolo | 🏟️ | Carl Zeiss J
+ ena
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-ofk-beograd-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:OFK Beograd 1-1 Carl Zeiss Jena
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-carl-zeiss-jena-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:OFK BEOGRAD | Evropská liga | Druhé kolo | ✈️ | Carl Zeiss Je
+ na
+DESCRIPTION:Evropská liga UEFA\nStadion: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-carl-zeiss-jena-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Carl Zeiss Jena 4-0 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-dukla-prague-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:OFK BEOGRAD | Evropská liga | První kolo | ✈️ | Dukla Prague
+DESCRIPTION:Evropská liga UEFA\nStadion: Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-dukla-prague-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Dukla Prague 2-2 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-ofk-beograd-dukla-prague-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:OFK BEOGRAD | Evropská liga | První kolo | 🏟️ | Dukla Prague
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-ofk-beograd-dukla-prague@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:OFK Beograd 3-1 Dukla Prague
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-feyenoord-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:OFK BEOGRAD | Evropská liga | Druhé kolo | ✈️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Evropská liga UEFA\nStadion: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-feyenoord-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:Feyenoord 4-3 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721108-ofk-beograd-feyenoord-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721108
+DTEND;VALUE=DATE:19721109
+SUMMARY:OFK BEOGRAD | Evropská liga | Druhé kolo | 🏟️ | Feyenoord 
+ 🇳🇱
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721108-ofk-beograd-feyenoord@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721108
+DTEND;VALUE=DATE:19721109
+SUMMARY:OFK Beograd 2-1 Feyenoord
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721129-ofk-beograd-beroe-stara-zagora-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721129
+DTEND;VALUE=DATE:19721130
+SUMMARY:OFK BEOGRAD | Evropská liga | Třetí kolo | 🏟️ | Beroe Stara
+  Zagora
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721129-ofk-beograd-beroe-stara-zagora@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721129
+DTEND;VALUE=DATE:19721130
+SUMMARY:OFK Beograd 0-0 Beroe Stara Zagora
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721213-beroe-stara-zagora-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721213
+DTEND;VALUE=DATE:19721214
+SUMMARY:OFK BEOGRAD | Evropská liga | Třetí kolo | ✈️ | Beroe Stara 
+ Zagora
+DESCRIPTION:Evropská liga UEFA\nStadion: Stadion Beroe\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721213-beroe-stara-zagora-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721213
+DTEND;VALUE=DATE:19721214
+SUMMARY:Beroe Stara Zagora 1-3 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Stadion Beroe\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730307-ofk-beograd-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730307
+DTEND;VALUE=DATE:19730308
+SUMMARY:OFK BEOGRAD | Evropská liga | Čtvrtfinále | 🏟️ | FC Twente 
+ 🇳🇱
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730307-ofk-beograd-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730307
+DTEND;VALUE=DATE:19730308
+SUMMARY:OFK Beograd 3-2 FC Twente
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730321-fc-twente-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730321
+DTEND;VALUE=DATE:19730322
+SUMMARY:OFK BEOGRAD | Evropská liga | Čtvrtfinále | ✈️ | FC Twente 
+ 🇳🇱
+DESCRIPTION:Evropská liga UEFA\nStadion: Diekman Stadion\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730321-fc-twente-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730321
+DTEND;VALUE=DATE:19730322
+SUMMARY:FC Twente 2-0 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Diekman Stadion\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-panathinaikos-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:OFK BEOGRAD | Evropská liga | První kolo | ✈️ | Panathinaikos
+  🇬🇷
+DESCRIPTION:Evropská liga UEFA\nStadion: Leoforos Alexandras Stadium\, Ath
+ ens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-panathinaikos-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Panathinaikos 1-2 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-ofk-beograd-panathinaikos-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:OFK BEOGRAD | Evropská liga | První kolo | 🏟️ | Panathinaiko
+ s 🇬🇷
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-ofk-beograd-panathinaikos@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:OFK Beograd 0-1 Panathinaikos
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-dinamo-tbilisi-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:OFK BEOGRAD | Evropská liga | Druhé kolo | ✈️ | Dinamo Tbilis
+ i
+DESCRIPTION:Evropská liga UEFA\nStadion: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-dinamo-tbilisi-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:Dinamo Tbilisi 3-0 OFK Beograd
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-ofk-beograd-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:OFK BEOGRAD | Evropská liga | Druhé kolo | 🏟️ | Dinamo Tbili
+ si
+DESCRIPTION:Evropská liga UEFA\nStadion: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-ofk-beograd-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:OFK Beograd 1-5 Dinamo Tbilisi
+DESCRIPTION:Evropská liga UEFA
+LOCATION:Omladinski Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20100814-ofk-beograd-metalac-dia@sportcal

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akritas · Eurooppa-liiga
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19710922-ac-milan-akritas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710922
+DTEND;VALUE=DATE:19710923
+SUMMARY:AKRITAS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | AC Milan
+  🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710922-ac-milan-akritas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710922
+DTEND;VALUE=DATE:19710923
+SUMMARY:AC Milan 4-0 Akritas
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-akritas-ac-milan-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:AKRITAS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | AC Mila
+ n 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Stadio Giuseppe Grezar\, Triest
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-akritas-ac-milan@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Akritas 0-3 AC Milan
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadio Giuseppe Grezar\, Trieste
+END:VEVENT
+END:VCALENDAR

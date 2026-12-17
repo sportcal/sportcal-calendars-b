@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rabotnicki · لیگ اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20060914-fc-basel-rabotnicki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:RABOTNICKI | لیگ اروپا | دور اول | ✈️ | FC Basel
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-fc-basel-rabotnicki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T180000Z
+DTEND:20060914T194500Z
+SUMMARY:FC Basel 6-2 Rabotnicki
+DESCRIPTION:لیگ اروپا
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-rabotnicki-fc-basel-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:RABOTNICKI | لیگ اروپا | دور اول | 🏟️ | FC Basel
+DESCRIPTION:شروع: 19:30 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-rabotnicki-fc-basel@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T173000Z
+DTEND:20060928T191500Z
+SUMMARY:Rabotnicki 0-1 FC Basel
+DESCRIPTION:لیگ اروپا
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-rabotnicki-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:RABOTNICKI | لیگ اروپا | دور اول | 🏟️ | Bolton W
+ anderers FC
+DESCRIPTION:لیگ اروپا\nورزشگاه: Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-rabotnicki-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Rabotnicki 1-1 Bolton Wanderers FC
+DESCRIPTION:لیگ اروپا
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-bolton-wanderers-fc-rabotnicki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:RABOTNICKI | لیگ اروپا | دور اول | ✈️ | Bolton Wa
+ nderers FC
+DESCRIPTION:لیگ اروپا\nورزشگاه: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-bolton-wanderers-fc-rabotnicki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Bolton Wanderers FC 1-0 Rabotnicki
+DESCRIPTION:لیگ اروپا
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+END:VCALENDAR

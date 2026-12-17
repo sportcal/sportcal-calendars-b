@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Valletta · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, FA Trop
- hy\, Malta Premier\, Malta Super Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,maltesecup,maltesepremier,malte
- sesupercup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, FA Trophy\, Malta Premier\, Malta Super Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,maltesecup,maltesepremie
+ r,maltesesupercup
 BEGIN:VEVENT
 UID:champions-19630915-dukla-prague-valletta-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -81,6 +81,42 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:La Romareda\, Zaragoza
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19720913-inter-valletta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-inter-valletta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Inter 6-1 Valletta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-valletta-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Inter 
+ 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-valletta-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Valletta 0-1 Inter
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19740918-valletta-hjk-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19740918
@@ -149,6 +185,42 @@ DTEND;VALUE=DATE:19780928
 SUMMARY:Valletta 3-5 Grasshopper
 DESCRIPTION:UEFA:n Mestarien liiga
 LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-valletta-leeds-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Leeds 
+ United
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-valletta-leeds-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Valletta 0-4 Leeds United
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-leeds-united-valletta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Leeds U
+ nited
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-leeds-united-valletta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Leeds United 3-0 Valletta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19800816-budapest-honved-valletta-dia@sportcal
@@ -223,6 +295,79 @@ DTEND:19841003T144500Z
 SUMMARY:Valletta 0-4 Austria Wien
 DESCRIPTION:UEFA:n Mestarien liiga
 LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-valletta-juventus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Juvent
+ us 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-valletta-juventus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Valletta 0-4 Juventus
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-juventus-valletta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Juventu
+ s 🇮🇹
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Stadio Comunale Vittorio Pozzo\
+ , Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-juventus-valletta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Juventus 3-0 Valletta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadio Comunale Vittorio Pozzo\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-valletta-first-vienna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | First 
+ Vienna
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-valletta-first-vienna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:Valletta 1-4 First Vienna
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-first-vienna-valletta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | First V
+ ienna
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Stadion Hohe Warte\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-first-vienna-valletta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:First Vienna 3-0 Valletta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadion Hohe Warte\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-valletta-rangers-dia@sportcal
@@ -334,6 +479,82 @@ DTEND:19920902T174500Z
 SUMMARY:Maccabi Tel Aviv 1-0 Valletta
 DESCRIPTION:UEFA:n Mestarien liiga
 LOCATION:Ramat Gan Stadium\, Ramat Gan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-trabzonspor-valletta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Trabzon
+ spor 🇹🇷
+DESCRIPTION:Ottelun alku: 13:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-trabzonspor-valletta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930915T110000Z
+DTEND:19930915T124500Z
+SUMMARY:Trabzonspor 3-1 Valletta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-valletta-trabzonspor-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:VALLETTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Trabzo
+ nspor 🇹🇷
+DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-valletta-trabzonspor@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930928T174500Z
+DTEND:19930928T193000Z
+SUMMARY:Valletta 1-3 Trabzonspor
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-valletta-rapid-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:VALLETTA | Eurooppa-liiga | Alustava kierros | 🏟️ | Rapid Bucu
+ rești
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-valletta-rapid-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940809T173000Z
+DTEND:19940809T191500Z
+SUMMARY:Valletta 2-6 Rapid București
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-rapid-bucuresti-valletta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:VALLETTA | Eurooppa-liiga | Alustava kierros | ✈️ | Rapid Bucur
+ ești
+DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Stadionul Giulești\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-rapid-bucuresti-valletta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940823T143000Z
+DTEND:19940823T161500Z
+SUMMARY:Rapid București 1-1 Valletta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadionul Giulești\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950810-valletta-inter-bratislava-dia@sportcal

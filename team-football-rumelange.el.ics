@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rumelange · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Luxembourg Cup.
+X-SPORTCAL-COMBINED:europa,luxembourgcup
+BEGIN:VEVENT
+UID:europa-19720913-feyenoord-rumelange-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:RUMELANGE | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ ✈️ | Feyenoord 🇳🇱
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: De Kuip\, R
+ otterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-feyenoord-rumelange@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Feyenoord 9-0 Rumelange
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-rumelange-feyenoord-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:RUMELANGE | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Feyenoord 🇳🇱
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Stade Munic
+ ipal\, Rumelange
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-rumelange-feyenoord@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Rumelange 0-12 Feyenoord
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stade Municipal\, Rumelange
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-berdorf-consdorf-rumelange-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Δεύτερ
+ ος γύρος | ✈️ | Berdorf Consdorf 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-berdorf-consdorf-rumelange@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Berdorf Consdorf 3-3 Rumelange
+DESCRIPTION:Κύπελλο Λουξεμβούργο\nRumelange won 6–5 on
+  penalties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-rumelange-marisca-mersch-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Φάση τω
+ ν 32 | 🏟️ | Marisca Mersch 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-rumelange-marisca-mersch@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:Rumelange 4-0 Marisca Mersch
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-rumelange-jeunesse-esch-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Φάση τω
+ ν 16 | 🏟️ | Jeunesse Esch 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-rumelange-jeunesse-esch@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:Rumelange 0-5 Jeunesse Esch
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241004-folschette-rumelange-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Δεύτερ
+ ος γύρος | ✈️ | Folschette 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241004-folschette-rumelange@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+SUMMARY:Folschette 0-6 Rumelange
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-rumelange-progres-niederkorn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Φάση τω
+ ν 32 | 🏟️ | Progrès Niederkorn 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-rumelange-progres-niederkorn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:Rumelange 1-3 Progrès Niederkorn
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-avenir-beggen-rumelange-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Δεύτερ
+ ος γύρος | ✈️ | Avenir Beggen 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο\nΣτάδιο: Stade ru
+ e Henri Dunant
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-avenir-beggen-rumelange@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Avenir Beggen 2-3 Rumelange
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+LOCATION:Stade rue Henri Dunant
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-rumelange-fola-esch-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:RUMELANGE | Κύπελλο Λουξεμβούργο | Φάση τω
+ ν 32 | 🏟️ | Fola Esch 🇱🇺
+DESCRIPTION:Κύπελλο Λουξεμβούργο
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-rumelange-fola-esch@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Rumelange 2-4 Fola Esch
+DESCRIPTION:Κύπελλο Λουξεμβούργο\nΜετά την παρ
+ άταση.
+END:VEVENT
+END:VCALENDAR

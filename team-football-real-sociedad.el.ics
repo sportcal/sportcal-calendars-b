@@ -9,6 +9,272 @@ X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Cup Winners
 X-SPORTCAL-COMBINED:champions,copadelrey,cupwinnerscup,europa,euskalherriko
  txapela,laliga,supercopa
 BEGIN:VEVENT
+UID:europa-19740918-real-sociedad-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Baník Ostrava
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa Stad
+ ium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-real-sociedad-banik-ostrava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Real Sociedad 0-1 Baník Ostrava
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-banik-ostrava-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Baník Ostrava
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Bazaly\, Os
+ trava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-banik-ostrava-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Baník Ostrava 4-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750916-grasshoppers-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750916
+DTEND;VALUE=DATE:19750917
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Grasshoppers
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Hardturm\, 
+ Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750916-grasshoppers-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750916
+DTEND;VALUE=DATE:19750917
+SUMMARY:Grasshoppers 3-3 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-real-sociedad-grasshoppers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Grasshoppers
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa Stad
+ ium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-real-sociedad-grasshoppers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Real Sociedad 1-1 Grasshoppers
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-real-sociedad-liverpool-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa Stad
+ ium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-real-sociedad-liverpool@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:Real Sociedad 1-3 Liverpool
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751104-liverpool-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751104
+DTEND;VALUE=DATE:19751105
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Anfield\, L
+ iverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751104-liverpool-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751104
+DTEND;VALUE=DATE:19751105
+SUMMARY:Liverpool 6-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-inter-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Inter 🇮🇹
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: San Siro\, 
+ Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-inter-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Inter 3-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-real-sociedad-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Inter 🇮🇹
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa Stad
+ ium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-real-sociedad-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Real Sociedad 2-0 Inter
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-ujpest-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Újpest
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Ferenc Szus
+ za Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-ujpest-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:Újpest 1-1 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Ferenc Szusza Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-real-sociedad-ujpest-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Újpest
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: San Mamés 
+ Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-real-sociedad-ujpest@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Real Sociedad 1-0 Újpest
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-zbrojovka-brno-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  ✈️ | Zbrojovka Brno
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Za Lužánk
+ ami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-zbrojovka-brno-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:Zbrojovka Brno 1-1 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-real-sociedad-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  🏟️ | Zbrojovka Brno
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa Stad
+ ium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-real-sociedad-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:Real Sociedad 2-1 Zbrojovka Brno
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801126-lokeren-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801126
+DTEND;VALUE=DATE:19801127
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Τρίτος γύρος | ✈
+ ️ | Lokeren
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Daknamstadi
+ on\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801126-lokeren-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801126
+DTEND;VALUE=DATE:19801127
+SUMMARY:Lokeren 1-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801210-real-sociedad-lokeren-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801210
+DTEND;VALUE=DATE:19801211
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Τρίτος γύρος | 
+ 🏟️ | Lokeren
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa Stad
+ ium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801210-real-sociedad-lokeren@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801210
+DTEND;VALUE=DATE:19801211
+SUMMARY:Real Sociedad 2-2 Lokeren
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19810916-cska-sofia-real-sociedad-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19810916
@@ -272,6 +538,386 @@ DTEND;VALUE=DATE:19871105
 SUMMARY:Dinamo Minsk 0-0 Real Sociedad
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-real-sociedad-dukla-prague-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Dukla Prague
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, Sa
+ n Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-real-sociedad-dukla-prague@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Real Sociedad 2-1 Dukla Prague
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dukla-prague-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Dukla Prague
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Stadion Jul
+ iska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dukla-prague-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Dukla Prague 3-2 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-sporting-portugal-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  ✈️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Estádio Jo
+ sé Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-sporting-portugal-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:Sporting Portugal 1-2 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-real-sociedad-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  🏟️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, Sa
+ n Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-real-sociedad-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:Real Sociedad 0-0 Sporting Portugal
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-real-sociedad-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Τρίτος γύρος | 
+ 🏟️ | 1. FC Köln
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, Sa
+ n Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-real-sociedad-1-fc-koln@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:Real Sociedad 1-0 1. FC Köln
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-1-fc-koln-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Τρίτος γύρος | ✈
+ ️ | 1. FC Köln
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Müngersdor
+ fer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-1-fc-koln-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:1. FC Köln 2-2 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890228-stuttgart-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890228
+DTEND;VALUE=DATE:19890301
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Προημιτελικοί | 
+ ✈️ | Stuttgart
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Neckarstadi
+ on\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890228-stuttgart-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890228
+DTEND;VALUE=DATE:19890301
+SUMMARY:Stuttgart 1-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890315-real-sociedad-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Προημιτελικοί | 
+ 🏟️ | Stuttgart
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, Sa
+ n Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890315-real-sociedad-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:Real Sociedad 1-0 Stuttgart
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-lausanne-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Lausanne
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-lausanne-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T180000Z
+DTEND:19900919T194500Z
+SUMMARY:Lausanne 3-2 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901002-real-sociedad-lausanne-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901002
+DTEND;VALUE=DATE:19901003
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Lausanne
+DESCRIPTION:Έναρξη: 18:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901002-real-sociedad-lausanne@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901002T171500Z
+DTEND:19901002T190000Z
+SUMMARY:Real Sociedad 1-0 Lausanne
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-real-sociedad-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  🏟️ | Partizan Belgrade
+DESCRIPTION:Έναρξη: 18:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-real-sociedad-partizan-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901024T171500Z
+DTEND:19901024T190000Z
+SUMMARY:Real Sociedad 1-0 Partizan Belgrade
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901108-partizan-belgrade-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901108
+DTEND;VALUE=DATE:19901109
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  ✈️ | Partizan Belgrade
+DESCRIPTION:Έναρξη: 19:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901108-partizan-belgrade-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901108T181500Z
+DTEND:19901108T200000Z
+SUMMARY:Partizan Belgrade 1-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920917-vitoria-guimaraes-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920917
+DTEND;VALUE=DATE:19920918
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Vitória Guimarães
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920917-vitoria-guimaraes-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920917T183000Z
+DTEND:19920917T201500Z
+SUMMARY:Vitória Guimarães 3-0 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-real-sociedad-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Vitória Guimarães
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-real-sociedad-vitoria-guimaraes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920930T173000Z
+DTEND:19920930T191500Z
+SUMMARY:Real Sociedad 2-0 Vitória Guimarães
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Atotxa\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sparta-praag-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Sparta Praag 🇨🇿
+DESCRIPTION:Έναρξη: 21:15 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sparta-praag-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T191500Z
+DTEND:19980915T210000Z
+SUMMARY:Sparta Praag 2-4 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-real-sociedad-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Sparta Praag 🇨🇿
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-real-sociedad-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T190000Z
+DTEND:19980929T204500Z
+SUMMARY:Real Sociedad 1-0 Sparta Praag
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981020-dynamo-moscow-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981020
+DTEND;VALUE=DATE:19981021
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  ✈️ | Dynamo Moscow
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981020-dynamo-moscow-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981020T170000Z
+DTEND:19981020T184500Z
+SUMMARY:Dynamo Moscow 2-3 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981103-real-sociedad-dynamo-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981103
+DTEND;VALUE=DATE:19981104
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Δεύτερος γύρος |
+  🏟️ | Dynamo Moscow
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981103-real-sociedad-dynamo-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981103T190000Z
+DTEND:19981103T204500Z
+SUMMARY:Real Sociedad 3-0 Dynamo Moscow
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981124-real-sociedad-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981124
+DTEND;VALUE=DATE:19981125
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Τρίτος γύρος | 
+ 🏟️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:Έναρξη: 19:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981124-real-sociedad-atletico-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981124T184500Z
+DTEND:19981124T203000Z
+SUMMARY:Real Sociedad 2-1 Atlético de Madrid
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981208-atletico-madrid-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981208
+DTEND;VALUE=DATE:19981209
+SUMMARY:LA REAL | Γιουρόπα Λιγκ | Τρίτος γύρος | ✈
+ ️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Vicente Calderón Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981208-atletico-madrid-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981208T203000Z
+DTEND:19981208T221500Z
+SUMMARY:Atlético de Madrid 4-1 Real Sociedad
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Vicente Calderón Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20030917-real-sociedad-olympiakos-piraeus-dia@sportcal
@@ -6217,7 +6863,7 @@ LOCATION:Abanca Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-real-sociedad-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 1η | 🏟️ | Rosenborg
@@ -6226,7 +6872,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-real-sociedad-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170914T190500Z
 DTEND:20170914T205000Z
 SUMMARY:Real Sociedad 4-0 Rosenborg
@@ -6292,7 +6938,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-zenit-saint-petersburg-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 2η | ✈️ | Zenit Saint Pe
@@ -6302,7 +6948,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-zenit-saint-petersburg-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170928T170000Z
 DTEND:20170928T184500Z
 SUMMARY:Zenit Saint Petersburg 3-1 Real Sociedad
@@ -6350,7 +6996,7 @@ LOCATION:Mendizorroza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-vardar-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 3η | ✈️ | Vardar
@@ -6359,7 +7005,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-vardar-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171019T170000Z
 DTEND:20171019T184500Z
 SUMMARY:Vardar 0-6 Real Sociedad
@@ -6425,7 +7071,7 @@ LOCATION:Alfonso Pérez\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-real-sociedad-vardar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 4η | 🏟️ | Vardar
@@ -6434,7 +7080,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-real-sociedad-vardar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171102T200500Z
 DTEND:20171102T215000Z
 SUMMARY:Real Sociedad 3-0 Vardar
@@ -6481,7 +7127,7 @@ LOCATION:Montilivi\, Girona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-rosenborg-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 5η | ✈️ | Rosenborg
@@ -6490,7 +7136,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-rosenborg-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171123T180000Z
 DTEND:20171123T194500Z
 SUMMARY:Rosenborg 0-1 Real Sociedad
@@ -6557,7 +7203,7 @@ LOCATION:Wanda Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-real-sociedad-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 6η | 🏟️ | Zenit Saint P
@@ -6567,7 +7213,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-real-sociedad-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171207T200500Z
 DTEND:20171207T215000Z
 SUMMARY:Real Sociedad 1-3 Zenit Saint Petersburg
@@ -6747,7 +7393,7 @@ LOCATION:Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-real-sociedad-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180215
 DTEND;VALUE=DATE:20180216
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 32 | 🏟️ 
@@ -6757,7 +7403,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180215-real-sociedad-rb-salzburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180215T180000Z
 DTEND:20180215T194500Z
 SUMMARY:Real Sociedad 2-2 RB Salzburg
@@ -6785,7 +7431,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-rb-salzburg-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180222
 DTEND;VALUE=DATE:20180223
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 32 | ✈️ |
@@ -6795,7 +7441,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180222-rb-salzburg-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180222T200500Z
 DTEND:20180222T215000Z
 SUMMARY:RB Salzburg 2-1 Real Sociedad
@@ -8851,7 +9497,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-rijeka-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 1η | ✈️ | Rijeka
@@ -8860,7 +9506,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-rijeka-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:Rijeka 0-1 Real Sociedad
@@ -8887,7 +9533,7 @@ LOCATION:Reale Seguros Stadium\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-real-sociedad-napoli-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 2η | 🏟️ | Napoli 🇮
@@ -8897,7 +9543,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-real-sociedad-napoli@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Real Sociedad 0-1 Napoli
@@ -8925,7 +9571,7 @@ LOCATION:Abanca-Balaídos\, Vigo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-real-sociedad-az-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 3η | 🏟️ | AZ 🇳🇱
@@ -8934,7 +9580,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-real-sociedad-az@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201105T175500Z
 DTEND:20201105T194000Z
 SUMMARY:Real Sociedad 1-0 AZ
@@ -8981,7 +9627,7 @@ LOCATION:Ramón de Carranza\, Cádiz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-az-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 4η | ✈️ | AZ 🇳🇱
@@ -8990,7 +9636,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-az-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201126T200000Z
 DTEND:20201126T214500Z
 SUMMARY:AZ 0-0 Real Sociedad
@@ -9018,7 +9664,7 @@ LOCATION:Reale Seguros Stadium\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-real-sociedad-rijeka-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 5η | 🏟️ | Rijeka
@@ -9027,7 +9673,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-real-sociedad-rijeka@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Real Sociedad 2-2 Rijeka
@@ -9056,7 +9702,7 @@ LOCATION:Mendizorroza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-napoli-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 6η | ✈️ | Napoli 🇮
@@ -9066,7 +9712,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-napoli-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:Napoli 1-1 Real Sociedad
@@ -9341,7 +9987,7 @@ LOCATION:Coliseum de Getafe\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210218-real-sociedad-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210218
 DTEND;VALUE=DATE:20210219
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 32 | 🏟️ 
@@ -9351,7 +9997,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210218-real-sociedad-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210218T175500Z
 DTEND:20210218T194000Z
 SUMMARY:Real Sociedad 0-4 Manchester United
@@ -9380,7 +10026,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210225-manchester-united-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210225
 DTEND;VALUE=DATE:20210226
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 32 | ✈️ |
@@ -9390,7 +10036,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210225-manchester-united-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210225T200000Z
 DTEND:20210225T214500Z
 SUMMARY:Manchester United 0-0 Real Sociedad
@@ -9761,7 +10407,7 @@ LOCATION:Nuevo Mirandilla\, Cádiz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-psv-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 1η | ✈️ | PSV 🇳🇱
@@ -9770,7 +10416,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-psv-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:PSV 2-2 Real Sociedad
@@ -9835,7 +10481,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-real-sociedad-as-monaco-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 2η | 🏟️ | AS Monaco 
@@ -9845,7 +10491,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-real-sociedad-as-monaco@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Real Sociedad 1-1 AS Monaco
@@ -9892,7 +10538,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-sk-sturm-graz-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 3η | ✈️ | SK Sturm Graz 
@@ -9902,7 +10548,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-sk-sturm-graz-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:SK Sturm Graz 0-1 Real Sociedad
@@ -9969,7 +10615,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-real-sociedad-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 4η | 🏟️ | SK Sturm Graz
@@ -9979,7 +10625,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-real-sociedad-sk-sturm-graz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Real Sociedad 1-1 SK Sturm Graz
@@ -10026,7 +10672,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-as-monaco-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 5η | ✈️ | AS Monaco 🇲
@@ -10036,7 +10682,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-as-monaco-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:AS Monaco 2-1 Real Sociedad
@@ -10101,7 +10747,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-real-sociedad-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 6η | 🏟️ | PSV 🇳🇱
@@ -10110,7 +10756,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-real-sociedad-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Real Sociedad 3-0 PSV
@@ -10329,7 +10975,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220217-rb-leipzig-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220217
 DTEND;VALUE=DATE:20220218
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πλέι-οφ | ✈️ | RB L
@@ -10339,7 +10985,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220217-rb-leipzig-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220217T200000Z
 DTEND:20220217T214500Z
 SUMMARY:RB Leipzig 2-2 Real Sociedad
@@ -10366,7 +11012,7 @@ LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220224-real-sociedad-rb-leipzig-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220224
 DTEND;VALUE=DATE:20220225
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πλέι-οφ | 🏟️ | RB 
@@ -10376,7 +11022,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220224-real-sociedad-rb-leipzig@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220224T174500Z
 DTEND:20220224T193000Z
 SUMMARY:Real Sociedad 1-3 RB Leipzig
@@ -10730,7 +11376,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-manchester-united-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 1η | ✈️ | Manchester Uni
@@ -10740,7 +11386,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-manchester-united-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Manchester United 0-1 Real Sociedad
@@ -10767,7 +11413,7 @@ LOCATION:Coliseum Alfonso Pérez\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-real-sociedad-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 2η | 🏟️ | Omonia Nicosi
@@ -10777,7 +11423,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-real-sociedad-omonia-nicosia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:Real Sociedad 2-1 Omonia Nicosia
@@ -10824,7 +11470,7 @@ LOCATION:Montilivi\, Girona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-sheriff-tiraspol-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 3η | ✈️ | Sheriff Tirasp
@@ -10834,7 +11480,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-sheriff-tiraspol-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221006T164500Z
 DTEND:20221006T183000Z
 SUMMARY:Sheriff Tiraspol 0-2 Real Sociedad
@@ -10861,7 +11507,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-real-sociedad-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 4η | 🏟️ | Sheriff Tiras
@@ -10871,7 +11517,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-real-sociedad-sheriff-tiraspol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221013T190000Z
 DTEND:20221013T204500Z
 SUMMARY:Real Sociedad 3-0 Sheriff Tiraspol
@@ -10938,7 +11584,7 @@ LOCATION:José Zorrilla\, Valladolid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-omonia-nicosia-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 5η | ✈️ | Omonia Nicosia
@@ -10948,7 +11594,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-omonia-nicosia-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Omonia Nicosia 0-2 Real Sociedad
@@ -10976,7 +11622,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-real-sociedad-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 6η | 🏟️ | Manchester Un
@@ -10986,7 +11632,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-real-sociedad-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Real Sociedad 0-1 Manchester United
@@ -11318,7 +11964,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-as-roma-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ |
@@ -11328,7 +11974,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-as-roma-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230309T174500Z
 DTEND:20230309T193000Z
 SUMMARY:AS Roma 2-0 Real Sociedad
@@ -11355,7 +12001,7 @@ LOCATION:Estadio Mallorca Son Moix\, Palma
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-real-sociedad-as-roma-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ 
@@ -11365,7 +12011,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-real-sociedad-as-roma@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230316T200000Z
 DTEND:20230316T214500Z
 SUMMARY:Real Sociedad 0-0 AS Roma
@@ -12763,7 +13409,7 @@ LOCATION:José Zorrilla\, Valladolid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240925-ogc-nice-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 1η | ✈️ | OGC Nice
@@ -12772,7 +13418,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240925-ogc-nice-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240925T190000Z
 DTEND:20240925T204500Z
 SUMMARY:OGC Nice 1-1 Real Sociedad
@@ -12799,7 +13445,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-real-sociedad-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 2η | 🏟️ | RSC Anderlech
@@ -12809,7 +13455,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-real-sociedad-rsc-anderlecht@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:Real Sociedad 1-2 RSC Anderlecht
@@ -12857,7 +13503,7 @@ LOCATION:Montilivi\, Girona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-maccabi-tel-aviv-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 3η | ✈️ | Maccabi Tel Av
@@ -12867,7 +13513,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-maccabi-tel-aviv-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Maccabi Tel Aviv 1-2 Real Sociedad
@@ -12913,7 +13559,7 @@ LOCATION:Ramón Sánchez-Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-fc-viktoria-plzen-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 4η | ✈️ | FC Viktoria Pl
@@ -12923,7 +13569,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-fc-viktoria-plzen-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:FC Viktoria Plzen 2-1 Real Sociedad
@@ -12989,7 +13635,7 @@ LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-real-sociedad-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 5η | 🏟️ | Ajax 🇳🇱
@@ -12998,7 +13644,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-real-sociedad-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:Real Sociedad 2-0 Ajax
@@ -13064,7 +13710,7 @@ LOCATION:Butarque\, Leganés
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-real-sociedad-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 6η | 🏟️ | Dynamo Kyiv
@@ -13073,7 +13719,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-real-sociedad-dynamo-kyiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:Real Sociedad 3-0 Dynamo Kyiv
@@ -13196,7 +13842,7 @@ LOCATION:Mestalla\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-s-s-lazio-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 7η | ✈️ | S.S. Lazio
@@ -13205,7 +13851,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-s-s-lazio-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250123T200000Z
 DTEND:20250123T214500Z
 SUMMARY:S.S. Lazio 3-1 Real Sociedad
@@ -13232,7 +13878,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-real-sociedad-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250130
 DTEND;VALUE=DATE:20250131
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 8η | 🏟️ | PAOK 🇬🇷
@@ -13241,7 +13887,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-real-sociedad-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250130T200000Z
 DTEND:20250130T214500Z
 SUMMARY:Real Sociedad 2-0 PAOK
@@ -13307,7 +13953,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-fc-midtjylland-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πλέι-οφ | ✈️ | FC M
@@ -13317,7 +13963,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-fc-midtjylland-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250213T174500Z
 DTEND:20250213T193000Z
 SUMMARY:FC Midtjylland 1-2 Real Sociedad
@@ -13344,7 +13990,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-real-sociedad-fc-midtjylland-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Πλέι-οφ | 🏟️ | FC 
@@ -13354,7 +14000,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-real-sociedad-fc-midtjylland@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250220T200000Z
 DTEND:20250220T214500Z
 SUMMARY:Real Sociedad 5-2 FC Midtjylland
@@ -13420,7 +14066,7 @@ LOCATION:Olímpico Lluís Companys\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250306-real-sociedad-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ 
@@ -13430,7 +14076,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250306-real-sociedad-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250306T174500Z
 DTEND:20250306T193000Z
 SUMMARY:Real Sociedad 1-1 Manchester United
@@ -13458,7 +14104,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250313-manchester-united-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ |
@@ -13468,7 +14114,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250313-manchester-united-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250313T200000Z
 DTEND:20250313T214500Z
 SUMMARY:Manchester United 4-1 Real Sociedad
@@ -14700,7 +15346,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-real-sociedad-afc-bournemouth-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 1η | 🏟️ | AFC Bournemou
@@ -14710,7 +15356,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-real-sociedad-afc-bournemouth@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Real Sociedad 1-2 AFC Bournemouth
@@ -14777,7 +15423,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-union-saint-gilloise-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 2η | ✈️ | Union Saint-Gi
@@ -14787,7 +15433,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-union-saint-gilloise-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Union Saint-Gilloise 1-1 Real Sociedad
@@ -14815,7 +15461,7 @@ LOCATION:La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-lillestrom-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 3η | ✈️ | Lillestrom 
@@ -14825,7 +15471,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-lillestrom-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Lillestrom 0-6 Real Sociedad
@@ -14872,7 +15518,7 @@ LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-real-sociedad-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 4η | 🏟️ | Olympique Lyo
@@ -14882,7 +15528,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-real-sociedad-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:Real Sociedad 1-1 Olympique Lyonnais
@@ -14931,7 +15577,7 @@ LOCATION:El Sardinero\, Santander
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-crystal-palace-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 5η | ✈️ | Crystal Palace
@@ -14941,7 +15587,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-crystal-palace-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Crystal Palace 2-1 Real Sociedad
@@ -15007,7 +15653,7 @@ LOCATION:La Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-real-sociedad-torreense-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 6η | 🏟️ | Torreense 
@@ -15017,7 +15663,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-real-sociedad-torreense@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Real Sociedad 3-2 Torreense
@@ -15138,7 +15784,7 @@ LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-real-sociedad-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 7η | 🏟️ | FC Viktoria P
@@ -15148,7 +15794,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-real-sociedad-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:Real Sociedad - FC Viktoria Plzen
@@ -15175,7 +15821,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-juventus-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LA REAL | Γιουρόπα Λιγκ | 8η | ✈️ | Juventus 🇮
@@ -15185,7 +15831,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-juventus-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Juventus - Real Sociedad

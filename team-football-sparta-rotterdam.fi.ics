@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sparta Rotterdam · Totes les competicions
 X-WR-CALDESC:Totes les competicions: KNVB Beker\, Champions\, Cup Winners' 
- Cup\, Eredivisie\, Fairs Cup.
-X-SPORTCAL-COMBINED:beker,champions,cupwinnerscup,eredivisie,fairscup
+ Cup\, Eredivisie\, Europa League\, Fairs Cup.
+X-SPORTCAL-COMBINED:beker,champions,cupwinnerscup,eredivisie,europa,fairscu
+ p
 BEGIN:VEVENT
 UID:champions-19591025-sparta-rotterdam-ifk-goteborg-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -227,7 +228,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700923-sparta-rotterdam-ia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700923
 DTEND;VALUE=DATE:19700924
 SUMMARY:SPARTA | Fairs Cup | Ensimmäinen kierros | 🏟️ | ÍA
@@ -235,7 +236,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700923-sparta-rotterdam-ia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700923
 DTEND;VALUE=DATE:19700924
 SUMMARY:Sparta Rotterdam 6-0 ÍA
@@ -244,7 +245,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700929-ia-sparta-rotterdam-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700929
 DTEND;VALUE=DATE:19700930
 SUMMARY:SPARTA | Fairs Cup | Ensimmäinen kierros | ✈️ | ÍA
@@ -252,7 +253,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Zuiderpark Stadion\, The Hague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700929-ia-sparta-rotterdam@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700929
 DTEND;VALUE=DATE:19700930
 SUMMARY:ÍA 0-9 Sparta Rotterdam
@@ -261,7 +262,7 @@ LOCATION:Zuiderpark Stadion\, The Hague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701020-sparta-rotterdam-coleraine-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701020
 DTEND;VALUE=DATE:19701021
 SUMMARY:SPARTA | Fairs Cup | Toinen kierros | 🏟️ | Coleraine
@@ -269,7 +270,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701020-sparta-rotterdam-coleraine@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701020
 DTEND;VALUE=DATE:19701021
 SUMMARY:Sparta Rotterdam 2-0 Coleraine
@@ -278,7 +279,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-coleraine-sparta-rotterdam-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:SPARTA | Fairs Cup | Toinen kierros | ✈️ | Coleraine
@@ -287,7 +288,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Coleraine Showgrounds\, Colera
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-coleraine-sparta-rotterdam@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Coleraine 1-2 Sparta Rotterdam
@@ -296,7 +297,7 @@ LOCATION:Coleraine Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701125-fc-bayern-munich-sparta-rotterdam-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701125
 DTEND;VALUE=DATE:19701126
 SUMMARY:SPARTA | Fairs Cup | Kolmas kierros | ✈️ | FC Bayern Munich
@@ -304,7 +305,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Grünwalder Stadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701125-fc-bayern-munich-sparta-rotterdam@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701125
 DTEND;VALUE=DATE:19701126
 SUMMARY:FC Bayern Munich 2-1 Sparta Rotterdam
@@ -313,7 +314,7 @@ LOCATION:Grünwalder Stadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-sparta-rotterdam-fc-bayern-munich-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701209
 DTEND;VALUE=DATE:19701210
 SUMMARY:SPARTA | Fairs Cup | Kolmas kierros | 🏟️ | FC Bayern Munich
@@ -321,12 +322,198 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-sparta-rotterdam-fc-bayern-munich@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701209
 DTEND;VALUE=DATE:19701210
 SUMMARY:Sparta Rotterdam 1-3 FC Bayern Munich
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-sparta-rotterdam-coleraine-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:SPARTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Colerain
+ e
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-sparta-rotterdam-coleraine@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830914T180000Z
+DTEND:19830914T194500Z
+SUMMARY:Sparta Rotterdam 4-0 Coleraine
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-coleraine-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:SPARTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Coleraine
+DESCRIPTION:Ottelun alku: 15:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-coleraine-sparta-rotterdam@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830928T143000Z
+DTEND:19830928T161500Z
+SUMMARY:Coleraine 1-1 Sparta Rotterdam
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-sparta-rotterdam-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:SPARTA | Eurooppa-liiga | Toinen kierros | 🏟️ | Carl Zeiss Jen
+ a
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-sparta-rotterdam-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831019T180000Z
+DTEND:19831019T194500Z
+SUMMARY:Sparta Rotterdam 3-2 Carl Zeiss Jena
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-carl-zeiss-jena-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:SPARTA | Eurooppa-liiga | Toinen kierros | ✈️ | Carl Zeiss Jena
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-carl-zeiss-jena-sparta-rotterdam@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831102T160000Z
+DTEND:19831102T174500Z
+SUMMARY:Carl Zeiss Jena 1-1 Sparta Rotterdam
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831123-sparta-rotterdam-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831123
+DTEND;VALUE=DATE:19831124
+SUMMARY:SPARTA | Eurooppa-liiga | Kolmas kierros | 🏟️ | Spartak Moscow
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831123-sparta-rotterdam-spartak-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831123T190000Z
+DTEND:19831123T204500Z
+SUMMARY:Sparta Rotterdam 1-1 Spartak Moscow
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831207-spartak-moscow-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831207
+DTEND;VALUE=DATE:19831208
+SUMMARY:SPARTA | Eurooppa-liiga | Kolmas kierros | ✈️ | Spartak Moscow
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831207-spartak-moscow-sparta-rotterdam@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831207T160000Z
+DTEND:19831207T174500Z
+SUMMARY:Spartak Moscow 2-0 Sparta Rotterdam
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-sparta-rotterdam-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:SPARTA | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Hamburge
+ r SV
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-sparta-rotterdam-hamburger-sv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19850918T180000Z
+DTEND:19850918T194500Z
+SUMMARY:Sparta Rotterdam 2-0 Hamburger SV
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-hamburger-sv-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:SPARTA | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Hamburger
+  SV
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-hamburger-sv-sparta-rotterdam@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19851002T180000Z
+DTEND:19851002T194500Z
+SUMMARY:Hamburger SV 2-0 Sparta Rotterdam
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-sparta-rotterdam-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:SPARTA | Eurooppa-liiga | Toinen kierros | 🏟️ | Borussia Mönc
+ hengladbach
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-sparta-rotterdam-borussia-monchengladbach@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19851023T180000Z
+DTEND:19851023T194500Z
+SUMMARY:Sparta Rotterdam 1-1 Borussia Mönchengladbach
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-borussia-monchengladbach-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:SPARTA | Eurooppa-liiga | Toinen kierros | ✈️ | Borussia Mönch
+ engladbach
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-borussia-monchengladbach-sparta-rotterdam@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19851106T190000Z
+DTEND:19851106T204500Z
+SUMMARY:Borussia Mönchengladbach 5-1 Sparta Rotterdam
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Bökelbergstadion\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20130925-1-az-sparta-rotterdam-dia@sportcal

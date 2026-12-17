@@ -440,6 +440,149 @@ DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19710914-fenerbahce-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710914
+DTEND;VALUE=DATE:19710915
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Ferencvarosi
+  🇭🇺
+DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Mithatpaşa\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710914-fenerbahce-ferencvarosi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19710914T160000Z
+DTEND:19710914T174500Z
+SUMMARY:Fenerbahçe 1-1 Ferencvarosi
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Mithatpaşa\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-ferencvarosi-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Ferencvarosi 
+ 🇭🇺
+DESCRIPTION:Rozpoczęcie: 18:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-ferencvarosi-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19710929T173000Z
+DTEND:19710929T191500Z
+SUMMARY:Ferencvarosi 3-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-ruch-chorzow-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Ruch Chorzów
+DESCRIPTION:Liga Europy UEFA\nStadion: Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-ruch-chorzow-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Ruch Chorzów 3-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-fenerbahce-ruch-chorzow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Ruch Chorzó
+ w
+DESCRIPTION:Liga Europy UEFA\nStadion: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-fenerbahce-ruch-chorzow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Fenerbahçe 1-0 Ruch Chorzów
+DESCRIPTION:Liga Europy UEFA
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-fenerbahce-arges-pitesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Argeș Pite
+ ști
+DESCRIPTION:Liga Europy UEFA\nStadion: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-fenerbahce-arges-pitesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Fenerbahçe 5-1 Argeș Pitești
+DESCRIPTION:Liga Europy UEFA
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-arges-pitesti-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Argeș Piteș
+ ti
+DESCRIPTION:Liga Europy UEFA\nStadion: Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-arges-pitesti-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Argeș Pitești 1-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-ogc-nice-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | ✈️ | OGC Nice
+DESCRIPTION:Liga Europy UEFA\nStadion: Stade du Ray\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-ogc-nice-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:OGC Nice 4-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stade du Ray\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-fenerbahce-ogc-nice-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | 🏟️ | OGC Nice
+DESCRIPTION:Liga Europy UEFA\nStadion: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-fenerbahce-ogc-nice@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:Fenerbahçe 2-0 OGC Nice
+DESCRIPTION:Liga Europy UEFA
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19740918-jeunesse-esch-fenerbahce-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19740918
@@ -549,6 +692,76 @@ DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Alsancak Stadyumu\, İzmir
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19760915-fenerbahce-fehervar-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Fehérvár
+DESCRIPTION:Liga Europy UEFA\nStadion: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-fenerbahce-fehervar@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Fenerbahçe 2-1 Fehérvár
+DESCRIPTION:Liga Europy UEFA
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-fehervar-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Fehérvár
+DESCRIPTION:Liga Europy UEFA\nStadion: Sóstói Stadion\, Székesfehérvár
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-fehervar-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:Fehérvár 4-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Sóstói Stadion\, Székesfehérvár
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-aston-villa-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Liga Europy UEFA\nStadion: Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-aston-villa-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Aston Villa 4-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-fenerbahce-aston-villa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:Liga Europy UEFA\nStadion: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-fenerbahce-aston-villa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Fenerbahçe 0-2 Aston Villa
+DESCRIPTION:Liga Europy UEFA
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19780913-fenerbahce-psv-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780913
@@ -586,6 +799,43 @@ DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19800917-fenerbahce-beroe-stara-zagora-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Beroe Stara 
+ Zagora
+DESCRIPTION:Liga Europy UEFA\nStadion: Şükrü Saracoğlu Stadium\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-fenerbahce-beroe-stara-zagora@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Fenerbahçe 0-1 Beroe Stara Zagora
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-beroe-stara-zagora-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Beroe Stara Z
+ agora
+DESCRIPTION:Liga Europy UEFA\nStadion: Beroe Stadium\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-beroe-stara-zagora-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Beroe Stara Zagora 2-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Beroe Stadium\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19830914-fenerbahce-bohemians-prague-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19830914
@@ -620,6 +870,44 @@ DTEND;VALUE=DATE:19830929
 SUMMARY:Bohemians Prague 4-0 Fenerbahçe
 DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-fenerbahce-acf-fiorentina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | ACF Fiorenti
+ na
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-fenerbahce-acf-fiorentina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19840919T160000Z
+DTEND:19840919T174500Z
+SUMMARY:Fenerbahçe 0-1 ACF Fiorentina
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-acf-fiorentina-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | ACF Fiorentin
+ a
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-acf-fiorentina-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19841003T180000Z
+DTEND:19841003T194500Z
+SUMMARY:ACF Fiorentina 2-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadio Comunale\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19850918-bordeaux-fenerbahce-dia@sportcal
@@ -725,6 +1013,301 @@ DTEND;VALUE=DATE:19890928
 SUMMARY:Fenerbahçe 1-2 Sparta Praag
 DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Fenerbahçe Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-fenerbahce-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Vitória Gui
+ marães
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-fenerbahce-vitoria-guimaraes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T170000Z
+DTEND:19900919T184500Z
+SUMMARY:Fenerbahçe 3-0 Vitória Guimarães
+DESCRIPTION:Liga Europy UEFA
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-vitoria-guimaraes-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Vitória Guim
+ arães
+DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-vitoria-guimaraes-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T200000Z
+DTEND:19901003T214500Z
+SUMMARY:Vitória Guimarães 2-3 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-fenerbahce-atalanta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | 🏟️ | Atalanta 🇮
+ 🇹
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Fenerbahçe Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-fenerbahce-atalanta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901024T180000Z
+DTEND:19901024T194500Z
+SUMMARY:Fenerbahçe 0-1 Atalanta
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Fenerbahçe Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-atalanta-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | ✈️ | Atalanta 🇮
+ 🇹
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadio Comunale\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-atalanta-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901107T180000Z
+DTEND:19901107T194500Z
+SUMMARY:Atalanta 4-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadio Comunale\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-fenerbahce-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Botev Plovdi
+ v
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-fenerbahce-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T130000Z
+DTEND:19920916T144500Z
+SUMMARY:Fenerbahçe 3-1 Botev Plovdiv
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-botev-plovdiv-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Botev Plovdiv
+DESCRIPTION:Rozpoczęcie: 12:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-botev-plovdiv-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920930T113000Z
+DTEND:19920930T131500Z
+SUMMARY:Botev Plovdiv 2-2 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-fenerbahce-sigma-olomouc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921021
+DTEND;VALUE=DATE:19921022
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | 🏟️ | Sigma Olomouc
+DESCRIPTION:Rozpoczęcie: 16:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-fenerbahce-sigma-olomouc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921021T153000Z
+DTEND:19921021T171500Z
+SUMMARY:Fenerbahçe 1-0 Sigma Olomouc
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-sigma-olomouc-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921104
+DTEND;VALUE=DATE:19921105
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | ✈️ | Sigma Olomouc
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-sigma-olomouc-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921104T130000Z
+DTEND:19921104T144500Z
+SUMMARY:Sigma Olomouc 7-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-fenerbahce-turan-tovuz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:FENERBAHÇE | Liga Europy | Runda wstępna | 🏟️ | Turan Tovuz
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-fenerbahce-turan-tovuz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940809T170000Z
+DTEND:19940809T184500Z
+SUMMARY:Fenerbahçe 5-0 Turan Tovuz
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-turan-tovuz-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:FENERBAHÇE | Liga Europy | Runda wstępna | ✈️ | Turan Tovuz
+DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Mehdi Huseynzade Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-turan-tovuz-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940823T150000Z
+DTEND:19940823T164500Z
+SUMMARY:Turan Tovuz 0-2 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Mehdi Huseynzade Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-cannes-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Cannes
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stade Pierre-de-Coubertin\, Cannes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-cannes-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940913T180000Z
+DTEND:19940913T194500Z
+SUMMARY:Cannes 4-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stade Pierre-de-Coubertin\, Cannes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-fenerbahce-cannes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Cannes
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-fenerbahce-cannes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940927T170000Z
+DTEND:19940927T184500Z
+SUMMARY:Fenerbahçe 1-5 Cannes
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-fenerbahce-partizani-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:FENERBAHÇE | Liga Europy | Runda wstępna | 🏟️ | Partizani
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: İzmit İsmetpaşa Stadium\, İzmit
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-fenerbahce-partizani@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T170000Z
+DTEND:19950808T184500Z
+SUMMARY:Fenerbahçe 2-0 Partizani
+DESCRIPTION:Liga Europy UEFA
+LOCATION:İzmit İsmetpaşa Stadium\, İzmit
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-partizani-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:FENERBAHÇE | Liga Europy | Runda wstępna | ✈️ | Partizani
+DESCRIPTION:Rozpoczęcie: 16:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-partizani-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T143000Z
+DTEND:19950822T161500Z
+SUMMARY:Partizani 0-4 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-fenerbahce-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Real Betis 
+ 🇪🇸
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-fenerbahce-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T170000Z
+DTEND:19950912T184500Z
+SUMMARY:Fenerbahçe 1-2 Real Betis
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-real-betis-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Real Betis 
+ 🇪🇸
+DESCRIPTION:Rozpoczęcie: 20:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-real-betis-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T193000Z
+DTEND:19950926T211500Z
+SUMMARY:Real Betis 2-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Estadio Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19960911-rapid-wien-fenerbahce-dia@sportcal
@@ -835,6 +1418,115 @@ DTEND:19961204T211500Z
 SUMMARY:Juventus 2-0 Fenerbahçe
 DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Stadio delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-fcsb-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | FCSB
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-fcsb-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970916T184500Z
+DTEND:19970916T203000Z
+SUMMARY:FCSB 0-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-fenerbahce-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | FCSB
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-fenerbahce-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970930T170000Z
+DTEND:19970930T184500Z
+SUMMARY:Fenerbahçe 1-2 FCSB
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-fenerbahce-parma-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Parma
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-fenerbahce-parma@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T180000Z
+DTEND:19980915T194500Z
+SUMMARY:Fenerbahçe 1-0 Parma
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-parma-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Parma
+DESCRIPTION:Rozpoczęcie: 21:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-parma-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T194500Z
+DTEND:19980929T213000Z
+SUMMARY:Parma 3-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-mtk-hungaria-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | MTK Hungária
+DESCRIPTION:Rozpoczęcie: 21:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Hidegkuti Nándor Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-mtk-hungaria-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T193000Z
+DTEND:19990916T211500Z
+SUMMARY:MTK Hungária 0-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Hidegkuti Nándor Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-fenerbahce-mtk-hungaria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | MTK Hungári
+ a
+DESCRIPTION:Rozpoczęcie: 19:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-fenerbahce-mtk-hungaria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T173000Z
+DTEND:19990930T191500Z
+SUMMARY:Fenerbahçe 0-2 MTK Hungária
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20010918-fenerbahce-fc-barcelona-dia@sportcal
@@ -949,6 +1641,80 @@ DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20020919-aik-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | AIK
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-aik-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T170000Z
+DTEND:20020919T184500Z
+SUMMARY:AIK 3-3 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-fenerbahce-aik-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | AIK
+DESCRIPTION:Rozpoczęcie: 19:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-fenerbahce-aik@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T174500Z
+DTEND:20021003T193000Z
+SUMMARY:Fenerbahçe 3-1 AIK
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-fenerbahce-panathinaikos-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | 🏟️ | Panathinaikos 
+ 🇬🇷
+DESCRIPTION:Rozpoczęcie: 19:15 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-fenerbahce-panathinaikos@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021031T181500Z
+DTEND:20021031T200000Z
+SUMMARY:Fenerbahçe 1-1 Panathinaikos
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-panathinaikos-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:FENERBAHÇE | Liga Europy | Druga runda | ✈️ | Panathinaikos 
+ 🇬🇷
+DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-panathinaikos-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021114T190000Z
+DTEND:20021114T204500Z
+SUMMARY:Panathinaikos 4-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20040915-fenerbahce-sparta-praag-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20040915
@@ -1061,6 +1827,42 @@ DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20050217-fenerbahce-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050217
+DTEND;VALUE=DATE:20050218
+SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | Real Zaragoza
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050217-fenerbahce-real-zaragoza@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050217T180000Z
+DTEND:20050217T194500Z
+SUMMARY:Fenerbahçe 0-1 Real Zaragoza
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-real-zaragoza-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050224
+DTEND;VALUE=DATE:20050225
+SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | Real Zaragoza
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-real-zaragoza-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050224T194500Z
+DTEND:20050224T213000Z
+SUMMARY:Real Zaragoza 2-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20050913-ac-milan-fenerbahce-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20050913
@@ -1167,6 +1969,151 @@ DTEND:20051206T213000Z
 SUMMARY:PSV 2-0 Fenerbahçe
 DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-fenerbahce-randers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | 🏟️ | Randers
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-fenerbahce-randers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T184500Z
+DTEND:20060914T203000Z
+SUMMARY:Fenerbahçe 2-1 Randers
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-randers-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:FENERBAHÇE | Liga Europy | Pierwsza runda | ✈️ | Randers
+DESCRIPTION:Rozpoczęcie: 20:30 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Aarhus Stadion\, Aarhus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-randers-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T183000Z
+DTEND:20060928T201500Z
+SUMMARY:Randers 0-3 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Aarhus Stadion\, Aarhus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-newcastle-united-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061019
+DTEND;VALUE=DATE:20061020
+SUMMARY:FENERBAHÇE | Liga Europy | K1 | ✈️ | Newcastle United
+DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: St James' Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-newcastle-united-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061019T190000Z
+DTEND:20061019T204500Z
+SUMMARY:Newcastle United 1-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:St James' Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061123-fenerbahce-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061123
+DTEND;VALUE=DATE:20061124
+SUMMARY:FENERBAHÇE | Liga Europy | K3 | 🏟️ | Palermo
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061123-fenerbahce-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061123T180000Z
+DTEND:20061123T194500Z
+SUMMARY:Fenerbahçe 3-0 Palermo
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061130-celta-de-vigo-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061130
+DTEND;VALUE=DATE:20061201
+SUMMARY:FENERBAHÇE | Liga Europy | K4 | ✈️ | Celta de Vigo 🇪🇸
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061130-celta-de-vigo-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061130T194500Z
+DTEND:20061130T213000Z
+SUMMARY:Celta de Vigo 1-0 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061213-fenerbahce-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061213
+DTEND;VALUE=DATE:20061214
+SUMMARY:FENERBAHÇE | Liga Europy | K5 | 🏟️ | Eintracht Frankfurt 🇩
+ 🇪
+DESCRIPTION:Rozpoczęcie: 20:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061213-fenerbahce-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061213T194500Z
+DTEND:20061213T213000Z
+SUMMARY:Fenerbahçe 2-2 Eintracht Frankfurt
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070214-fenerbahce-az-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070214
+DTEND;VALUE=DATE:20070215
+SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | AZ 🇳🇱
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070214-fenerbahce-az@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20070214T180000Z
+DTEND:20070214T194500Z
+SUMMARY:Fenerbahçe 3-3 AZ
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070222-az-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070222
+DTEND;VALUE=DATE:20070223
+SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | AZ 🇳🇱
+DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: DSB Stadion\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070222-az-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20070222T174500Z
+DTEND:20070222T193000Z
+SUMMARY:AZ 2-2 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:DSB Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20070919-fenerbahce-inter-dia@sportcal
@@ -1457,6 +2404,150 @@ DESCRIPTION:Liga Mistrzów UEFA
 LOCATION:Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20090917-fenerbahce-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090917
+DTEND;VALUE=DATE:20090918
+SUMMARY:FENERBAHÇE | Liga Europy | K1 | 🏟️ | FC Twente 🇳🇱
+DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090917-fenerbahce-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090917T190500Z
+DTEND:20090917T205000Z
+SUMMARY:Fenerbahçe 1-2 FC Twente
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-sheriff-tiraspol-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091001
+DTEND;VALUE=DATE:20091002
+SUMMARY:FENERBAHÇE | Liga Europy | K2 | ✈️ | Sheriff Tiraspol
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-sheriff-tiraspol-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091001T170000Z
+DTEND:20091001T184500Z
+SUMMARY:Sheriff Tiraspol 0-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-fcsb-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091022
+DTEND;VALUE=DATE:20091023
+SUMMARY:FENERBAHÇE | Liga Europy | K3 | ✈️ | FCSB
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-fcsb-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091022T170000Z
+DTEND:20091022T184500Z
+SUMMARY:FCSB 0-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-fenerbahce-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091105
+DTEND;VALUE=DATE:20091106
+SUMMARY:FENERBAHÇE | Liga Europy | K4 | 🏟️ | FCSB
+DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-fenerbahce-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091105T200500Z
+DTEND:20091105T215000Z
+SUMMARY:Fenerbahçe 3-1 FCSB
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091202-fc-twente-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091202
+DTEND;VALUE=DATE:20091203
+SUMMARY:FENERBAHÇE | Liga Europy | K5 | ✈️ | FC Twente 🇳🇱
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091202-fc-twente-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091202T180000Z
+DTEND:20091202T194500Z
+SUMMARY:FC Twente 0-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091217-fenerbahce-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091217
+DTEND;VALUE=DATE:20091218
+SUMMARY:FENERBAHÇE | Liga Europy | K6 | 🏟️ | Sheriff Tiraspol
+DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091217-fenerbahce-sheriff-tiraspol@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091217T200500Z
+DTEND:20091217T215000Z
+SUMMARY:Fenerbahçe 1-0 Sheriff Tiraspol
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100218-lille-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100218
+DTEND;VALUE=DATE:20100219
+SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | Lille 🇫🇷
+DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Stadium Lille Métropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100218-lille-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100218T180000Z
+DTEND:20100218T194500Z
+SUMMARY:Lille 2-1 Fenerbahçe
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Stadium Lille Métropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100225-fenerbahce-lille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100225
+DTEND;VALUE=DATE:20100226
+SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | Lille 🇫🇷
+DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
+ n: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100225-fenerbahce-lille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100225T200500Z
+DTEND:20100225T215000Z
+SUMMARY:Fenerbahçe 1-1 Lille
+DESCRIPTION:Liga Europy UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishsupercup-20120812-galatasaray-fenerbahce-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120812
@@ -1477,7 +2568,7 @@ LOCATION:Kazım Karabekir Stadium\, Erzurum
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-fenerbahce-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | 🏟️ | Olympique Marseille 🇫
@@ -1487,7 +2578,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-fenerbahce-olympique-marseille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120920T170000Z
 DTEND:20120920T184500Z
 SUMMARY:Fenerbahçe 2-2 Olympique Marseille
@@ -1496,7 +2587,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-borussia-monchengladbach-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | ✈️ | Borussia Mönchengladbach
@@ -1505,7 +2596,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-borussia-monchengladbach-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121004T190500Z
 DTEND:20121004T205000Z
 SUMMARY:Borussia Mönchengladbach 2-4 Fenerbahçe
@@ -1514,7 +2605,7 @@ LOCATION:Borussia-Park\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-ael-limassol-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | ✈️ | AEL Limassol
@@ -1523,7 +2614,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-ael-limassol-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121025T190500Z
 DTEND:20121025T205000Z
 SUMMARY:AEL Limassol 0-1 Fenerbahçe
@@ -1532,7 +2623,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-fenerbahce-ael-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | 🏟️ | AEL Limassol
@@ -1541,7 +2632,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-fenerbahce-ael-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121108T180000Z
 DTEND:20121108T194500Z
 SUMMARY:Fenerbahçe 2-0 AEL Limassol
@@ -1550,7 +2641,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-olympique-marseille-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | ✈️ | Olympique Marseille 🇫
@@ -1560,7 +2651,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-olympique-marseille-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121122T200500Z
 DTEND:20121122T215000Z
 SUMMARY:Olympique Marseille 0-1 Fenerbahçe
@@ -1569,7 +2660,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-fenerbahce-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | 🏟️ | Borussia Mönchengladbac
@@ -1579,7 +2670,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-fenerbahce-borussia-monchengladbach@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121206T180000Z
 DTEND:20121206T194500Z
 SUMMARY:Fenerbahçe 0-3 Borussia Mönchengladbach
@@ -1588,7 +2679,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-bate-borisov-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | BATE Borisov
@@ -1597,7 +2688,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-bate-borisov-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130214T180000Z
 DTEND:20130214T194500Z
 SUMMARY:BATE Borisov 0-0 Fenerbahçe
@@ -1606,7 +2697,7 @@ LOCATION:Neman Stadium\, Grodno
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-fenerbahce-bate-borisov-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130221
 DTEND;VALUE=DATE:20130222
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | BATE Borisov
@@ -1615,7 +2706,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-fenerbahce-bate-borisov@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130221T200500Z
 DTEND:20130221T215000Z
 SUMMARY:Fenerbahçe 1-0 BATE Borisov
@@ -1624,7 +2715,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-fc-viktoria-plzen-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130307
 DTEND;VALUE=DATE:20130308
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | ✈️ | FC Viktoria Plze
@@ -1634,7 +2725,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130307-fc-viktoria-plzen-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130307T180000Z
 DTEND:20130307T194500Z
 SUMMARY:FC Viktoria Plzen 0-1 Fenerbahçe
@@ -1643,7 +2734,7 @@ LOCATION:Stadion města Plzně\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-fenerbahce-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130314
 DTEND;VALUE=DATE:20130315
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | 🏟️ | FC Viktoria Plz
@@ -1653,7 +2744,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130314-fenerbahce-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130314T200500Z
 DTEND:20130314T215000Z
 SUMMARY:Fenerbahçe 1-1 FC Viktoria Plzen
@@ -1662,7 +2753,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130404-fenerbahce-s-s-lazio-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130404
 DTEND;VALUE=DATE:20130405
 SUMMARY:FENERBAHÇE | Liga Europy | Ćwierćfinały | 🏟️ | S.S. Lazio
@@ -1671,7 +2762,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130404-fenerbahce-s-s-lazio@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130404T190500Z
 DTEND:20130404T205000Z
 SUMMARY:Fenerbahçe 2-0 S.S. Lazio
@@ -1680,7 +2771,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130411-s-s-lazio-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130411
 DTEND;VALUE=DATE:20130412
 SUMMARY:FENERBAHÇE | Liga Europy | Ćwierćfinały | ✈️ | S.S. Lazio
@@ -1689,7 +2780,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130411-s-s-lazio-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130411T190500Z
 DTEND:20130411T205000Z
 SUMMARY:S.S. Lazio 1-1 Fenerbahçe
@@ -1698,7 +2789,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130425-fenerbahce-benfica-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130425
 DTEND;VALUE=DATE:20130426
 SUMMARY:FENERBAHÇE | Liga Europy | Półfinały | 🏟️ | Benfica 🇵
@@ -1708,7 +2799,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130425-fenerbahce-benfica@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130425T190500Z
 DTEND:20130425T205000Z
 SUMMARY:Fenerbahçe 1-0 Benfica
@@ -1717,7 +2808,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130502-benfica-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130502
 DTEND;VALUE=DATE:20130503
 SUMMARY:FENERBAHÇE | Liga Europy | Półfinały | ✈️ | Benfica 🇵
@@ -1727,7 +2818,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130502-benfica-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130502T190500Z
 DTEND:20130502T205000Z
 SUMMARY:Benfica 3-1 Fenerbahçe
@@ -1774,7 +2865,7 @@ LOCATION:Manisa 19 Mayıs Stadium\, Manisa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-fenerbahce-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | 🏟️ | Molde
@@ -1783,7 +2874,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-fenerbahce-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150917T170000Z
 DTEND:20150917T184500Z
 SUMMARY:Fenerbahçe 1-3 Molde
@@ -1792,7 +2883,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-celtic-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | ✈️ | Celtic 🇬🇧
@@ -1801,7 +2892,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-celtic-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151001T190500Z
 DTEND:20151001T205000Z
 SUMMARY:Celtic 2-2 Fenerbahçe
@@ -1810,7 +2901,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-fenerbahce-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | 🏟️ | Ajax 🇳🇱
@@ -1819,7 +2910,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-fenerbahce-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151022T190500Z
 DTEND:20151022T205000Z
 SUMMARY:Fenerbahçe 1-0 Ajax
@@ -1828,7 +2919,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-ajax-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | ✈️ | Ajax 🇳🇱
@@ -1837,7 +2928,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-ajax-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151105T180000Z
 DTEND:20151105T194500Z
 SUMMARY:Ajax 0-0 Fenerbahçe
@@ -1846,7 +2937,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-molde-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | ✈️ | Molde
@@ -1855,7 +2946,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-molde-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151126T200500Z
 DTEND:20151126T215000Z
 SUMMARY:Molde 0-2 Fenerbahçe
@@ -1864,7 +2955,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-fenerbahce-celtic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | 🏟️ | Celtic 🇬🇧
@@ -1873,7 +2964,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-fenerbahce-celtic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151210T180000Z
 DTEND:20151210T194500Z
 SUMMARY:Fenerbahçe 1-1 Celtic
@@ -1882,7 +2973,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160216-fenerbahce-lokomotiv-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160216
 DTEND;VALUE=DATE:20160217
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | Lokomotiv Mosc
@@ -1892,7 +2983,7 @@ DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160216-fenerbahce-lokomotiv-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160216T170000Z
 DTEND:20160216T184500Z
 SUMMARY:Fenerbahçe 2-0 Lokomotiv Moscow
@@ -1901,7 +2992,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160225-lokomotiv-moscow-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160225
 DTEND;VALUE=DATE:20160226
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | Lokomotiv Mosco
@@ -1911,7 +3002,7 @@ DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160225-lokomotiv-moscow-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160225T160000Z
 DTEND:20160225T174500Z
 SUMMARY:Lokomotiv Moscow 1-1 Fenerbahçe
@@ -1920,7 +3011,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160310-fenerbahce-sporting-braga-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160310
 DTEND;VALUE=DATE:20160311
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | 🏟️ | Sporting Braga 
@@ -1930,7 +3021,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160310-fenerbahce-sporting-braga@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160310T180000Z
 DTEND:20160310T194500Z
 SUMMARY:Fenerbahçe 1-0 Sporting Braga
@@ -1939,7 +3030,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160317-sporting-braga-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160317
 DTEND;VALUE=DATE:20160318
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | ✈️ | Sporting Braga 
@@ -1949,7 +3040,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160317-sporting-braga-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160317T200500Z
 DTEND:20160317T215000Z
 SUMMARY:Sporting Braga 4-1 Fenerbahçe
@@ -1958,7 +3049,7 @@ LOCATION:Estádio Municipal\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-zorya-luhansk-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | ✈️ | Zorya Luhansk
@@ -1967,7 +3058,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-zorya-luhansk-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160915T170000Z
 DTEND:20160915T184500Z
 SUMMARY:Zorya Luhansk 1-1 Fenerbahçe
@@ -1976,7 +3067,7 @@ LOCATION:Chornomorets Stadium\, Odesa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-fenerbahce-feyenoord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | 🏟️ | Feyenoord 🇳🇱
@@ -1985,7 +3076,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-fenerbahce-feyenoord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160929T190500Z
 DTEND:20160929T205000Z
 SUMMARY:Fenerbahçe 1-0 Feyenoord
@@ -1994,7 +3085,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-manchester-united-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | ✈️ | Manchester United 🇬
@@ -2004,7 +3095,7 @@ DESCRIPTION:Rozpoczęcie: 21:05 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-manchester-united-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161020T190500Z
 DTEND:20161020T205000Z
 SUMMARY:Manchester United 4-1 Fenerbahçe
@@ -2013,7 +3104,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-fenerbahce-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | 🏟️ | Manchester United 🇬
@@ -2023,7 +3114,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-fenerbahce-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161103T180000Z
 DTEND:20161103T194500Z
 SUMMARY:Fenerbahçe 2-1 Manchester United
@@ -2032,7 +3123,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-fenerbahce-zorya-luhansk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | 🏟️ | Zorya Luhansk
@@ -2041,7 +3132,7 @@ DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-fenerbahce-zorya-luhansk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161124T160000Z
 DTEND:20161124T174500Z
 SUMMARY:Fenerbahçe 2-0 Zorya Luhansk
@@ -2050,7 +3141,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-feyenoord-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | ✈️ | Feyenoord 🇳🇱
@@ -2059,7 +3150,7 @@ DESCRIPTION:Rozpoczęcie: 19:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-feyenoord-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161208T180000Z
 DTEND:20161208T194500Z
 SUMMARY:Feyenoord 0-1 Fenerbahçe
@@ -2068,7 +3159,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-krasnodar-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | Krasnodar
@@ -2077,7 +3168,7 @@ DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-krasnodar-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170216T160000Z
 DTEND:20170216T174500Z
 SUMMARY:Krasnodar 1-0 Fenerbahçe
@@ -2086,7 +3177,7 @@ LOCATION:Krasnodar Stadium\, Krasnodar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170222-fenerbahce-krasnodar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170222
 DTEND;VALUE=DATE:20170223
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | Krasnodar
@@ -2095,7 +3186,7 @@ DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170222-fenerbahce-krasnodar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170222T170000Z
 DTEND:20170222T184500Z
 SUMMARY:Fenerbahçe 1-1 Krasnodar
@@ -2342,7 +3433,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-dinamo-zagreb-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | ✈️ | Dinamo Zagreb 🇭🇷
@@ -2351,7 +3442,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-dinamo-zagreb-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T190000Z
 DTEND:20180920T204500Z
 SUMMARY:Dinamo Zagreb 4-1 Fenerbahçe
@@ -2394,7 +3485,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-fenerbahce-spartak-trnava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | 🏟️ | Spartak Trnava
@@ -2403,7 +3494,7 @@ DESCRIPTION:Rozpoczęcie: 17:55 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-fenerbahce-spartak-trnava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T155500Z
 DTEND:20181004T174000Z
 SUMMARY:Fenerbahçe 2-0 Spartak Trnava
@@ -2447,7 +3538,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-rsc-anderlecht-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | ✈️ | RSC Anderlecht 🇧🇪
@@ -2456,7 +3547,7 @@ DESCRIPTION:Rozpoczęcie: 18:55 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-rsc-anderlecht-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T165500Z
 DTEND:20181025T184000Z
 SUMMARY:RSC Anderlecht 2-2 Fenerbahçe
@@ -2502,7 +3593,7 @@ LOCATION:Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-fenerbahce-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | 🏟️ | RSC Anderlecht 🇧🇪
@@ -2511,7 +3602,7 @@ DESCRIPTION:Rozpoczęcie: 14:50 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-fenerbahce-rsc-anderlecht@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T135000Z
 DTEND:20181108T153500Z
 SUMMARY:Fenerbahçe 2-0 RSC Anderlecht
@@ -2556,7 +3647,7 @@ LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-fenerbahce-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | 🏟️ | Dinamo Zagreb 🇭🇷
@@ -2565,7 +3656,7 @@ DESCRIPTION:Rozpoczęcie: 16:55 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-fenerbahce-dinamo-zagreb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T155500Z
 DTEND:20181129T174000Z
 SUMMARY:Fenerbahçe 0-0 Dinamo Zagreb
@@ -2628,7 +3719,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-spartak-trnava-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | ✈️ | Spartak Trnava
@@ -2637,7 +3728,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-spartak-trnava-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T200000Z
 DTEND:20181213T214500Z
 SUMMARY:Spartak Trnava 1-0 Fenerbahçe
@@ -2806,7 +3897,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190212-fenerbahce-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190212
 DTEND;VALUE=DATE:20190213
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | 🏟️ | Zenit Saint Pe
@@ -2816,7 +3907,7 @@ DESCRIPTION:Rozpoczęcie: 16:55 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190212-fenerbahce-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190212T155500Z
 DTEND:20190212T174000Z
 SUMMARY:Fenerbahçe 1-0 Zenit Saint Petersburg
@@ -2844,7 +3935,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-zenit-saint-petersburg-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190221
 DTEND;VALUE=DATE:20190222
 SUMMARY:FENERBAHÇE | Liga Europy | 1/16 finału | ✈️ | Zenit Saint Pet
@@ -2854,7 +3945,7 @@ DESCRIPTION:Rozpoczęcie: 16:55 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-zenit-saint-petersburg-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190221T155500Z
 DTEND:20190221T174000Z
 SUMMARY:Zenit Saint Petersburg 3-1 Fenerbahçe
@@ -4454,7 +5545,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-eintracht-frankfurt-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | ✈️ | Eintracht Frankfurt 🇩
@@ -4463,7 +5554,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-eintracht-frankfurt-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Eintracht Frankfurt 1-1 Fenerbahçe
@@ -4471,7 +5562,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-fenerbahce-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | 🏟️ | Olympiakos Piraeus 🇬
@@ -4480,7 +5571,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-fenerbahce-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:Fenerbahçe 0-3 Olympiakos Piraeus
@@ -4488,7 +5579,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-fenerbahce-antwerp-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | 🏟️ | Antwerp
@@ -4496,7 +5587,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-fenerbahce-antwerp@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211021T164500Z
 DTEND:20211021T183000Z
 SUMMARY:Fenerbahçe 2-2 Antwerp
@@ -4504,7 +5595,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-antwerp-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | ✈️ | Antwerp
@@ -4512,7 +5603,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-antwerp-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211104T200000Z
 DTEND:20211104T214500Z
 SUMMARY:Antwerp 0-3 Fenerbahçe
@@ -4520,7 +5611,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-olympiakos-piraeus-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | ✈️ | Olympiakos Piraeus 🇬
@@ -4530,7 +5621,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-olympiakos-piraeus-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Olympiakos Piraeus 1-0 Fenerbahçe
@@ -4539,7 +5630,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-fenerbahce-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | 🏟️ | Eintracht Frankfurt 🇩
@@ -4548,7 +5639,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-fenerbahce-eintracht-frankfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Fenerbahçe 1-1 Eintracht Frankfurt
@@ -4628,7 +5719,7 @@ DESCRIPTION:Liga Konferencji UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-fenerbahce-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | 🏟️ | Dynamo Kyiv
@@ -4636,7 +5727,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-fenerbahce-dynamo-kyiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220908T164500Z
 DTEND:20220908T183000Z
 SUMMARY:Fenerbahçe 2-1 Dynamo Kyiv
@@ -4644,7 +5735,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-stade-rennais-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | ✈️ | Stade Rennais 🇫🇷
@@ -4653,7 +5744,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-stade-rennais-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220915T190000Z
 DTEND:20220915T204500Z
 SUMMARY:Stade Rennais 2-2 Fenerbahçe
@@ -4662,7 +5753,7 @@ LOCATION:Roazhon Park\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-fenerbahce-aek-larnaca-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | 🏟️ | AEK Larnaca
@@ -4670,7 +5761,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-fenerbahce-aek-larnaca@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:Fenerbahçe 2-0 AEK Larnaca
@@ -4678,7 +5769,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-aek-larnaca-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | ✈️ | AEK Larnaca
@@ -4686,7 +5777,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-aek-larnaca-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:AEK Larnaca 1-2 Fenerbahçe
@@ -4694,7 +5785,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-fenerbahce-stade-rennais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | 🏟️ | Stade Rennais 🇫🇷
@@ -4702,7 +5793,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-fenerbahce-stade-rennais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221027T164500Z
 DTEND:20221027T183000Z
 SUMMARY:Fenerbahçe 3-3 Stade Rennais
@@ -4710,7 +5801,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-dynamo-kyiv-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | ✈️ | Dynamo Kyiv
@@ -4718,7 +5809,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-dynamo-kyiv-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221103T200000Z
 DTEND:20221103T214500Z
 SUMMARY:Dynamo Kyiv 0-2 Fenerbahçe
@@ -4764,7 +5855,7 @@ LOCATION:Ülker\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-sevilla-fc-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | ✈️ | Sevilla FC
@@ -4772,7 +5863,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-sevilla-fc-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230309T200000Z
 DTEND:20230309T214500Z
 SUMMARY:Sevilla FC 2-0 Fenerbahçe
@@ -4780,7 +5871,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-fenerbahce-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | 🏟️ | Sevilla FC
@@ -4788,7 +5879,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-fenerbahce-sevilla-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230316T174500Z
 DTEND:20230316T193000Z
 SUMMARY:Fenerbahçe 1-0 Sevilla FC
@@ -5887,7 +6978,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240926-fenerbahce-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240926
 DTEND;VALUE=DATE:20240927
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | 🏟️ | Union Saint-Gilloise 
@@ -5896,7 +6987,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240926-fenerbahce-union-saint-gilloise@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240926T164500Z
 DTEND:20240926T183000Z
 SUMMARY:Fenerbahçe 2-1 Union Saint-Gilloise
@@ -5920,7 +7011,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-fc-twente-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | ✈️ | FC Twente 🇳🇱
@@ -5928,7 +7019,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-fc-twente-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:FC Twente 1-1 Fenerbahçe
@@ -5954,7 +7045,7 @@ LOCATION:Samsun 19 Mayıs Stadium\, Tekkeköy district
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-fenerbahce-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | 🏟️ | Manchester United 🇬
@@ -5963,7 +7054,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-fenerbahce-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241024T190000Z
 DTEND:20241024T204500Z
 SUMMARY:Fenerbahçe 1-1 Manchester United
@@ -6007,7 +7098,7 @@ LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-az-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | ✈️ | AZ 🇳🇱
@@ -6016,7 +7107,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-az-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:AZ 3-1 Fenerbahçe
@@ -6059,7 +7150,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-sk-slavia-praha-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | ✈️ | SK Slavia Praha 🇨🇿
@@ -6067,7 +7158,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-sk-slavia-praha-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:SK Slavia Praha 1-2 Fenerbahçe
@@ -6111,7 +7202,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241211-fenerbahce-athletic-bilbao-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241211
 DTEND;VALUE=DATE:20241212
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | 🏟️ | Athletic Club 🇪🇸
@@ -6119,7 +7210,7 @@ DESCRIPTION:Rozpoczęcie: 16:30 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241211-fenerbahce-athletic-bilbao@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241211T153000Z
 DTEND:20241211T171500Z
 SUMMARY:Fenerbahçe 0-2 Athletic Club
@@ -6235,7 +7326,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-fenerbahce-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
 SUMMARY:FENERBAHÇE | Liga Europy | K7 | 🏟️ | Olympique Lyonnais 🇫
@@ -6244,7 +7335,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-fenerbahce-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250123T174500Z
 DTEND:20250123T193000Z
 SUMMARY:Fenerbahçe 0-0 Olympique Lyonnais
@@ -6270,7 +7361,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-fc-midtjylland-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250130
 DTEND;VALUE=DATE:20250131
 SUMMARY:FENERBAHÇE | Liga Europy | K8 | ✈️ | FC Midtjylland 🇩🇰
@@ -6278,7 +7369,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-fc-midtjylland-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250130T200000Z
 DTEND:20250130T214500Z
 SUMMARY:FC Midtjylland 2-2 Fenerbahçe
@@ -6342,7 +7433,7 @@ LOCATION:Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-fenerbahce-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:FENERBAHÇE | Liga Europy | Baraże | 🏟️ | RSC Anderlecht 🇧
@@ -6351,7 +7442,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-fenerbahce-rsc-anderlecht@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250213T174500Z
 DTEND:20250213T193000Z
 SUMMARY:Fenerbahçe 3-0 RSC Anderlecht
@@ -6377,7 +7468,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-rsc-anderlecht-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:FENERBAHÇE | Liga Europy | Baraże | ✈️ | RSC Anderlecht 🇧
@@ -6387,7 +7478,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-rsc-anderlecht-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250220T200000Z
 DTEND:20250220T214500Z
 SUMMARY:RSC Anderlecht 2-2 Fenerbahçe
@@ -6451,7 +7542,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250306-fenerbahce-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | 🏟️ | Rangers
@@ -6459,7 +7550,7 @@ DESCRIPTION:Rozpoczęcie: 18:45 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250306-fenerbahce-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250306T174500Z
 DTEND:20250306T193000Z
 SUMMARY:Fenerbahçe 1-3 Rangers
@@ -6467,7 +7558,7 @@ DESCRIPTION:Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250313-rangers-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250313
 DTEND;VALUE=DATE:20250314
 SUMMARY:FENERBAHÇE | Liga Europy | 1/8 finału | ✈️ | Rangers
@@ -6475,7 +7566,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250313-rangers-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250313T200000Z
 DTEND:20250313T214500Z
 SUMMARY:Rangers 0-2 Fenerbahçe
@@ -6693,7 +7784,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250924-dinamo-zagreb-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:FENERBAHÇE | Liga Europy | K1 | ✈️ | Dinamo Zagreb 🇭🇷
@@ -6702,7 +7793,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250924-dinamo-zagreb-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250924T190000Z
 DTEND:20250924T204500Z
 SUMMARY:Dinamo Zagreb 3-1 Fenerbahçe
@@ -6711,7 +7802,7 @@ LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-fenerbahce-ogc-nice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:FENERBAHÇE | Liga Europy | K2 | 🏟️ | OGC Nice
@@ -6720,7 +7811,7 @@ DESCRIPTION:Rozpoczęcie: 17:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-fenerbahce-ogc-nice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251002T154500Z
 DTEND:20251002T173000Z
 SUMMARY:Fenerbahçe 2-1 OGC Nice
@@ -6729,7 +7820,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fenerbahce-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:FENERBAHÇE | Liga Europy | K3 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -6738,7 +7829,7 @@ DESCRIPTION:Rozpoczęcie: 17:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fenerbahce-vfb-stuttgart@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251023T154500Z
 DTEND:20251023T173000Z
 SUMMARY:Fenerbahçe 1-0 VfB Stuttgart
@@ -6747,7 +7838,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-fc-viktoria-plzen-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:FENERBAHÇE | Liga Europy | K4 | ✈️ | FC Viktoria Plzen 🇨
@@ -6757,7 +7848,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-fc-viktoria-plzen-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:FC Viktoria Plzen 0-0 Fenerbahçe
@@ -6766,7 +7857,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-fenerbahce-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:FENERBAHÇE | Liga Europy | K5 | 🏟️ | Ferencvarosi 🇭🇺
@@ -6775,7 +7866,7 @@ DESCRIPTION:Rozpoczęcie: 16:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-fenerbahce-ferencvarosi@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251127T154500Z
 DTEND:20251127T173000Z
 SUMMARY:Fenerbahçe 1-1 Ferencvarosi
@@ -6784,7 +7875,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-sk-brann-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:FENERBAHÇE | Liga Europy | K6 | ✈️ | SK Brann 🇳🇴
@@ -6793,7 +7884,7 @@ DESCRIPTION:Rozpoczęcie: 21:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-sk-brann-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251211T200000Z
 DTEND:20251211T214500Z
 SUMMARY:SK Brann 0-4 Fenerbahçe
@@ -6878,7 +7969,7 @@ LOCATION:Recep Tayyip Erdoğan Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-fenerbahce-aston-villa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:FENERBAHÇE | Liga Europy | K7 | 🏟️ | Aston Villa 🇬🇧
@@ -6887,7 +7978,7 @@ DESCRIPTION:Rozpoczęcie: 16:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-fenerbahce-aston-villa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260122T154500Z
 DTEND:20260122T173000Z
 SUMMARY:Fenerbahçe 0-1 Aston Villa
@@ -6896,7 +7987,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-fcsb-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:FENERBAHÇE | Liga Europy | K8 | ✈️ | FCSB
@@ -6905,7 +7996,7 @@ DESCRIPTION:Rozpoczęcie: 20:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-fcsb-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260129T190000Z
 DTEND:20260129T204500Z
 SUMMARY:FCSB 1-1 Fenerbahçe
@@ -6933,7 +8024,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-fenerbahce-nottingham-forest-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:FENERBAHÇE | Liga Europy | Baraże | 🏟️ | Nottingham Forest
@@ -6942,7 +8033,7 @@ DESCRIPTION:Rozpoczęcie: 16:45 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-fenerbahce-nottingham-forest@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260219T154500Z
 DTEND:20260219T173000Z
 SUMMARY:Fenerbahçe 0-3 Nottingham Forest
@@ -6951,7 +8042,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-nottingham-forest-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:FENERBAHÇE | Liga Europy | Baraże | ✈️ | Nottingham Forest
@@ -6960,7 +8051,7 @@ DESCRIPTION:Rozpoczęcie: 22:00 (Europe/Madrid) · Liga Europy UEFA\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-nottingham-forest-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260226T210000Z
 DTEND:20260226T224500Z
 SUMMARY:Nottingham Forest 1-2 Fenerbahçe

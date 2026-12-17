@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Start · لیگ اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19740918-start-djurgarden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:START | لیگ اروپا | دور اول | 🏟️ | Djurgården
+DESCRIPTION:لیگ اروپا\nورزشگاه: Kristiansand Stadion\, Krist
+ iansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-start-djurgarden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Start 1-2 Djurgården
+DESCRIPTION:لیگ اروپا
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-djurgarden-start-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:START | لیگ اروپا | دور اول | ✈️ | Djurgården
+DESCRIPTION:لیگ اروپا\nورزشگاه: Stockholm Olympic Stadium\, 
+ Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-djurgarden-start@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Djurgården 5-0 Start
+DESCRIPTION:لیگ اروپا
+LOCATION:Stockholm Olympic Stadium\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-wacker-innsbruck-start-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:START | لیگ اروپا | دور اول | ✈️ | Wacker Innsbru
+ ck
+DESCRIPTION:لیگ اروپا\nورزشگاه: Tivoli Old\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-wacker-innsbruck-start@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Wacker Innsbruck 2-1 Start
+DESCRIPTION:لیگ اروپا
+LOCATION:Tivoli Old\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-start-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:START | لیگ اروپا | دور اول | 🏟️ | Wacker Innsbr
+ uck
+DESCRIPTION:لیگ اروپا\nورزشگاه: Kristiansand Stadion\, Krist
+ iansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-start-wacker-innsbruck@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:Start 0-5 Wacker Innsbruck
+DESCRIPTION:لیگ اروپا
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-start-fram-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:START | لیگ اروپا | دور اول | 🏟️ | Fram
+DESCRIPTION:لیگ اروپا\nورزشگاه: Kristiansand Stadion\, Krist
+ iansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-start-fram@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Start 6-0 Fram
+DESCRIPTION:لیگ اروپا
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770927-fram-start-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770927
+DTEND;VALUE=DATE:19770928
+SUMMARY:START | لیگ اروپا | دور اول | ✈️ | Fram
+DESCRIPTION:لیگ اروپا\nورزشگاه: Laugardalsvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770927-fram-start@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770927
+DTEND;VALUE=DATE:19770928
+SUMMARY:Fram 0-2 Start
+DESCRIPTION:لیگ اروپا
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-start-eintracht-braunschweig-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:START | لیگ اروپا | دور دوم | 🏟️ | Eintracht Bra
+ unschweig
+DESCRIPTION:لیگ اروپا\nورزشگاه: Kristiansand Stadion\, Krist
+ iansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-start-eintracht-braunschweig@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:Start 1-0 Eintracht Braunschweig
+DESCRIPTION:لیگ اروپا
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-eintracht-braunschweig-start-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:START | لیگ اروپا | دور دوم | ✈️ | Eintracht Brau
+ nschweig
+DESCRIPTION:لیگ اروپا\nورزشگاه: Eintracht-Stadion\, Braunsch
+ weig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-eintracht-braunschweig-start@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:Eintracht Braunschweig 4-0 Start
+DESCRIPTION:لیگ اروپا
+LOCATION:Eintracht-Stadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-start-esbjerg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:START | لیگ اروپا | دور اول | 🏟️ | Esbjerg
+DESCRIPTION:لیگ اروپا\nورزشگاه: Kristiansand Stadion\, Krist
+ iansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-start-esbjerg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Start 0-0 Esbjerg
+DESCRIPTION:لیگ اروپا
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-esbjerg-start-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:START | لیگ اروپا | دور اول | ✈️ | Esbjerg
+DESCRIPTION:لیگ اروپا\nورزشگاه: Esbjerg Stadium\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-esbjerg-start@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Esbjerg 1-0 Start
+DESCRIPTION:لیگ اروپا
+LOCATION:Esbjerg Stadium\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-start-ajax-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:START | لیگ اروپا | دور اول | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:شروع: 18:15 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-start-ajax@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T161500Z
+DTEND:20060914T180000Z
+SUMMARY:Start 2-5 Ajax
+DESCRIPTION:لیگ اروپا
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-ajax-start-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:START | لیگ اروپا | دور اول | ✈️ | Ajax 🇳🇱
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ اروپا\nورزش
+ گاه: Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-ajax-start@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T184500Z
+DTEND:20060928T203000Z
+SUMMARY:Ajax 4-0 Start
+DESCRIPTION:لیگ اروپا
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+END:VCALENDAR

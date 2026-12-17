@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vicenza · Γιουρόπα Λιγκ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19780913-dukla-prague-vicenza-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:VICENZA | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Dukla Prague
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Stadion Jul
+ iska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-dukla-prague-vicenza@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Dukla Prague 1-0 Vicenza
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-vicenza-dukla-prague-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:VICENZA | Γιουρόπα Λιγκ | Πρώτος γύρος | 
+ 🏟️ | Dukla Prague
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ\nΣτάδιο: Stadio Rome
+ o Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-vicenza-dukla-prague@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Vicenza 1-1 Dukla Prague
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadio Romeo Menti\, Vicenza
+END:VEVENT
+END:VCALENDAR

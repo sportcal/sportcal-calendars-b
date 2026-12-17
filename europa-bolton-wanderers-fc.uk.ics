@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bolton Wanderers FC · Ліга Європи
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20050915-bolton-wanderers-fc-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:BOLTON | Ліга Європи | Перший раунд | 🏟️ 
+ | Lokomotiv Plovdiv
+DESCRIPTION:Початок: 21:10 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-bolton-wanderers-fc-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T191000Z
+DTEND:20050915T205500Z
+SUMMARY:Bolton Wanderers FC 2-1 Lokomotiv Plovdiv
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-lokomotiv-plovdiv-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:BOLTON | Ліга Європи | Перший раунд | ✈️ |
+  Lokomotiv Plovdiv
+DESCRIPTION:Початок: 16:55 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Lazur Stadium\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-lokomotiv-plovdiv-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T145500Z
+DTEND:20050929T164000Z
+SUMMARY:Lokomotiv Plovdiv 1-2 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Lazur Stadium\, Burgas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-besiktas-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:BOLTON | Ліга Європи | Т1 | ✈️ | Beşiktaş 🇹🇷
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-besiktas-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T184500Z
+DTEND:20051020T203000Z
+SUMMARY:Beşiktaş 1-1 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-bolton-wanderers-fc-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:BOLTON | Ліга Європи | Т2 | 🏟️ | Zenit Saint Peters
+ burg
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-bolton-wanderers-fc-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T200000Z
+DTEND:20051103T214500Z
+SUMMARY:Bolton Wanderers FC 1-0 Zenit Saint Petersburg
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-vitoria-guimaraes-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:BOLTON | Ліга Європи | Т3 | ✈️ | Vitória Guimarães
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-vitoria-guimaraes-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051124T200000Z
+DTEND:20051124T214500Z
+SUMMARY:Vitória Guimarães 1-1 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-bolton-wanderers-fc-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051214
+DTEND;VALUE=DATE:20051215
+SUMMARY:BOLTON | Ліга Європи | Т5 | 🏟️ | Sevilla FC
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-bolton-wanderers-fc-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051214T194500Z
+DTEND:20051214T213000Z
+SUMMARY:Bolton Wanderers FC 1-1 Sevilla FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-bolton-wanderers-fc-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060215
+DTEND;VALUE=DATE:20060216
+SUMMARY:BOLTON | Ліга Європи | 1/16 фіналу | 🏟️ | Olym
+ pique Marseille 🇫🇷
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-bolton-wanderers-fc-olympique-marseille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060215T194500Z
+DTEND:20060215T213000Z
+SUMMARY:Bolton Wanderers FC 0-0 Olympique Marseille
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-olympique-marseille-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:BOLTON | Ліга Європи | 1/16 фіналу | ✈️ | Olymp
+ ique Marseille 🇫🇷
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-olympique-marseille-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T194500Z
+DTEND:20060223T213000Z
+SUMMARY:Olympique Marseille 2-1 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-rabotnicki-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:BOLTON | Ліга Європи | Перший раунд | ✈️ |
+  Rabotnicki
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Philip II Arena
+ \, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-rabotnicki-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Rabotnicki 1-1 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Philip II Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-bolton-wanderers-fc-rabotnicki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:BOLTON | Ліга Європи | Перший раунд | 🏟️ 
+ | Rabotnicki
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Reebok Stadium\
+ , Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-bolton-wanderers-fc-rabotnicki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Bolton Wanderers FC 1-0 Rabotnicki
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-bolton-wanderers-fc-sporting-braga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071025
+DTEND;VALUE=DATE:20071026
+SUMMARY:BOLTON | Ліга Європи | Т1 | 🏟️ | Sporting Braga 
+ 🇵🇹
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-bolton-wanderers-fc-sporting-braga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071025T190000Z
+DTEND:20071025T204500Z
+SUMMARY:Bolton Wanderers FC 1-1 Sporting Braga
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-bayern-munchen-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071108
+DTEND;VALUE=DATE:20071109
+SUMMARY:BOLTON | Ліга Європи | Т2 | ✈️ | Bayern München 
+ 🇩🇪
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-bayern-munchen-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071108T180000Z
+DTEND:20071108T194500Z
+SUMMARY:Bayern München 2-2 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-bolton-wanderers-fc-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071129
+DTEND;VALUE=DATE:20071130
+SUMMARY:BOLTON | Ліга Європи | Т3 | 🏟️ | Aris Thessaloniki
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-bolton-wanderers-fc-aris-thessaloniki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071129T200000Z
+DTEND:20071129T214500Z
+SUMMARY:Bolton Wanderers FC 1-1 Aris Thessaloniki
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071206-red-star-belgrade-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071206
+DTEND;VALUE=DATE:20071207
+SUMMARY:BOLTON | Ліга Європи | Т4 | ✈️ | Red Star Belgrade 
+ 🇷🇸
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadion Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071206-red-star-belgrade-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071206T194500Z
+DTEND:20071206T213000Z
+SUMMARY:Red Star Belgrade 0-1 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadion Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080214-bolton-wanderers-fc-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080214
+DTEND;VALUE=DATE:20080215
+SUMMARY:BOLTON | Ліга Європи | 1/16 фіналу | 🏟️ | Atl
+ ético de Madrid 🇪🇸
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080214-bolton-wanderers-fc-atletico-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080214T200000Z
+DTEND:20080214T214500Z
+SUMMARY:Bolton Wanderers FC 1-0 Atlético de Madrid
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-atletico-madrid-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080221
+DTEND;VALUE=DATE:20080222
+SUMMARY:BOLTON | Ліга Європи | 1/16 фіналу | ✈️ | Atlé
+ tico de Madrid 🇪🇸
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-atletico-madrid-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080221T194500Z
+DTEND:20080221T213000Z
+SUMMARY:Atlético de Madrid 0-0 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080306-bolton-wanderers-fc-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080306
+DTEND;VALUE=DATE:20080307
+SUMMARY:BOLTON | Ліга Європи | 1/8 фіналу | 🏟️ | Sport
+ ing Portugal 🇵🇹
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080306-bolton-wanderers-fc-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080306T200000Z
+DTEND:20080306T214500Z
+SUMMARY:Bolton Wanderers FC 1-1 Sporting Portugal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Reebok Stadium\, Horwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080313-sporting-portugal-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080313
+DTEND;VALUE=DATE:20080314
+SUMMARY:BOLTON | Ліга Європи | 1/8 фіналу | ✈️ | Sporti
+ ng Portugal 🇵🇹
+DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080313-sporting-portugal-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080313T200000Z
+DTEND:20080313T214500Z
+SUMMARY:Sporting Portugal 1-0 Bolton Wanderers FC
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+END:VCALENDAR

@@ -13,7 +13,7 @@ X-SPORTCAL-COMBINED:champions,ciudaddegranada,ciudaddelalinea,colombino,con
  cup,supercopa,teresaherrera
 BEGIN:VEVENT
 UID:fairscup-19640909-real-betis-stade-francais-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:BETIS | Fairs Cup | Πρώτος γύρος | 🏟️ | Stade Fran
@@ -22,7 +22,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-real-betis-stade-francais@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:Real Betis 1-1 Stade Français
@@ -30,7 +30,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640930-stade-francais-real-betis-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640930
 DTEND;VALUE=DATE:19641001
 SUMMARY:BETIS | Fairs Cup | Πρώτος γύρος | ✈️ | Stade Franç
@@ -39,11 +39,201 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640930-stade-francais-real-betis@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640930
 DTEND;VALUE=DATE:19641001
 SUMMARY:Stade Français 2-0 Real Betis
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-benfica-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Benfica 🇵🇹
+DESCRIPTION:Έναρξη: 22:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-benfica-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820915T200000Z
+DTEND:19820915T214500Z
+SUMMARY:Benfica 2-1 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-real-betis-benfica-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | 🏟
+ ️ | Benfica 🇵🇹
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-real-betis-benfica@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T180000Z
+DTEND:19820929T194500Z
+SUMMARY:Real Betis 1-2 Benfica
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-real-betis-cs-universitatea-craiova-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | 🏟
+ ️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-real-betis-cs-universitatea-craiova@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19840919T190000Z
+DTEND:19840919T204500Z
+SUMMARY:Real Betis 1-0 CS Universitatea Craiova
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-cs-universitatea-craiova-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:Έναρξη: 12:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-cs-universitatea-craiova-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19841003T113000Z
+DTEND:19841003T131500Z
+SUMMARY:CS Universitatea Craiova 1-0 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-fenerbahce-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-fenerbahce-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T170000Z
+DTEND:19950912T184500Z
+SUMMARY:Fenerbahçe 1-2 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-real-betis-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | 🏟
+ ️ | Fenerbahçe 🇹🇷
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-real-betis-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T193000Z
+DTEND:19950926T211500Z
+SUMMARY:Real Betis 2-0 Fenerbahçe
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951018-kaiserslautern-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951018
+DTEND;VALUE=DATE:19951019
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Δεύτερος γύρος | 
+ ✈️ | Kaiserslautern
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951018-kaiserslautern-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951018T160000Z
+DTEND:19951018T174500Z
+SUMMARY:Kaiserslautern 1-3 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951101-real-betis-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951101
+DTEND;VALUE=DATE:19951102
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Δεύτερος γύρος | 
+ 🏟️ | Kaiserslautern
+DESCRIPTION:Έναρξη: 17:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951101-real-betis-kaiserslautern@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951101T164500Z
+DTEND:19951101T183000Z
+SUMMARY:Real Betis 1-0 Kaiserslautern
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951121-bordeaux-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951121
+DTEND;VALUE=DATE:19951122
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Τρίτος γύρος | ✈
+ ️ | Bordeaux
+DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951121-bordeaux-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951121T190000Z
+DTEND:19951121T204500Z
+SUMMARY:Bordeaux 2-0 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951206-real-betis-bordeaux-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951206
+DTEND;VALUE=DATE:19951207
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Τρίτος γύρος | 🏟
+ ️ | Bordeaux
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951206-real-betis-bordeaux@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951206T163000Z
+DTEND:19951206T181500Z
+SUMMARY:Real Betis 2-1 Bordeaux
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970918-real-betis-bvsc-dia@sportcal
@@ -158,6 +348,234 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19980915-vejle-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Vejle
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Vejle Stadion\, Vejle
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-vejle-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T193000Z
+DTEND:19980915T211500Z
+SUMMARY:Vejle 1-0 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Vejle Stadion\, Vejle
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-real-betis-vejle-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | 🏟
+ ️ | Vejle
+DESCRIPTION:Έναρξη: 22:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-real-betis-vejle@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T203000Z
+DTEND:19980929T221500Z
+SUMMARY:Real Betis 5-0 Vejle
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981020-willem-ii-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981020
+DTEND;VALUE=DATE:19981021
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Δεύτερος γύρος | 
+ ✈️ | Willem II
+DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981020-willem-ii-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981020T190000Z
+DTEND:19981020T204500Z
+SUMMARY:Willem II 1-1 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981103-real-betis-willem-ii-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981103
+DTEND;VALUE=DATE:19981104
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Δεύτερος γύρος | 
+ 🏟️ | Willem II
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981103-real-betis-willem-ii@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981103T203000Z
+DTEND:19981103T221500Z
+SUMMARY:Real Betis 3-0 Willem II
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981124-bologna-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981124
+DTEND;VALUE=DATE:19981125
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Τρίτος γύρος | ✈
+ ️ | Bologna
+DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981124-bologna-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981124T173000Z
+DTEND:19981124T191500Z
+SUMMARY:Bologna 4-1 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981208-real-betis-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981208
+DTEND;VALUE=DATE:19981209
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Τρίτος γύρος | 🏟
+ ️ | Bologna
+DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981208-real-betis-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981208T180000Z
+DTEND:19981208T194500Z
+SUMMARY:Real Betis 1-0 Bologna
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-zimbru-chisinau-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | ✈
+ ️ | Zimbru Chișinău
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadionul Republican\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-zimbru-chisinau-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T164500Z
+DTEND:20020919T183000Z
+SUMMARY:Zimbru Chișinău 0-2 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadionul Republican\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-real-betis-zimbru-chisinau-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Πρώτος γύρος | 🏟
+ ️ | Zimbru Chișinău
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Manuel Ruíz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-real-betis-zimbru-chisinau@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T193000Z
+DTEND:20021003T211500Z
+SUMMARY:Real Betis 2-1 Zimbru Chișinău
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Manuel Ruíz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021029-viktoria-zizkov-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021029
+DTEND;VALUE=DATE:20021030
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Δεύτερος γύρος | 
+ ✈️ | Viktoria Žižkov
+DESCRIPTION:Έναρξη: 17:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021029-viktoria-zizkov-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021029T163000Z
+DTEND:20021029T181500Z
+SUMMARY:Viktoria Žižkov 0-1 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-real-betis-viktoria-zizkov-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Δεύτερος γύρος | 
+ 🏟️ | Viktoria Žižkov
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Manuel Ruíz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-real-betis-viktoria-zizkov@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021114T203000Z
+DTEND:20021114T221500Z
+SUMMARY:Real Betis 3-0 Viktoria Žižkov
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Manuel Ruíz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-real-betis-auxerre-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021128
+DTEND;VALUE=DATE:20021129
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Τρίτος γύρος | 🏟
+ ️ | Auxerre
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Manuel Ruíz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-real-betis-auxerre@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021128T203000Z
+DTEND:20021128T221500Z
+SUMMARY:Real Betis 1-0 Auxerre
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Manuel Ruíz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-auxerre-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021212
+DTEND;VALUE=DATE:20021213
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Τρίτος γύρος | ✈
+ ️ | Auxerre
+DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-auxerre-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021212T183000Z
+DTEND:20021212T201500Z
+SUMMARY:Auxerre 2-0 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20050913-real-betis-liverpool-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20050913
@@ -268,6 +686,82 @@ DTEND:20051206T213000Z
 SUMMARY:Real Betis 0-1 RSC Anderlecht
 DESCRIPTION:Τσάμπιονς Λιγκ ΟΥΕΦΑ
 LOCATION:Estadio Manuel Ruiz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-real-betis-az-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060215
+DTEND;VALUE=DATE:20060216
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 32 | 🏟️ | 
+ AZ 🇳🇱
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Manuel Ruiz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-real-betis-az@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060215T203000Z
+DTEND:20060215T221500Z
+SUMMARY:Real Betis 2-0 AZ
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Manuel Ruiz de Lopera\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-az-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 32 | ✈️ | A
+ Z 🇳🇱
+DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Alkmaarderhout\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-az-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T194500Z
+DTEND:20060223T213000Z
+SUMMARY:AZ 2-1 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Alkmaarderhout\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-fcsb-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060309
+DTEND;VALUE=DATE:20060310
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ | F
+ CSB
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-fcsb-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060309T170000Z
+DTEND:20060309T184500Z
+SUMMARY:FCSB 0-0 Real Betis
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-real-betis-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060316
+DTEND;VALUE=DATE:20060317
+SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ | 
+ FCSB
+DESCRIPTION:Έναρξη: 21:30 (Europe/Madrid) · Γιουρόπα Λιγ
+ κ ΟΥΕΦΑ\nΣτάδιο: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-real-betis-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060316T203000Z
+DTEND:20060316T221500Z
+SUMMARY:Real Betis 0-3 FCSB
+DESCRIPTION:Γιουρόπα Λιγκ ΟΥΕΦΑ
+LOCATION:Estadio Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga2-20100829-real-betis-granada-dia@sportcal
@@ -2869,7 +3363,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-real-betis-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 1η | 🏟️ | Olympique Lyonn
@@ -2879,7 +3373,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-real-betis-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130919T190500Z
 DTEND:20130919T205000Z
 SUMMARY:Real Betis 0-0 Olympique Lyonnais
@@ -2945,7 +3439,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-rijeka-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 2η | ✈️ | Rijeka
@@ -2954,7 +3448,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-rijeka-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131003T170000Z
 DTEND:20131003T184500Z
 SUMMARY:Rijeka 1-1 Real Betis
@@ -3001,7 +3495,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-real-betis-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 3η | 🏟️ | Vitória Guimar
@@ -3011,7 +3505,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-real-betis-vitoria-guimaraes@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131024T170000Z
 DTEND:20131024T184500Z
 SUMMARY:Real Betis 1-0 Vitória Guimarães
@@ -3078,7 +3572,7 @@ LOCATION:La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-vitoria-guimaraes-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 4η | ✈️ | Vitória Guimar
@@ -3088,7 +3582,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-vitoria-guimaraes-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131107T200500Z
 DTEND:20131107T215000Z
 SUMMARY:Vitória Guimarães 0-1 Real Betis
@@ -3135,7 +3629,7 @@ LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-olympique-lyonnais-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 5η | ✈️ | Olympique Lyonna
@@ -3145,7 +3639,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-olympique-lyonnais-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131128T180000Z
 DTEND:20131128T194500Z
 SUMMARY:Olympique Lyonnais 1-0 Real Betis
@@ -3192,7 +3686,7 @@ LOCATION:Camp d'Esports\, Lleida
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-real-betis-rijeka-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 6η | 🏟️ | Rijeka
@@ -3201,7 +3695,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-real-betis-rijeka@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131212T200500Z
 DTEND:20131212T215000Z
 SUMMARY:Real Betis 0-0 Rijeka
@@ -3381,7 +3875,7 @@ LOCATION:Nuevo Los Cármenes\, Granada
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-real-betis-rubin-kazan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140220
 DTEND;VALUE=DATE:20140221
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 32 | 🏟️ | 
@@ -3391,7 +3885,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-real-betis-rubin-kazan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140220T200500Z
 DTEND:20140220T215000Z
 SUMMARY:Real Betis 1-1 Rubin Kazan
@@ -3419,7 +3913,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-rubin-kazan-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140227
 DTEND;VALUE=DATE:20140228
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 32 | ✈️ | R
@@ -3429,7 +3923,7 @@ DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-rubin-kazan-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140227T170000Z
 DTEND:20140227T184500Z
 SUMMARY:Rubin Kazan 0-2 Real Betis
@@ -3476,7 +3970,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140313-sevilla-fc-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140313
 DTEND;VALUE=DATE:20140314
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ | S
@@ -3486,7 +3980,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140313-sevilla-fc-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140313T200500Z
 DTEND:20140313T215000Z
 SUMMARY:Sevilla FC 0-2 Real Betis
@@ -3514,7 +4008,7 @@ LOCATION:Manuel Martínez Valero\, Elche
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140320-real-betis-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140320
 DTEND;VALUE=DATE:20140321
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ | 
@@ -3524,7 +4018,7 @@ DESCRIPTION:Έναρξη: 21:05 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140320-real-betis-sevilla-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140320T200500Z
 DTEND:20140320T215000Z
 SUMMARY:Real Betis 0-2 Sevilla FC
@@ -6663,7 +7157,7 @@ LOCATION:Mestalla\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-olympiakos-piraeus-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 1η | ✈️ | Olympiakos Pirae
@@ -6673,7 +7167,7 @@ DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-olympiakos-piraeus-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T180000Z
 DTEND:20180920T194500Z
 SUMMARY:Olympiakos Piraeus 0-0 Real Betis
@@ -6739,7 +7233,7 @@ LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-real-betis-f91-dudelange-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 2η | 🏟️ | F91 Dudelange
@@ -6748,7 +7242,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-real-betis-f91-dudelange@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T165500Z
 DTEND:20181004T184000Z
 SUMMARY:Real Betis 3-0 F91 Dudelange
@@ -6796,7 +7290,7 @@ LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-ac-milan-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 3η | ✈️ | AC Milan 🇮
@@ -6806,7 +7300,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-ac-milan-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T165500Z
 DTEND:20181025T184000Z
 SUMMARY:AC Milan 1-2 Real Betis
@@ -6853,7 +7347,7 @@ LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-real-betis-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 4η | 🏟️ | AC Milan 🇮
@@ -6863,7 +7357,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-real-betis-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T200000Z
 DTEND:20181108T214500Z
 SUMMARY:Real Betis 1-1 AC Milan
@@ -6910,7 +7404,7 @@ LOCATION:La Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-real-betis-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 5η | 🏟️ | Olympiakos Pira
@@ -6920,7 +7414,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-real-betis-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T175500Z
 DTEND:20181129T194000Z
 SUMMARY:Real Betis 1-0 Olympiakos Piraeus
@@ -6967,7 +7461,7 @@ LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-f91-dudelange-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 6η | ✈️ | F91 Dudelange
@@ -6976,7 +7470,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-f91-dudelange-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T200000Z
 DTEND:20181213T214500Z
 SUMMARY:F91 Dudelange 0-0 Real Betis
@@ -7138,7 +7632,7 @@ LOCATION:Butarque\, Leganés
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190214-stade-rennais-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190214
 DTEND;VALUE=DATE:20190215
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 32 | ✈️ | S
@@ -7148,7 +7642,7 @@ DESCRIPTION:Έναρξη: 18:55 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190214-stade-rennais-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190214T175500Z
 DTEND:20190214T194000Z
 SUMMARY:Stade Rennais 3-3 Real Betis
@@ -7177,7 +7671,7 @@ LOCATION:Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-real-betis-stade-rennais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190221
 DTEND;VALUE=DATE:20190222
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 32 | 🏟️ | 
@@ -7187,7 +7681,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-real-betis-stade-rennais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190221T200000Z
 DTEND:20190221T214500Z
 SUMMARY:Real Betis 1-3 Stade Rennais
@@ -9008,7 +9502,7 @@ LOCATION:Los Cármenes\, Granada
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-real-betis-celtic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 1η | 🏟️ | Celtic 🇬🇧
@@ -9017,7 +9511,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-real-betis-celtic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210916T164500Z
 DTEND:20210916T183000Z
 SUMMARY:Real Betis 4-3 Celtic
@@ -9082,7 +9576,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-ferencvarosi-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 2η | ✈️ | Ferencvarosi 
@@ -9092,7 +9586,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-ferencvarosi-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20210930T190000Z
 DTEND:20210930T204500Z
 SUMMARY:Ferencvarosi 1-3 Real Betis
@@ -9139,7 +9633,7 @@ LOCATION:Mendizorroza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-real-betis-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 4η | 🏟️ | Bayer Leverkuse
@@ -9149,7 +9643,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211021-real-betis-bayer-leverkusen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211021T164500Z
 DTEND:20211021T183000Z
 SUMMARY:Real Betis 1-1 Bayer Leverkusen
@@ -9215,7 +9709,7 @@ LOCATION:Wanda Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-bayer-leverkusen-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 3η | ✈️ | Bayer Leverkusen
@@ -9225,7 +9719,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-bayer-leverkusen-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211104T200000Z
 DTEND:20211104T214500Z
 SUMMARY:Bayer Leverkusen 4-0 Real Betis
@@ -9272,7 +9766,7 @@ LOCATION:Martínez Valero\, Elche
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-real-betis-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 5η | 🏟️ | Ferencvarosi 
@@ -9282,7 +9776,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-real-betis-ferencvarosi@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211125T174500Z
 DTEND:20211125T193000Z
 SUMMARY:Real Betis 2-0 Ferencvarosi
@@ -9328,7 +9822,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-celtic-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 6η | ✈️ | Celtic 🇬🇧
@@ -9337,7 +9831,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-celtic-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20211209T200000Z
 DTEND:20211209T214500Z
 SUMMARY:Celtic 3-2 Real Betis
@@ -9499,7 +9993,7 @@ LOCATION:Ciutat de València\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220217-zenit-saint-petersburg-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220217
 DTEND;VALUE=DATE:20220218
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Πλέι-οφ | ✈️ | Zenit 
@@ -9509,7 +10003,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220217-zenit-saint-petersburg-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220217T174500Z
 DTEND:20220217T193000Z
 SUMMARY:Zenit Saint Petersburg 2-3 Real Betis
@@ -9536,7 +10030,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220224-real-betis-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220224
 DTEND;VALUE=DATE:20220225
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Πλέι-οφ | 🏟️ | Zenit
@@ -9546,7 +10040,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220224-real-betis-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220224T200000Z
 DTEND:20220224T214500Z
 SUMMARY:Real Betis 0-0 Zenit Saint Petersburg
@@ -9593,7 +10087,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220309-real-betis-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220309
 DTEND;VALUE=DATE:20220310
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ | 
@@ -9603,7 +10097,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220309-real-betis-eintracht-frankfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220309T174500Z
 DTEND:20220309T193000Z
 SUMMARY:Real Betis 1-2 Eintracht Frankfurt
@@ -9630,7 +10124,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220317-eintracht-frankfurt-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220317
 DTEND;VALUE=DATE:20220318
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ | E
@@ -9640,7 +10134,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220317-eintracht-frankfurt-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220317T200000Z
 DTEND:20220317T214500Z
 SUMMARY:Eintracht Frankfurt 1-1 Real Betis
@@ -9914,7 +10408,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-hjk-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 1η | ✈️ | HJK
@@ -9923,7 +10417,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-hjk-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220908T164500Z
 DTEND:20220908T183000Z
 SUMMARY:HJK 0-2 Real Betis
@@ -9950,7 +10444,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-real-betis-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 2η | 🏟️ | Ludogorets Razg
@@ -9960,7 +10454,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-real-betis-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20220915T190000Z
 DTEND:20220915T204500Z
 SUMMARY:Real Betis 3-2 Ludogorets Razgrad
@@ -10006,7 +10500,7 @@ LOCATION:Abanca-Balaídos\, Vigo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-as-roma-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 3η | ✈️ | AS Roma 🇮🇹
@@ -10015,7 +10509,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-as-roma-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:AS Roma 1-2 Real Betis
@@ -10042,7 +10536,7 @@ LOCATION:José Zorrilla\, Valladolid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-real-betis-as-roma-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 4η | 🏟️ | AS Roma 🇮
@@ -10052,7 +10546,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-real-betis-as-roma@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:Real Betis 1-1 AS Roma
@@ -10118,7 +10612,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-ludogorets-razgrad-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 5η | ✈️ | Ludogorets Razgr
@@ -10128,7 +10622,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-ludogorets-razgrad-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221027T164500Z
 DTEND:20221027T183000Z
 SUMMARY:Ludogorets Razgrad 0-1 Real Betis
@@ -10155,7 +10649,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-real-betis-hjk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 6η | 🏟️ | HJK
@@ -10164,7 +10658,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-real-betis-hjk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20221103T200000Z
 DTEND:20221103T214500Z
 SUMMARY:Real Betis 3-0 HJK
@@ -10419,7 +10913,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-manchester-united-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ | M
@@ -10429,7 +10923,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-manchester-united-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230309T200000Z
 DTEND:20230309T214500Z
 SUMMARY:Manchester United 4-1 Real Betis
@@ -10456,7 +10950,7 @@ LOCATION:La Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-real-betis-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ | 
@@ -10466,7 +10960,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-real-betis-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230316T174500Z
 DTEND:20230316T193000Z
 SUMMARY:Real Betis 0-1 Manchester United
@@ -10818,7 +11312,7 @@ LOCATION:Lluís Companys\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230921-rangers-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 1η | ✈️ | Rangers
@@ -10827,7 +11321,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230921-rangers-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20230921T190000Z
 DTEND:20230921T204500Z
 SUMMARY:Rangers 1-0 Real Betis
@@ -10892,7 +11386,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231005-real-betis-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 2η | 🏟️ | Sparta Praag 
@@ -10902,7 +11396,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231005-real-betis-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231005T164500Z
 DTEND:20231005T183000Z
 SUMMARY:Real Betis 2-1 Sparta Praag
@@ -10948,7 +11442,7 @@ LOCATION:Coliseum\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231026-aris-limassol-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 3η | ✈️ | Aris Limassol
@@ -10957,7 +11451,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231026-aris-limassol-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231026T164500Z
 DTEND:20231026T183000Z
 SUMMARY:Aris Limassol 0-1 Real Betis
@@ -11003,7 +11497,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231109-real-betis-aris-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 4η | 🏟️ | Aris Limassol
@@ -11012,7 +11506,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231109-real-betis-aris-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:Real Betis 4-1 Aris Limassol
@@ -11058,7 +11552,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231130-sparta-praag-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 5η | ✈️ | Sparta Praag 
@@ -11068,7 +11562,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231130-sparta-praag-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231130T174500Z
 DTEND:20231130T193000Z
 SUMMARY:Sparta Praag 1-0 Real Betis
@@ -11115,7 +11609,7 @@ LOCATION:Benito Villamarín\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231214-real-betis-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 6η | 🏟️ | Rangers
@@ -11124,7 +11618,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20231214-real-betis-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:Real Betis 2-3 Rangers
@@ -12717,7 +13211,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250924-real-betis-nottingham-forest-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 1η | 🏟️ | Nottingham Fore
@@ -12727,7 +13221,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250924-real-betis-nottingham-forest@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250924T190000Z
 DTEND:20250924T204500Z
 SUMMARY:Real Betis 2-2 Nottingham Forest
@@ -12755,7 +13249,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-ludogorets-razgrad-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 2η | ✈️ | Ludogorets Razgr
@@ -12765,7 +13259,7 @@ DESCRIPTION:Έναρξη: 17:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-ludogorets-razgrad-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251002T154500Z
 DTEND:20251002T173000Z
 SUMMARY:Ludogorets Razgrad 0-2 Real Betis
@@ -12812,7 +13306,7 @@ LOCATION:La Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-genk-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 3η | ✈️ | Genk
@@ -12821,7 +13315,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-genk-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:Genk 0-0 Real Betis
@@ -12869,7 +13363,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-real-betis-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 4η | 🏟️ | Olympique Lyonn
@@ -12879,7 +13373,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-real-betis-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Real Betis 2-0 Olympique Lyonnais
@@ -12926,7 +13420,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-real-betis-fc-utrecht-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 5η | 🏟️ | FC Utrecht
@@ -12935,7 +13429,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-real-betis-fc-utrecht@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251127T200000Z
 DTEND:20251127T214500Z
 SUMMARY:Real Betis 2-1 FC Utrecht
@@ -12982,7 +13476,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-dinamo-zagreb-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 6η | ✈️ | Dinamo Zagreb 
@@ -12992,7 +13486,7 @@ DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-dinamo-zagreb-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251211T174500Z
 DTEND:20251211T193000Z
 SUMMARY:Dinamo Zagreb 1-3 Real Betis
@@ -13096,7 +13590,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-paok-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 7η | ✈️ | PAOK 🇬🇷
@@ -13105,7 +13599,7 @@ DESCRIPTION:Έναρξη: 17:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-paok-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260122T164500Z
 DTEND:20260122T183000Z
 SUMMARY:PAOK 2-0 Real Betis
@@ -13134,7 +13628,7 @@ LOCATION:Mendizorroza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-real-betis-feyenoord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:BETIS | Γιουρόπα Λιγκ | 8η | 🏟️ | Feyenoord 🇳
@@ -13144,7 +13638,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-real-betis-feyenoord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260129T200000Z
 DTEND:20260129T214500Z
 SUMMARY:Real Betis 2-1 Feyenoord
@@ -13268,7 +13762,7 @@ LOCATION:Coliseum\, Getafe
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-panathinaikos-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | ✈️ | P
@@ -13278,7 +13772,7 @@ DESCRIPTION:Έναρξη: 17:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-panathinaikos-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260312T164500Z
 DTEND:20260312T183000Z
 SUMMARY:Panathinaikos 1-0 Real Betis
@@ -13306,7 +13800,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260319-real-betis-panathinaikos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Φάση των 16 | 🏟️ | 
@@ -13316,7 +13810,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260319-real-betis-panathinaikos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260319T200000Z
 DTEND:20260319T214500Z
 SUMMARY:Real Betis 4-0 Panathinaikos
@@ -13363,7 +13857,7 @@ LOCATION:La Cartuja\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260408-sporting-braga-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Προημιτελικοί | 
@@ -13373,7 +13867,7 @@ DESCRIPTION:Έναρξη: 19:45 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260408-sporting-braga-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260408T174500Z
 DTEND:20260408T193000Z
 SUMMARY:Sporting Braga 1-1 Real Betis
@@ -13401,7 +13895,7 @@ LOCATION:El Sadar\, Pamplona
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260416-real-betis-sporting-braga-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:BETIS | Γιουρόπα Λιγκ | Προημιτελικοί | 
@@ -13411,7 +13905,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Γιουρόπα Λιγ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260416-real-betis-sporting-braga@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260416T190000Z
 DTEND:20260416T204500Z
 SUMMARY:Real Betis 2-4 Sporting Braga

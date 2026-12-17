@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vitória de Setúbal · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Fairs Cup\, Taça da Liga\, Taça de P
- ortugal.
-X-SPORTCAL-COMBINED:fairscup,tacadaliga,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Fairs Cup\, Taça da L
+ iga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,fairscup,tacadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:fairscup-19661109-juventus-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661109
 DTEND;VALUE=DATE:19661110
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | ✈️ | Juvent
@@ -18,7 +18,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stadio Olimpico\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661109-juventus-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661109
 DTEND;VALUE=DATE:19661110
 SUMMARY:Juventus 3-1 Vitória de Setúbal
@@ -27,7 +27,7 @@ LOCATION:Stadio Olimpico\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661130-vitoria-de-setubal-juventus-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661130
 DTEND;VALUE=DATE:19661201
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | 🏟️ | Juven
@@ -37,7 +37,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio da Luz\, Lisbo
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661130-vitoria-de-setubal-juventus@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661130
 DTEND;VALUE=DATE:19661201
 SUMMARY:Vitória de Setúbal 0-2 Juventus
@@ -46,7 +46,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680919-vitoria-de-setubal-linfield-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680919
 DTEND;VALUE=DATE:19680920
 SUMMARY:V. SETÚBAL | Fairs Cup | Перший раунд | 🏟️ | Linfi
@@ -56,7 +56,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680919-vitoria-de-setubal-linfield@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680919
 DTEND;VALUE=DATE:19680920
 SUMMARY:Vitória de Setúbal 3-0 Linfield
@@ -65,7 +65,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681009-linfield-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681009
 DTEND;VALUE=DATE:19681010
 SUMMARY:V. SETÚBAL | Fairs Cup | Перший раунд | ✈️ | Linfie
@@ -74,7 +74,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681009-linfield-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681009
 DTEND;VALUE=DATE:19681010
 SUMMARY:Linfield 1-3 Vitória de Setúbal
@@ -83,7 +83,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681031-vitoria-de-setubal-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681031
 DTEND;VALUE=DATE:19681101
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | 🏟️ | Olymp
@@ -93,7 +93,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681031-vitoria-de-setubal-olympique-lyonnais@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681031
 DTEND;VALUE=DATE:19681101
 SUMMARY:Vitória de Setúbal 5-0 Olympique Lyonnais
@@ -102,7 +102,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681113-olympique-lyonnais-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681113
 DTEND;VALUE=DATE:19681114
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | ✈️ | Olympi
@@ -111,7 +111,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stade de Gerland\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681113-olympique-lyonnais-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681113
 DTEND;VALUE=DATE:19681114
 SUMMARY:Olympique Lyonnais 1-2 Vitória de Setúbal
@@ -120,7 +120,7 @@ LOCATION:Stade de Gerland\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681218-vitoria-de-setubal-fiorentina-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681218
 DTEND;VALUE=DATE:19681219
 SUMMARY:V. SETÚBAL | Fairs Cup | Третій раунд | 🏟️ | Fiore
@@ -130,7 +130,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681218-vitoria-de-setubal-fiorentina@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681218
 DTEND;VALUE=DATE:19681219
 SUMMARY:Vitória de Setúbal 3-0 Fiorentina
@@ -139,7 +139,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690122-fiorentina-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690122
 DTEND;VALUE=DATE:19690123
 SUMMARY:V. SETÚBAL | Fairs Cup | Третій раунд | ✈️ | Fioren
@@ -149,7 +149,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stadio Comunale\, Flore
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690122-fiorentina-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690122
 DTEND;VALUE=DATE:19690123
 SUMMARY:Fiorentina 2-1 Vitória de Setúbal
@@ -158,7 +158,7 @@ LOCATION:Stadio Comunale\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690312-newcastle-united-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690312
 DTEND;VALUE=DATE:19690313
 SUMMARY:V. SETÚBAL | Fairs Cup | Чвертьфінали | ✈️ | Newca
@@ -168,7 +168,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: St James' Park\, Newcas
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690312-newcastle-united-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690312
 DTEND;VALUE=DATE:19690313
 SUMMARY:Newcastle United 5-1 Vitória de Setúbal
@@ -177,7 +177,7 @@ LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690326-vitoria-de-setubal-newcastle-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690326
 DTEND;VALUE=DATE:19690327
 SUMMARY:V. SETÚBAL | Fairs Cup | Чвертьфінали | 🏟️ | Newc
@@ -187,7 +187,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690326-vitoria-de-setubal-newcastle-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690326
 DTEND;VALUE=DATE:19690327
 SUMMARY:Vitória de Setúbal 3-1 Newcastle United
@@ -196,7 +196,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690918-vitoria-de-setubal-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690918
 DTEND;VALUE=DATE:19690919
 SUMMARY:V. SETÚBAL | Fairs Cup | Перший раунд | 🏟️ | Rapid
@@ -206,7 +206,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690918-vitoria-de-setubal-rapid-bucuresti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690918
 DTEND;VALUE=DATE:19690919
 SUMMARY:Vitória de Setúbal 3-1 Rapid București
@@ -215,7 +215,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-rapid-bucuresti-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:V. SETÚBAL | Fairs Cup | Перший раунд | ✈️ | Rapid 
@@ -225,7 +225,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stadionul 23 August\, B
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-rapid-bucuresti-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Rapid București 1-4 Vitória de Setúbal
@@ -234,7 +234,7 @@ LOCATION:Stadionul 23 August\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691112-vitoria-de-setubal-liverpool-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | 🏟️ | Liver
@@ -244,7 +244,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691112-vitoria-de-setubal-liverpool@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:Vitória de Setúbal 1-0 Liverpool
@@ -253,7 +253,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-liverpool-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | ✈️ | Liverp
@@ -262,7 +262,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-liverpool-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:Liverpool 3-2 Vitória de Setúbal
@@ -271,7 +271,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691230-vitoria-de-setubal-hertha-bsc-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691230
 DTEND;VALUE=DATE:19691231
 SUMMARY:V. SETÚBAL | Fairs Cup | Третій раунд | 🏟️ | Herth
@@ -281,7 +281,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691230-vitoria-de-setubal-hertha-bsc@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691230
 DTEND;VALUE=DATE:19691231
 SUMMARY:Vitória de Setúbal 1-1 Hertha BSC
@@ -290,7 +290,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700107-hertha-bsc-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700107
 DTEND;VALUE=DATE:19700108
 SUMMARY:V. SETÚBAL | Fairs Cup | Третій раунд | ✈️ | Hertha
@@ -299,7 +299,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Olympiastadion\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700107-hertha-bsc-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700107
 DTEND;VALUE=DATE:19700108
 SUMMARY:Hertha BSC 1-0 Vitória de Setúbal
@@ -308,7 +308,7 @@ LOCATION:Olympiastadion\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700915-lausanne-sport-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700915
 DTEND;VALUE=DATE:19700916
 SUMMARY:V. SETÚBAL | Fairs Cup | Перший раунд | ✈️ | Lausan
@@ -318,7 +318,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stade Olympique de la P
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700915-lausanne-sport-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700915
 DTEND;VALUE=DATE:19700916
 SUMMARY:Lausanne-Sport 0-2 Vitória de Setúbal
@@ -327,7 +327,7 @@ LOCATION:Stade Olympique de la Pontaise\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-vitoria-de-setubal-lausanne-sport-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:V. SETÚBAL | Fairs Cup | Перший раунд | 🏟️ | Lausa
@@ -337,7 +337,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-vitoria-de-setubal-lausanne-sport@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Vitória de Setúbal 2-1 Lausanne-Sport
@@ -346,7 +346,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701021-vitoria-de-setubal-hajduk-split-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | 🏟️ | Hajdu
@@ -356,7 +356,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701021-vitoria-de-setubal-hajduk-split@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Vitória de Setúbal 2-0 Hajduk Split
@@ -365,7 +365,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-hajduk-split-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:V. SETÚBAL | Fairs Cup | Другий раунд | ✈️ | Hajduk
@@ -375,7 +375,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stadion Stari plac\, Sp
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-hajduk-split-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Hajduk Split 2-1 Vitória de Setúbal
@@ -384,7 +384,7 @@ LOCATION:Stadion Stari plac\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-rsc-anderlecht-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701209
 DTEND;VALUE=DATE:19701210
 SUMMARY:V. SETÚBAL | Fairs Cup | Третій раунд | ✈️ | RSC An
@@ -394,7 +394,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stade Émile Versé\, B
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701209-rsc-anderlecht-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701209
 DTEND;VALUE=DATE:19701210
 SUMMARY:RSC Anderlecht 2-1 Vitória de Setúbal
@@ -403,7 +403,7 @@ LOCATION:Stade Émile Versé\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701223-vitoria-de-setubal-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701223
 DTEND;VALUE=DATE:19701224
 SUMMARY:V. SETÚBAL | Fairs Cup | Третій раунд | 🏟️ | RSC A
@@ -413,7 +413,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estádio do Bonfim\, Se
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701223-vitoria-de-setubal-rsc-anderlecht@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701223
 DTEND;VALUE=DATE:19701224
 SUMMARY:Vitória de Setúbal 3-1 RSC Anderlecht
@@ -422,7 +422,7 @@ LOCATION:Estádio do Bonfim\, Setúbal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19710310-leeds-united-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:V. SETÚBAL | Fairs Cup | Чвертьфінали | ✈️ | Leeds
@@ -431,7 +431,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19710310-leeds-united-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:Leeds United 2-1 Vitória de Setúbal
@@ -440,7 +440,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19710324-vitoria-de-setubal-leeds-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:V. SETÚBAL | Fairs Cup | Чвертьфінали | 🏟️ | Leed
@@ -450,12 +450,468 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Estadio do Bonfim\, Set
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19710324-vitoria-de-setubal-leeds-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:Vitória de Setúbal 1-1 Leeds United
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Estadio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710914-vitoria-de-setubal-nimes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710914
+DTEND;VALUE=DATE:19710915
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | Nîmes
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710914-vitoria-de-setubal-nimes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710914
+DTEND;VALUE=DATE:19710915
+SUMMARY:Vitória de Setúbal 1-0 Nîmes
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-nimes-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | Nîmes
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stade Jean-Boui
+ n\, Nîmes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-nimes-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Nîmes 2-1 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stade Jean-Bouin\, Nîmes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711021-spartak-moscow-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711021
+DTEND;VALUE=DATE:19711022
+SUMMARY:V. SETÚBAL | Ліга Європи | Другий раунд | ✈
+ ️ | Spartak Moscow
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Central Lenin S
+ tadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711021-spartak-moscow-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711021
+DTEND;VALUE=DATE:19711022
+SUMMARY:Spartak Moscow 0-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Central Lenin Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711104-vitoria-de-setubal-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711104
+DTEND;VALUE=DATE:19711105
+SUMMARY:V. SETÚBAL | Ліга Європи | Другий раунд | 
+ 🏟️ | Spartak Moscow
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711104-vitoria-de-setubal-spartak-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711104
+DTEND;VALUE=DATE:19711105
+SUMMARY:Vitória de Setúbal 4-0 Spartak Moscow
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711124-uta-arad-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711124
+DTEND;VALUE=DATE:19711125
+SUMMARY:V. SETÚBAL | Ліга Європи | Третій раунд | ✈
+ ️ | UTA Arad
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stadionul Franc
+ isc von Neuman\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711124-uta-arad-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711124
+DTEND;VALUE=DATE:19711125
+SUMMARY:UTA Arad 3-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadionul Francisc von Neuman\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711208-vitoria-de-setubal-uta-arad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711208
+DTEND;VALUE=DATE:19711209
+SUMMARY:V. SETÚBAL | Ліга Європи | Третій раунд | 
+ 🏟️ | UTA Arad
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711208-vitoria-de-setubal-uta-arad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711208
+DTEND;VALUE=DATE:19711209
+SUMMARY:Vitória de Setúbal 1-0 UTA Arad
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-vitoria-de-setubal-zag-ebie-sosnowiec-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | Zagłębie Sosnowiec
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-vitoria-de-setubal-zag-ebie-sosnowiec@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Vitória de Setúbal 6-1 Zagłębie Sosnowiec
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720928-zag-ebie-sosnowiec-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720928
+DTEND;VALUE=DATE:19720929
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | Zagłębie Sosnowiec
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stadion Ludowy\
+ , Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720928-zag-ebie-sosnowiec-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720928
+DTEND;VALUE=DATE:19720929
+SUMMARY:Zagłębie Sosnowiec 1-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-vitoria-de-setubal-acf-fiorentina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:V. SETÚBAL | Ліга Європи | Другий раунд | 
+ 🏟️ | ACF Fiorentina
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-vitoria-de-setubal-acf-fiorentina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:Vitória de Setúbal 1-0 ACF Fiorentina
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721101-acf-fiorentina-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721101
+DTEND;VALUE=DATE:19721102
+SUMMARY:V. SETÚBAL | Ліга Європи | Другий раунд | ✈
+ ️ | ACF Fiorentina
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stadio Comunale
+ \, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721101-acf-fiorentina-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721101
+DTEND;VALUE=DATE:19721102
+SUMMARY:ACF Fiorentina 2-1 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Comunale\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721129-vitoria-de-setubal-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721129
+DTEND;VALUE=DATE:19721130
+SUMMARY:V. SETÚBAL | Ліга Європи | Третій раунд | 
+ 🏟️ | Inter 🇮🇹
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721129-vitoria-de-setubal-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721129
+DTEND;VALUE=DATE:19721130
+SUMMARY:Vitória de Setúbal 2-0 Inter
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721213-inter-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721213
+DTEND;VALUE=DATE:19721214
+SUMMARY:V. SETÚBAL | Ліга Європи | Третій раунд | ✈
+ ️ | Inter 🇮🇹
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: San Siro\, Mila
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721213-inter-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721213
+DTEND;VALUE=DATE:19721214
+SUMMARY:Inter 1-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730307-tottenham-hotspur-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730307
+DTEND;VALUE=DATE:19730308
+SUMMARY:V. SETÚBAL | Ліга Європи | Чвертьфінали | 
+ ✈️ | Tottenham Hotspur
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: White Hart Lane
+ \, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730307-tottenham-hotspur-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730307
+DTEND;VALUE=DATE:19730308
+SUMMARY:Tottenham Hotspur 1-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730321-vitoria-de-setubal-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730321
+DTEND;VALUE=DATE:19730322
+SUMMARY:V. SETÚBAL | Ліга Європи | Чвертьфінали | 
+ 🏟️ | Tottenham Hotspur
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setubal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730321-vitoria-de-setubal-tottenham-hotspur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730321
+DTEND;VALUE=DATE:19730322
+SUMMARY:Vitória de Setúbal 2-1 Tottenham Hotspur
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setubal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740911-vitoria-de-setubal-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740911
+DTEND;VALUE=DATE:19740912
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | Real Zaragoza
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Estádio do Bon
+ fim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740911-vitoria-de-setubal-real-zaragoza@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740911
+DTEND;VALUE=DATE:19740912
+SUMMARY:Vitória de Setúbal 1-1 Real Zaragoza
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-real-zaragoza-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | Real Zaragoza
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: La Romareda\, Z
+ aragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-real-zaragoza-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Real Zaragoza 4-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-as-roma-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | AS Roma 🇮🇹
+DESCRIPTION:Початок: 21:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-as-roma-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T193000Z
+DTEND:19990916T211500Z
+SUMMARY:AS Roma 7-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-vitoria-de-setubal-as-roma-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | AS Roma 🇮🇹
+DESCRIPTION:Початок: 22:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-vitoria-de-setubal-as-roma@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T203000Z
+DTEND:19990930T221500Z
+SUMMARY:Vitória de Setúbal 1-0 AS Roma
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-vitoria-de-setubal-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | Sampdoria
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-vitoria-de-setubal-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T160000Z
+DTEND:20050915T174500Z
+SUMMARY:Vitória de Setúbal 1-1 Sampdoria
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sampdoria-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | Sampdoria
+DESCRIPTION:Початок: 20:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sampdoria-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T184500Z
+DTEND:20050929T203000Z
+SUMMARY:Sampdoria 1-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-vitoria-de-setubal-sc-heerenveen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | sc Heerenveen
+DESCRIPTION:Початок: 22:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-vitoria-de-setubal-sc-heerenveen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T200000Z
+DTEND:20060914T214500Z
+SUMMARY:Vitória de Setúbal 0-3 sc Heerenveen
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-sc-heerenveen-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | sc Heerenveen
+DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-sc-heerenveen-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T164500Z
+DTEND:20060928T183000Z
+SUMMARY:sc Heerenveen 0-0 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-vitoria-de-setubal-sc-heerenveen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | 
+ 🏟️ | sc Heerenveen
+DESCRIPTION:Початок: 22:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-vitoria-de-setubal-sc-heerenveen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T200000Z
+DTEND:20080918T214500Z
+SUMMARY:Vitória de Setúbal 1-1 sc Heerenveen
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-sc-heerenveen-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:V. SETÚBAL | Ліга Європи | Перший раунд | ✈
+ ️ | sc Heerenveen
+DESCRIPTION:Початок: 20:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-sc-heerenveen-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T180000Z
+DTEND:20081002T194500Z
+SUMMARY:sc Heerenveen 5-2 Vitória de Setúbal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Abe Lenstra Stadion\, Heerenveen
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20111026-naval-vitoria-de-setubal-dia@sportcal

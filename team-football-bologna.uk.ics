@@ -67,7 +67,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660911-goztepe-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660911
 DTEND;VALUE=DATE:19660912
 SUMMARY:BOLOGNA | Fairs Cup | Перший раунд | ✈️ | Göztepe
@@ -76,7 +76,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: İzmir Alsancak Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660911-goztepe-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660911
 DTEND;VALUE=DATE:19660912
 SUMMARY:Göztepe 1-2 Bologna
@@ -85,7 +85,7 @@ LOCATION:İzmir Alsancak Stadium\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660928-bologna-goztepe-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660928
 DTEND;VALUE=DATE:19660929
 SUMMARY:BOLOGNA | Fairs Cup | Перший раунд | 🏟️ | Göztepe
@@ -94,7 +94,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stadio Renato Dall'Ara\
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660928-bologna-goztepe@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660928
 DTEND;VALUE=DATE:19660929
 SUMMARY:Bologna 3-1 Göztepe
@@ -103,7 +103,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661026-sparta-praag-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661026
 DTEND;VALUE=DATE:19661027
 SUMMARY:BOLOGNA | Fairs Cup | Другий раунд | ✈️ | Sparta Pra
@@ -112,7 +112,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661026-sparta-praag-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661026
 DTEND;VALUE=DATE:19661027
 SUMMARY:Sparta Praag 2-2 Bologna
@@ -121,7 +121,7 @@ LOCATION:Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661127-bologna-sparta-praag-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661127
 DTEND;VALUE=DATE:19661128
 SUMMARY:BOLOGNA | Fairs Cup | Другий раунд | 🏟️ | Sparta Pr
@@ -130,7 +130,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661127-bologna-sparta-praag@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661127
 DTEND;VALUE=DATE:19661128
 SUMMARY:Bologna 2-1 Sparta Praag
@@ -139,7 +139,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670201-bologna-west-bromwich-albion-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670201
 DTEND;VALUE=DATE:19670202
 SUMMARY:BOLOGNA | Fairs Cup | Третій раунд | 🏟️ | West Brom
@@ -148,7 +148,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670201-bologna-west-bromwich-albion@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670201
 DTEND;VALUE=DATE:19670202
 SUMMARY:Bologna 3-0 West Bromwich Albion
@@ -157,7 +157,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670308-west-bromwich-albion-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670308
 DTEND;VALUE=DATE:19670309
 SUMMARY:BOLOGNA | Fairs Cup | Третій раунд | ✈️ | West Bromw
@@ -166,7 +166,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: West Bromwich
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670308-west-bromwich-albion-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670308
 DTEND;VALUE=DATE:19670309
 SUMMARY:West Bromwich Albion 1-3 Bologna
@@ -175,7 +175,7 @@ LOCATION:West Bromwich
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670322-bologna-leeds-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670322
 DTEND;VALUE=DATE:19670323
 SUMMARY:BOLOGNA | Fairs Cup | Чвертьфінали | 🏟️ | Leeds Un
@@ -185,7 +185,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Stadio Comunale\, Bolog
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670322-bologna-leeds-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670322
 DTEND;VALUE=DATE:19670323
 SUMMARY:Bologna 1-0 Leeds United
@@ -194,7 +194,7 @@ LOCATION:Stadio Comunale\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670419-leeds-united-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670419
 DTEND;VALUE=DATE:19670420
 SUMMARY:BOLOGNA | Fairs Cup | Чвертьфінали | ✈️ | Leeds Uni
@@ -203,7 +203,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670419-leeds-united-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670419
 DTEND;VALUE=DATE:19670420
 SUMMARY:Leeds United 1-0 Bologna
@@ -212,7 +212,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670919-bologna-lyn-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670919
 DTEND;VALUE=DATE:19670920
 SUMMARY:BOLOGNA | Fairs Cup | Перший раунд | 🏟️ | Lyn
@@ -220,7 +220,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670919-bologna-lyn@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670919
 DTEND;VALUE=DATE:19670920
 SUMMARY:Bologna 2-0 Lyn
@@ -229,7 +229,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671004-lyn-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671004
 DTEND;VALUE=DATE:19671005
 SUMMARY:BOLOGNA | Fairs Cup | Перший раунд | ✈️ | Lyn
@@ -237,7 +237,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671004-lyn-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671004
 DTEND;VALUE=DATE:19671005
 SUMMARY:Lyn 0-0 Bologna
@@ -246,7 +246,7 @@ LOCATION:Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671115-bologna-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671115
 DTEND;VALUE=DATE:19671116
 SUMMARY:BOLOGNA | Fairs Cup | Другий раунд | 🏟️ | Dinamo Za
@@ -255,7 +255,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671115-bologna-dinamo-zagreb@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671115
 DTEND;VALUE=DATE:19671116
 SUMMARY:Bologna 0-0 Dinamo Zagreb
@@ -264,7 +264,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671122-dinamo-zagreb-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671122
 DTEND;VALUE=DATE:19671123
 SUMMARY:BOLOGNA | Fairs Cup | Другий раунд | ✈️ | Dinamo Zag
@@ -273,7 +273,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671122-dinamo-zagreb-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671122
 DTEND;VALUE=DATE:19671123
 SUMMARY:Dinamo Zagreb 1-2 Bologna
@@ -282,7 +282,7 @@ LOCATION:Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680327-bologna-fk-vojvodina-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680327
 DTEND;VALUE=DATE:19680328
 SUMMARY:BOLOGNA | Fairs Cup | Чвертьфінали | 🏟️ | FK Vojvo
@@ -291,7 +291,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680327-bologna-fk-vojvodina@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680327
 DTEND;VALUE=DATE:19680328
 SUMMARY:Bologna 0-0 FK Vojvodina
@@ -300,7 +300,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680409-fk-vojvodina-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680409
 DTEND;VALUE=DATE:19680410
 SUMMARY:BOLOGNA | Fairs Cup | Чвертьфінали | ✈️ | FK Vojvod
@@ -309,7 +309,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Novi Sad
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680409-fk-vojvodina-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680409
 DTEND;VALUE=DATE:19680410
 SUMMARY:FK Vojvodina 0-2 Bologna
@@ -318,7 +318,7 @@ LOCATION:Novi Sad
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680522-ferencvaros-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680522
 DTEND;VALUE=DATE:19680523
 SUMMARY:BOLOGNA | Fairs Cup | Півфінали | ✈️ | Ferencváros
@@ -326,7 +326,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680522-ferencvaros-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680522
 DTEND;VALUE=DATE:19680523
 SUMMARY:Ferencváros 3-2 Bologna
@@ -335,7 +335,7 @@ LOCATION:Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680527-bologna-ferencvaros-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680527
 DTEND;VALUE=DATE:19680528
 SUMMARY:BOLOGNA | Fairs Cup | Півфінали | 🏟️ | Ferencváros
@@ -343,7 +343,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680527-bologna-ferencvaros@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680527
 DTEND;VALUE=DATE:19680528
 SUMMARY:Bologna 2-2 Ferencváros
@@ -352,7 +352,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-bologna-basel-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:BOLOGNA | Fairs Cup | Перший раунд | 🏟️ | Basel
@@ -360,7 +360,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-bologna-basel@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:Bologna 4-1 Basel
@@ -369,7 +369,7 @@ LOCATION:Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-basel-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:BOLOGNA | Fairs Cup | Перший раунд | ✈️ | Basel
@@ -377,7 +377,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-basel-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:Basel 1-2 Bologna
@@ -386,7 +386,7 @@ LOCATION:Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681106-ofk-beograd-bologna-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681106
 DTEND;VALUE=DATE:19681107
 SUMMARY:BOLOGNA | Fairs Cup | Другий раунд | ✈️ | OFK Beogra
@@ -395,7 +395,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681106-ofk-beograd-bologna@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681106
 DTEND;VALUE=DATE:19681107
 SUMMARY:OFK Beograd 1-0 Bologna
@@ -404,7 +404,7 @@ LOCATION:Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681120-bologna-ofk-beograd-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681120
 DTEND;VALUE=DATE:19681121
 SUMMARY:BOLOGNA | Fairs Cup | Другий раунд | 🏟️ | OFK Beogr
@@ -413,7 +413,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nСтадіон: Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681120-bologna-ofk-beograd@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681120
 DTEND;VALUE=DATE:19681121
 SUMMARY:Bologna 1-1 OFK Beograd
@@ -457,6 +457,538 @@ DTEND;VALUE=DATE:19701001
 SUMMARY:Bologna 1-1 Vorwärts Berlin
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stadio Comunale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-bologna-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | 🏟️
+  | RSC Anderlecht 🇧🇪
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stadio Comunale
+ \, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-bologna-rsc-anderlecht@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Bologna 1-1 RSC Anderlecht
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Comunale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710928-rsc-anderlecht-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710928
+DTEND;VALUE=DATE:19710929
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | ✈️ 
+ | RSC Anderlecht 🇧🇪
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stade Emile Ver
+ sé\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710928-rsc-anderlecht-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710928
+DTEND;VALUE=DATE:19710929
+SUMMARY:RSC Anderlecht 0-2 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stade Emile Versé\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-zeljeznicar-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | ✈️ 
+ | Željezničar
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stadion Grbavic
+ a\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-zeljeznicar-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:Željezničar 1-1 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-bologna-zeljeznicar-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | 🏟️
+  | Željezničar
+DESCRIPTION:Ліга Європи УЄФА\nСтадіон: Stadio Comunale
+ \, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-bologna-zeljeznicar@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Bologna 2-2 Željezničar
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Comunale\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-zag-ebie-lubin-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | ✈️ 
+ | Zagłębie Lubin
+DESCRIPTION:Початок: 15:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadion Zagłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-zag-ebie-lubin-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T130000Z
+DTEND:19900919T144500Z
+SUMMARY:Zagłębie Lubin 0-1 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadion Zagłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-bologna-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | 🏟️
+  | Zagłębie Lubin
+DESCRIPTION:Початок: 19:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-bologna-zag-ebie-lubin@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T183000Z
+DTEND:19901003T201500Z
+SUMMARY:Bologna 1-0 Zagłębie Lubin
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-heart-of-midlothian-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | ✈️ 
+ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Початок: 19:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-heart-of-midlothian-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901024T183000Z
+DTEND:19901024T201500Z
+SUMMARY:Heart of Midlothian 3-1 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-bologna-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | 🏟️
+  | Heart of Midlothian 🇬🇧
+DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-bologna-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901107T193000Z
+DTEND:19901107T211500Z
+SUMMARY:Bologna 3-0 Heart of Midlothian
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901128-admira-wacker-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901128
+DTEND;VALUE=DATE:19901129
+SUMMARY:BOLOGNA | Ліга Європи | Третій раунд | ✈️ 
+ | Admira Wacker
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901128-admira-wacker-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901128T180000Z
+DTEND:19901128T194500Z
+SUMMARY:Admira Wacker 3-0 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901212-bologna-admira-wacker-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901212
+DTEND;VALUE=DATE:19901213
+SUMMARY:BOLOGNA | Ліга Європи | Третій раунд | 🏟️
+  | Admira Wacker
+DESCRIPTION:Початок: 16:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901212-bologna-admira-wacker@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901212T153000Z
+DTEND:19901212T171500Z
+SUMMARY:Bologna 3-0 Admira Wacker
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910306-bologna-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910306
+DTEND;VALUE=DATE:19910307
+SUMMARY:BOLOGNA | Ліга Європи | Чвертьфінали | 🏟
+ ️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Початок: 17:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910306-bologna-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910306T163000Z
+DTEND:19910306T181500Z
+SUMMARY:Bologna 1-1 Sporting Portugal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910320-sporting-portugal-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910320
+DTEND;VALUE=DATE:19910321
+SUMMARY:BOLOGNA | Ліга Європи | Чвертьфінали | ✈️
+  | Sporting Portugal 🇵🇹
+DESCRIPTION:Початок: 22:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910320-sporting-portugal-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910320T210000Z
+DTEND:19910320T224500Z
+SUMMARY:Sporting Portugal 2-0 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sporting-portugal-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | ✈️ 
+ | Sporting Portugal 🇵🇹
+DESCRIPTION:Початок: 23:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sporting-portugal-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T213000Z
+DTEND:19980915T231500Z
+SUMMARY:Sporting Portugal 0-2 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-bologna-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | 🏟️
+  | Sporting Portugal 🇵🇹
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-bologna-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T150000Z
+DTEND:19980929T164500Z
+SUMMARY:Bologna 2-1 Sporting Portugal
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981020-bologna-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981020
+DTEND;VALUE=DATE:19981021
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | 🏟️
+  | SK Slavia Praha 🇨🇿
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981020-bologna-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981020T160000Z
+DTEND:19981020T174500Z
+SUMMARY:Bologna 2-1 SK Slavia Praha
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981103-sk-slavia-praha-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981103
+DTEND;VALUE=DATE:19981104
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | ✈️ 
+ | SK Slavia Praha 🇨🇿
+DESCRIPTION:Початок: 16:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadion Eden\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981103-sk-slavia-praha-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981103T153000Z
+DTEND:19981103T171500Z
+SUMMARY:SK Slavia Praha 0-2 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadion Eden\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981124-bologna-real-betis-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981124
+DTEND;VALUE=DATE:19981125
+SUMMARY:BOLOGNA | Ліга Європи | Третій раунд | 🏟️
+  | Real Betis 🇪🇸
+DESCRIPTION:Початок: 18:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981124-bologna-real-betis@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981124T173000Z
+DTEND:19981124T191500Z
+SUMMARY:Bologna 4-1 Real Betis
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981208-real-betis-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19981208
+DTEND;VALUE=DATE:19981209
+SUMMARY:BOLOGNA | Ліга Європи | Третій раунд | ✈️ 
+ | Real Betis 🇪🇸
+DESCRIPTION:Початок: 19:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19981208-real-betis-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19981208T180000Z
+DTEND:19981208T194500Z
+SUMMARY:Real Betis 1-0 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Estadio Benito Villamarín\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990302-bologna-olympique-lyonnais-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990302
+DTEND;VALUE=DATE:19990303
+SUMMARY:BOLOGNA | Ліга Європи | Чвертьфінали | 🏟
+ ️ | Olympique Lyonnais 🇫🇷
+DESCRIPTION:Початок: 17:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990302-bologna-olympique-lyonnais@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990302T163000Z
+DTEND:19990302T181500Z
+SUMMARY:Bologna 3-0 Olympique Lyonnais
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990316-olympique-lyonnais-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990316
+DTEND;VALUE=DATE:19990317
+SUMMARY:BOLOGNA | Ліга Європи | Чвертьфінали | ✈️
+  | Olympique Lyonnais 🇫🇷
+DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990316-olympique-lyonnais-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990316T193000Z
+DTEND:19990316T211500Z
+SUMMARY:Olympique Lyonnais 2-0 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990406-olympique-marseille-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990406
+DTEND;VALUE=DATE:19990407
+SUMMARY:BOLOGNA | Ліга Європи | Півфінали | ✈️ | Oly
+ mpique Marseille 🇫🇷
+DESCRIPTION:Початок: 21:45 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990406-olympique-marseille-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990406T194500Z
+DTEND:19990406T213000Z
+SUMMARY:Olympique Marseille 0-0 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990420-bologna-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990420
+DTEND;VALUE=DATE:19990421
+SUMMARY:BOLOGNA | Ліга Європи | Півфінали | 🏟️ | Ol
+ ympique Marseille 🇫🇷
+DESCRIPTION:Початок: 20:30 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990420-bologna-olympique-marseille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990420T183000Z
+DTEND:19990420T201500Z
+SUMMARY:Bologna 1-1 Olympique Marseille
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-zenit-saint-petersburg-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | ✈️ 
+ | Zenit Saint Petersburg
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-zenit-saint-petersburg-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T160000Z
+DTEND:19990916T174500Z
+SUMMARY:Zenit Saint Petersburg 0-3 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-bologna-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:BOLOGNA | Ліга Європи | Перший раунд | 🏟️
+  | Zenit Saint Petersburg
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-bologna-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T150000Z
+DTEND:19990930T164500Z
+SUMMARY:Bologna 2-2 Zenit Saint Petersburg
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-rsc-anderlecht-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991021
+DTEND;VALUE=DATE:19991022
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | ✈️ 
+ | RSC Anderlecht 🇧🇪
+DESCRIPTION:Початок: 20:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-rsc-anderlecht-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991021T180000Z
+DTEND:19991021T194500Z
+SUMMARY:RSC Anderlecht 2-1 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991102-bologna-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991102
+DTEND;VALUE=DATE:19991103
+SUMMARY:BOLOGNA | Ліга Європи | Другий раунд | 🏟️
+  | RSC Anderlecht 🇧🇪
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991102-bologna-rsc-anderlecht@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991102T170000Z
+DTEND:19991102T184500Z
+SUMMARY:Bologna 3-0 RSC Anderlecht
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991123-bologna-galatasaray-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991123
+DTEND;VALUE=DATE:19991124
+SUMMARY:BOLOGNA | Ліга Європи | Третій раунд | 🏟️
+  | Galatasaray 🇹🇷
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991123-bologna-galatasaray@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991123T170000Z
+DTEND:19991123T184500Z
+SUMMARY:Bologna 1-1 Galatasaray
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991209-galatasaray-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991209
+DTEND;VALUE=DATE:19991210
+SUMMARY:BOLOGNA | Ліга Європи | Третій раунд | ✈️ 
+ | Galatasaray 🇹🇷
+DESCRIPTION:Початок: 18:00 (Europe/Madrid) · Ліга Європи 
+ УЄФА\nСтадіон: Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991209-galatasaray-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991209T170000Z
+DTEND:19991209T184500Z
+SUMMARY:Galatasaray 2-1 Bologna
+DESCRIPTION:Ліга Європи УЄФА
+LOCATION:Ali Sami Yen Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20101027-bologna-modena-dia@sportcal
@@ -9675,7 +10207,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-aston-villa-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
 SUMMARY:BOLOGNA | Ліга Європи | Т1 | ✈️ | Aston Villa 🇬
@@ -9685,7 +10217,7 @@ DESCRIPTION:Початок: 22:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-aston-villa-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250925T200000Z
 DTEND:20250925T214500Z
 SUMMARY:Aston Villa 1-0 Bologna
@@ -9712,7 +10244,7 @@ LOCATION:Stadio Via del Mare-Ettore Giardiniero\, Lecce
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-bologna-sc-freiburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:BOLOGNA | Ліга Європи | Т2 | 🏟️ | SC Freiburg 🇩
@@ -9722,7 +10254,7 @@ DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-bologna-sc-freiburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251002T164500Z
 DTEND:20251002T183000Z
 SUMMARY:Bologna 1-1 SC Freiburg
@@ -9767,7 +10299,7 @@ LOCATION:Unipol Domus\, Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fcsb-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:BOLOGNA | Ліга Європи | Т3 | ✈️ | FCSB
@@ -9776,7 +10308,7 @@ DESCRIPTION:Початок: 17:45 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-fcsb-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251023T154500Z
 DTEND:20251023T173000Z
 SUMMARY:FCSB 1-2 Bologna
@@ -9839,7 +10371,7 @@ LOCATION:Stadio Ennio Tardini\, Parma
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-bologna-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:BOLOGNA | Ліга Європи | Т4 | 🏟️ | SK Brann 🇳🇴
@@ -9848,7 +10380,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-bologna-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Bologna 0-0 SK Brann
@@ -9893,7 +10425,7 @@ LOCATION:Bluenergy Stadium\, Udine
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-bologna-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:BOLOGNA | Ліга Європи | Т5 | 🏟️ | RB Salzburg 🇦
@@ -9903,7 +10435,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-bologna-rb-salzburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251127T200000Z
 DTEND:20251127T214500Z
 SUMMARY:Bologna 4-1 RB Salzburg
@@ -9967,7 +10499,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-celta-de-vigo-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:BOLOGNA | Ліга Європи | Т6 | ✈️ | Celta de Vigo 🇪
@@ -9977,7 +10509,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-celta-de-vigo-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251211T200000Z
 DTEND:20251211T214500Z
 SUMMARY:Celta de Vigo 1-2 Bologna
@@ -10150,7 +10682,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-bologna-celtic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:BOLOGNA | Ліга Європи | Т7 | 🏟️ | Celtic 🇬🇧
@@ -10159,7 +10691,7 @@ DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-bologna-celtic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260122T174500Z
 DTEND:20260122T193000Z
 SUMMARY:Bologna 2-2 Celtic
@@ -10186,7 +10718,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-maccabi-tel-aviv-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:BOLOGNA | Ліга Європи | Т8 | ✈️ | Maccabi Tel Aviv 
@@ -10196,7 +10728,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-maccabi-tel-aviv-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260129T200000Z
 DTEND:20260129T214500Z
 SUMMARY:Maccabi Tel Aviv 0-3 Bologna
@@ -10278,7 +10810,7 @@ LOCATION:Stadio Olimpico Grande Torino\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-sk-brann-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:BOLOGNA | Ліга Європи | Плей-оф | ✈️ | SK Brann
@@ -10288,7 +10820,7 @@ DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-sk-brann-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260219T174500Z
 DTEND:20260219T193000Z
 SUMMARY:SK Brann 0-1 Bologna
@@ -10315,7 +10847,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-bologna-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:BOLOGNA | Ліга Європи | Плей-оф | 🏟️ | SK Bran
@@ -10325,7 +10857,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-bologna-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260226T200000Z
 DTEND:20260226T214500Z
 SUMMARY:Bologna 1-0 SK Brann
@@ -10370,7 +10902,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-bologna-as-roma-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:BOLOGNA | Ліга Європи | 1/8 фіналу | 🏟️ | AS R
@@ -10380,7 +10912,7 @@ DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-bologna-as-roma@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260312T174500Z
 DTEND:20260312T193000Z
 SUMMARY:Bologna 1-1 AS Roma
@@ -10407,7 +10939,7 @@ LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260319-as-roma-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:BOLOGNA | Ліга Європи | 1/8 фіналу | ✈️ | AS Ro
@@ -10417,7 +10949,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260319-as-roma-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260319T200000Z
 DTEND:20260319T214500Z
 SUMMARY:AS Roma 3-4 Bologna
@@ -10462,7 +10994,7 @@ LOCATION:Stadio Giovanni Zini\, Bolzano
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260409-bologna-aston-villa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260409
 DTEND;VALUE=DATE:20260410
 SUMMARY:BOLOGNA | Ліга Європи | Чвертьфінали | 🏟
@@ -10472,7 +11004,7 @@ DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260409-bologna-aston-villa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260409T190000Z
 DTEND:20260409T204500Z
 SUMMARY:Bologna 1-3 Aston Villa
@@ -10499,7 +11031,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260416-aston-villa-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260416
 DTEND;VALUE=DATE:20260417
 SUMMARY:BOLOGNA | Ліга Європи | Чвертьфінали | ✈️
@@ -10509,7 +11041,7 @@ DESCRIPTION:Початок: 22:00 (Europe/Madrid) · Ліга Європи
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260416-aston-villa-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260416T200000Z
 DTEND:20260416T214500Z
 SUMMARY:Aston Villa 4-0 Bologna
