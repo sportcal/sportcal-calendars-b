@@ -3,120 +3,120 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Espanyol Women · لیگ قهرمانان زنان اروپا
+X-WR-CALNAME:Espanyol · لیگ قهرمانان زنان اروپا
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:ESPANYOL WOMEN | لیگ قهرمانان زنان اروپا | دو
- ر انتخابی اول | ✈️ | Hibernian
+SUMMARY:ESPANYOL | لیگ قهرمانان زنان اروپا | دور ا
+ نتخابی اول | ✈️ | Hibernian
 DESCRIPTION:لیگ قهرمانان زنان اروپا\nورزشگاه: Al
  mondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:Hibernian 1-4 Espanyol Women
+SUMMARY:Hibernian 1-4 Espanyol
 DESCRIPTION:لیگ قهرمانان زنان اروپا
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:ESPANYOL WOMEN | لیگ قهرمانان زنان اروپا | دو
- ر انتخابی اول | ✈️ | Juvisy
+SUMMARY:ESPANYOL | لیگ قهرمانان زنان اروپا | دور ا
+ نتخابی اول | ✈️ | Juvisy
 DESCRIPTION:لیگ قهرمانان زنان اروپا\nورزشگاه: Al
  mondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:Juvisy 0-1 Espanyol Women
+SUMMARY:Juvisy 0-1 Espanyol
 DESCRIPTION:لیگ قهرمانان زنان اروپا
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:ESPANYOL WOMEN | لیگ قهرمانان زنان اروپا | دو
- ر انتخابی اول | 🏟️ | KÍ Klaksvík
+SUMMARY:ESPANYOL | لیگ قهرمانان زنان اروپا | دور ا
+ نتخابی اول | 🏟️ | KÍ Klaksvík
 DESCRIPTION:لیگ قهرمانان زنان اروپا\nورزشگاه: Pr
  estonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:Espanyol Women 7-0 KÍ Klaksvík
+SUMMARY:Espanyol 7-0 KÍ Klaksvík
 DESCRIPTION:لیگ قهرمانان زنان اروپا
 LOCATION:Prestonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:ESPANYOL WOMEN | لیگ قهرمانان زنان اروپا | دو
- ر انتخابی دوم | ✈️ | Kolbotn
+SUMMARY:ESPANYOL | لیگ قهرمانان زنان اروپا | دور ا
+ نتخابی دوم | ✈️ | Kolbotn
 DESCRIPTION:لیگ قهرمانان زنان اروپا\nورزشگاه: So
  fiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:Kolbotn 4-2 Espanyol Women
+SUMMARY:Kolbotn 4-2 Espanyol
 DESCRIPTION:لیگ قهرمانان زنان اروپا
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:ESPANYOL WOMEN | لیگ قهرمانان زنان اروپا | دو
- ر انتخابی دوم | ✈️ | Umeå
+SUMMARY:ESPANYOL | لیگ قهرمانان زنان اروپا | دور ا
+ نتخابی دوم | ✈️ | Umeå
 DESCRIPTION:لیگ قهرمانان زنان اروپا\nورزشگاه: So
  fiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:Umeå 3-0 Espanyol Women
+SUMMARY:Umeå 3-0 Espanyol
 DESCRIPTION:لیگ قهرمانان زنان اروپا
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:ESPANYOL WOMEN | لیگ قهرمانان زنان اروپا | دو
- ر انتخابی دوم | 🏟️ | Lehenda-Cheksil
+SUMMARY:ESPANYOL | لیگ قهرمانان زنان اروپا | دور ا
+ نتخابی دوم | 🏟️ | Lehenda-Cheksil
 DESCRIPTION:لیگ قهرمانان زنان اروپا\nورزشگاه: As
  kim kunstgress\, Askim
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:Espanyol Women 5-0 Lehenda-Cheksil
+SUMMARY:Espanyol 5-0 Lehenda-Cheksil
 DESCRIPTION:لیگ قهرمانان زنان اروپا
 LOCATION:Askim kunstgress\, Askim
 END:VEVENT

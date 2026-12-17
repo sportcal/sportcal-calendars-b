@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sydney FC · Παγκόσμιο Κύπελλο Συλλόγω
+ ν
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20051212-sydney-fc-saprissa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051212
+DTEND;VALUE=DATE:20051213
+SUMMARY:SYDNEY FC | Παγκόσμιο Κύπελλο Συλλόγων | Π
+ ροημιτελικοί | 🏟️ | Saprissa
+DESCRIPTION:Έναρξη: 11:20 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051212-sydney-fc-saprissa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051212T102000Z
+DTEND:20051212T120500Z
+SUMMARY:Sydney FC 0-1 Saprissa
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051216-al-ahly-sydney-fc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051216
+DTEND;VALUE=DATE:20051217
+SUMMARY:SYDNEY FC | Παγκόσμιο Κύπελλο Συλλόγων | Ma
+ tch for fifth place | ✈️ | Al Ahly
+DESCRIPTION:Έναρξη: 11:20 (Europe/Madrid) · Παγκόσμιο Κύ
+ πελλο Συλλόγων ΦΙΦΑ\nΣτάδιο: Olympic Stadium\, Toky
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051216-al-ahly-sydney-fc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051216T102000Z
+DTEND:20051216T120500Z
+SUMMARY:Al Ahly 1-2 Sydney FC
+DESCRIPTION:Παγκόσμιο Κύπελλο Συλλόγων ΦΙΦΑ
+LOCATION:Olympic Stadium\, Tokyo
+END:VEVENT
+END:VCALENDAR

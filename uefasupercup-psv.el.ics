@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PSV · Σούπερ Καπ ΟΥΕΦΑ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19890201-mechelen-psv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890201
+DTEND;VALUE=DATE:19890202
+SUMMARY:PSV | Σούπερ Καπ ΟΥΕΦΑ | Τελικός - Πρώτο
+ ς αγώνας | ✈️ | Mechelen
+DESCRIPTION:Σούπερ Καπ ΟΥΕΦΑ\nΣτάδιο: Argosstadion Acht
+ er de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890201-mechelen-psv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890201
+DTEND;VALUE=DATE:19890202
+SUMMARY:Mechelen 3-0 PSV
+DESCRIPTION:Σούπερ Καπ ΟΥΕΦΑ
+LOCATION:Argosstadion Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890208-psv-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890208
+DTEND;VALUE=DATE:19890209
+SUMMARY:PSV | Σούπερ Καπ ΟΥΕΦΑ | Τελικός - Επανα
+ ληπτικός αγώνας | 🏟️ | Mechelen
+DESCRIPTION:Σούπερ Καπ ΟΥΕΦΑ\nΣτάδιο: Philips Stadion\,
+  Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890208-psv-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890208
+DTEND;VALUE=DATE:19890209
+SUMMARY:PSV 1-0 Mechelen
+DESCRIPTION:Σούπερ Καπ ΟΥΕΦΑ
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+END:VCALENDAR
