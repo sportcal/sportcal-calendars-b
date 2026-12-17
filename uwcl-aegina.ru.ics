@@ -1,0 +1,239 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aegina · ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030821-bobruichanka-bobruisk-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Второй 
+ квалификационный раунд | ✈️ | Bobruichanka Bobrui
+ sk
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Spartak Stadium\, Shklow
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-bobruichanka-bobruisk-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:Bobruichanka Bobruisk 2-3 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Spartak Stadium\, Shklow
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-aegina-schwerzenbach-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Второй 
+ квалификационный раунд | 🏟️ | Schwerzenbach
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-aegina-schwerzenbach@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:Aegina 4-4 Schwerzenbach
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-gomrukcu-baku-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Второй 
+ квалификационный раунд | ✈️ | Gömrükçü Baku
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-gomrukcu-baku-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:Gömrükçü Baku 3-0 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-aegina-paok-ledra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | PAOK Ledra
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Koševo City Stadium\, Koševo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-aegina-paok-ledra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:Aegina 7-0 PAOK Ledra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Koševo City Stadium\, Koševo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-sfk-2000-sarajevo-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | SFK 2000 Sarajevo
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Koševo City Stadium\, Koševo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-sfk-2000-sarajevo-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:SFK 2000 Sarajevo 0-2 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Koševo City Stadium\, Koševo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-aegina-zuchwil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | Zuchwil
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Koševo City Stadium\, Koševo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-aegina-zuchwil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:Aegina 1-0 Zuchwil
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Koševo City Stadium\, Koševo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040914-djurgarden-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Второй 
+ квалификационный раунд | ✈️ | Djurgården
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040914-djurgarden-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:Djurgården 5-0 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040916-aegina-arsenal-women-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Второй 
+ квалификационный раунд | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040916-aegina-arsenal-women@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:Aegina 1-7 Arsenal
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040918-athletic-club-neskak-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040918
+DTEND;VALUE=DATE:20040919
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Второй 
+ квалификационный раунд | ✈️ | Athletic Club Neska
+ k
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Älvsjö IP\, Älvsjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040918-athletic-club-neskak-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040918
+DTEND;VALUE=DATE:20040919
+SUMMARY:Athletic Club Neskak 5-1 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Älvsjö IP\, Älvsjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-aegina-mtk-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | MTK
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Struma Stadium\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-aegina-mtk@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:Aegina 2-2 MTK
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Struma Stadium\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-aegina-nsa-sofia-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | NSA Sofia
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stadion Hristo Botev\, Blagoevgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-aegina-nsa-sofia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:Aegina 1-3 NSA Sofia
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stadion Hristo Botev\, Blagoevgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-alma-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:AEGINA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Alma
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Struma Stadium\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-alma-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:Alma 2-3 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Struma Stadium\, Simitli
+END:VEVENT
+END:VCALENDAR

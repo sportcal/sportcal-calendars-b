@@ -8,8 +8,320 @@ X-WR-CALNAME:Zvezda-2005 Perm · ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩ
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:uwcl-20080904-zvezda-2005-perm-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080904
+DTEND;VALUE=DATE:20080905
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Πρώτος γύρος πρόκρισης | 🏟️ | Gintra
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Savivaldybė Stadium\, Ši
+ auliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-zvezda-2005-perm-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080904T150000Z
+DTEND:20080904T164500Z
+SUMMARY:Zvezda-2005 Perm 8-0 Gintra
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-zvezda-2005-perm-ki-klaksvik-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080906
+DTEND;VALUE=DATE:20080907
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Πρώτος γύρος πρόκρισης | 🏟️ | KÍ Klaksvík
+DESCRIPTION:Έναρξη: 13:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Savivaldybė Stadium\, Ši
+ auliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-zvezda-2005-perm-ki-klaksvik@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080906T110000Z
+DTEND:20080906T124500Z
+SUMMARY:Zvezda-2005 Perm 8-0 KÍ Klaksvík
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-femina-budapest-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080909
+DTEND;VALUE=DATE:20080910
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Πρώτος γύρος πρόκρισης | ✈️ | Femina Budapest
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Aukštaitija Stadium\, Pan
+ evėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-femina-budapest-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080909T130000Z
+DTEND:20080909T144500Z
+SUMMARY:Femina Budapest 0-1 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081009-1-ffc-frankfurt-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20081009
+DTEND;VALUE=DATE:20081010
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Δεύτερος γύρος πρόκρισης | ✈️ | 1. FFC Frankfurt
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Marienlyst Stadion\, Dramm
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081009-1-ffc-frankfurt-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20081009T130000Z
+DTEND:20081009T144500Z
+SUMMARY:1. FFC Frankfurt 0-1 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081011-zvezda-2005-perm-glasgow-city-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20081011
+DTEND;VALUE=DATE:20081012
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Δεύτερος γύρος πρόκρισης | 🏟️ | Glasgow City
+DESCRIPTION:Έναρξη: 19:30 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Marienlyst Stadion\, Dramm
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081011-zvezda-2005-perm-glasgow-city@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20081011T173000Z
+DTEND:20081011T191500Z
+SUMMARY:Zvezda-2005 Perm 1-0 Glasgow City
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081014-r-a-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20081014
+DTEND;VALUE=DATE:20081015
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Δεύτερος γύρος πρόκρισης | ✈️ | Røa
+DESCRIPTION:Έναρξη: 16:30 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Marienlyst Stadion\, Dramm
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081014-r-a-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20081014T143000Z
+DTEND:20081014T161500Z
+SUMMARY:Røa 1-3 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081105-br-ndby-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20081105
+DTEND;VALUE=DATE:20081106
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Προημιτελικοί | ✈️ | Brøndby
+DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Brøndby Stadium\, Brøndb
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081105-br-ndby-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20081105T170000Z
+DTEND:20081105T184500Z
+SUMMARY:Brøndby 2-4 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Brøndby Stadium\, Brøndby
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081113-zvezda-2005-perm-br-ndby-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20081113
+DTEND;VALUE=DATE:20081114
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Προημιτελικοί | 🏟️ | Brøndby
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20081113-zvezda-2005-perm-br-ndby@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20081113T150000Z
+DTEND:20081113T164500Z
+SUMMARY:Zvezda-2005 Perm 3-1 Brøndby
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090329-zvezda-2005-perm-umea-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090329
+DTEND;VALUE=DATE:20090330
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Ημιτελικοί | 🏟️ | Umeå
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090329-zvezda-2005-perm-umea@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090329T150000Z
+DTEND:20090329T164500Z
+SUMMARY:Zvezda-2005 Perm 2-0 Umeå
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090405-umea-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090405
+DTEND;VALUE=DATE:20090406
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Ημιτελικοί | ✈️ | Umeå
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Gammliavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090405-umea-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090405T130000Z
+DTEND:20090405T144500Z
+SUMMARY:Umeå 2-2 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Gammliavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090516-zvezda-2005-perm-fcr-2001-duisburg-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090516
+DTEND;VALUE=DATE:20090517
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Τελικός | 🏟️ | FCR 2001 Duisburg
+DESCRIPTION:Έναρξη: 18:45 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090516-zvezda-2005-perm-fcr-2001-duisburg@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090516T164500Z
+DTEND:20090516T183000Z
+SUMMARY:Zvezda-2005 Perm 0-6 FCR 2001 Duisburg
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090522-fcr-2001-duisburg-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090522
+DTEND;VALUE=DATE:20090523
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Τελικός | ✈️ | FCR 2001 Duisburg
+DESCRIPTION:Έναρξη: 20:30 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: MSV-Arena\,\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090522-fcr-2001-duisburg-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090522T183000Z
+DTEND:20090522T201500Z
+SUMMARY:FCR 2001 Duisburg 1-1 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:MSV-Arena\,\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090930-sfk-2000-sarajevo-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090930
+DTEND;VALUE=DATE:20091001
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Φάση των 32 | ✈️ | SFK 2000 Sarajevo
+DESCRIPTION:Έναρξη: 17:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Stadion Grbavica\, Sarajev
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090930-sfk-2000-sarajevo-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090930T150000Z
+DTEND:20090930T164500Z
+SUMMARY:SFK 2000 Sarajevo 0-3 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20091007-zvezda-2005-perm-sfk-2000-sarajevo-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20091007
+DTEND;VALUE=DATE:20091008
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Φάση των 32 | 🏟️ | SFK 2000 Sarajevo
+DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Zvezda Stadium\, Perm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20091007-zvezda-2005-perm-sfk-2000-sarajevo@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20091007T140000Z
+DTEND:20091007T154500Z
+SUMMARY:Zvezda-2005 Perm 5-0 SFK 2000 Sarajevo
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Zvezda Stadium\, Perm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20091104-r-a-zvezda-2005-perm-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20091104
+DTEND;VALUE=DATE:20091105
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Φάση των 16 | ✈️ | Røa
+DESCRIPTION:Έναρξη: 14:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Roa Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20091104-r-a-zvezda-2005-perm@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20091104T130000Z
+DTEND:20091104T144500Z
+SUMMARY:Røa 0-0 Zvezda-2005 Perm
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Roa Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20091111-zvezda-2005-perm-r-a-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20091111
+DTEND;VALUE=DATE:20091112
+SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
+ Φάση των 16 | 🏟️ | Røa
+DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
+ γκ Γυναικών ΟΥΕΦΑ\nΣτάδιο: Zvezda Stadium\, Perm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20091111-zvezda-2005-perm-r-a@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20091111T140000Z
+DTEND:20091111T154500Z
+SUMMARY:Zvezda-2005 Perm 1-1 Røa
+DESCRIPTION:Τσάμπιονς Λιγκ Γυναικών ΟΥΕΦΑ
+LOCATION:Zvezda Stadium\, Perm
+END:VEVENT
+BEGIN:VEVENT
 UID:uwcl-20100922-apollon-ladies-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20100922
 DTEND;VALUE=DATE:20100923
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -19,7 +331,7 @@ DESCRIPTION:Έναρξη: 16:45 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20100922-apollon-ladies-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20100922T144500Z
 DTEND:20100922T163000Z
 SUMMARY:Apollon Ladies 1-2 Zvezda-2005 Perm
@@ -28,7 +340,7 @@ LOCATION:Tsirio Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20101013-zvezda-2005-perm-apollon-ladies-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20101013
 DTEND;VALUE=DATE:20101014
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -38,7 +350,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20101013-zvezda-2005-perm-apollon-ladies@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20101013T140000Z
 DTEND:20101013T154500Z
 SUMMARY:Zvezda-2005 Perm 2-1 Apollon Ladies
@@ -47,7 +359,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20101103-r-a-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20101103
 DTEND;VALUE=DATE:20101104
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -57,7 +369,7 @@ DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20101103-r-a-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20101103T133000Z
 DTEND:20101103T151500Z
 SUMMARY:Røa 1-1 Zvezda-2005 Perm
@@ -66,7 +378,7 @@ LOCATION:Røa Stadium\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20101110-zvezda-2005-perm-r-a-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -76,7 +388,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20101110-zvezda-2005-perm-r-a@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20101110T140000Z
 DTEND:20101110T154500Z
 SUMMARY:Zvezda-2005 Perm 4-0 Røa
@@ -85,7 +397,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20110317-zvezda-2005-perm-olympique-lyon-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20110317
 DTEND;VALUE=DATE:20110318
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -95,7 +407,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20110317-zvezda-2005-perm-olympique-lyon-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20110317T140000Z
 DTEND:20110317T154500Z
 SUMMARY:Zvezda-2005 Perm 0-0 OL Lyonnes
@@ -104,7 +416,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20110323-olympique-lyon-women-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20110323
 DTEND;VALUE=DATE:20110324
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -114,7 +426,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20110323-olympique-lyon-women-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20110323T180000Z
 DTEND:20110323T194500Z
 SUMMARY:OL Lyonnes 1-0 Zvezda-2005 Perm
@@ -123,7 +435,7 @@ LOCATION:Stade de Gerland\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141008-stjarnan-women-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141008
 DTEND;VALUE=DATE:20141009
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -134,7 +446,7 @@ DESCRIPTION:Έναρξη: 22:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141008-stjarnan-women-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141008T200000Z
 DTEND:20141008T214500Z
 SUMMARY:Stjarnan 2-5 Zvezda-2005 Perm
@@ -143,7 +455,7 @@ LOCATION:Stjörnuvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141016-zvezda-2005-perm-stjarnan-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141016
 DTEND;VALUE=DATE:20141017
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -153,7 +465,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141016-zvezda-2005-perm-stjarnan-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141016T130000Z
 DTEND:20141016T144500Z
 SUMMARY:Zvezda-2005 Perm 3-1 Stjarnan
@@ -162,7 +474,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141108-linkoping-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141108
 DTEND;VALUE=DATE:20141109
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -173,7 +485,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141108-linkoping-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141108T140000Z
 DTEND:20141108T154500Z
 SUMMARY:Linköping 5-0 Zvezda-2005 Perm
@@ -182,7 +494,7 @@ LOCATION:Linköping Arena\, Linköping
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141113-zvezda-2005-perm-linkoping-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141113
 DTEND;VALUE=DATE:20141114
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -192,7 +504,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141113-zvezda-2005-perm-linkoping@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141113T140000Z
 DTEND:20141113T154500Z
 SUMMARY:Zvezda-2005 Perm 3-0 Linköping
@@ -201,7 +513,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151007-stjarnan-women-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20151007
 DTEND;VALUE=DATE:20151008
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -212,7 +524,7 @@ DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151007-stjarnan-women-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20151007T190000Z
 DTEND:20151007T204500Z
 SUMMARY:Stjarnan 1-3 Zvezda-2005 Perm
@@ -221,7 +533,7 @@ LOCATION:Stjörnuvöllur\, Garðabær
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151015-zvezda-2005-perm-stjarnan-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20151015
 DTEND;VALUE=DATE:20151016
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -231,7 +543,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151015-zvezda-2005-perm-stjarnan-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20151015T140000Z
 DTEND:20151015T154500Z
 SUMMARY:Zvezda-2005 Perm 3-1 Stjarnan
@@ -240,7 +552,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151112-slavia-prague-women-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20151112
 DTEND;VALUE=DATE:20151113
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -250,7 +562,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151112-slavia-prague-women-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20151112T173000Z
 DTEND:20151112T191500Z
 SUMMARY:Slavia Praha 2-1 Zvezda-2005 Perm
@@ -259,7 +571,7 @@ LOCATION:Eden Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151119-zvezda-2005-perm-slavia-prague-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20151119
 DTEND;VALUE=DATE:20151120
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -269,7 +581,7 @@ DESCRIPTION:Έναρξη: 15:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20151119-zvezda-2005-perm-slavia-prague-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20151119T140000Z
 DTEND:20151119T154500Z
 SUMMARY:Zvezda-2005 Perm 0-0 Slavia Praha
@@ -278,7 +590,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161006-manchester-city-women-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20161006
 DTEND;VALUE=DATE:20161007
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -289,7 +601,7 @@ DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161006-manchester-city-women-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20161006T180000Z
 DTEND:20161006T194500Z
 SUMMARY:Manchester City 2-0 Zvezda-2005 Perm
@@ -298,7 +610,7 @@ LOCATION:Academy Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161012-zvezda-2005-perm-manchester-city-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20161012
 DTEND;VALUE=DATE:20161013
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -308,7 +620,7 @@ DESCRIPTION:Έναρξη: 16:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20161012-zvezda-2005-perm-manchester-city-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20161012T140000Z
 DTEND:20161012T154500Z
 SUMMARY:Zvezda-2005 Perm 0-4 Manchester City
@@ -317,7 +629,7 @@ LOCATION:Zvezda Stadium\, Perm
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171004-montpellier-women-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20171004
 DTEND;VALUE=DATE:20171005
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -328,7 +640,7 @@ DESCRIPTION:Έναρξη: 20:45 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171004-montpellier-women-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20171004T184500Z
 DTEND:20171004T203000Z
 SUMMARY:Montpellier HSC 0-1 Zvezda-2005 Perm
@@ -337,7 +649,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171011-zvezda-2005-perm-montpellier-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20171011
 DTEND;VALUE=DATE:20171012
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -347,7 +659,7 @@ DESCRIPTION:Έναρξη: 18:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171011-zvezda-2005-perm-montpellier-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20171011T160000Z
 DTEND:20171011T174500Z
 SUMMARY:Zvezda-2005 Perm 0-2 Montpellier HSC
@@ -356,7 +668,7 @@ LOCATION:Sapsan Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180913-lsk-kvinner-zvezda-2005-perm-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20180913
 DTEND;VALUE=DATE:20180914
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -367,7 +679,7 @@ DESCRIPTION:Έναρξη: 19:00 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180913-lsk-kvinner-zvezda-2005-perm@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20180913T170000Z
 DTEND:20180913T184500Z
 SUMMARY:LSK Kvinner 3-0 Zvezda-2005 Perm
@@ -376,7 +688,7 @@ LOCATION:Jessheim Stadion\, Jessheim
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180927-zvezda-2005-perm-lsk-kvinner-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20180927
 DTEND;VALUE=DATE:20180928
 SUMMARY:ZVEZDA-2005 PERM | ΤΣΑΜΠΙΟΝΣ ΛΙΓΚ ΓΥΝΑΙΚΩΝ | 
@@ -386,7 +698,7 @@ DESCRIPTION:Έναρξη: 18:30 (Europe/Madrid) · Τσάμπιονς Λι
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180927-zvezda-2005-perm-lsk-kvinner@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20180927T163000Z
 DTEND:20180927T181500Z
 SUMMARY:Zvezda-2005 Perm 0-1 LSK Kvinner

@@ -1,0 +1,310 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Athletic Club Neskak · ЖЕНСКАЯ ЛИГА ЧЕМПИОН
+ ОВ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030821-athletic-club-neskak-neulengbach-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Второй квалификационный раунд | 🏟️ | Neul
+ engbach
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Estadio Urbieta\, Guernica
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-athletic-club-neskak-neulengbach@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:Athletic Club Neskak 2-0 Neulengbach
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Estadio Urbieta\, Guernica
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-1-de-dezembro-athletic-club-neskak-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Второй квалификационный раунд | ✈️ | 1.º 
+ de Dezembro
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Las Llanas Stadium\, Sestao
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-1-de-dezembro-athletic-club-neskak@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:1.º de Dezembro 2-5 Athletic Club Neskak
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Las Llanas Stadium\, Sestao
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-athletic-club-neskak-1-ffc-frankfurt-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Второй квалификационный раунд | 🏟️ | 1. F
+ FC Frankfurt
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-athletic-club-neskak-1-ffc-frankfurt@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:Athletic Club Neskak 1-8 1. FFC Frankfurt
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-athletic-club-neskak-newtownabbey-strikers-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | 🏟️ | Newt
+ ownabbey Strikers
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stadionul Mihai Adam\, Câmpia Turzii
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-athletic-club-neskak-newtownabbey-strikers@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:Athletic Club Neskak 10-3 Newtownabbey Strikers
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stadionul Mihai Adam\, Câmpia Turzii
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-athletic-club-neskak-maccabi-holon-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | 🏟️ | Macc
+ abi Holon
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stadionul Mihai Adam\, Câmpia Turzii
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-athletic-club-neskak-maccabi-holon@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:Athletic Club Neskak 1-1 Maccabi Holon
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stadionul Mihai Adam\, Câmpia Turzii
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-cff-clujana-athletic-club-neskak-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | ✈️ | CFF C
+ lujana
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stadionul Mihai Adam\, Câmpia Turzii
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-cff-clujana-athletic-club-neskak@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:CFF Clujana 0-5 Athletic Club Neskak
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stadionul Mihai Adam\, Câmpia Turzii
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040914-arsenal-women-athletic-club-neskak-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Второй квалификационный раунд | ✈️ | Arsen
+ al 🇬🇧
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040914-arsenal-women-athletic-club-neskak@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040914
+DTEND;VALUE=DATE:20040915
+SUMMARY:Arsenal 2-2 Athletic Club Neskak
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040916-djurgarden-athletic-club-neskak-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Второй квалификационный раунд | ✈️ | Djurg
+ ården
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040916-djurgarden-athletic-club-neskak@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:Djurgården 3-2 Athletic Club Neskak
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stockholm Arena\, Stockholm
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040918-athletic-club-neskak-aegina-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040918
+DTEND;VALUE=DATE:20040919
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Второй квалификационный раунд | 🏟️ | Aegi
+ na
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Älvsjö IP\, Älvsjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040918-athletic-club-neskak-aegina@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040918
+DTEND;VALUE=DATE:20040919
+SUMMARY:Athletic Club Neskak 5-1 Aegina
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Älvsjö IP\, Älvsjö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-athletic-club-neskak-glasgow-city-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | 🏟️ | Glas
+ gow City
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Sportpark Saestum\, Zeist
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-athletic-club-neskak-glasgow-city@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:Athletic Club Neskak 6-2 Glasgow City
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Sportpark Saestum\, Zeist
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-athletic-club-neskak-rapide-wezemaal-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | 🏟️ | Rapi
+ de Wezemaal
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Sportpark Saestum\, Zeist
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-athletic-club-neskak-rapide-wezemaal@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:Athletic Club Neskak 3-0 Rapide Wezemaal
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Sportpark Saestum\, Zeist
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-saestum-athletic-club-neskak-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | ✈️ | Saest
+ um
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Sportpark Saestum\, Zeist
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-saestum-athletic-club-neskak@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:Saestum 1-1 Athletic Club Neskak
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Sportpark Saestum\, Zeist
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-athletic-club-neskak-znk-krka-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | 🏟️ | ŽNK
+  Krka
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-athletic-club-neskak-znk-krka@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:Athletic Club Neskak 4-0 ŽNK Krka
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-athletic-club-neskak-birkirkara-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | 🏟️ | Birk
+ irkara
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-athletic-club-neskak-birkirkara@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:Athletic Club Neskak 16-0 Birkirkara
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-bardolino-athletic-club-neskak-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:ATHLETIC CLUB NESKAK | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ |
+  Первый квалификационный раунд | ✈️ | Bardo
+ lino
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Šiška Sports Park\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-bardolino-athletic-club-neskak@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:Bardolino 1-0 Athletic Club Neskak
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Šiška Sports Park\, Ljubljana
+END:VEVENT
+END:VCALENDAR

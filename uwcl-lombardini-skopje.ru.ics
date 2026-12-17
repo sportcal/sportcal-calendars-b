@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lombardini Skopje · ЖЕНСКАЯ ЛИГА ЧЕМПИОНО
+ В
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030715-lombardini-skopje-ziar-nad-hronom-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030715
+DTEND;VALUE=DATE:20030716
+SUMMARY:LOMBARDINI SKOPJE | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | П
+ ервый квалификационный раунд | 🏟️ | Žiar n
+ ad Hronom
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030715-lombardini-skopje-ziar-nad-hronom@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030715
+DTEND;VALUE=DATE:20030716
+SUMMARY:Lombardini Skopje 1-12 Žiar nad Hronom
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030717-lombardini-skopje-paok-ledra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030717
+DTEND;VALUE=DATE:20030718
+SUMMARY:LOMBARDINI SKOPJE | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | П
+ ервый квалификационный раунд | 🏟️ | PAOK Le
+ dra
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030717-lombardini-skopje-paok-ledra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030717
+DTEND;VALUE=DATE:20030718
+SUMMARY:Lombardini Skopje 5-0 PAOK Ledra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030719-lombardini-skopje-neulengbach-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:LOMBARDINI SKOPJE | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | П
+ ервый квалификационный раунд | 🏟️ | Neuleng
+ bach
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030719-lombardini-skopje-neulengbach@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:Lombardini Skopje 0-7 Neulengbach
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Gradska Plaža Stadium\, Struga
+END:VEVENT
+END:VCALENDAR

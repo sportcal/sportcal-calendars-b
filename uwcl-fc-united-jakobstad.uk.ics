@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC United Jakobstad · ЖІНОЧА ЛІГА ЧЕМПІОНІ
+ В
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030821-malmo-fc-united-jakobstad-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:FC UNITED JAKOBSTAD | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Д
+ ругий кваліфікаційний раунд | ✈️ | Malmö
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА\nСтадіо
+ н: Chernihiv Stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-malmo-fc-united-jakobstad@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:Malmö 3-0 FC United Jakobstad
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Chernihiv Stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-fc-united-jakobstad-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:FC UNITED JAKOBSTAD | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Д
+ ругий кваліфікаційний раунд | 🏟️ | Lehenda-C
+ heksil
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА\nСтадіо
+ н: Tekstylnyk stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-fc-united-jakobstad-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:FC United Jakobstad 0-2 Lehenda-Cheksil
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Tekstylnyk stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-fc-united-jakobstad-maccabi-holon-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:FC UNITED JAKOBSTAD | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Д
+ ругий кваліфікаційний раунд | 🏟️ | Maccabi H
+ olon
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА\nСтадіо
+ н: Spartak Stadium\, Nizhyn
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-fc-united-jakobstad-maccabi-holon@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:FC United Jakobstad 3-1 Maccabi Holon
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Spartak Stadium\, Nizhyn
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-fc-united-jakobstad-parnu-jk-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:FC UNITED JAKOBSTAD | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | П
+ ерший кваліфікаційний раунд | 🏟️ | Pärnu JK
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА\nСтадіо
+ н: Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-fc-united-jakobstad-parnu-jk@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:FC United Jakobstad 2-0 Pärnu JK
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-valur-women-fc-united-jakobstad-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:FC UNITED JAKOBSTAD | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | П
+ ерший кваліфікаційний раунд | ✈️ | Valur
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА\nСтадіо
+ н: Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-valur-women-fc-united-jakobstad@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:Valur 2-1 FC United Jakobstad
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-fc-united-jakobstad-r-a-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:FC UNITED JAKOBSTAD | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | П
+ ерший кваліфікаційний раунд | 🏟️ | Røa
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА\nСтадіо
+ н: Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-fc-united-jakobstad-r-a@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:FC United Jakobstad 2-3 Røa
+DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
+LOCATION:Jakobstads Centralplan\, Jakobstad
+END:VEVENT
+END:VCALENDAR

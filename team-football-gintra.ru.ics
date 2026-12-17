@@ -7,8 +7,356 @@ X-WR-CALNAME:Gintra · Totes les competicions
 X-WR-CALDESC:Totes les competicions: UWCL\, Women's Europa Cup.
 X-SPORTCAL-COMBINED:uwcl,uweuropacup
 BEGIN:VEVENT
+UID:uwcl-20040720-gomrukcu-baku-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Gömrükçü Baku
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040720-gomrukcu-baku-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040720
+DTEND;VALUE=DATE:20040721
+SUMMARY:Gömrükçü Baku 3-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-energy-voronezh-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Energy Voronezh
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040722-energy-voronezh-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040722
+DTEND;VALUE=DATE:20040723
+SUMMARY:Energy Voronezh 11-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-gintra-skiponjat-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | Skiponjat
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20040724-gintra-skiponjat@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20040724
+DTEND;VALUE=DATE:20040725
+SUMMARY:Gintra 1-0 Skiponjat
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-universitet-vitebsk-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Universitet Vitebsk
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Stadion Pod Lipou\, Roudnice nad Labem
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050809-universitet-vitebsk-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050809
+DTEND;VALUE=DATE:20050810
+SUMMARY:Universitet Vitebsk 2-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Stadion Pod Lipou\, Roudnice nad Labem
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-sparta-prague-women-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Sparta Praha
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Městský stadio\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050811-sparta-prague-women-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050811
+DTEND;VALUE=DATE:20050812
+SUMMARY:Sparta Praha 8-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Městský stadio\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-gintra-cff-clujana-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | CFF Clujana
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Městský stadio\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050813-gintra-cff-clujana@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050813
+DTEND;VALUE=DATE:20050814
+SUMMARY:Gintra 2-2 CFF Clujana
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Městský stadio\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060808-universitet-vitebsk-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060808
+DTEND;VALUE=DATE:20060809
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Universitet Vitebsk
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060808-universitet-vitebsk-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060808
+DTEND;VALUE=DATE:20060809
+SUMMARY:Universitet Vitebsk 1-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060810-gintra-sfk-2000-sarajevo-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060810
+DTEND;VALUE=DATE:20060811
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | SFK 2000 Sarajevo
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060810-gintra-sfk-2000-sarajevo@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060810
+DTEND;VALUE=DATE:20060811
+SUMMARY:Gintra 1-1 SFK 2000 Sarajevo
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060813-fiammamonza-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060813
+DTEND;VALUE=DATE:20060814
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Fiammamonza
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060813-fiammamonza-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060813
+DTEND;VALUE=DATE:20060814
+SUMMARY:Fiammamonza 3-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-everton-women-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Everton
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-everton-women-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:Everton 4-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-gintra-zuchwil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | Zuchwil
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-gintra-zuchwil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:Gintra 0-6 Zuchwil
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-glentoran-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Glentoran
+DESCRIPTION:Женская Лига чемпионов УЕФА\nСтади
+ он: Pakruojis Stadium\, Pakruojis
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-glentoran-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:Glentoran 1-2 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Pakruojis Stadium\, Pakruojis
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-zvezda-2005-perm-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080904
+DTEND;VALUE=DATE:20080905
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | Zvezda-2005 Perm
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Женская Лига 
+ чемпионов УЕФА\nСтадион: Savivaldybė Stadium\, Šiaul
+ iai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-zvezda-2005-perm-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080904T150000Z
+DTEND:20080904T164500Z
+SUMMARY:Zvezda-2005 Perm 8-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-gintra-femina-budapest-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080906
+DTEND;VALUE=DATE:20080907
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | 🏟️ | Femina Budapest
+DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Женская Лига 
+ чемпионов УЕФА\nСтадион: Savivaldybė Stadium\, Šiaul
+ iai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-gintra-femina-budapest@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080906T150000Z
+DTEND:20080906T164500Z
+SUMMARY:Gintra 2-0 Femina Budapest
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-ki-klaksvik-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080909
+DTEND;VALUE=DATE:20080910
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Первый 
+ квалификационный раунд | ✈️ | KÍ Klaksvík
+DESCRIPTION:Начало: 15:00 (Europe/Madrid) · Женская Лига 
+ чемпионов УЕФА\nСтадион: Savivaldybė Stadium\, Šiaul
+ iai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-ki-klaksvik-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080909T130000Z
+DTEND:20080909T144500Z
+SUMMARY:KÍ Klaksvík 2-2 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-gintra-norchi-dinamoeli-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090730
+DTEND;VALUE=DATE:20090731
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Квалиф
+ икационный раунд | 🏟️ | Norchi Dinamoeli
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Женская Лига 
+ чемпионов УЕФА\nСтадион: Savivaldybė Stadium\, Šiaul
+ iai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-gintra-norchi-dinamoeli@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090730T160000Z
+DTEND:20090730T174500Z
+SUMMARY:Gintra 7-1 Norchi Dinamoeli
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-glasgow-city-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090801
+DTEND;VALUE=DATE:20090802
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Квалиф
+ икационный раунд | ✈️ | Glasgow City
+DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Женская Лига 
+ чемпионов УЕФА\nСтадион: Savivaldybė Stadium\, Šiaul
+ iai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-glasgow-city-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090801T160000Z
+DTEND:20090801T174500Z
+SUMMARY:Glasgow City 2-0 Gintra
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-gintra-bayern-munchen-frauen-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090804
+DTEND;VALUE=DATE:20090805
+SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | Квалиф
+ икационный раунд | 🏟️ | Bayern München 🇩🇪
+DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Женская Лига 
+ чемпионов УЕФА\nСтадион: Savivaldybė Stadium\, Šiaul
+ iai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-gintra-bayern-munchen-frauen@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090804T140000Z
+DTEND:20090804T154500Z
+SUMMARY:Gintra 0-8 Bayern München
+DESCRIPTION:Женская Лига чемпионов УЕФА
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
 UID:uwcl-20141008-gintra-sparta-prague-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141008
 DTEND;VALUE=DATE:20141009
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/16 фина
@@ -19,7 +367,7 @@ DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141008-gintra-sparta-prague-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141008T150000Z
 DTEND:20141008T164500Z
 SUMMARY:Gintra 1-1 Sparta Praha
@@ -28,7 +376,7 @@ LOCATION:Savivaldybė Stadium\, Šiauliai
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141015-sparta-prague-women-gintra-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141015
 DTEND;VALUE=DATE:20141016
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/16 фина
@@ -38,7 +386,7 @@ DESCRIPTION:Начало: 18:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141015-sparta-prague-women-gintra@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141015T160000Z
 DTEND:20141015T174500Z
 SUMMARY:Sparta Praha 1-1 Gintra
@@ -48,7 +396,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141109-br-ndby-gintra-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141109
 DTEND;VALUE=DATE:20141110
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/8 фина
@@ -58,7 +406,7 @@ DESCRIPTION:Начало: 13:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141109-br-ndby-gintra@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141109T120000Z
 DTEND:20141109T134500Z
 SUMMARY:Brøndby 5-0 Gintra
@@ -67,7 +415,7 @@ LOCATION:Brøndby Stadium\, Brøndby
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141112-gintra-br-ndby-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20141112
 DTEND;VALUE=DATE:20141113
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/8 фина
@@ -78,7 +426,7 @@ DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20141112-gintra-br-ndby@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20141112T160000Z
 DTEND:20141112T174500Z
 SUMMARY:Gintra 2-0 Brøndby
@@ -87,7 +435,7 @@ LOCATION:Savivaldybė Stadium\, Šiauliai
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171004-gintra-fc-zurich-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20171004
 DTEND;VALUE=DATE:20171005
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/16 фина
@@ -98,7 +446,7 @@ DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171004-gintra-fc-zurich-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20171004T150000Z
 DTEND:20171004T164500Z
 SUMMARY:Gintra 1-1 Zürich
@@ -107,7 +455,7 @@ LOCATION:Savivaldybė Stadium\, Šiauliai
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171011-fc-zurich-women-gintra-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20171011
 DTEND;VALUE=DATE:20171012
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/16 фина
@@ -117,7 +465,7 @@ DESCRIPTION:Начало: 19:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171011-fc-zurich-women-gintra@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20171011T170000Z
 DTEND:20171011T184500Z
 SUMMARY:Zürich 1-2 Gintra
@@ -126,7 +474,7 @@ LOCATION:Letzigrund\, Zürich
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171108-gintra-fc-barcelona-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20171108
 DTEND;VALUE=DATE:20171109
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/8 фина
@@ -137,7 +485,7 @@ DESCRIPTION:Начало: 17:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171108-gintra-fc-barcelona-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20171108T160000Z
 DTEND:20171108T174500Z
 SUMMARY:Gintra 0-6 FC Barcelona
@@ -146,7 +494,7 @@ LOCATION:Savivaldybė Stadium\, Šiauliai
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171115-fc-barcelona-women-gintra-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20171115
 DTEND;VALUE=DATE:20171116
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/8 фина
@@ -156,7 +504,7 @@ DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20171115-fc-barcelona-women-gintra@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20171115T173000Z
 DTEND:20171115T191500Z
 SUMMARY:FC Barcelona 3-0 Gintra
@@ -165,7 +513,7 @@ LOCATION:Mini Estadi\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180913-gintra-slavia-prague-women-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20180913
 DTEND;VALUE=DATE:20180914
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/16 фина
@@ -176,7 +524,7 @@ DESCRIPTION:Начало: 16:00 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180913-gintra-slavia-prague-women@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20180913T140000Z
 DTEND:20180913T154500Z
 SUMMARY:Gintra 0-3 Slavia Praha
@@ -185,7 +533,7 @@ LOCATION:Savivaldybė Stadium\, Šiauliai
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180927-slavia-prague-women-gintra-dia@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART;VALUE=DATE:20180927
 DTEND;VALUE=DATE:20180928
 SUMMARY:GINTRA | ЖЕНСКАЯ ЛИГА ЧЕМПИОНОВ | 1/16 фина
@@ -195,7 +543,7 @@ DESCRIPTION:Начало: 18:30 (Europe/Madrid) · Женская Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20180927-slavia-prague-women-gintra@sportcal
-DTSTAMP:20261216T183529Z
+DTSTAMP:20261217T015243Z
 DTSTART:20180927T163000Z
 DTEND:20180927T181500Z
 SUMMARY:Slavia Praha 4-0 Gintra

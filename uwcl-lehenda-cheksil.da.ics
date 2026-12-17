@@ -1,0 +1,236 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lehenda-Cheksil · UWCL
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20011102-toulouse-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011102
+DTEND;VALUE=DATE:20011103
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | ✈️ | Toulo
+ use
+DESCRIPTION:Kampstart: 13:00 (Europe/Madrid) · UEFA Women's Champions Leag
+ ue\nStadion: Dam Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011102-toulouse-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20011102T120000Z
+DTEND:20011102T134500Z
+SUMMARY:Toulouse 1-0 Lehenda-Cheksil
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Dam Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011104-lehenda-cheksil-ayr-united-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011104
+DTEND;VALUE=DATE:20011105
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | 🏟️ | Ayr 
+ United
+DESCRIPTION:Kampstart: 16:30 (Europe/Madrid) · UEFA Women's Champions Leag
+ ue\nStadion: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011104-lehenda-cheksil-ayr-united@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20011104T153000Z
+DTEND:20011104T171500Z
+SUMMARY:Lehenda-Cheksil 1-1 Ayr United
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011106-lehenda-cheksil-osijek-women-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011106
+DTEND;VALUE=DATE:20011107
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | 🏟️ | Osij
+ ek
+DESCRIPTION:Kampstart: 20:00 (Europe/Madrid) · UEFA Women's Champions Leag
+ ue\nStadion: Dam Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011106-lehenda-cheksil-osijek-women@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20011106T190000Z
+DTEND:20011106T204500Z
+SUMMARY:Lehenda-Cheksil 3-2 Osijek
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Dam Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-lehenda-cheksil-maccabi-holon-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | 🏟️ | Macc
+ abi Holon
+DESCRIPTION:UEFA Women's Champions League\nStadion: Tekstylnyk stadium\, Ch
+ ernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-lehenda-cheksil-maccabi-holon@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:Lehenda-Cheksil 4-0 Maccabi Holon
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Tekstylnyk stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-fc-united-jakobstad-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | ✈️ | FC Un
+ ited Jakobstad
+DESCRIPTION:UEFA Women's Champions League\nStadion: Tekstylnyk stadium\, Ch
+ ernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-fc-united-jakobstad-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:FC United Jakobstad 0-2 Lehenda-Cheksil
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Tekstylnyk stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-lehenda-cheksil-malmo-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | 🏟️ | Malm
+ ö
+DESCRIPTION:UEFA Women's Champions League\nStadion: Tekstylnyk stadium\, Ch
+ ernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-lehenda-cheksil-malmo@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:Lehenda-Cheksil 0-3 Malmö
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Tekstylnyk stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060808-lehenda-cheksil-aek-kokkinochorion-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060808
+DTEND;VALUE=DATE:20060809
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Første kvalifikationsrunde | 🏟️ | AE
+ K Kokkinochorion
+DESCRIPTION:UEFA Women's Champions League\nStadion: Chernihiv Stadium\, Che
+ rnihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060808-lehenda-cheksil-aek-kokkinochorion@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060808
+DTEND;VALUE=DATE:20060809
+SUMMARY:Lehenda-Cheksil 4-0 AEK Kokkinochorion
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Chernihiv Stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060810-lehenda-cheksil-paok-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060810
+DTEND;VALUE=DATE:20060811
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Første kvalifikationsrunde | 🏟️ | PA
+ OK 🇬🇷
+DESCRIPTION:UEFA Women's Champions League\nStadion: Chernihiv Stadium\, Che
+ rnihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060810-lehenda-cheksil-paok@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060810
+DTEND;VALUE=DATE:20060811
+SUMMARY:Lehenda-Cheksil 5-0 PAOK
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Chernihiv Stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060813-maccabi-holon-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060813
+DTEND;VALUE=DATE:20060814
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Første kvalifikationsrunde | ✈️ | Mac
+ cabi Holon
+DESCRIPTION:UEFA Women's Champions League\nStadion: Chernihiv Stadium\, Che
+ rnihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060813-maccabi-holon-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060813
+DTEND;VALUE=DATE:20060814
+SUMMARY:Maccabi Holon 0-3 Lehenda-Cheksil
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Chernihiv Stadium\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060912-umea-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060912
+DTEND;VALUE=DATE:20060913
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | ✈️ | Umeå
+DESCRIPTION:UEFA Women's Champions League\nStadion: Askim kunstgress\, Aski
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060912-umea-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060912
+DTEND;VALUE=DATE:20060913
+SUMMARY:Umeå 2-0 Lehenda-Cheksil
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Askim kunstgress\, Askim
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060914-lehenda-cheksil-kolbotn-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | 🏟️ | Kolb
+ otn
+DESCRIPTION:UEFA Women's Champions League\nStadion: Askim kunstgress\, Aski
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060914-lehenda-cheksil-kolbotn@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:Lehenda-Cheksil 1-2 Kolbotn
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Askim kunstgress\, Askim
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060917-espanyol-women-lehenda-cheksil-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060917
+DTEND;VALUE=DATE:20060918
+SUMMARY:LEHENDA-CHEKSIL | UWCL | Anden kvalifikationsrunde | ✈️ | Espan
+ yol Women
+DESCRIPTION:UEFA Women's Champions League\nStadion: Askim kunstgress\, Aski
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060917-espanyol-women-lehenda-cheksil@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060917
+DTEND;VALUE=DATE:20060918
+SUMMARY:Espanyol Women 5-0 Lehenda-Cheksil
+DESCRIPTION:UEFA Women's Champions League
+LOCATION:Askim kunstgress\, Askim
+END:VEVENT
+END:VCALENDAR
