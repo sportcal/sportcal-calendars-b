@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sydney FC · Клубний чемпіонат світу
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20051212-sydney-fc-saprissa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051212
+DTEND;VALUE=DATE:20051213
+SUMMARY:SYDNEY FC | Клубний чемпіонат світу | Чвер
+ тьфінали | 🏟️ | Saprissa
+DESCRIPTION:Початок: 11:20 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051212-sydney-fc-saprissa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051212T102000Z
+DTEND:20051212T120500Z
+SUMMARY:Sydney FC 0-1 Saprissa
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051216-al-ahly-sydney-fc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051216
+DTEND;VALUE=DATE:20051217
+SUMMARY:SYDNEY FC | Клубний чемпіонат світу | Match fo
+ r fifth place | ✈️ | Al Ahly
+DESCRIPTION:Початок: 11:20 (Europe/Madrid) · Клубний чем
+ піонат світу ФІФА\nСтадіон: Olympic Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051216-al-ahly-sydney-fc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051216T102000Z
+DTEND:20051216T120500Z
+SUMMARY:Al Ahly 1-2 Sydney FC
+DESCRIPTION:Клубний чемпіонат світу ФІФА
+LOCATION:Olympic Stadium\, Tokyo
+END:VEVENT
+END:VCALENDAR

@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Anorthosis Famagusta · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
- nners' Cup\, First Division\, Cypriot Cup.
+ nners' Cup\, First Division\, Cypriot Cup\, Europa League.
 X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,cyfirstdiv,cypriotcu
- p
+ p,europa
 BEGIN:VEVENT
 UID:champions-19630911-partizan-belgrade-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19630911
 DTEND;VALUE=DATE:19630912
 SUMMARY:ANORTHOSIS | Mestarien liiga | Alustava kierros | ✈️ | Partizan
@@ -19,7 +19,7 @@ DESCRIPTION:UEFA:n Mestarien liiga\nStadion: Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630911-partizan-belgrade-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19630911
 DTEND;VALUE=DATE:19630912
 SUMMARY:Partizan Belgrade 3-0 Anorthosis Famagusta
@@ -28,7 +28,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631001-anorthosis-famagusta-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19631001
 DTEND;VALUE=DATE:19631002
 SUMMARY:ANORTHOSIS | Mestarien liiga | Alustava kierros | 🏟️ | Partiza
@@ -37,7 +37,7 @@ DESCRIPTION:UEFA:n Mestarien liiga\nStadion: GSE Stadium\, Famagusta
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631001-anorthosis-famagusta-partizan-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19631001
 DTEND;VALUE=DATE:19631002
 SUMMARY:Anorthosis Famagusta 1-3 Partizan Belgrade
@@ -47,7 +47,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640916-spartak-praha-sokolovo-anorthosis-famagusta-dia@
  sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640916
 DTEND;VALUE=DATE:19640917
 SUMMARY:ANORTHOSIS | Cup Winners' Cup | Ensimmäinen kierros | ✈️ | Spa
@@ -57,7 +57,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640916-spartak-praha-sokolovo-anorthosis-famagusta@spor
  tcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640916
 DTEND;VALUE=DATE:19640917
 SUMMARY:Spartak Praha Sokolovo 10-0 Anorthosis Famagusta
@@ -67,7 +67,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640920-anorthosis-famagusta-spartak-praha-sokolovo-dia@
  sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640920
 DTEND;VALUE=DATE:19640921
 SUMMARY:ANORTHOSIS | Cup Winners' Cup | Ensimmäinen kierros | 🏟️ | Sp
@@ -78,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640920-anorthosis-famagusta-spartak-praha-sokolovo@spor
  tcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640920
 DTEND;VALUE=DATE:19640921
 SUMMARY:Anorthosis Famagusta 0-6 Spartak Praha Sokolovo
@@ -86,8 +86,493 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Plzeň City Stadium\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19830914-anorthosis-famagusta-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Baye
+ rn München 🇩🇪
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-anorthosis-famagusta-bayern-munchen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830914T173000Z
+DTEND:19830914T191500Z
+SUMMARY:Anorthosis Famagusta 0-1 Bayern München
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-bayern-munchen-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Bayer
+ n München 🇩🇪
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-bayern-munchen-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830928T180000Z
+DTEND:19830928T194500Z
+SUMMARY:Bayern München 10-0 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910917-anorthosis-famagusta-fcsb-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910917
+DTEND;VALUE=DATE:19910918
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | FCSB
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910917-anorthosis-famagusta-fcsb@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910917T173000Z
+DTEND:19910917T191500Z
+SUMMARY:Anorthosis Famagusta 1-2 FCSB
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911001-fcsb-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911001
+DTEND;VALUE=DATE:19911002
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | FCSB
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911001-fcsb-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911001T160000Z
+DTEND:19911001T174500Z
+SUMMARY:FCSB 2-2 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-juventus-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Juven
+ tus 🇮🇹
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-juventus-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920916T170000Z
+DTEND:19920916T184500Z
+SUMMARY:Juventus 6-1 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-anorthosis-famagusta-juventus-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920929
+DTEND;VALUE=DATE:19920930
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Juve
+ ntus 🇮🇹
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-anorthosis-famagusta-juventus@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920929T170000Z
+DTEND:19920929T184500Z
+SUMMARY:Anorthosis Famagusta 0-4 Juventus
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-anorthosis-famagusta-shumen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Alustava kierros | 🏟️ | Shumen
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-anorthosis-famagusta-shumen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940809T173000Z
+DTEND:19940809T191500Z
+SUMMARY:Anorthosis Famagusta 2-0 Shumen
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-shumen-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Alustava kierros | ✈️ | Shumen
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Stadion Panayot Volov\, Shumen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-shumen-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940823T140000Z
+DTEND:19940823T154500Z
+SUMMARY:Shumen 1-2 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadion Panayot Volov\, Shumen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-anorthosis-famagusta-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Athl
+ etic Club 🇪🇸
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-anorthosis-famagusta-athletic-bilbao@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940913T160000Z
+DTEND:19940913T174500Z
+SUMMARY:Anorthosis Famagusta 2-0 Athletic Club
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-athletic-bilbao-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Athle
+ tic Club 🇪🇸
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Estadio San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-athletic-bilbao-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940927T180000Z
+DTEND:19940927T194500Z
+SUMMARY:Athletic Club 3-0 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Estadio San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-anorthosis-famagusta-shirak-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Alustava kierros | 🏟️ | Shirak
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-anorthosis-famagusta-shirak@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960717T170000Z
+DTEND:19960717T184500Z
+SUMMARY:Anorthosis Famagusta 4-0 Shirak
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-shirak-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Alustava kierros | ✈️ | Shirak
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Hrazdan Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-shirak-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960724T140000Z
+DTEND:19960724T154500Z
+SUMMARY:Shirak 2-2 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Hrazdan Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-karlsruhe-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Karls
+ ruhe
+DESCRIPTION:Ottelun alku: 18:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Wildparkstadion\, Karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-karlsruhe-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970916T163000Z
+DTEND:19970916T181500Z
+SUMMARY:Karlsruhe 2-1 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Wildparkstadion\, Karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-anorthosis-famagusta-karlsruhe-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Karl
+ sruhe
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-anorthosis-famagusta-karlsruhe@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970930T120000Z
+DTEND:19970930T134500Z
+SUMMARY:Anorthosis Famagusta 1-1 Karlsruhe
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-fc-zurich-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | FC Zu
+ rich
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-fc-zurich-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19980915T190000Z
+DTEND:19980915T204500Z
+SUMMARY:FC Zurich 4-0 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-anorthosis-famagusta-fc-zurich-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | FC Z
+ urich
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-anorthosis-famagusta-fc-zurich@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19980929T180000Z
+DTEND:19980929T194500Z
+SUMMARY:Anorthosis Famagusta 2-3 FC Zurich
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-anorthosis-famagusta-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Legi
+ a Warszawa
+DESCRIPTION:Ottelun alku: 19:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-anorthosis-famagusta-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T170000Z
+DTEND:19990916T184500Z
+SUMMARY:Anorthosis Famagusta 1-0 Legia Warszawa
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-legia-warszawa-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Legia
+  Warszawa
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-legia-warszawa-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T180000Z
+DTEND:19990930T194500Z
+SUMMARY:Legia Warszawa 2-0 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-iraklis-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Irakl
+ is
+DESCRIPTION:Ottelun alku: 20:15 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Makedonikos Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-iraklis-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T181500Z
+DTEND:20020919T200000Z
+SUMMARY:Iraklis 4-2 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Makedonikos Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-anorthosis-famagusta-iraklis-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Irak
+ lis
+DESCRIPTION:Ottelun alku: 20:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-anorthosis-famagusta-iraklis@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T180000Z
+DTEND:20021003T194500Z
+SUMMARY:Anorthosis Famagusta 3-1 Iraklis
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-boavista-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Toinen kierros | ✈️ | Boavista
+DESCRIPTION:Ottelun alku: 22:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-boavista-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021031T210000Z
+DTEND:20021031T224500Z
+SUMMARY:Boavista 2-1 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-anorthosis-famagusta-boavista-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Toinen kierros | 🏟️ | Boavista
+DESCRIPTION:Ottelun alku: 19:30 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-anorthosis-famagusta-boavista@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021114T183000Z
+DTEND:20021114T201500Z
+SUMMARY:Anorthosis Famagusta 0-1 Boavista
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-palermo-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Paler
+ mo
+DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-palermo-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050915T190000Z
+DTEND:20050915T204500Z
+SUMMARY:Palermo 2-1 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-anorthosis-famagusta-palermo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Pale
+ rmo
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · UEFA:n Eurooppa-liiga\nS
+ tadion: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-anorthosis-famagusta-palermo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050929T150000Z
+DTEND:20050929T164500Z
+SUMMARY:Anorthosis Famagusta 0-4 Palermo
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-tottenham-hotspur-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | ✈️ | Totte
+ nham Hotspur
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-tottenham-hotspur-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Tottenham Hotspur 6-1 Anorthosis Famagusta
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-anorthosis-famagusta-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:ANORTHOSIS | Eurooppa-liiga | Ensimmäinen kierros | 🏟️ | Tott
+ enham Hotspur
+DESCRIPTION:UEFA:n Eurooppa-liiga\nStadion: Antonis Papadopoulos Stadium\, 
+ Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-anorthosis-famagusta-tottenham-hotspur@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Anorthosis Famagusta 1-1 Tottenham Hotspur
+DESCRIPTION:UEFA:n Eurooppa-liiga
+LOCATION:Antonis Papadopoulos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20080916-werder-bremen-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20080916
 DTEND;VALUE=DATE:20080917
 SUMMARY:ANORTHOSIS | Mestarien liiga | K1 | ✈️ | Werder Bremen
@@ -96,7 +581,7 @@ DESCRIPTION:Ottelun alku: 20:45 (Europe/Madrid) · UEFA:n Mestarien liiga\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20080916-werder-bremen-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20080916T184500Z
 DTEND:20080916T203000Z
 SUMMARY:Werder Bremen 0-0 Anorthosis Famagusta
@@ -105,7 +590,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081001-anorthosis-famagusta-panathinaikos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081001
 DTEND;VALUE=DATE:20081002
 SUMMARY:ANORTHOSIS | Mestarien liiga | K2 | 🏟️ | Panathinaikos 🇬
@@ -115,7 +600,7 @@ DESCRIPTION:Ottelun alku: 19:45 (Europe/Madrid) · UEFA:n Mestarien liiga\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081001-anorthosis-famagusta-panathinaikos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081001T174500Z
 DTEND:20081001T193000Z
 SUMMARY:Anorthosis Famagusta 3-1 Panathinaikos
@@ -124,7 +609,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081022-inter-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081022
 DTEND;VALUE=DATE:20081023
 SUMMARY:ANORTHOSIS | Mestarien liiga | K3 | ✈️ | Inter 🇮🇹
@@ -133,7 +618,7 @@ DESCRIPTION:Ottelun alku: 20:45 (Europe/Madrid) · UEFA:n Mestarien liiga\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081022-inter-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081022T184500Z
 DTEND:20081022T203000Z
 SUMMARY:Inter 1-0 Anorthosis Famagusta
@@ -142,7 +627,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081104-anorthosis-famagusta-inter-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081104
 DTEND;VALUE=DATE:20081105
 SUMMARY:ANORTHOSIS | Mestarien liiga | K4 | 🏟️ | Inter 🇮🇹
@@ -151,7 +636,7 @@ DESCRIPTION:Ottelun alku: 19:45 (Europe/Madrid) · UEFA:n Mestarien liiga\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081104-anorthosis-famagusta-inter@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081104T184500Z
 DTEND:20081104T203000Z
 SUMMARY:Anorthosis Famagusta 3-3 Inter
@@ -160,7 +645,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081126-anorthosis-famagusta-werder-bremen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081126
 DTEND;VALUE=DATE:20081127
 SUMMARY:ANORTHOSIS | Mestarien liiga | K5 | 🏟️ | Werder Bremen
@@ -169,7 +654,7 @@ DESCRIPTION:Ottelun alku: 19:45 (Europe/Madrid) · UEFA:n Mestarien liiga\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081126-anorthosis-famagusta-werder-bremen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081126T184500Z
 DTEND:20081126T203000Z
 SUMMARY:Anorthosis Famagusta 2-2 Werder Bremen
@@ -178,7 +663,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081209-panathinaikos-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081209
 DTEND;VALUE=DATE:20081210
 SUMMARY:ANORTHOSIS | Mestarien liiga | K6 | ✈️ | Panathinaikos 🇬🇷
@@ -187,7 +672,7 @@ DESCRIPTION:Ottelun alku: 19:45 (Europe/Madrid) · UEFA:n Mestarien liiga\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20081209-panathinaikos-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081209T184500Z
 DTEND:20081209T203000Z
 SUMMARY:Panathinaikos 1-0 Anorthosis Famagusta
@@ -196,7 +681,7 @@ LOCATION:Olympic Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-anorthosis-famagusta-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:ANORTHOSIS | Konferenssiliiga | K1 | 🏟️ | Partizan Belgrade
@@ -204,7 +689,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-anorthosis-famagusta-partizan-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Anorthosis Famagusta 0-2 Partizan Belgrade
@@ -212,7 +697,7 @@ DESCRIPTION:UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-kaa-gent-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:ANORTHOSIS | Konferenssiliiga | K2 | ✈️ | KAA Gent 🇧🇪
@@ -221,7 +706,7 @@ DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga\
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-kaa-gent-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:KAA Gent 2-0 Anorthosis Famagusta
@@ -230,7 +715,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-anorthosis-famagusta-fc-flora-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:ANORTHOSIS | Konferenssiliiga | K3 | 🏟️ | FC Flora
@@ -238,7 +723,7 @@ DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-anorthosis-famagusta-fc-flora@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211021T164500Z
 DTEND:20211021T183000Z
 SUMMARY:Anorthosis Famagusta 2-2 FC Flora
@@ -246,7 +731,7 @@ DESCRIPTION:UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-fc-flora-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:ANORTHOSIS | Konferenssiliiga | K4 | ✈️ | FC Flora
@@ -254,7 +739,7 @@ DESCRIPTION:Ottelun alku: 16:30 (Europe/Madrid) · UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-fc-flora-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211104T153000Z
 DTEND:20211104T171500Z
 SUMMARY:FC Flora 2-2 Anorthosis Famagusta
@@ -262,7 +747,7 @@ DESCRIPTION:UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-anorthosis-famagusta-kaa-gent-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:ANORTHOSIS | Konferenssiliiga | K5 | 🏟️ | KAA Gent 🇧🇪
@@ -270,7 +755,7 @@ DESCRIPTION:Ottelun alku: 21:00 (Europe/Madrid) · UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-anorthosis-famagusta-kaa-gent@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Anorthosis Famagusta 1-0 KAA Gent
@@ -278,7 +763,7 @@ DESCRIPTION:UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-partizan-belgrade-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:ANORTHOSIS | Konferenssiliiga | K6 | ✈️ | Partizan Belgrade
@@ -286,7 +771,7 @@ DESCRIPTION:Ottelun alku: 18:45 (Europe/Madrid) · UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-partizan-belgrade-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Partizan Belgrade 1-1 Anorthosis Famagusta
@@ -294,7 +779,7 @@ DESCRIPTION:UEFA:n Konferenssiliiga
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-ael-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K1 | ✈️ | AEL 
@@ -304,7 +789,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSO Stadium\, Limas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-ael-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AEL Limassol 2-0 Anorthosis Famagusta
@@ -313,7 +798,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260905-apollon-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K2 | ✈️ | Apol
@@ -323,7 +808,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSO Stadium\, Limas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260905-apollon-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Apollon Limassol 3-1 Anorthosis Famagusta
@@ -332,7 +817,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-anorthosis-famagusta-apoel-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K3 | 🏟️ | APO
@@ -342,7 +827,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-anorthosis-famagusta-apoel@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Anorthosis Famagusta 2-1 APOEL
@@ -352,7 +837,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-nea-salamis-famagusta-anorthosis-famagusta-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K4 | ✈️ | Nea 
@@ -362,7 +847,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-nea-salamis-famagusta-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nea Salamis Famagusta 3-0 Anorthosis Famagusta
@@ -371,7 +856,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K5 | 🏟️ | Paf
@@ -381,7 +866,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Anorthosis Famagusta 1-3 Pafos
@@ -390,7 +875,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-29m-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K6 | ✈️ | Omon
@@ -399,7 +884,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-29m-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Omonia 29M 1-0 Anorthosis Famagusta
@@ -408,7 +893,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261024-anorthosis-famagusta-omonia-aradippou-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K7 | 🏟️ | Omo
@@ -418,7 +903,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261024-anorthosis-famagusta-omonia-aradippou@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Anorthosis Famagusta 2-0 Omonia Aradippou
@@ -427,7 +912,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-aris-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K8 | ✈️ | Aris
@@ -437,7 +922,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSO Stadium\, Limas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-aris-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Aris Limassol 2-1 Anorthosis Famagusta
@@ -446,7 +931,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K9 | 🏟️ | Omo
@@ -456,7 +941,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Anorthosis Famagusta 0-2 Omonia Nicosia
@@ -466,7 +951,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261123-krasava-eny-ypsonas-anorthosis-famagusta-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K10 | ✈️ | Kra
@@ -476,7 +961,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: Stelios Chari Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261123-krasava-eny-ypsonas-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Krasava ENY Ypsonas 1-2 Anorthosis Famagusta
@@ -486,7 +971,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261128-anorthosis-famagusta-karmiotissa-pano-polemidia-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K11 | 🏟️ | Ka
@@ -497,7 +982,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261128-anorthosis-famagusta-karmiotissa-pano-polemidia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Anorthosis Famagusta 3-1 Karmiotissa Pano Polemidia
@@ -507,7 +992,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-olympiakos-nicosia-anorthosis-famagusta-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K12 | ✈️ | Oly
@@ -517,7 +1002,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSP Stadium\, Nicos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-olympiakos-nicosia-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Olympiakos Nicosia 0-3 Anorthosis Famagusta
@@ -526,7 +1011,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-anorthosis-famagusta-aek-larnaca-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K13 | 🏟️ | AE
@@ -536,7 +1021,7 @@ DESCRIPTION:Kyproksen ensimmäinen divisioona\nStadion: GSE Stadium\, Agios
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-anorthosis-famagusta-aek-larnaca@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Anorthosis Famagusta 2-3 AEK Larnaca
@@ -545,7 +1030,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-anorthosis-famagusta-ael-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K14 | 🏟️ | AE
@@ -555,7 +1040,7 @@ DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-anorthosis-famagusta-ael-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261213T140000Z
 DTEND:20261213T154500Z
 SUMMARY:Anorthosis Famagusta 1-0 AEL Limassol
@@ -564,7 +1049,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-anorthosis-famagusta-apollon-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K15 | 🏟️ | Ap
@@ -574,7 +1059,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-anorthosis-famagusta-apollon-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261219T170000Z
 DTEND:20261219T184500Z
 SUMMARY:Anorthosis Famagusta - Apollon Limassol
@@ -583,7 +1068,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-apoel-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K16 | ✈️ | APO
@@ -593,7 +1078,7 @@ DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-apoel-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:APOEL - Anorthosis Famagusta
@@ -603,7 +1088,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-anorthosis-famagusta-nea-salamis-famagusta-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K17 | 🏟️ | Ne
@@ -613,7 +1098,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-anorthosis-famagusta-nea-salamis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270108T170000Z
 DTEND:20270108T184500Z
 SUMMARY:Anorthosis Famagusta - Nea Salamis Famagusta
@@ -622,7 +1107,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K18 | ✈️ | Paf
@@ -632,7 +1117,7 @@ DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270112T160000Z
 DTEND:20270112T174500Z
 SUMMARY:Pafos - Anorthosis Famagusta
@@ -641,7 +1126,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-anorthosis-famagusta-omonia-29m-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K19 | 🏟️ | Om
@@ -651,7 +1136,7 @@ DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-anorthosis-famagusta-omonia-29m@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270117T140000Z
 DTEND:20270117T154500Z
 SUMMARY:Anorthosis Famagusta - Omonia 29M
@@ -660,7 +1145,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ANORTHOSIS | Kyproksen cup | Toinen kierros | ✈️ | AEK Larnaca 
@@ -669,7 +1154,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen cup
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD
@@ -679,7 +1164,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-aradippou-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K20 | ✈️ | Omo
@@ -689,7 +1174,7 @@ DESCRIPTION:Ottelun alku: 15:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-aradippou-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270124T140000Z
 DTEND:20270124T154500Z
 SUMMARY:Omonia Aradippou - Anorthosis Famagusta
@@ -698,7 +1183,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270129-anorthosis-famagusta-aris-limassol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K21 | 🏟️ | Ar
@@ -708,7 +1193,7 @@ DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen ensimmäinen d
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270129-anorthosis-famagusta-aris-limassol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270129T170000Z
 DTEND:20270129T184500Z
 SUMMARY:Anorthosis Famagusta - Aris Limassol
@@ -717,7 +1202,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K22 | ✈️ | Omo
@@ -726,7 +1211,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Omonia Nicosia - Anorthosis Famagusta · TBD
@@ -737,7 +1222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-anorthosis-famagusta-krasava-eny-ypsonas-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K23 | 🏟️ | Kr
@@ -746,7 +1231,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-anorthosis-famagusta-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Anorthosis Famagusta - Krasava ENY Ypsonas · TBD
@@ -757,7 +1242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-karmiotissa-pano-polemidia-anorthosis-famagusta-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K24 | ✈️ | Kar
@@ -767,7 +1252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-karmiotissa-pano-polemidia-anorthosis-famagusta@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Karmiotissa Pano Polemidia - Anorthosis Famagusta · TBD
@@ -778,7 +1263,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-anorthosis-famagusta-olympiakos-nicosia-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K25 | 🏟️ | Ol
@@ -787,7 +1272,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-anorthosis-famagusta-olympiakos-nicosia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Anorthosis Famagusta - Olympiakos Nicosia · TBD
@@ -797,7 +1282,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-aek-larnaca-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:ANORTHOSIS | Kyproksen ensimmäinen divisioona | K26 | ✈️ | AEK
@@ -806,7 +1291,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen ensimmäinen divisioona
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-aek-larnaca-anorthosis-famagusta@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD

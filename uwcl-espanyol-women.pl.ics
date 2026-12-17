@@ -3,115 +3,113 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Espanyol Women · UWCL
+X-WR-CALNAME:Espanyol · UWCL
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:ESPANYOL WOMEN | UWCL | Pierwsza runda kwalifikacyjna | ✈️ | Hi
- bernian
+SUMMARY:ESPANYOL | UWCL | Pierwsza runda kwalifikacyjna | ✈️ | Hibernia
+ n
 DESCRIPTION:Liga Mistrzów Kobiet UEFA\nStadion: Almondvale Stadium\, Livin
  gston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060808-hibernian-women-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060808
 DTEND;VALUE=DATE:20060809
-SUMMARY:Hibernian 1-4 Espanyol Women
+SUMMARY:Hibernian 1-4 Espanyol
 DESCRIPTION:Liga Mistrzów Kobiet UEFA
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:ESPANYOL WOMEN | UWCL | Pierwsza runda kwalifikacyjna | ✈️ | Ju
- visy
+SUMMARY:ESPANYOL | UWCL | Pierwsza runda kwalifikacyjna | ✈️ | Juvisy
 DESCRIPTION:Liga Mistrzów Kobiet UEFA\nStadion: Almondvale Stadium\, Livin
  gston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060810-juvisy-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060810
 DTEND;VALUE=DATE:20060811
-SUMMARY:Juvisy 0-1 Espanyol Women
+SUMMARY:Juvisy 0-1 Espanyol
 DESCRIPTION:Liga Mistrzów Kobiet UEFA
 LOCATION:Almondvale Stadium\, Livingston
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:ESPANYOL WOMEN | UWCL | Pierwsza runda kwalifikacyjna | 🏟️ | K
- Í Klaksvík
+SUMMARY:ESPANYOL | UWCL | Pierwsza runda kwalifikacyjna | 🏟️ | KÍ Kla
+ ksvík
 DESCRIPTION:Liga Mistrzów Kobiet UEFA\nStadion: Prestonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060813-espanyol-women-ki-klaksvik@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060813
 DTEND;VALUE=DATE:20060814
-SUMMARY:Espanyol Women 7-0 KÍ Klaksvík
+SUMMARY:Espanyol 7-0 KÍ Klaksvík
 DESCRIPTION:Liga Mistrzów Kobiet UEFA
 LOCATION:Prestonfield\, Linlithgow
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:ESPANYOL WOMEN | UWCL | Druga runda kwalifikacyjna | ✈️ | Kolbo
- tn
+SUMMARY:ESPANYOL | UWCL | Druga runda kwalifikacyjna | ✈️ | Kolbotn
 DESCRIPTION:Liga Mistrzów Kobiet UEFA\nStadion: Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060912-kolbotn-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
-SUMMARY:Kolbotn 4-2 Espanyol Women
+SUMMARY:Kolbotn 4-2 Espanyol
 DESCRIPTION:Liga Mistrzów Kobiet UEFA
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:ESPANYOL WOMEN | UWCL | Druga runda kwalifikacyjna | ✈️ | Umeå
+SUMMARY:ESPANYOL | UWCL | Druga runda kwalifikacyjna | ✈️ | Umeå
 DESCRIPTION:Liga Mistrzów Kobiet UEFA\nStadion: Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060914-umea-espanyol-women@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060914
 DTEND;VALUE=DATE:20060915
-SUMMARY:Umeå 3-0 Espanyol Women
+SUMMARY:Umeå 3-0 Espanyol
 DESCRIPTION:Liga Mistrzów Kobiet UEFA
 LOCATION:Sofiemyr stadion\, Kolbotn
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil-dia@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:ESPANYOL WOMEN | UWCL | Druga runda kwalifikacyjna | 🏟️ | Lehe
- nda-Cheksil
+SUMMARY:ESPANYOL | UWCL | Druga runda kwalifikacyjna | 🏟️ | Lehenda-Ch
+ eksil
 DESCRIPTION:Liga Mistrzów Kobiet UEFA\nStadion: Askim kunstgress\, Askim
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20060917-espanyol-women-lehenda-cheksil@sportcal
-DTSTAMP:20261217T015243Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060917
 DTEND;VALUE=DATE:20060918
-SUMMARY:Espanyol Women 5-0 Lehenda-Cheksil
+SUMMARY:Espanyol 5-0 Lehenda-Cheksil
 DESCRIPTION:Liga Mistrzów Kobiet UEFA
 LOCATION:Askim kunstgress\, Askim
 END:VEVENT
