@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Svatovac Poljice · Puchar Bośnia i Hercegowina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20170920-svatovac-poljice-slavija-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:SVATOVAC POLJICE | Puchar Bośnia i Hercegowina | 1/16 finału | 
+ 🏟️ | Slavija Sarajevo 🇧🇦
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Bośnia i Hercego
+ wina\nStadion: Krušici\, Poljice
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170920-svatovac-poljice-slavija-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170920T140000Z
+DTEND:20170920T154500Z
+SUMMARY:Svatovac Poljice 1-1 Slavija Sarajevo
+DESCRIPTION:Puchar Bośnia i Hercegowina
+LOCATION:Krušici\, Poljice
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171025-svatovac-poljice-sloga-simin-han-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:SVATOVAC POLJICE | Puchar Bośnia i Hercegowina | 1/8 finału | 
+ 🏟️ | Sloga Simin Han 🇧🇦
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Bośnia i Hercego
+ wina\nStadion: Krušici\, Poljice
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20171025-svatovac-poljice-sloga-simin-han@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171025T130000Z
+DTEND:20171025T144500Z
+SUMMARY:Svatovac Poljice 0-2 Sloga Simin Han
+DESCRIPTION:Puchar Bośnia i Hercegowina
+LOCATION:Krušici\, Poljice
+END:VEVENT
+END:VCALENDAR

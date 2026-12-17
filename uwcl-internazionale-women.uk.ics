@@ -3,123 +3,115 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Internazionale Women · ЖІНОЧА ЛІГА ЧЕМПІОНІ
- В
+X-WR-CALNAME:Inter · ЖІНОЧА ЛІГА ЧЕМПІОНІВ
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:uwcl-20260922-internazionale-women-hacken-women-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
-SUMMARY:INTER WOMEN | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т1 | 🏟
- ️ | Häcken Women
+SUMMARY:INTER | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т1 | 🏟️ | 
+ BK Häcken
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Жіноча Ліга 
- чемпіонів УЄФА\nСтадіон: Arena Civica\, Milan
+ чемпіонів УЄФА
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20260922-internazionale-women-hacken-women@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART:20260922T190000Z
 DTEND:20260922T204500Z
-SUMMARY:Internazionale Women 1-0 Häcken Women
+SUMMARY:Inter 1-0 BK Häcken
 DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
-LOCATION:Arena Civica\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261001-austria-wien-women-internazionale-women-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-SUMMARY:INTER WOMEN | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т2 | ✈
- ️ | Austria Wien Women
+SUMMARY:INTER | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т2 | ✈️ | A
+ ustria Wien
 DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Жіноча Ліга 
- чемпіонів УЄФА\nСтадіон: Generali Arena\, Vienna
+ чемпіонів УЄФА
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261001-austria-wien-women-internazionale-women@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART:20261001T164500Z
 DTEND:20261001T183000Z
-SUMMARY:Austria Wien Women 1-1 Internazionale Women
+SUMMARY:Austria Wien 1-1 Inter
 DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
-LOCATION:Generali Arena\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261028-olympique-lyon-women-internazionale-women-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:INTER WOMEN | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т3 | ✈
- ️ | Olympique Lyon Women
+SUMMARY:INTER | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т3 | ✈️ | O
+ L Lyonnes
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Жіноча Ліга 
- чемпіонів УЄФА\nСтадіон: Groupama Stadium\, Lyon
+ чемпіонів УЄФА
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261028-olympique-lyon-women-internazionale-women@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
-SUMMARY:Olympique Lyon Women 6-0 Internazionale Women
+SUMMARY:OL Lyonnes 6-0 Inter
 DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
-LOCATION:Groupama Stadium\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261110-internazionale-women-manchester-city-women-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-SUMMARY:INTER WOMEN | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т4 | 🏟
- ️ | Manchester City Women
+SUMMARY:INTER | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т4 | 🏟️ | 
+ Manchester City 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Жіноча Ліга 
- чемпіонів УЄФА\nСтадіон: Arena Civica\, Milan
+ чемпіонів УЄФА
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261110-internazionale-women-manchester-city-women@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART:20261110T200000Z
 DTEND:20261110T214500Z
-SUMMARY:Internazionale Women 1-4 Manchester City Women
+SUMMARY:Inter 1-4 Manchester City
 DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
-LOCATION:Arena Civica\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261118-real-madrid-women-internazionale-women-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:INTER WOMEN | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т5 | ✈
- ️ | Real Madrid Women
+SUMMARY:INTER | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т5 | ✈️ | R
+ eal Madrid 🇪🇸
 DESCRIPTION:Початок: 18:45 (Europe/Madrid) · Жіноча Ліга 
- чемпіонів УЄФА\nСтадіон: Alfredo di Stéfano Stadium\,
-  Madrid
+ чемпіонів УЄФА
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261118-real-madrid-women-internazionale-women@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART:20261118T174500Z
 DTEND:20261118T193000Z
-SUMMARY:Real Madrid Women 3-1 Internazionale Women
+SUMMARY:Real Madrid 3-1 Inter
 DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
-LOCATION:Alfredo di Stéfano Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261216-internazionale-women-arsenal-women-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:INTER WOMEN | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т6 | 🏟
- ️ | Arsenal Women
+SUMMARY:INTER | ЖІНОЧА ЛІГА ЧЕМПІОНІВ | Т6 | 🏟️ | 
+ Arsenal 🇬🇧
 DESCRIPTION:Початок: 21:00 (Europe/Madrid) · Жіноча Ліга 
- чемпіонів УЄФА\nСтадіон: Arena Civica\, Milan
+ чемпіонів УЄФА
 END:VEVENT
 BEGIN:VEVENT
 UID:uwcl-20261216-internazionale-women-arsenal-women@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T183529Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
-SUMMARY:Internazionale Women - Arsenal Women
+SUMMARY:Inter - Arsenal
 DESCRIPTION:Жіноча Ліга чемпіонів УЄФА
-LOCATION:Arena Civica\, Milan
 END:VEVENT
 END:VCALENDAR

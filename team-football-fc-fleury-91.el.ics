@@ -9,26 +9,26 @@ X-WR-CALDESC:Totes les competicions: Coupe de France Féminine\, Première
 X-SPORTCAL-COMBINED:coupedefrancefem,premiereliguefem
 BEGIN:VEVENT
 UID:coupedefrancefem-20260111-stade-rennais-fc-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260111
 DTEND;VALUE=DATE:20260112
 SUMMARY:FLEURY 91 | Κουπ ντε Φρανς Γυναικών | Φάση 
- των 32 | ✈️ | Stade Rennais FC 🇫🇷
+ των 32 | ✈️ | Stade Rennais 🇫🇷
 DESCRIPTION:Έναρξη: 14:30 (Europe/Madrid) · Κουπ ντε Φραν
  ς Γυναικών\nΣτάδιο: Stade Eduardo Camavinga\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260111-stade-rennais-fc-fc-fleury-91@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART:20260111T133000Z
 DTEND:20260111T151500Z
-SUMMARY:Stade Rennais FC 0-5 FC Fleury 91
+SUMMARY:Stade Rennais 0-5 FC Fleury 91
 DESCRIPTION:Κουπ ντε Φρανς Γυναικών
 LOCATION:Stade Eduardo Camavinga\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260905-fc-fleury-91-ol-lyonnes-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:FLEURY 91 | Première Ligue | 1η | 🏟️ | OL Lyonnes 🇫🇷
@@ -36,7 +36,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260905-fc-fleury-91-ol-lyonnes@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:FC Fleury 91 1-7 OL Lyonnes
@@ -45,7 +45,7 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260912-fc-nantes-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:FLEURY 91 | Première Ligue | 2η | ✈️ | FC Nantes 🇫🇷
@@ -53,7 +53,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260912-fc-nantes-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:FC Nantes 1-1 FC Fleury 91
@@ -62,7 +62,7 @@ LOCATION:Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260919-us-saint-malo-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:FLEURY 91 | Première Ligue | 3η | ✈️ | US Saint-Malo 🇫🇷
@@ -70,7 +70,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260919-us-saint-malo-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:US Saint-Malo 0-2 FC Fleury 91
@@ -79,7 +79,7 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261003-fc-fleury-91-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:FLEURY 91 | Première Ligue | 4η | 🏟️ | Paris Saint-Germain 
@@ -88,7 +88,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261003-fc-fleury-91-paris-saint-germain@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:FC Fleury 91 1-3 Paris Saint-Germain
@@ -98,59 +98,59 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261017-olympique-de-marseille-fc-fleury-91-dia@sport
  cal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:FLEURY 91 | Première Ligue | 5η | ✈️ | Olympique de Marseille
-  🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 5η | ✈️ | Olympique Marseille 
+ 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade Francis-Turcan\, Martigues
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261017-olympique-de-marseille-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:Olympique de Marseille 2-2 FC Fleury 91
+SUMMARY:Olympique Marseille 2-2 FC Fleury 91
 DESCRIPTION:Première Ligue
 LOCATION:Stade Francis-Turcan\, Martigues
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261024-fc-fleury-91-toulouse-fc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:FLEURY 91 | Première Ligue | 6η | 🏟️ | Toulouse FC 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 6η | 🏟️ | Toulouse 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261024-fc-fleury-91-toulouse-fc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:FC Fleury 91 7-0 Toulouse FC
+SUMMARY:FC Fleury 91 7-0 Toulouse
 DESCRIPTION:Première Ligue
 LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261031-rc-lens-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:FLEURY 91 | Première Ligue | 7η | ✈️ | RC Lens 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 7η | ✈️ | Lens 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade François-Blin\, Avion
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261031-rc-lens-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:RC Lens 1-1 FC Fleury 91
+SUMMARY:Lens 1-1 FC Fleury 91
 DESCRIPTION:Première Ligue
 LOCATION:Stade François-Blin\, Avion
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261107-fc-fleury-91-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:FLEURY 91 | Première Ligue | 8η | 🏟️ | RC Strasbourg 🇫
@@ -159,7 +159,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261107-fc-fleury-91-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:FC Fleury 91 2-1 RC Strasbourg
@@ -168,7 +168,7 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261114-montpellier-hsc-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:FLEURY 91 | Première Ligue | 9η | ✈️ | Montpellier HSC 🇫
@@ -178,7 +178,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade Bernard Gasset\, Montpelli
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261114-montpellier-hsc-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Montpellier HSC 0-1 FC Fleury 91
@@ -187,7 +187,7 @@ LOCATION:Stade Bernard Gasset\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261121-paris-fc-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:FLEURY 91 | Première Ligue | 10η | ✈️ | Paris FC 🇫🇷
@@ -196,7 +196,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade Sébastien-Charléty\, Par
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261121-paris-fc-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Paris FC 2-1 FC Fleury 91
@@ -205,24 +205,24 @@ LOCATION:Stade Sébastien-Charléty\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261212-fc-fleury-91-le-havre-ac-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:FLEURY 91 | Première Ligue | 11η | 🏟️ | Le Havre AC 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 11η | 🏟️ | Le Havre 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261212-fc-fleury-91-le-havre-ac@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:FC Fleury 91 6-2 Le Havre AC
+SUMMARY:FC Fleury 91 6-2 Le Havre
 DESCRIPTION:Première Ligue
 LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261219-ol-lyonnes-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:FLEURY 91 | Première Ligue | 12η | ✈️ | OL Lyonnes 🇫🇷
@@ -230,7 +230,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261219-ol-lyonnes-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:OL Lyonnes - FC Fleury 91 · TBD
@@ -240,7 +240,7 @@ LOCATION:Groupama Stadium\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270116-fc-fleury-91-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:FLEURY 91 | Première Ligue | 13η | 🏟️ | US Saint-Malo 🇫
@@ -249,7 +249,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270116-fc-fleury-91-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:FC Fleury 91 - US Saint-Malo · TBD
@@ -259,43 +259,43 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270123-fc-fleury-91-rc-lens-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:FLEURY 91 | Première Ligue | 14η | 🏟️ | RC Lens 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 14η | 🏟️ | Lens 🇫🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270123-fc-fleury-91-rc-lens@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:FC Fleury 91 - RC Lens · TBD
+SUMMARY:FC Fleury 91 - Lens · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270206-toulouse-fc-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:FLEURY 91 | Première Ligue | 15η | ✈️ | Toulouse FC 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 15η | ✈️ | Toulouse 🇫🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270206-toulouse-fc-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Toulouse FC - FC Fleury 91 · TBD
+SUMMARY:Toulouse - FC Fleury 91 · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stadium annexe\, Toulouse
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270220-fc-fleury-91-montpellier-hsc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FLEURY 91 | Première Ligue | 16η | 🏟️ | Montpellier HSC 🇫
@@ -304,7 +304,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270220-fc-fleury-91-montpellier-hsc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FC Fleury 91 - Montpellier HSC · TBD
@@ -314,7 +314,7 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270313-fc-fleury-91-paris-fc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:FLEURY 91 | Première Ligue | 17η | 🏟️ | Paris FC 🇫🇷
@@ -322,7 +322,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270313-fc-fleury-91-paris-fc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:FC Fleury 91 - Paris FC · TBD
@@ -332,7 +332,7 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270320-paris-saint-germain-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FLEURY 91 | Première Ligue | 18η | ✈️ | Paris Saint-Germain 
@@ -341,7 +341,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270320-paris-saint-germain-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Paris Saint-Germain - FC Fleury 91 · TBD
@@ -351,18 +351,18 @@ LOCATION:Campus PSG\, Poissy
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270327-le-havre-ac-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:FLEURY 91 | Première Ligue | 19η | ✈️ | Le Havre AC 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 19η | ✈️ | Le Havre 🇫🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270327-le-havre-ac-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Le Havre AC - FC Fleury 91 · TBD
+SUMMARY:Le Havre - FC Fleury 91 · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade Océane\, Le Havre
@@ -370,26 +370,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270407-fc-fleury-91-olympique-de-marseille-dia@sport
  cal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:FLEURY 91 | Première Ligue | 20η | 🏟️ | Olympique de Marseil
- le 🇫🇷
+SUMMARY:FLEURY 91 | Première Ligue | 20η | 🏟️ | Olympique Marseille 
+ 🇫🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270407-fc-fleury-91-olympique-de-marseille@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:FC Fleury 91 - Olympique de Marseille · TBD
+SUMMARY:FC Fleury 91 - Olympique Marseille · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270501-rc-strasbourg-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:FLEURY 91 | Première Ligue | 21η | ✈️ | RC Strasbourg 🇫
@@ -398,7 +398,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270501-rc-strasbourg-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:RC Strasbourg - FC Fleury 91 · TBD
@@ -408,7 +408,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270504-fc-fleury-91-fc-nantes-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:FLEURY 91 | Première Ligue | 22η | 🏟️ | FC Nantes 🇫🇷
@@ -416,7 +416,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270504-fc-fleury-91-fc-nantes@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:FC Fleury 91 - FC Nantes · TBD

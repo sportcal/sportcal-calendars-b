@@ -8,7 +8,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueby-20260322-naftan-novopolotsk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K1 | 🏟️ | Dnepr Mogi
@@ -18,7 +18,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260322-naftan-novopolotsk-dnepr-mogilev@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:Naftan Novopolotsk 0-0 Dnepr Mogilev
@@ -28,7 +28,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-arsenal-dzerzhinsk-naftan-novopolotsk-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K2 | ✈️ | Arsenal Dze
@@ -38,7 +38,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260403-arsenal-dzerzhinsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Arsenal Dzerzhinsk 2-0 Naftan Novopolotsk
@@ -47,7 +47,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-naftan-novopolotsk-gomel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K3 | 🏟️ | Gomel 🇧
@@ -57,7 +57,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260410-naftan-novopolotsk-gomel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Naftan Novopolotsk 0-2 Gomel
@@ -66,7 +66,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K4 | ✈️ | Neman Grodn
@@ -76,7 +76,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Stadyen FK Minsk\, Min
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-neman-grodno-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Neman Grodno 3-1 Naftan Novopolotsk
@@ -85,7 +85,7 @@ LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K5 | 🏟️ | Vitebsk 
@@ -95,7 +95,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Naftan Novopolotsk 1-1 Vitebsk
@@ -104,24 +104,26 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K6 | ✈️ | Minsk 🇧
  🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: FC Minsk Stadium\, Min
+ sk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260501-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Minsk 4-2 Naftan Novopolotsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:FC Minsk Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K7 | 🏟️ | BATE Boris
@@ -131,7 +133,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Naftan Novopolotsk 0-0 BATE Borisov
@@ -140,7 +142,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-naftan-novopolotsk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K8 | 🏟️ | Slavia Moz
@@ -150,7 +152,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-naftan-novopolotsk-slavia-mozyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Naftan Novopolotsk 0-1 Slavia Mozyr
@@ -160,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk-dia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K9 | ✈️ | Belshina Bo
@@ -170,7 +172,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium\, Babr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-belshina-bobruisk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Belshina Bobruisk 5-1 Naftan Novopolotsk
@@ -180,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino-dia@s
  portcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K10 | 🏟️ | Torpedo-B
@@ -191,7 +193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260529-naftan-novopolotsk-torpedo-belaz-zhodino@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Naftan Novopolotsk 0-4 Torpedo-BelAZ Zhodino
@@ -201,7 +203,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-isloch-minsk-raion-naftan-novopolotsk-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K11 | ✈️ | Isloch Min
@@ -211,7 +213,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Olympic Sports and Rec
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-isloch-minsk-raion-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Isloch Minsk Raion 3-1 Naftan Novopolotsk
@@ -220,7 +222,7 @@ LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260619-naftan-novopolotsk-baranovichi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K12 | 🏟️ | Baranovic
@@ -230,7 +232,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260619-naftan-novopolotsk-baranovichi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Naftan Novopolotsk 1-0 Baranovichi
@@ -240,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-maxline-vitebsk-naftan-novopolotsk-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K13 | ✈️ | Maxline Vi
@@ -249,7 +251,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-maxline-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Maxline Vitebsk 2-1 Naftan Novopolotsk
@@ -258,7 +260,7 @@ LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260703-naftan-novopolotsk-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K14 | 🏟️ | Dynamo Br
@@ -268,7 +270,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260703-naftan-novopolotsk-dynamo-brest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Naftan Novopolotsk 2-4 Dynamo Brest
@@ -277,7 +279,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260731-dnepr-mogilev-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K16 | ✈️ | Dnepr Mogi
@@ -287,7 +289,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium\, Mogi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260731-dnepr-mogilev-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Dnepr Mogilev 3-3 Naftan Novopolotsk
@@ -297,7 +299,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260807-naftan-novopolotsk-arsenal-dzerzhinsk-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K17 | 🏟️ | Arsenal D
@@ -307,7 +309,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260807-naftan-novopolotsk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:Naftan Novopolotsk 3-0 Arsenal Dzerzhinsk
@@ -316,7 +318,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-gomel-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K18 | ✈️ | Gomel 🇧
@@ -326,7 +328,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Central Stadium\, Gome
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-gomel-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Gomel 6-0 Naftan Novopolotsk
@@ -335,7 +337,7 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K19 | 🏟️ | Neman Gro
@@ -345,7 +347,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260822-naftan-novopolotsk-neman-grodno@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Naftan Novopolotsk 0-2 Neman Grodno
@@ -354,24 +356,26 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K20 | ✈️ | Vitebsk 
  🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Vitebsk 2-0 Naftan Novopolotsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-dinamo-minsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K15 | ✈️ | Dinamo Min
@@ -381,7 +385,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: National Stadium\, Min
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260902-dinamo-minsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Dinamo Minsk 5-1 Naftan Novopolotsk
@@ -390,7 +394,7 @@ LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K21 | 🏟️ | Minsk 
@@ -400,7 +404,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260906-naftan-novopolotsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Naftan Novopolotsk 0-3 Minsk
@@ -409,7 +413,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K22 | ✈️ | BATE Boris
@@ -419,7 +423,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE Borisov 2-2 Naftan Novopolotsk
@@ -428,7 +432,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-slavia-mozyr-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K23 | ✈️ | Slavia Moz
@@ -437,7 +441,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-slavia-mozyr-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Slavia Mozyr 0-1 Naftan Novopolotsk
@@ -447,7 +451,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk-dia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K24 | 🏟️ | Belshina 
@@ -457,7 +461,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-naftan-novopolotsk-belshina-bobruisk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Naftan Novopolotsk 4-1 Belshina Bobruisk
@@ -467,7 +471,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk-dia@s
  portcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K25 | ✈️ | Torpedo-Be
@@ -478,7 +482,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261019-torpedo-belaz-zhodino-naftan-novopolotsk@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Torpedo-BelAZ Zhodino 1-0 Naftan Novopolotsk
@@ -488,7 +492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-naftan-novopolotsk-isloch-minsk-raion-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K26 | 🏟️ | Isloch Mi
@@ -498,7 +502,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-naftan-novopolotsk-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Naftan Novopolotsk 0-6 Isloch Minsk Raion
@@ -507,25 +511,27 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-baranovichi-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K27 | ✈️ | Baranovich
  i 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Locomotive Stadium\, B
+ aranovichi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-baranovichi-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Baranovichi 3-0 Naftan Novopolotsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Locomotive Stadium\, Baranovichi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-naftan-novopolotsk-maxline-vitebsk-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K28 | 🏟️ | Maxline V
@@ -535,7 +541,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-naftan-novopolotsk-maxline-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Naftan Novopolotsk 0-5 Maxline Vitebsk
@@ -544,7 +550,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dynamo-brest-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K29 | ✈️ | Dynamo Bre
@@ -554,7 +560,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Regional Sport Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dynamo-brest-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Dynamo Brest 4-1 Naftan Novopolotsk
@@ -563,7 +569,7 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-naftan-novopolotsk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NAFTAN | Valko-Venäjän Premier League | K30 | 🏟️ | Dinamo Mi
@@ -573,7 +579,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-naftan-novopolotsk-dinamo-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Naftan Novopolotsk 1-2 Dinamo Minsk

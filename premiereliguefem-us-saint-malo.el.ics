@@ -11,7 +11,7 @@ X-WR-CALDESC:Première Ligue (France) fixtures and results. Compiled by Mom
  nced time are date-only.
 BEGIN:VEVENT
 UID:premiereliguefem-20260905-rc-strasbourg-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:US SAINT-MALO | Première Ligue | 1η | ✈️ | RC Strasbourg 🇫
@@ -20,7 +20,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260905-rc-strasbourg-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:RC Strasbourg 3-2 US Saint-Malo
@@ -29,7 +29,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260912-us-saint-malo-montpellier-hsc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:US SAINT-MALO | Première Ligue | 2η | 🏟️ | Montpellier HSC 
@@ -38,7 +38,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260912-us-saint-malo-montpellier-hsc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:US Saint-Malo 1-0 Montpellier HSC
@@ -47,7 +47,7 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260919-us-saint-malo-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:US SAINT-MALO | Première Ligue | 3η | 🏟️ | FC Fleury 91 🇫
@@ -56,7 +56,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260919-us-saint-malo-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:US Saint-Malo 0-2 FC Fleury 91
@@ -65,25 +65,24 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261003-le-havre-ac-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
-SUMMARY:US SAINT-MALO | Première Ligue | 4η | ✈️ | Le Havre AC 🇫
- 🇷
+SUMMARY:US SAINT-MALO | Première Ligue | 4η | ✈️ | Le Havre 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade Océane\, Le Havre
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261003-le-havre-ac-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
-SUMMARY:Le Havre AC 2-0 US Saint-Malo
+SUMMARY:Le Havre 2-0 US Saint-Malo
 DESCRIPTION:Première Ligue
 LOCATION:Stade Océane\, Le Havre
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261017-us-saint-malo-fc-nantes-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:US SAINT-MALO | Première Ligue | 5η | 🏟️ | FC Nantes 🇫
@@ -92,7 +91,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261017-us-saint-malo-fc-nantes@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:US Saint-Malo 0-2 FC Nantes
@@ -101,44 +100,43 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261031-toulouse-fc-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:US SAINT-MALO | Première Ligue | 7η | ✈️ | Toulouse FC 🇫
- 🇷
+SUMMARY:US SAINT-MALO | Première Ligue | 7η | ✈️ | Toulouse 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stadium annexe\, Toulouse
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261031-toulouse-fc-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:Toulouse FC 3-1 US Saint-Malo
+SUMMARY:Toulouse 3-1 US Saint-Malo
 DESCRIPTION:Première Ligue
 LOCATION:Stadium annexe\, Toulouse
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261107-us-saint-malo-olympique-de-marseille-dia@spor
  tcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:US SAINT-MALO | Première Ligue | 8η | 🏟️ | Olympique de Mars
- eille 🇫🇷
+SUMMARY:US SAINT-MALO | Première Ligue | 8η | 🏟️ | Olympique Marseil
+ le 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261107-us-saint-malo-olympique-de-marseille@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:US Saint-Malo 1-2 Olympique de Marseille
+SUMMARY:US Saint-Malo 1-2 Olympique Marseille
 DESCRIPTION:Première Ligue
 LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261114-ol-lyonnes-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:US SAINT-MALO | Première Ligue | 9η | ✈️ | OL Lyonnes 🇫
@@ -148,7 +146,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Groupama Stadium\, Décines-Char
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261114-ol-lyonnes-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:OL Lyonnes 1-0 US Saint-Malo
@@ -158,7 +156,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261121-paris-saint-germain-us-saint-malo-dia@sportca
  l
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:US SAINT-MALO | Première Ligue | 10η | ✈️ | Paris Saint-Germa
@@ -167,7 +165,7 @@ DESCRIPTION:Première Ligue\nΣτάδιο: Campus PSG\, Poissy
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261121-paris-saint-germain-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Paris Saint-Germain 1-0 US Saint-Malo
@@ -176,24 +174,24 @@ LOCATION:Campus PSG\, Poissy
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261212-us-saint-malo-rc-lens-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:US SAINT-MALO | Première Ligue | 11η | 🏟️ | RC Lens 🇫🇷
+SUMMARY:US SAINT-MALO | Première Ligue | 11η | 🏟️ | Lens 🇫🇷
 DESCRIPTION:Première Ligue\nΣτάδιο: Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261212-us-saint-malo-rc-lens@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:US Saint-Malo 1-1 RC Lens
+SUMMARY:US Saint-Malo 1-1 Lens
 DESCRIPTION:Première Ligue
 LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261219-fc-nantes-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:US SAINT-MALO | Première Ligue | 12η | ✈️ | FC Nantes 🇫
@@ -202,7 +200,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261219-fc-nantes-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:FC Nantes - US Saint-Malo · TBD
@@ -212,7 +210,7 @@ LOCATION:Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270116-fc-fleury-91-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:US SAINT-MALO | Première Ligue | 13η | ✈️ | FC Fleury 91 🇫
@@ -221,7 +219,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270116-fc-fleury-91-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:FC Fleury 91 - US Saint-Malo · TBD
@@ -231,26 +229,26 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270123-us-saint-malo-toulouse-fc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:US SAINT-MALO | Première Ligue | 14η | 🏟️ | Toulouse FC 🇫
+SUMMARY:US SAINT-MALO | Première Ligue | 14η | 🏟️ | Toulouse 🇫
  🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270123-us-saint-malo-toulouse-fc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:US Saint-Malo - Toulouse FC · TBD
+SUMMARY:US Saint-Malo - Toulouse · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270206-montpellier-hsc-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:US SAINT-MALO | Première Ligue | 15η | ✈️ | Montpellier HSC 
@@ -259,7 +257,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270206-montpellier-hsc-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Montpellier HSC - US Saint-Malo · TBD
@@ -269,26 +267,26 @@ LOCATION:Stade Bernard Gasset\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270220-us-saint-malo-le-havre-ac-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:US SAINT-MALO | Première Ligue | 16η | 🏟️ | Le Havre AC 🇫
+SUMMARY:US SAINT-MALO | Première Ligue | 16η | 🏟️ | Le Havre 🇫
  🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270220-us-saint-malo-le-havre-ac@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:US Saint-Malo - Le Havre AC · TBD
+SUMMARY:US Saint-Malo - Le Havre · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270313-us-saint-malo-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:US SAINT-MALO | Première Ligue | 17η | 🏟️ | RC Strasbourg 
@@ -297,7 +295,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270313-us-saint-malo-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:US Saint-Malo - RC Strasbourg · TBD
@@ -308,37 +306,37 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270320-olympique-de-marseille-us-saint-malo-dia@spor
  tcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:US SAINT-MALO | Première Ligue | 18η | ✈️ | Olympique de Mars
- eille 🇫🇷
+SUMMARY:US SAINT-MALO | Première Ligue | 18η | ✈️ | Olympique Marseil
+ le 🇫🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270320-olympique-de-marseille-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Olympique de Marseille - US Saint-Malo · TBD
+SUMMARY:Olympique Marseille - US Saint-Malo · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade Francis-Turcan\, Martigues
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270327-rc-lens-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:US SAINT-MALO | Première Ligue | 19η | ✈️ | RC Lens 🇫🇷
+SUMMARY:US SAINT-MALO | Première Ligue | 19η | ✈️ | Lens 🇫🇷
 DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270327-rc-lens-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:RC Lens - US Saint-Malo · TBD
+SUMMARY:Lens - US Saint-Malo · TBD
 DESCRIPTION:Εκκρεμεί επιβεβαίωση: η ώρα έναρξη
  ς δεν είναι ακόμη επίσημη. · Première Ligue
 LOCATION:Stade François-Blin\, Avion
@@ -346,7 +344,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270407-us-saint-malo-paris-saint-germain-dia@sportca
  l
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:US SAINT-MALO | Première Ligue | 20η | 🏟️ | Paris Saint-Germ
@@ -355,7 +353,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270407-us-saint-malo-paris-saint-germain@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:US Saint-Malo - Paris Saint-Germain · TBD
@@ -365,7 +363,7 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270501-us-saint-malo-ol-lyonnes-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:US SAINT-MALO | Première Ligue | 21η | 🏟️ | OL Lyonnes 🇫
@@ -374,7 +372,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270501-us-saint-malo-ol-lyonnes@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:US Saint-Malo - OL Lyonnes · TBD
@@ -384,7 +382,7 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270504-paris-fc-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:US SAINT-MALO | Première Ligue | 22η | ✈️ | Paris FC 🇫🇷
@@ -392,7 +390,7 @@ DESCRIPTION:Ώρα υπό επιβεβαίωση · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270504-paris-fc-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Paris FC - US Saint-Malo · TBD

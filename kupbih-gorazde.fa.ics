@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Goražde · جام بوسنی و هرزگوین
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20150923-gorazde-sloboda-tuzla-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:GORAŽDE | جام بوسنی و هرزگوین | مرحله یک‌
+ شانزدهم نهایی | 🏟️ | Sloboda Tuzla 🇧🇦
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام بوسنی و هرز
+ گوین\nورزشگاه: Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150923-gorazde-sloboda-tuzla@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20150923T140000Z
+DTEND:20150923T154500Z
+SUMMARY:Goražde 0-2 Sloboda Tuzla
+DESCRIPTION:جام بوسنی و هرزگوین
+LOCATION:Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-gorazde-zvijezda-gradacac-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:GORAŽDE | جام بوسنی و هرزگوین | مرحله یک‌
+ شانزدهم نهایی | 🏟️ | Zvijezda Gradačac 🇧🇦
+DESCRIPTION:شروع: 16:00 (Europe/Madrid) · جام بوسنی و هرز
+ گوین\nورزشگاه: Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-gorazde-zvijezda-gradacac@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160921T140000Z
+DTEND:20160921T154500Z
+SUMMARY:Goražde 1-1 Zvijezda Gradačac
+DESCRIPTION:جام بوسنی و هرزگوین\nGoražde won 5–3 on pena
+ lties.
+LOCATION:Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161019-zeljeznicar-sarajevo-gorazde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:GORAŽDE | جام بوسنی و هرزگوین | مرحله یک‌
+ هشتم نهایی - بازی رفت | ✈️ | Željezničar Sarajevo 
+ 🇧🇦
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · جام بوسنی و هرز
+ گوین\nورزشگاه: Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161019-zeljeznicar-sarajevo-gorazde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161019T170000Z
+DTEND:20161019T184500Z
+SUMMARY:Željezničar Sarajevo 5-1 Goražde
+DESCRIPTION:جام بوسنی و هرزگوین
+LOCATION:Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161026-gorazde-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:GORAŽDE | جام بوسنی و هرزگوین | مرحله یک‌
+ هشتم نهایی - بازی برگشت | 🏟️ | Željezničar Saraje
+ vo 🇧🇦
+DESCRIPTION:شروع: 15:00 (Europe/Madrid) · جام بوسنی و هرز
+ گوین\nورزشگاه: Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161026-gorazde-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T130000Z
+DTEND:20161026T144500Z
+SUMMARY:Goražde 0-3 Željezničar Sarajevo
+DESCRIPTION:جام بوسنی و هرزگوین
+LOCATION:Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-tosk-tesanj-gorazde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:GORAŽDE | جام بوسنی و هرزگوین | مرحله یک‌
+ شانزدهم نهایی | ✈️ | TOŠK Tešanj 🇧🇦
+DESCRIPTION:شروع: 16:30 (Europe/Madrid) · جام بوسنی و هرز
+ گوین\nورزشگاه: Gradski stadion\, Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-tosk-tesanj-gorazde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180919T143000Z
+DTEND:20180919T161500Z
+SUMMARY:TOŠK Tešanj 3-0 Goražde
+DESCRIPTION:جام بوسنی و هرزگوین
+LOCATION:Gradski stadion\, Tešanj
+END:VEVENT
+END:VCALENDAR

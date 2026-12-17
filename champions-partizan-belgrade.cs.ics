@@ -7,8 +7,727 @@ X-WR-CALNAME:Partizan Belgrade · Liga mistrů
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:champions-19550904-sporting-portugal-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19550904
+DTEND;VALUE=DATE:19550905
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Sporting 
+ Portugal 🇵🇹
+DESCRIPTION:Výkop: 18:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Es
+ tádio Nacional\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19550904-sporting-portugal-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19550904T170000Z
+DTEND:19550904T184500Z
+SUMMARY:Sporting Portugal 3-3 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Estádio Nacional\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19551012-partizan-belgrade-sporting-portugal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19551012
+DTEND;VALUE=DATE:19551013
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Sporting
+  Portugal 🇵🇹
+DESCRIPTION:Výkop: 15:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ adion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19551012-partizan-belgrade-sporting-portugal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19551012T140000Z
+DTEND:19551012T154500Z
+SUMMARY:Partizan Belgrade 5-2 Sporting Portugal
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19551225-real-madrid-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19551225
+DTEND;VALUE=DATE:19551226
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Čtvrtfinále | ✈️ | Real Ma
+ drid 🇪🇸
+DESCRIPTION:Výkop: 15:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Sa
+ ntiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19551225-real-madrid-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19551225T144500Z
+DTEND:19551225T163000Z
+SUMMARY:Real Madrid 4-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560129-partizan-belgrade-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19560129
+DTEND;VALUE=DATE:19560130
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Čtvrtfinále | 🏟️ | Real M
+ adrid 🇪🇸
+DESCRIPTION:Výkop: 15:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ adion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560129-partizan-belgrade-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19560129T140000Z
+DTEND:19560129T154500Z
+SUMMARY:Partizan Belgrade 3-0 Real Madrid
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610913-sporting-portugal-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19610913
+DTEND;VALUE=DATE:19610914
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | ✈️ | Sporting Po
+ rtugal 🇵🇹
+DESCRIPTION:Výkop: 23:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Es
+ tádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610913-sporting-portugal-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19610913T224500Z
+DTEND:19610914T003000Z
+SUMMARY:Sporting Portugal 1-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610920-partizan-belgrade-sporting-portugal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19610920
+DTEND;VALUE=DATE:19610921
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | 🏟️ | Sporting P
+ ortugal 🇵🇹
+DESCRIPTION:Výkop: 16:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ adion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610920-partizan-belgrade-sporting-portugal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19610920T154500Z
+DTEND:19610920T173000Z
+SUMMARY:Partizan Belgrade 2-0 Sporting Portugal
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19611108-partizan-belgrade-juventus-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19611108
+DTEND;VALUE=DATE:19611109
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Juventus
+  🇮🇹
+DESCRIPTION:Výkop: 14:15 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ adion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19611108-partizan-belgrade-juventus@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19611108T131500Z
+DTEND:19611108T150000Z
+SUMMARY:Partizan Belgrade 1-2 Juventus
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19611115-juventus-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19611115
+DTEND;VALUE=DATE:19611116
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Juventus 
+ 🇮🇹
+DESCRIPTION:Výkop: 15:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ adio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19611115-juventus-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19611115T140000Z
+DTEND:19611115T154500Z
+SUMMARY:Juventus 5-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620919-cska-sofia-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | ✈️ | CSKA Sofia 
+ 🇧🇬
+DESCRIPTION:Liga mistrů UEFA\nStadion: Vasil Levski National Stadium\, Sof
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620919-cska-sofia-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:CSKA Sofia 2-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19621003-partizan-belgrade-cska-sofia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | 🏟️ | CSKA Sofia
+  🇧🇬
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19621003-partizan-belgrade-cska-sofia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:Partizan Belgrade 1-4 CSKA Sofia
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19630911-partizan-belgrade-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19630911
+DTEND;VALUE=DATE:19630912
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | 🏟️ | Anorthosis
+  Famagusta
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19630911-partizan-belgrade-anorthosis-famagusta@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19630911
+DTEND;VALUE=DATE:19630912
+SUMMARY:Partizan Belgrade 3-0 Anorthosis Famagusta
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631001-anorthosis-famagusta-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631001
+DTEND;VALUE=DATE:19631002
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | ✈️ | Anorthosis 
+ Famagusta
+DESCRIPTION:Liga mistrů UEFA\nStadion: GSE Stadium\, Famagusta
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631001-anorthosis-famagusta-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631001
+DTEND;VALUE=DATE:19631002
+SUMMARY:Anorthosis Famagusta 1-3 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:GSE Stadium\, Famagusta
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631120-jeunesse-esch-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631120
+DTEND;VALUE=DATE:19631121
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Jeunesse 
+ Esch
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stade de la Frontière\, Esch-sur-A
+ lzette
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631120-jeunesse-esch-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631120
+DTEND;VALUE=DATE:19631121
+SUMMARY:Jeunesse Esch 2-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stade de la Frontière\, Esch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631127-partizan-belgrade-jeunesse-esch-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631127
+DTEND;VALUE=DATE:19631128
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Jeunesse
+  Esch
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631127-partizan-belgrade-jeunesse-esch@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19631127
+DTEND;VALUE=DATE:19631128
+SUMMARY:Partizan Belgrade 6-2 Jeunesse Esch
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640226-partizan-belgrade-inter-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640226
+DTEND;VALUE=DATE:19640227
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Čtvrtfinále | 🏟️ | Inter 
+ 🇮🇹
+DESCRIPTION:Výkop: 15:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ adion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640226-partizan-belgrade-inter@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640226T140000Z
+DTEND:19640226T154500Z
+SUMMARY:Partizan Belgrade 0-2 Inter
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640304-inter-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19640304
+DTEND;VALUE=DATE:19640305
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Čtvrtfinále | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:Výkop: 15:30 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Sa
+ n Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19640304-inter-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19640304T143000Z
+DTEND:19640304T161500Z
+SUMMARY:Inter 2-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650922-partizan-belgrade-nantes-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | 🏟️ | Nantes
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19650922-partizan-belgrade-nantes@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19650922
+DTEND;VALUE=DATE:19650923
+SUMMARY:Partizan Belgrade 2-0 Nantes
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651013-nantes-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651013
+DTEND;VALUE=DATE:19651014
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Předkolo | ✈️ | Nantes
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stade Marcel-Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651013-nantes-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651013
+DTEND;VALUE=DATE:19651014
+SUMMARY:Nantes 2-2 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stade Marcel-Saupin\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651109-partizan-belgrade-werder-bremen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651109
+DTEND;VALUE=DATE:19651110
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Werder B
+ remen
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651109-partizan-belgrade-werder-bremen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651109
+DTEND;VALUE=DATE:19651110
+SUMMARY:Partizan Belgrade 3-0 Werder Bremen
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651117-werder-bremen-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651117
+DTEND;VALUE=DATE:19651118
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Werder Br
+ emen
+DESCRIPTION:Liga mistrů UEFA\nStadion: Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19651117-werder-bremen-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19651117
+DTEND;VALUE=DATE:19651118
+SUMMARY:Werder Bremen 1-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660302-sparta-praag-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Čtvrtfinále | ✈️ | Sparta 
+ Praag 🇨🇿
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660302-sparta-praag-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660302
+DTEND;VALUE=DATE:19660303
+SUMMARY:Sparta Praag 4-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660309-partizan-belgrade-sparta-praag-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660309
+DTEND;VALUE=DATE:19660310
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Čtvrtfinále | 🏟️ | Sparta
+  Praag 🇨🇿
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660309-partizan-belgrade-sparta-praag@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660309
+DTEND;VALUE=DATE:19660310
+SUMMARY:Partizan Belgrade 5-0 Sparta Praag
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660413-partizan-belgrade-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660413
+DTEND;VALUE=DATE:19660414
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Semifinále | 🏟️ | Manchest
+ er United 🇬🇧
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadin JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660413-partizan-belgrade-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660413
+DTEND;VALUE=DATE:19660414
+SUMMARY:Partizan Belgrade 2-0 Manchester United
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadin JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660420-manchester-united-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660420
+DTEND;VALUE=DATE:19660421
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Semifinále | ✈️ | Mancheste
+ r United 🇬🇧
+DESCRIPTION:Liga mistrů UEFA\nStadion: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660420-manchester-united-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660420
+DTEND;VALUE=DATE:19660421
+SUMMARY:Manchester United 1-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660511-real-madrid-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660511
+DTEND;VALUE=DATE:19660512
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Finále | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Výkop: 19:30 (Europe/Madrid) · Liga mistrů UEFA\nStadion: He
+ ysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660511-real-madrid-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19660511T183000Z
+DTEND:19660511T201500Z
+SUMMARY:Real Madrid 2-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Heysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760915-dynamo-kyiv-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Dynamo Ky
+ iv
+DESCRIPTION:Výkop: 19:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Ce
+ ntral Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760915-dynamo-kyiv-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19760915T170000Z
+DTEND:19760915T184500Z
+SUMMARY:Dynamo Kyiv 3-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Central Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760929-partizan-belgrade-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Dynamo K
+ yiv
+DESCRIPTION:Výkop: 17:00 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Re
+ d Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19760929-partizan-belgrade-dynamo-kyiv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19760929T160000Z
+DTEND:19760929T174500Z
+SUMMARY:Partizan Belgrade 0-2 Dynamo Kyiv
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780913-partizan-belgrade-dynamo-dresden-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Dynamo D
+ resden
+DESCRIPTION:Liga mistrů UEFA\nStadion: Jugoslavenska Narodna Armija\, Belg
+ rade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780913-partizan-belgrade-dynamo-dresden@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Partizan Belgrade 2-0 Dynamo Dresden
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Jugoslavenska Narodna Armija\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780927-dynamo-dresden-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Dynamo Dr
+ esden
+DESCRIPTION:Liga mistrů UEFA\nStadion: Dynamostadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780927-dynamo-dresden-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Dynamo Dresden 2-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Dynamostadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-partizan-belgrade-viking-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | 🏟️ | Viking
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-partizan-belgrade-viking@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Partizan Belgrade 5-1 Viking
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-viking-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | První kolo | ✈️ | Viking
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-viking-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:Viking 0-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831019-bfc-dynamo-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Druhé kolo | ✈️ | BFC Dynam
+ o
+DESCRIPTION:Liga mistrů UEFA\nStadion: Friedrich-Ludwig-Jahn-Stadion\, Eas
+ t Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831019-bfc-dynamo-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:BFC Dynamo 2-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Friedrich-Ludwig-Jahn-Stadion\, East Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831102-partizan-belgrade-bfc-dynamo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | Druhé kolo | 🏟️ | BFC Dyna
+ mo
+DESCRIPTION:Liga mistrů UEFA\nStadion: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19831102-partizan-belgrade-bfc-dynamo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:Partizan Belgrade 1-0 BFC Dynamo
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030916-partizan-belgrade-fc-porto-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030916
+DTEND;VALUE=DATE:20030917
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K1 | 🏟️ | FC Porto 🇵🇹
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Pa
+ rtizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030916-partizan-belgrade-fc-porto@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030916T184500Z
+DTEND:20030916T203000Z
+SUMMARY:Partizan Belgrade 1-1 FC Porto
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031001-olympique-marseille-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031001
+DTEND;VALUE=DATE:20031002
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K2 | ✈️ | Olympique Marseill
+ e 🇫🇷
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: St
+ ade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031001-olympique-marseille-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031001T184500Z
+DTEND:20031001T203000Z
+SUMMARY:Olympique Marseille 3-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031022-real-madrid-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031022
+DTEND;VALUE=DATE:20031023
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K3 | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Sa
+ ntiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031022-real-madrid-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031022T184500Z
+DTEND:20031022T203000Z
+SUMMARY:Real Madrid 1-0 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031104-partizan-belgrade-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031104
+DTEND;VALUE=DATE:20031105
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K4 | 🏟️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Pa
+ rtizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031104-partizan-belgrade-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031104T194500Z
+DTEND:20031104T213000Z
+SUMMARY:Partizan Belgrade 0-0 Real Madrid
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031126-fc-porto-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031126
+DTEND;VALUE=DATE:20031127
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K5 | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Výkop: 21:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Es
+ tádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031126-fc-porto-partizan-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031126T204500Z
+DTEND:20031126T223000Z
+SUMMARY:FC Porto 2-1 Partizan Belgrade
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031209-partizan-belgrade-olympique-marseille-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031209
+DTEND;VALUE=DATE:20031210
+SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K6 | 🏟️ | Olympique Marseil
+ le 🇫🇷
+DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Pa
+ rtizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031209-partizan-belgrade-olympique-marseille@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031209T194500Z
+DTEND:20031209T213000Z
+SUMMARY:Partizan Belgrade 1-1 Olympique Marseille
+DESCRIPTION:Liga mistrů UEFA
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20100915-shakhtar-donetsk-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100915
 DTEND;VALUE=DATE:20100916
 SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K1 | ✈️ | Shakhtar Donetsk 
@@ -18,7 +737,7 @@ DESCRIPTION:Výkop: 19:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Do
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100915-shakhtar-donetsk-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100915T174500Z
 DTEND:20100915T193000Z
 SUMMARY:Shakhtar Donetsk 1-0 Partizan Belgrade
@@ -27,7 +746,7 @@ LOCATION:Donbas Arena\, Donetsk
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100928-partizan-belgrade-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100928
 DTEND;VALUE=DATE:20100929
 SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K2 | 🏟️ | Arsenal 🇬🇧
@@ -36,7 +755,7 @@ DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100928-partizan-belgrade-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100928T184500Z
 DTEND:20100928T203000Z
 SUMMARY:Partizan Belgrade 1-3 Arsenal
@@ -45,7 +764,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101019-sporting-braga-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101019
 DTEND;VALUE=DATE:20101020
 SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K3 | ✈️ | Sporting Braga 
@@ -55,7 +774,7 @@ DESCRIPTION:Výkop: 21:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Es
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101019-sporting-braga-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101019T194500Z
 DTEND:20101019T213000Z
 SUMMARY:Sporting Braga 2-0 Partizan Belgrade
@@ -64,7 +783,7 @@ LOCATION:Estádio Municipal\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101103-partizan-belgrade-sporting-braga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101103
 DTEND;VALUE=DATE:20101104
 SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K4 | 🏟️ | Sporting Braga 
@@ -74,7 +793,7 @@ DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101103-partizan-belgrade-sporting-braga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101103T194500Z
 DTEND:20101103T213000Z
 SUMMARY:Partizan Belgrade 0-1 Sporting Braga
@@ -83,7 +802,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101123-partizan-belgrade-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101123
 DTEND;VALUE=DATE:20101124
 SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K5 | 🏟️ | Shakhtar Donetsk 
@@ -93,7 +812,7 @@ DESCRIPTION:Výkop: 20:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101123-partizan-belgrade-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101123T194500Z
 DTEND:20101123T213000Z
 SUMMARY:Partizan Belgrade 0-3 Shakhtar Donetsk
@@ -102,7 +821,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101208-arsenal-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101208
 DTEND;VALUE=DATE:20101209
 SUMMARY:PARTIZAN BELGRADE | Liga mistrů | K6 | ✈️ | Arsenal 🇬🇧
@@ -111,7 +830,7 @@ DESCRIPTION:Výkop: 21:45 (Europe/Madrid) · Liga mistrů UEFA\nStadion: Em
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101208-arsenal-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101208T204500Z
 DTEND:20101208T223000Z
 SUMMARY:Arsenal 3-1 Partizan Belgrade

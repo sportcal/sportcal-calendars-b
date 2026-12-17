@@ -7,8 +7,958 @@ X-WR-CALNAME:Beşiktaş · لیگ قهرمانان اروپا
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:champions-19581113-real-madrid-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19581113
+DTEND;VALUE=DATE:19581114
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581113-real-madrid-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19581113T193000Z
+DTEND:19581113T211500Z
+SUMMARY:Real Madrid 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581127-besiktas-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19581127
+DTEND;VALUE=DATE:19581128
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:شروع: 13:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19581127-besiktas-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19581127T120000Z
+DTEND:19581127T134500Z
+SUMMARY:Beşiktaş 1-1 Real Madrid
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600914-rapid-wien-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19600914
+DTEND;VALUE=DATE:19600915
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور مقدما
+ تی | ✈️ | Rapid Wien
+DESCRIPTION:شروع: 20:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600914-rapid-wien-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19600914T193000Z
+DTEND:19600914T211500Z
+SUMMARY:Rapid Wien 4-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600928-besiktas-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور مقدما
+ تی | 🏟️ | Rapid Wien
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600928-besiktas-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19600928T133000Z
+DTEND:19600928T151500Z
+SUMMARY:Beşiktaş 1-0 Rapid Wien
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Mithatpaşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660928-ajax-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | Ajax 🇳🇱
+DESCRIPTION:لیگ قهرمانان اروپا\nورزشگاه: Olympisch S
+ tadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660928-ajax-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19660928
+DTEND;VALUE=DATE:19660929
+SUMMARY:Ajax 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Olympisch Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661005-besiktas-ajax-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | Ajax 🇳🇱
+DESCRIPTION:لیگ قهرمانان اروپا\nورزشگاه: Mithat Paş
+ a Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661005-besiktas-ajax@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:Beşiktaş 1-2 Ajax
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Mithat Paşa Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670913-besiktas-rapid-wien-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670913
+DTEND;VALUE=DATE:19670914
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | Rapid Wien
+DESCRIPTION:لیگ قهرمانان اروپا\nورزشگاه: Mithatpaşa
+  Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670913-besiktas-rapid-wien@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670913
+DTEND;VALUE=DATE:19670914
+SUMMARY:Beşiktaş 0-1 Rapid Wien
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Mithatpaşa Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670919-rapid-wien-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670919
+DTEND;VALUE=DATE:19670920
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | Rapid Wien
+DESCRIPTION:لیگ قهرمانان اروپا\nورزشگاه: Praterstadi
+ on\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670919-rapid-wien-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19670919
+DTEND;VALUE=DATE:19670920
+SUMMARY:Rapid Wien 3-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-aston-villa-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:لیگ قهرمانان اروپا\nورزشگاه: Villa Park\
+ , Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-aston-villa-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:Aston Villa 3-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-besiktas-aston-villa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:لیگ قهرمانان اروپا\nورزشگاه: İnönü St
+ adyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-besiktas-aston-villa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:Beşiktaş 0-0 Aston Villa
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:İnönü Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-besiktas-dinamo-tirana-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | Dinamo Tirana
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Ali Sami Yen Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-besiktas-dinamo-tirana@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19860917T123000Z
+DTEND:19860917T141500Z
+SUMMARY:Beşiktaş 2-0 Dinamo Tirana
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Ali Sami Yen Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-dinamo-tirana-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | Dinamo Tirana
+DESCRIPTION:شروع: 13:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-dinamo-tirana-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19861001T123000Z
+DTEND:19861001T141500Z
+SUMMARY:Dinamo Tirana 0-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870314-besiktas-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19870314
+DTEND;VALUE=DATE:19870315
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | یک‌چهارم
+  نهایی | 🏟️ | Dynamo Kyiv
+DESCRIPTION:شروع: 14:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: İzmir Atatürk Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870314-besiktas-dynamo-kyiv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19870314T133000Z
+DTEND:19870314T151500Z
+SUMMARY:Beşiktaş 0-5 Dynamo Kyiv
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:İzmir Atatürk Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870318-dynamo-kyiv-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19870318
+DTEND;VALUE=DATE:19870319
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | یک‌چهارم
+  نهایی | ✈️ | Dynamo Kyiv
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870318-dynamo-kyiv-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19870318T180000Z
+DTEND:19870318T194500Z
+SUMMARY:Dynamo Kyiv 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19900919-malmo-ff-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | Malmö FF 🇸🇪
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19900919-malmo-ff-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19900919T170000Z
+DTEND:19900919T184500Z
+SUMMARY:Malmö FF 3-2 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19901003-besiktas-malmo-ff-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | Malmö FF 🇸🇪
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19901003-besiktas-malmo-ff@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19901003T170000Z
+DTEND:19901003T184500Z
+SUMMARY:Beşiktaş 2-2 Malmö FF
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-besiktas-psv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | PSV 🇳🇱
+DESCRIPTION:شروع: 17:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-besiktas-psv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19910918T153000Z
+DTEND:19910918T171500Z
+SUMMARY:Beşiktaş 1-1 PSV
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-psv-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | PSV 🇳🇱
+DESCRIPTION:شروع: 19:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-psv-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19911002T180000Z
+DTEND:19911002T194500Z
+SUMMARY:PSV 2-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920916-ifk-goteborg-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ ✈️ | IFK Göteborg
+DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920916-ifk-goteborg-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19920916T160000Z
+DTEND:19920916T174500Z
+SUMMARY:IFK Göteborg 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920930-besiktas-ifk-goteborg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | دور اول | 
+ 🏟️ | IFK Göteborg
+DESCRIPTION:شروع: 20:00 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920930-besiktas-ifk-goteborg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19920930T190000Z
+DTEND:19920930T204500Z
+SUMMARY:Beşiktaş 2-1 IFK Göteborg
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19970917-bayern-munchen-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19970917
+DTEND;VALUE=DATE:19970918
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | ✈️ | Ba
+ yern München 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19970917-bayern-munchen-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19970917T184500Z
+DTEND:19970917T203000Z
+SUMMARY:Bayern München 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971001-besiktas-paris-saint-germain-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19971001
+DTEND;VALUE=DATE:19971002
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | 🏟️ | P
+ aris Saint-Germain 🇫🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971001-besiktas-paris-saint-germain@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19971001T184500Z
+DTEND:19971001T203000Z
+SUMMARY:Beşiktaş 3-1 Paris Saint-Germain
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971022-besiktas-ifk-goteborg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19971022
+DTEND;VALUE=DATE:19971023
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | 🏟️ | I
+ FK Göteborg
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971022-besiktas-ifk-goteborg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19971022T184500Z
+DTEND:19971022T203000Z
+SUMMARY:Beşiktaş 1-0 IFK Göteborg
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971105-ifk-goteborg-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19971105
+DTEND;VALUE=DATE:19971106
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | ✈️ | IF
+ K Göteborg
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971105-ifk-goteborg-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19971105T194500Z
+DTEND:19971105T213000Z
+SUMMARY:IFK Göteborg 2-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971126-besiktas-bayern-munchen-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19971126
+DTEND;VALUE=DATE:19971127
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | 🏟️ | B
+ ayern München 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971126-besiktas-bayern-munchen@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19971126T194500Z
+DTEND:19971126T213000Z
+SUMMARY:Beşiktaş 0-2 Bayern München
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971210-paris-saint-germain-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19971210
+DTEND;VALUE=DATE:19971211
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | ✈️ | Pa
+ ris Saint-Germain 🇫🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19971210-paris-saint-germain-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19971210T194500Z
+DTEND:19971210T213000Z
+SUMMARY:Paris Saint-Germain 2-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000913-ac-milan-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20000913
+DTEND;VALUE=DATE:20000914
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | ✈️ | AC
+  Milan 🇮🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000913-ac-milan-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20000913T184500Z
+DTEND:20000913T203000Z
+SUMMARY:AC Milan 4-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000919-besiktas-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20000919
+DTEND;VALUE=DATE:20000920
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | 🏟️ | F
+ C Barcelona 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000919-besiktas-fc-barcelona@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20000919T184500Z
+DTEND:20000919T203000Z
+SUMMARY:Beşiktaş 3-0 FC Barcelona
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000926-leeds-united-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20000926
+DTEND;VALUE=DATE:20000927
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | ✈️ | Le
+ eds United
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20000926-leeds-united-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20000926T184500Z
+DTEND:20000926T203000Z
+SUMMARY:Leeds United 6-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20001018-besiktas-leeds-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20001018
+DTEND;VALUE=DATE:20001019
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | 🏟️ | L
+ eeds United
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20001018-besiktas-leeds-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20001018T184500Z
+DTEND:20001018T203000Z
+SUMMARY:Beşiktaş 0-0 Leeds United
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20001024-besiktas-ac-milan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20001024
+DTEND;VALUE=DATE:20001025
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | 🏟️ | A
+ C Milan 🇮🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20001024-besiktas-ac-milan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20001024T184500Z
+DTEND:20001024T203000Z
+SUMMARY:Beşiktaş 0-2 AC Milan
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20001108-fc-barcelona-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20001108
+DTEND;VALUE=DATE:20001109
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | ✈️ | FC
+  Barcelona 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Estadi del FC Barcelona\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20001108-fc-barcelona-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20001108T194500Z
+DTEND:20001108T213000Z
+SUMMARY:FC Barcelona 5-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Estadi del FC Barcelona\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030916-besiktas-s-s-lazio-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20030916
+DTEND;VALUE=DATE:20030917
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | 🏟️ | S
+ .S. Lazio
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20030916-besiktas-s-s-lazio@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20030916T174500Z
+DTEND:20030916T193000Z
+SUMMARY:Beşiktaş 0-2 S.S. Lazio
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031001-chelsea-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031001
+DTEND;VALUE=DATE:20031002
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | ✈️ | Ch
+ elsea
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031001-chelsea-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031001T194500Z
+DTEND:20031001T213000Z
+SUMMARY:Chelsea 0-2 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031022-sparta-praag-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031022
+DTEND;VALUE=DATE:20031023
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | ✈️ | Sp
+ arta Praag 🇨🇿
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Letná Stadium\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031022-sparta-praag-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031022T184500Z
+DTEND:20031022T203000Z
+SUMMARY:Sparta Praag 2-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Letná Stadium\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031104-besiktas-sparta-praag-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031104
+DTEND;VALUE=DATE:20031105
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | 🏟️ | S
+ parta Praag 🇨🇿
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031104-besiktas-sparta-praag@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031104T184500Z
+DTEND:20031104T203000Z
+SUMMARY:Beşiktaş 1-0 Sparta Praag
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031126-s-s-lazio-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031126
+DTEND;VALUE=DATE:20031127
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | ✈️ | S.
+ S. Lazio
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031126-s-s-lazio-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031126T194500Z
+DTEND:20031126T213000Z
+SUMMARY:S.S. Lazio 1-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031209-besiktas-chelsea-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20031209
+DTEND;VALUE=DATE:20031210
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | 🏟️ | C
+ helsea
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Arena AufSchalke\, Gelsenkirchen\, Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20031209-besiktas-chelsea@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20031209T194500Z
+DTEND:20031209T213000Z
+SUMMARY:Beşiktaş 0-2 Chelsea
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Arena AufSchalke\, Gelsenkirchen\, Germany
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070918-olympique-marseille-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20070918
+DTEND;VALUE=DATE:20070919
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | ✈️ | Ol
+ ympique Marseille 🇫🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20070918-olympique-marseille-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20070918T184500Z
+DTEND:20070918T203000Z
+SUMMARY:Olympique Marseille 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071003-besiktas-fc-porto-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071003
+DTEND;VALUE=DATE:20071004
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | 🏟️ | F
+ C Porto 🇵🇹
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071003-besiktas-fc-porto@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071003T174500Z
+DTEND:20071003T193000Z
+SUMMARY:Beşiktaş 0-1 FC Porto
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071024-besiktas-liverpool-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071024
+DTEND;VALUE=DATE:20071025
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | 🏟️ | L
+ iverpool 🇬🇧
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071024-besiktas-liverpool@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071024T174500Z
+DTEND:20071024T193000Z
+SUMMARY:Beşiktaş 2-1 Liverpool
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071106-liverpool-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071106
+DTEND;VALUE=DATE:20071107
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | ✈️ | Li
+ verpool 🇬🇧
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071106-liverpool-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071106T204500Z
+DTEND:20071106T223000Z
+SUMMARY:Liverpool 8-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071128-besiktas-olympique-marseille-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071128
+DTEND;VALUE=DATE:20071129
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | 🏟️ | O
+ lympique Marseille 🇫🇷
+DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071128-besiktas-olympique-marseille@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071128T174500Z
+DTEND:20071128T193000Z
+SUMMARY:Beşiktaş 2-1 Olympique Marseille
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071211-fc-porto-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20071211
+DTEND;VALUE=DATE:20071212
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | ✈️ | FC
+  Porto 🇵🇹
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20071211-fc-porto-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20071211T204500Z
+DTEND:20071211T223000Z
+SUMMARY:FC Porto 2-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090915-besiktas-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20090915
+DTEND;VALUE=DATE:20090916
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | 🏟️ | M
+ anchester United 🇬🇧
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090915-besiktas-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20090915T174500Z
+DTEND:20090915T193000Z
+SUMMARY:Beşiktaş 0-1 Manchester United
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090930-cska-moscow-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20090930
+DTEND;VALUE=DATE:20091001
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | ✈️ | CS
+ KA Moscow
+DESCRIPTION:شروع: 16:30 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20090930-cska-moscow-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20090930T143000Z
+DTEND:20090930T161500Z
+SUMMARY:CSKA Moscow 2-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091021-vfl-wolfsburg-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091021
+DTEND;VALUE=DATE:20091022
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | ✈️ | Vf
+ L Wolfsburg 🇩🇪
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Volkswagen Arena\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091021-vfl-wolfsburg-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091021T184500Z
+DTEND:20091021T203000Z
+SUMMARY:VfL Wolfsburg 0-0 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Volkswagen Arena\, Wolfsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091103-besiktas-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091103
+DTEND;VALUE=DATE:20091104
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | 🏟️ | V
+ fL Wolfsburg 🇩🇪
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091103-besiktas-vfl-wolfsburg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091103T184500Z
+DTEND:20091103T203000Z
+SUMMARY:Beşiktaş 0-3 VfL Wolfsburg
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091125-manchester-united-besiktas-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091125
+DTEND;VALUE=DATE:20091126
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | ✈️ | Ma
+ nchester United 🇬🇧
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091125-manchester-united-besiktas@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091125T204500Z
+DTEND:20091125T223000Z
+SUMMARY:Manchester United 0-1 Beşiktaş
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091208-besiktas-cska-moscow-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20091208
+DTEND;VALUE=DATE:20091209
+SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | 🏟️ | C
+ SKA Moscow
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20091208-besiktas-cska-moscow@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20091208T184500Z
+DTEND:20091208T203000Z
+SUMMARY:Beşiktaş 1-2 CSKA Moscow
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20160913-benfica-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160913
 DTEND;VALUE=DATE:20160914
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | ✈️ | Be
@@ -18,7 +968,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160913-benfica-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160913T184500Z
 DTEND:20160913T203000Z
 SUMMARY:Benfica 1-1 Beşiktaş
@@ -26,7 +976,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160928-besiktas-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160928
 DTEND;VALUE=DATE:20160929
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | 🏟️ | D
@@ -36,7 +986,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160928-besiktas-dynamo-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160928T184500Z
 DTEND:20160928T203000Z
 SUMMARY:Beşiktaş 1-1 Dynamo Kyiv
@@ -44,7 +994,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161019-napoli-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161019
 DTEND;VALUE=DATE:20161020
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | ✈️ | Na
@@ -54,7 +1004,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161019-napoli-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161019T184500Z
 DTEND:20161019T203000Z
 SUMMARY:Napoli 2-3 Beşiktaş
@@ -63,7 +1013,7 @@ LOCATION:Stadio Diego Armando Maradona\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161101-besiktas-napoli-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161101
 DTEND;VALUE=DATE:20161102
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | 🏟️ | N
@@ -73,7 +1023,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161101-besiktas-napoli@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161101T174500Z
 DTEND:20161101T193000Z
 SUMMARY:Beşiktaş 1-1 Napoli
@@ -81,7 +1031,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161123-besiktas-benfica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161123
 DTEND;VALUE=DATE:20161124
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | 🏟️ | B
@@ -91,7 +1041,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161123-besiktas-benfica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161123T174500Z
 DTEND:20161123T193000Z
 SUMMARY:Beşiktaş 3-3 Benfica
@@ -99,7 +1049,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161206-dynamo-kyiv-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161206
 DTEND;VALUE=DATE:20161207
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | ✈️ | Dy
@@ -109,7 +1059,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161206-dynamo-kyiv-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20161206T194500Z
 DTEND:20161206T213000Z
 SUMMARY:Dynamo Kyiv 6-0 Beşiktaş
@@ -117,7 +1067,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170913-fc-porto-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170913
 DTEND;VALUE=DATE:20170914
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | ✈️ | FC
@@ -127,7 +1077,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170913-fc-porto-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170913T184500Z
 DTEND:20170913T203000Z
 SUMMARY:FC Porto 1-3 Beşiktaş
@@ -136,7 +1086,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170926-besiktas-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170926
 DTEND;VALUE=DATE:20170927
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | 🏟️ | R
@@ -146,7 +1096,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170926-besiktas-rb-leipzig@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170926T184500Z
 DTEND:20170926T203000Z
 SUMMARY:Beşiktaş 2-0 RB Leipzig
@@ -154,7 +1104,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171017-as-monaco-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171017
 DTEND;VALUE=DATE:20171018
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | ✈️ | AS
@@ -164,7 +1114,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171017-as-monaco-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171017T184500Z
 DTEND:20171017T203000Z
 SUMMARY:AS Monaco 1-2 Beşiktaş
@@ -172,7 +1122,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171101-besiktas-as-monaco-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171101
 DTEND;VALUE=DATE:20171102
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | 🏟️ | A
@@ -182,7 +1132,7 @@ DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171101-besiktas-as-monaco@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171101T170000Z
 DTEND:20171101T184500Z
 SUMMARY:Beşiktaş 1-1 AS Monaco
@@ -190,7 +1140,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171121-besiktas-fc-porto-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171121
 DTEND;VALUE=DATE:20171122
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | 🏟️ | F
@@ -200,7 +1150,7 @@ DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171121-besiktas-fc-porto@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171121T170000Z
 DTEND:20171121T184500Z
 SUMMARY:Beşiktaş 1-1 FC Porto
@@ -208,7 +1158,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171206-rb-leipzig-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171206
 DTEND;VALUE=DATE:20171207
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | ✈️ | RB
@@ -218,7 +1168,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171206-rb-leipzig-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171206T194500Z
 DTEND:20171206T213000Z
 SUMMARY:RB Leipzig 1-2 Beşiktaş
@@ -227,7 +1177,7 @@ LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180220-bayern-munchen-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180220
 DTEND;VALUE=DATE:20180221
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | مرحله یک
@@ -237,7 +1187,7 @@ DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180220-bayern-munchen-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180220T194500Z
 DTEND:20180220T213000Z
 SUMMARY:Bayern München 5-0 Beşiktaş
@@ -246,7 +1196,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180314-besiktas-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180314
 DTEND;VALUE=DATE:20180315
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | مرحله یک
@@ -256,7 +1206,7 @@ DESCRIPTION:شروع: 18:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180314-besiktas-bayern-munchen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180314T170000Z
 DTEND:20180314T184500Z
 SUMMARY:Beşiktaş 1-3 Bayern München
@@ -264,7 +1214,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210915-besiktas-borussia-dortmund-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210915
 DTEND;VALUE=DATE:20210916
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه1 | 🏟️ | B
@@ -274,7 +1224,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210915-besiktas-borussia-dortmund@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210915T164500Z
 DTEND:20210915T183000Z
 SUMMARY:Beşiktaş 1-2 Borussia Dortmund
@@ -282,7 +1232,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210928-ajax-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210928
 DTEND;VALUE=DATE:20210929
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه2 | ✈️ | Aj
@@ -292,7 +1242,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20210928-ajax-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210928T164500Z
 DTEND:20210928T183000Z
 SUMMARY:Ajax 2-0 Beşiktaş
@@ -300,7 +1250,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211019-besiktas-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211019
 DTEND;VALUE=DATE:20211020
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه3 | 🏟️ | S
@@ -310,7 +1260,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211019-besiktas-sporting-portugal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211019T164500Z
 DTEND:20211019T183000Z
 SUMMARY:Beşiktaş 1-4 Sporting Portugal
@@ -318,7 +1268,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211103-sporting-portugal-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211103
 DTEND;VALUE=DATE:20211104
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه4 | ✈️ | Sp
@@ -328,7 +1278,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211103-sporting-portugal-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211103T200000Z
 DTEND:20211103T214500Z
 SUMMARY:Sporting Portugal 4-0 Beşiktaş
@@ -337,7 +1287,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211124-besiktas-ajax-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211124
 DTEND;VALUE=DATE:20211125
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه5 | 🏟️ | A
@@ -347,7 +1297,7 @@ DESCRIPTION:شروع: 18:45 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211124-besiktas-ajax@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211124T174500Z
 DTEND:20211124T193000Z
 SUMMARY:Beşiktaş 1-2 Ajax
@@ -355,7 +1305,7 @@ DESCRIPTION:لیگ قهرمانان اروپا
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211207-borussia-dortmund-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211207
 DTEND;VALUE=DATE:20211208
 SUMMARY:BEŞIKTAŞ | لیگ قهرمانان اروپا | ه6 | ✈️ | Bo
@@ -365,7 +1315,7 @@ DESCRIPTION:شروع: 21:00 (Europe/Madrid) · لیگ قهرمانان ار
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20211207-borussia-dortmund-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211207T200000Z
 DTEND:20211207T214500Z
 SUMMARY:Borussia Dortmund 5-0 Beşiktaş

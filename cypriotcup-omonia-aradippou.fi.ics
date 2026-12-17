@@ -7,9 +7,85 @@ X-WR-CALNAME:Omonia Aradippou · Kyproksen cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:cypriotcup-20131023-omonia-aradippou-ermis-aradippou-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:OMONIA ARADIPPOU | Kyproksen cup | Ensimmäinen kierros | 🏟️ |
+  Ermis Aradippou 🇨🇾
+DESCRIPTION:Ottelun alku: 14:00 (Europe/Madrid) · Kyproksen cup\nStadion: 
+ Aradippou Municipal Stadium\, Aradippou
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-omonia-aradippou-ermis-aradippou@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Omonia Aradippou 0-5 Ermis Aradippou
+DESCRIPTION:Kyproksen cup
+LOCATION:Aradippou Municipal Stadium\, Aradippou
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151202-omonia-aradippou-nea-salamina-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:OMONIA ARADIPPOU | Kyproksen cup | Ensimmäinen kierros | 🏟️ |
+  Nea Salamina 🇨🇾
+DESCRIPTION:Ottelun alku: 16:00 (Europe/Madrid) · Kyproksen cup\nStadion: 
+ Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151202-omonia-aradippou-nea-salamina@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20151202T150000Z
+DTEND:20151202T164500Z
+SUMMARY:Omonia Aradippou 0-3 Nea Salamina
+DESCRIPTION:Kyproksen cup
+LOCATION:Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-omonia-aradippou-aek-larnaca-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:OMONIA ARADIPPOU | Kyproksen cup | Ensimmäinen kierros | 🏟️ |
+  AEK Larnaca 🇨🇾
+DESCRIPTION:Ottelun alku: 18:00 (Europe/Madrid) · Kyproksen cup\nStadion: 
+ Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-omonia-aradippou-aek-larnaca@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T160000Z
+DTEND:20161026T174500Z
+SUMMARY:Omonia Aradippou 0-3 AEK Larnaca
+DESCRIPTION:Kyproksen cup
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-omonia-aradippou-ael-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:OMONIA ARADIPPOU | Kyproksen cup | Ensimmäinen kierros | 🏟️ |
+  AEL Limassol 🇨🇾
+DESCRIPTION:Ottelun alku: 17:00 (Europe/Madrid) · Kyproksen cup\nStadion: 
+ GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-omonia-aradippou-ael-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20181205T160000Z
+DTEND:20181205T174500Z
+SUMMARY:Omonia Aradippou 0-3 AEL Limassol
+DESCRIPTION:Kyproksen cup
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:OMONIA ARADIPPOU | Kyproksen cup | Ensimmäinen kierros | 🏟️ |
@@ -19,7 +95,7 @@ DESCRIPTION:Kyproksen cup\nStadion: Aradippou Municipal Stadium\, Aradhippo
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261028-omonia-aradippou-digenis-akritas-morphou@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:Omonia Aradippou 6-3 Digenis Akritas Morphou
@@ -28,7 +104,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:OMONIA ARADIPPOU | Kyproksen cup | Toinen kierros | 🏟️ | Omoni
@@ -37,7 +113,7 @@ DESCRIPTION:Aika vahvistamatta · Kyproksen cup
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-omonia-aradippou-omonia-29m@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Omonia Aradippou - Omonia 29M · TBD

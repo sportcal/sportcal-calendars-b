@@ -3,521 +3,495 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:VFL Wolfsburg Frauen · בונדסליגה לנשים
+X-WR-CALNAME:VfL Wolfsburg · בונדסליגה לנשים
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:frauenbl-20260822-nurnberg-frauen-vfl-wolfsburg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ1 | ✈️ | N
- ürnberg Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ1 | ✈️ | 1. FC N
+ ürnberg 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Max-Morlock-Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260822-nurnberg-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20260822T120000Z
 DTEND:20260822T134500Z
-SUMMARY:Nürnberg Frauen 2-8 VFL Wolfsburg Frauen
+SUMMARY:1. FC Nürnberg 2-8 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Max-Morlock-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260830-bayer-leverkusen-frauen-vfl-wolfsburg-frauen-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ2 | ✈️ | B
- ayer Leverkusen Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ2 | ✈️ | Bayer Le
+ verkusen 🇩🇪
 DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: BayArena
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260830-bayer-leverkusen-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20260830T140000Z
 DTEND:20260830T154500Z
-SUMMARY:Bayer Leverkusen Frauen 1-2 VFL Wolfsburg Frauen
+SUMMARY:Bayer Leverkusen 1-2 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:BayArena
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260906-vfl-wolfsburg-frauen-werder-bremen-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ3 | 🏟️ | 
- Werder Bremen Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ3 | 🏟️ | Werder 
+ Bremen 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260906-vfl-wolfsburg-frauen-werder-bremen-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20260906T120000Z
 DTEND:20260906T134500Z
-SUMMARY:VFL Wolfsburg Frauen 3-2 Werder Bremen Frauen
+SUMMARY:VfL Wolfsburg 3-2 Werder Bremen
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260913-vfb-stuttgart-frauen-vfl-wolfsburg-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ4 | ✈️ | V
- fB Stuttgart Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ4 | ✈️ | VfB Stut
+ tgart 🇩🇪
 DESCRIPTION:שריקת פתיחה: 14:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: MHPArena
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260913-vfb-stuttgart-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20260913T120000Z
 DTEND:20260913T134500Z
-SUMMARY:VfB Stuttgart Frauen 0-2 VFL Wolfsburg Frauen
+SUMMARY:VfB Stuttgart 0-2 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260918-1899-hoffenheim-frauen-vfl-wolfsburg-frauen-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ5 | ✈️ | 1
- 899 Hoffenheim Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ5 | ✈️ | 1899 Hof
+ fenheim 🇩🇪
 DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Dietmar-Hopp-Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20260918-1899-hoffenheim-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20260918T163000Z
 DTEND:20260918T181500Z
-SUMMARY:1899 Hoffenheim Frauen 2-1 VFL Wolfsburg Frauen
+SUMMARY:1899 Hoffenheim 2-1 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Dietmar-Hopp-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261004-vfl-wolfsburg-frauen-hamburger-sv-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ6 | 🏟️ | 
- Hamburger SV Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ6 | 🏟️ | Hamburg
+ er SV 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261004-vfl-wolfsburg-frauen-hamburger-sv-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261004T133000Z
 DTEND:20261004T151500Z
-SUMMARY:VFL Wolfsburg Frauen 2-1 Hamburger SV Frauen
+SUMMARY:VfL Wolfsburg 2-1 Hamburger SV
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261018-1-fsv-mainz-05-frauen-vfl-wolfsburg-frauen-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ7 | ✈️ | 1
- . FSV Mainz 05 Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ7 | ✈️ | FSV Main
+ z 05 🇩🇪
 DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Mewa Arena
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261018-1-fsv-mainz-05-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261018T163000Z
 DTEND:20261018T181500Z
-SUMMARY:1. FSV Mainz 05 Frauen 0-5 VFL Wolfsburg Frauen
+SUMMARY:FSV Mainz 05 0-5 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Mewa Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261024-vfl-wolfsburg-frauen-1-fc-koln-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ8 | 🏟️ | 
- 1.FC Köln Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ8 | 🏟️ | 1.FC K
+ öln 🇩🇪
 DESCRIPTION:שריקת פתיחה: 12:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261024-vfl-wolfsburg-frauen-1-fc-koln-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261024T100000Z
 DTEND:20261024T114500Z
-SUMMARY:VFL Wolfsburg Frauen 3-0 1.FC Köln Frauen
+SUMMARY:VfL Wolfsburg 3-0 1.FC Köln
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261106-eintracht-frankfurt-frauen-vfl-wolfsburg-frauen-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ9 | ✈️ | E
- intracht Frankfurt Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ9 | ✈️ | Eintrach
+ t Frankfurt 🇩🇪
 DESCRIPTION:שריקת פתיחה: 18:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Stadion am Brentanobad
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261106-eintracht-frankfurt-frauen-vfl-wolfsburg-frauen@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261106T173000Z
 DTEND:20261106T191500Z
-SUMMARY:Eintracht Frankfurt Frauen 1-3 VFL Wolfsburg Frauen
+SUMMARY:Eintracht Frankfurt 1-3 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Stadion am Brentanobad
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261114-vfl-wolfsburg-frauen-bayern-munchen-frauen-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ10 | 🏟️ |
-  Bayern Munchen Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ10 | 🏟️ | Bayern
+  München 🇩🇪
 DESCRIPTION:שריקת פתיחה: 17:55 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261114-vfl-wolfsburg-frauen-bayern-munchen-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261114T165500Z
 DTEND:20261114T184000Z
-SUMMARY:VFL Wolfsburg Frauen 1-4 Bayern Munchen Frauen
+SUMMARY:VfL Wolfsburg 1-4 Bayern München
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261122-rb-leipzig-frauen-vfl-wolfsburg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ11 | ✈️ | 
- RB Leipzig Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ11 | ✈️ | RB Leip
+ zig 🇩🇪
 DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Red Bull Arena
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261122-rb-leipzig-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261122T150000Z
 DTEND:20261122T164500Z
-SUMMARY:RB Leipzig Frauen 1-2 VFL Wolfsburg Frauen
+SUMMARY:RB Leipzig 1-2 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Red Bull Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261213-sc-freiburg-frauen-vfl-wolfsburg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ12 | ✈️ | 
- SC Freiburg Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ12 | ✈️ | SC Frei
+ burg 🇩🇪
 DESCRIPTION:שריקת פתיחה: 16:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Europa-Park-Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261213-sc-freiburg-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261213T150000Z
 DTEND:20261213T164500Z
-SUMMARY:SC Freiburg Frauen 0-2 VFL Wolfsburg Frauen
+SUMMARY:SC Freiburg 0-2 VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Europa-Park-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261221-vfl-wolfsburg-frauen-1-fc-union-berlin-frauen-dia@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ13 | 🏟️ |
-  1. FC Union Berlin Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ13 | 🏟️ | 1. FC 
+ Union Berlin 🇩🇪
 DESCRIPTION:שריקת פתיחה: 18:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20261221-vfl-wolfsburg-frauen-1-fc-union-berlin-frauen@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20261221T170000Z
 DTEND:20261221T184500Z
-SUMMARY:VFL Wolfsburg Frauen - 1. FC Union Berlin Frauen
+SUMMARY:VfL Wolfsburg - 1. FC Union Berlin
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270116-vfl-wolfsburg-frauen-nurnberg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ14 | 🏟️ |
-  Nürnberg Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ14 | 🏟️ | 1. FC 
+ Nürnberg 🇩🇪
 DESCRIPTION:שריקת פתיחה: 12:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270116-vfl-wolfsburg-frauen-nurnberg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270116T110000Z
 DTEND:20270116T124500Z
-SUMMARY:VFL Wolfsburg Frauen - Nürnberg Frauen
+SUMMARY:VfL Wolfsburg - 1. FC Nürnberg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270123-vfl-wolfsburg-frauen-bayer-leverkusen-frauen-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ15 | 🏟️ |
-  Bayer Leverkusen Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ15 | 🏟️ | Bayer 
+ Leverkusen 🇩🇪
 DESCRIPTION:שריקת פתיחה: 12:00 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270123-vfl-wolfsburg-frauen-bayer-leverkusen-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270123T110000Z
 DTEND:20270123T124500Z
-SUMMARY:VFL Wolfsburg Frauen - Bayer Leverkusen Frauen
+SUMMARY:VfL Wolfsburg - Bayer Leverkusen
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270131-werder-bremen-frauen-vfl-wolfsburg-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ16 | ✈️ | 
- Werder Bremen Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ16 | ✈️ | Werder 
+ Bremen 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Weserstadion Platz 11
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270131-werder-bremen-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270131T143000Z
 DTEND:20270131T161500Z
-SUMMARY:Werder Bremen Frauen - VFL Wolfsburg Frauen
+SUMMARY:Werder Bremen - VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Weserstadion Platz 11
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270207-vfl-wolfsburg-frauen-vfb-stuttgart-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ17 | 🏟️ |
-  VfB Stuttgart Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ17 | 🏟️ | VfB St
+ uttgart 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270207-vfl-wolfsburg-frauen-vfb-stuttgart-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270207T143000Z
 DTEND:20270207T161500Z
-SUMMARY:VFL Wolfsburg Frauen - VfB Stuttgart Frauen
+SUMMARY:VfL Wolfsburg - VfB Stuttgart
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270214-vfl-wolfsburg-frauen-1899-hoffenheim-frauen-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ18 | 🏟️ |
-  1899 Hoffenheim Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ18 | 🏟️ | 1899 H
+ offenheim 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270214-vfl-wolfsburg-frauen-1899-hoffenheim-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270214T143000Z
 DTEND:20270214T161500Z
-SUMMARY:VFL Wolfsburg Frauen - 1899 Hoffenheim Frauen
+SUMMARY:VfL Wolfsburg - 1899 Hoffenheim
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270221-hamburger-sv-frauen-vfl-wolfsburg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ19 | ✈️ | 
- Hamburger SV Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ19 | ✈️ | Hamburg
+ er SV 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Volksparkstadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270221-hamburger-sv-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270221T143000Z
 DTEND:20270221T161500Z
-SUMMARY:Hamburger SV Frauen - VFL Wolfsburg Frauen
+SUMMARY:Hamburger SV - VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Volksparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270314-vfl-wolfsburg-frauen-1-fsv-mainz-05-frauen-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ20 | 🏟️ |
-  1. FSV Mainz 05 Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ20 | 🏟️ | FSV Ma
+ inz 05 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270314-vfl-wolfsburg-frauen-1-fsv-mainz-05-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270314T143000Z
 DTEND:20270314T161500Z
-SUMMARY:VFL Wolfsburg Frauen - 1. FSV Mainz 05 Frauen
+SUMMARY:VfL Wolfsburg - FSV Mainz 05
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270321-1-fc-koln-frauen-vfl-wolfsburg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ21 | ✈️ | 
- 1.FC Köln Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ21 | ✈️ | 1.FC K
+ öln 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Franz-Kremer-Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270321-1-fc-koln-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270321T143000Z
 DTEND:20270321T161500Z
-SUMMARY:1.FC Köln Frauen - VFL Wolfsburg Frauen
+SUMMARY:1.FC Köln - VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Franz-Kremer-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270328-vfl-wolfsburg-frauen-eintracht-frankfurt-frauen-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ22 | 🏟️ |
-  Eintracht Frankfurt Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ22 | 🏟️ | Eintra
+ cht Frankfurt 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270328-vfl-wolfsburg-frauen-eintracht-frankfurt-frauen@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270328T133000Z
 DTEND:20270328T151500Z
-SUMMARY:VFL Wolfsburg Frauen - Eintracht Frankfurt Frauen
+SUMMARY:VfL Wolfsburg - Eintracht Frankfurt
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270411-bayern-munchen-frauen-vfl-wolfsburg-frauen-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ23 | ✈️ | 
- Bayern Munchen Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ23 | ✈️ | Bayern 
+ München 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: FC Bayern Campus
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270411-bayern-munchen-frauen-vfl-wolfsburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270411T133000Z
 DTEND:20270411T151500Z
-SUMMARY:Bayern Munchen Frauen - VFL Wolfsburg Frauen
+SUMMARY:Bayern München - VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:FC Bayern Campus
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270502-vfl-wolfsburg-frauen-rb-leipzig-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ24 | 🏟️ |
-  RB Leipzig Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ24 | 🏟️ | RB Lei
+ pzig 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270502-vfl-wolfsburg-frauen-rb-leipzig-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270502T133000Z
 DTEND:20270502T151500Z
-SUMMARY:VFL Wolfsburg Frauen - RB Leipzig Frauen
+SUMMARY:VfL Wolfsburg - RB Leipzig
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270509-vfl-wolfsburg-frauen-sc-freiburg-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ25 | 🏟️ |
-  SC Freiburg Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ25 | 🏟️ | SC Fre
+ iburg 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: AOK Stadion
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270509-vfl-wolfsburg-frauen-sc-freiburg-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270509T133000Z
 DTEND:20270509T151500Z
-SUMMARY:VFL Wolfsburg Frauen - SC Freiburg Frauen
+SUMMARY:VfL Wolfsburg - SC Freiburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:AOK Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270523-1-fc-union-berlin-frauen-vfl-wolfsburg-frauen-dia@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:WOLFSBURG FRAUEN | בונדסליגה לנשים | מ26 | ✈️ | 
- 1. FC Union Berlin Frauen 🇩🇪
+SUMMARY:WOLFSBURG | בונדסליגה לנשים | מ26 | ✈️ | 1. FC U
+ nion Berlin 🇩🇪
 DESCRIPTION:שריקת פתיחה: 15:30 (Europe/Madrid) · בונדסלי
- גה לנשים\nאצטדיון: Stadion An der Alten Försterei
+ גה לנשים
 END:VEVENT
 BEGIN:VEVENT
 UID:frauenbl-20270523-1-fc-union-berlin-frauen-vfl-wolfsburg-frauen@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183634Z
 DTSTART:20270523T133000Z
 DTEND:20270523T151500Z
-SUMMARY:1. FC Union Berlin Frauen - VFL Wolfsburg Frauen
+SUMMARY:1. FC Union Berlin - VfL Wolfsburg
 DESCRIPTION:בונדסליגה לנשים
-LOCATION:Stadion An der Alten Försterei
 END:VEVENT
 END:VCALENDAR

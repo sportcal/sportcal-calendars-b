@@ -8,37 +8,41 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260725-gonio-meshakhte-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:MESHAKHTE | Кубок Грузия | Третий раунд | ✈
  ️ | Gonio 🇬🇪
-DESCRIPTION:Кубок Грузия
+DESCRIPTION:Кубок Грузия\nСтадион: Central Stadium\, Goni
+ o
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260725-gonio-meshakhte@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Gonio 1-2 Meshakhte
 DESCRIPTION:Кубок Грузия
+LOCATION:Central Stadium\, Gonio
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-samgurali-meshakhte-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:MESHAKHTE | Кубок Грузия | 1/8 финала | ✈️ | S
  amgurali 🇬🇪
-DESCRIPTION:Кубок Грузия
+DESCRIPTION:Кубок Грузия\nСтадион: 26 May Stadium\, Tskal
+ tubo
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-samgurali-meshakhte@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Samgurali 1-0 Meshakhte
 DESCRIPTION:Кубок Грузия\nПосле дополнительно
  го времени.
+LOCATION:26 May Stadium\, Tskaltubo
 END:VEVENT
 END:VCALENDAR

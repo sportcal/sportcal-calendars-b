@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260626-west-georgia-shturmi-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:SHTURMI | Κύπελλο Γεωργία | Δεύτερος γύρο
  ς | ✈️ | West Georgia 🇬🇪
-DESCRIPTION:Κύπελλο Γεωργία
+DESCRIPTION:Κύπελλο Γεωργία\nΣτάδιο: Leonidze football 
+ ground\, Batumi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260626-west-georgia-shturmi@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:West Georgia 0-2 Shturmi
 DESCRIPTION:Κύπελλο Γεωργία
+LOCATION:Leonidze football ground\, Batumi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-samtredia-shturmi-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SHTURMI | Κύπελλο Γεωργία | Τρίτος γύρος |
   ✈️ | Samtredia 🇬🇪
-DESCRIPTION:Κύπελλο Γεωργία
+DESCRIPTION:Κύπελλο Γεωργία\nΣτάδιο: Erosi Manjgaladze 
+ Stadium\, Samtredia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260726-samtredia-shturmi@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Samtredia 2-1 Shturmi
 DESCRIPTION:Κύπελλο Γεωργία
+LOCATION:Erosi Manjgaladze Stadium\, Samtredia
 END:VEVENT
 END:VCALENDAR

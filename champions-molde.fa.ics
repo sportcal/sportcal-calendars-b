@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Molde · لیگ قهرمانان اروپا
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19990915-molde-fc-porto-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19990915
+DTEND;VALUE=DATE:19990916
+SUMMARY:MOLDE | لیگ قهرمانان اروپا | ه1 | 🏟️ | FC Por
+ to 🇵🇹
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Molde Stadium\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990915-molde-fc-porto@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19990915T184500Z
+DTEND:19990915T203000Z
+SUMMARY:Molde 0-1 FC Porto
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Molde Stadium\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990921-real-madrid-molde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19990921
+DTEND;VALUE=DATE:19990922
+SUMMARY:MOLDE | لیگ قهرمانان اروپا | ه2 | ✈️ | Real Ma
+ drid 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990921-real-madrid-molde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19990921T184500Z
+DTEND:19990921T203000Z
+SUMMARY:Real Madrid 4-1 Molde
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990928-olympiakos-piraeus-molde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19990928
+DTEND;VALUE=DATE:19990929
+SUMMARY:MOLDE | لیگ قهرمانان اروپا | ه3 | ✈️ | Olympia
+ kos Piraeus 🇬🇷
+DESCRIPTION:شروع: 21:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19990928-olympiakos-piraeus-molde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19990928T194500Z
+DTEND:19990928T213000Z
+SUMMARY:Olympiakos Piraeus 3-1 Molde
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991020-molde-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19991020
+DTEND;VALUE=DATE:19991021
+SUMMARY:MOLDE | لیگ قهرمانان اروپا | ه4 | 🏟️ | Olympi
+ akos Piraeus 🇬🇷
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Molde Stadium\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991020-molde-olympiakos-piraeus@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19991020T184500Z
+DTEND:19991020T203000Z
+SUMMARY:Molde 3-2 Olympiakos Piraeus
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Molde Stadium\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991026-fc-porto-molde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19991026
+DTEND;VALUE=DATE:19991027
+SUMMARY:MOLDE | لیگ قهرمانان اروپا | ه5 | ✈️ | FC Port
+ o 🇵🇹
+DESCRIPTION:شروع: 19:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991026-fc-porto-molde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19991026T174500Z
+DTEND:19991026T193000Z
+SUMMARY:FC Porto 3-1 Molde
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991103-molde-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19991103
+DTEND;VALUE=DATE:19991104
+SUMMARY:MOLDE | لیگ قهرمانان اروپا | ه6 | 🏟️ | Real M
+ adrid 🇪🇸
+DESCRIPTION:شروع: 20:45 (Europe/Madrid) · لیگ قهرمانان ار
+ وپا\nورزشگاه: Molde Stadium\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19991103-molde-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19991103T194500Z
+DTEND:19991103T213000Z
+SUMMARY:Molde 0-1 Real Madrid
+DESCRIPTION:لیگ قهرمانان اروپا
+LOCATION:Molde Stadium\, Molde
+END:VEVENT
+END:VCALENDAR

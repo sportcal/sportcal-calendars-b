@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ayia Napa · Puchar Cypru
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20131023-ethnikos-achna-ayia-napa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:AYIA NAPA | Puchar Cypru | Pierwsza runda | ✈️ | Ethnikos Achna
+  🇨🇾
+DESCRIPTION:Rozpoczęcie: 14:00 (Europe/Madrid) · Puchar Cypru\nStadion: D
+ asaki Stadium\, Achna
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-ethnikos-achna-ayia-napa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Ethnikos Achna 2-0 Ayia Napa
+DESCRIPTION:Puchar Cypru
+LOCATION:Dasaki Stadium\, Achna
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-ayia-napa-karmiotissa-polemidion-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:AYIA NAPA | Puchar Cypru | Pierwsza runda | 🏟️ | Karmiotissa P
+ olemidion 🇨🇾
+DESCRIPTION:Rozpoczęcie: 13:00 (Europe/Madrid) · Puchar Cypru\nStadion: T
+ asos Markou Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-ayia-napa-karmiotissa-polemidion@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:Ayia Napa 5-1 Karmiotissa Polemidion
+DESCRIPTION:Puchar Cypru
+LOCATION:Tasos Markou Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160113-ael-limassol-ayia-napa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160113
+DTEND;VALUE=DATE:20160114
+SUMMARY:AYIA NAPA | Puchar Cypru | Druga runda - Pierwszy mecz | ✈️ | A
+ EL Limassol 🇨🇾
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Cypru\nStadion: T
+ sirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160113-ael-limassol-ayia-napa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160113T150000Z
+DTEND:20160113T164500Z
+SUMMARY:AEL Limassol 1-0 Ayia Napa
+DESCRIPTION:Puchar Cypru
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-ayia-napa-ael-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:AYIA NAPA | Puchar Cypru | Druga runda - Rewanż | 🏟️ | AEL Li
+ massol 🇨🇾
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Cypru\nStadion: T
+ asos Markou Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-ayia-napa-ael-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160120T150000Z
+DTEND:20160120T164500Z
+SUMMARY:Ayia Napa 1-2 AEL Limassol
+DESCRIPTION:Puchar Cypru
+LOCATION:Tasos Markou Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-karmiotissa-ayia-napa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:AYIA NAPA | Puchar Cypru | Pierwsza runda | ✈️ | Karmiotissa 
+ 🇨🇾
+DESCRIPTION:Rozpoczęcie: 15:00 (Europe/Madrid) · Puchar Cypru\nStadion: G
+ SZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161026-karmiotissa-ayia-napa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T130000Z
+DTEND:20161026T144500Z
+SUMMARY:Karmiotissa 3-1 Ayia Napa
+DESCRIPTION:Puchar Cypru
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20171206-ayia-napa-ael-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171206
+DTEND;VALUE=DATE:20171207
+SUMMARY:AYIA NAPA | Puchar Cypru | Pierwsza runda | 🏟️ | AEL Limassol 
+ 🇨🇾
+DESCRIPTION:Rozpoczęcie: 17:00 (Europe/Madrid) · Puchar Cypru\nStadion: G
+ SZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20171206-ayia-napa-ael-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171206T160000Z
+DTEND:20171206T174500Z
+SUMMARY:Ayia Napa 2-1 AEL Limassol
+DESCRIPTION:Puchar Cypru
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180110-anorthosis-ayia-napa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180110
+DTEND;VALUE=DATE:20180111
+SUMMARY:AYIA NAPA | Puchar Cypru | Druga runda - Pierwszy mecz | ✈️ | A
+ northosis 🇨🇾
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Cypru\nStadion: A
+ ntonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180110-anorthosis-ayia-napa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180110T150000Z
+DTEND:20180110T164500Z
+SUMMARY:Anorthosis 3-2 Ayia Napa
+DESCRIPTION:Puchar Cypru
+LOCATION:Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180117-ayia-napa-anorthosis-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180117
+DTEND;VALUE=DATE:20180118
+SUMMARY:AYIA NAPA | Puchar Cypru | Druga runda - Rewanż | 🏟️ | Anorth
+ osis 🇨🇾
+DESCRIPTION:Rozpoczęcie: 16:00 (Europe/Madrid) · Puchar Cypru\nStadion: A
+ ntonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180117-ayia-napa-anorthosis@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180117T150000Z
+DTEND:20180117T164500Z
+SUMMARY:Ayia Napa 1-1 Anorthosis
+DESCRIPTION:Puchar Cypru
+LOCATION:Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181219-apoel-ayia-napa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:AYIA NAPA | Puchar Cypru | Pierwsza runda | ✈️ | APOEL 🇨🇾
+DESCRIPTION:Rozpoczęcie: 18:00 (Europe/Madrid) · Puchar Cypru\nStadion: G
+ SP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181219-apoel-ayia-napa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20181219T170000Z
+DTEND:20181219T184500Z
+SUMMARY:APOEL 5-0 Ayia Napa
+DESCRIPTION:Puchar Cypru
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+END:VCALENDAR

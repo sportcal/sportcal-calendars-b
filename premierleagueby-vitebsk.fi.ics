@@ -8,24 +8,26 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:premierleagueby-20260320-vitebsk-gomel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K1 | 🏟️ | Gomel 
  🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260320-vitebsk-gomel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Vitebsk 1-1 Gomel
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K2 | ✈️ | Neman Grod
@@ -35,7 +37,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Stadyen FK Minsk\, Min
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260404-neman-grodno-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Neman Grodno 2-0 Vitebsk
@@ -44,41 +46,45 @@ LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K3 | 🏟️ | BATE Bori
  sov 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Vitebsk 1-0 BATE Borisov
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-vitebsk-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K4 | 🏟️ | Minsk 
  🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260418-vitebsk-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Vitebsk 2-0 Minsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K5 | ✈️ | Naftan Nov
@@ -88,7 +94,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Atlant Stadium\, Viteb
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260425-naftan-novopolotsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:Naftan Novopolotsk 1-1 Vitebsk
@@ -97,24 +103,26 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-vitebsk-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K6 | 🏟️ | Slavia Mo
  zyr 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-vitebsk-slavia-mozyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Vitebsk 0-0 Slavia Mozyr
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-belshina-bobruisk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K7 | ✈️ | Belshina B
@@ -124,7 +132,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium\, Babr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260509-belshina-bobruisk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Belshina Bobruisk 1-0 Vitebsk
@@ -133,7 +141,7 @@ LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-torpedo-belaz-zhodino-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K8 | ✈️ | Torpedo-Be
@@ -143,7 +151,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Torpedo Stadium\, Zhod
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260517-torpedo-belaz-zhodino-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Torpedo-BelAZ Zhodino 1-1 Vitebsk
@@ -152,7 +160,7 @@ LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-isloch-minsk-raion-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K9 | ✈️ | Isloch Min
@@ -162,7 +170,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Olympic Sports and Rec
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260523-isloch-minsk-raion-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Isloch Minsk Raion 3-0 Vitebsk
@@ -171,24 +179,26 @@ LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-vitebsk-baranovichi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K10 | 🏟️ | Baranovi
  chi 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-vitebsk-baranovichi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:Vitebsk 2-3 Baranovichi
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-maxline-vitebsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K11 | ✈️ | Maxline V
@@ -197,7 +207,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260613-maxline-vitebsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Maxline Vitebsk 1-2 Vitebsk
@@ -206,24 +216,26 @@ LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-vitebsk-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K12 | 🏟️ | Dynamo B
  rest 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260620-vitebsk-dynamo-brest@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
 SUMMARY:Vitebsk 1-2 Dynamo Brest
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-dinamo-minsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K13 | ✈️ | Dinamo Mi
@@ -233,7 +245,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: National Stadium\, Min
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-dinamo-minsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Dinamo Minsk 1-1 Vitebsk
@@ -242,24 +254,26 @@ LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-vitebsk-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K14 | 🏟️ | Dnepr Mo
  gilev 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260704-vitebsk-dnepr-mogilev@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Vitebsk 1-0 Dnepr Mogilev
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260712-arsenal-dzerzhinsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K15 | ✈️ | Arsenal D
@@ -269,7 +283,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260712-arsenal-dzerzhinsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Arsenal Dzerzhinsk 0-3 Vitebsk
@@ -278,7 +292,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260801-gomel-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K16 | ✈️ | Gomel 
@@ -288,7 +302,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Central Stadium\, Gome
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260801-gomel-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Gomel 0-1 Vitebsk
@@ -297,24 +311,26 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K17 | 🏟️ | Neman Gr
  odno 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260808-vitebsk-neman-grodno@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Vitebsk 1-0 Neman Grodno
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K18 | ✈️ | BATE Bori
@@ -324,7 +340,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Haradski Stadium\, Bar
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BATE Borisov 1-0 Vitebsk
@@ -333,41 +349,45 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260821-minsk-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K19 | ✈️ | Minsk 
  🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: FC Minsk Stadium\, Min
+ sk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260821-minsk-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Minsk 0-1 Vitebsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:FC Minsk Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K20 | 🏟️ | Naftan N
  ovopolotsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260828-vitebsk-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Vitebsk 2-0 Naftan Novopolotsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260904-slavia-mozyr-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K21 | ✈️ | Slavia Mo
@@ -376,7 +396,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260904-slavia-mozyr-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Slavia Mozyr 3-0 Vitebsk
@@ -385,92 +405,102 @@ LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-vitebsk-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K22 | 🏟️ | Belshina
   Bobruisk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260912-vitebsk-belshina-bobruisk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Vitebsk 1-1 Belshina Bobruisk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260920-vitebsk-torpedo-belaz-zhodino-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K23 | 🏟️ | Torpedo-
  BelAZ Zhodino 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260920-vitebsk-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Vitebsk 6-0 Torpedo-BelAZ Zhodino
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261011-vitebsk-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K24 | 🏟️ | Isloch M
  insk Raion 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261011-vitebsk-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Vitebsk 0-0 Isloch Minsk Raion
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261017-baranovichi-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K25 | ✈️ | Baranovic
  hi 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Locomotive Stadium\, B
+ aranovichi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261017-baranovichi-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Baranovichi 0-1 Vitebsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Locomotive Stadium\, Baranovichi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-vitebsk-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K26 | 🏟️ | Maxline 
  Vitebsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-vitebsk-maxline-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Vitebsk 0-2 Maxline Vitebsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-dynamo-brest-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K27 | ✈️ | Dynamo Br
@@ -480,7 +510,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Regional Sport Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261031-dynamo-brest-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Dynamo Brest 3-1 Vitebsk
@@ -489,24 +519,26 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-vitebsk-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K28 | 🏟️ | Dinamo M
  insk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-vitebsk-dinamo-minsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Vitebsk 0-1 Dinamo Minsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dnepr-mogilev-vitebsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K29 | ✈️ | Dnepr Mog
@@ -516,7 +548,7 @@ DESCRIPTION:Valko-Venäjän Premier League\nStadion: Spartak Stadium\, Mogi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-dnepr-mogilev-vitebsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Dnepr Mogilev 2-0 Vitebsk
@@ -525,19 +557,21 @@ LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-vitebsk-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:VITEBSK | Valko-Venäjän Premier League | K30 | 🏟️ | Arsenal 
  Dzerzhinsk 🇧🇾
-DESCRIPTION:Valko-Venäjän Premier League
+DESCRIPTION:Valko-Venäjän Premier League\nStadion: Vitebsky Central Sport
+  Complex\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-vitebsk-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Vitebsk 4-1 Arsenal Dzerzhinsk
 DESCRIPTION:Valko-Venäjän Premier League
+LOCATION:Vitebsky Central Sport Complex\, Vitebsk
 END:VEVENT
 END:VCALENDAR
