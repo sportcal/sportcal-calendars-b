@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Everton · Кубок Ірландія
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110417-everton-cork-fanad-united-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:EVERTON | Кубок Ірландія | Другий раунд | 
+ 🏟️ | Fanad United 🇮🇪
+DESCRIPTION:Кубок Ірландія\nСтадіон: Everton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110417-everton-cork-fanad-united@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:Everton 2-0 Fanad United
+DESCRIPTION:Кубок Ірландія
+LOCATION:Everton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-monaghan-united-everton-cork-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:EVERTON | Кубок Ірландія | Третій раунд | 
+ ✈️ | Monaghan United 🇮🇪
+DESCRIPTION:Кубок Ірландія\nСтадіон: Kingspan Century P
+ ark
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110603-monaghan-united-everton-cork@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:Monaghan United 4-1 Everton
+DESCRIPTION:Кубок Ірландія
+LOCATION:Kingspan Century Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120527-everton-cork-waterford-united-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20120527
+DTEND;VALUE=DATE:20120528
+SUMMARY:EVERTON | Кубок Ірландія | Другий раунд | 
+ 🏟️ | Waterford United 🇮🇪
+DESCRIPTION:Кубок Ірландія\nСтадіон: Everton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120527-everton-cork-waterford-united@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20120527
+DTEND;VALUE=DATE:20120528
+SUMMARY:Everton 0-1 Waterford United
+DESCRIPTION:Кубок Ірландія
+LOCATION:Everton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130331-everton-cork-pike-rovers-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130331
+DTEND;VALUE=DATE:20130401
+SUMMARY:EVERTON | Кубок Ірландія | Перший раунд | 
+ 🏟️ | Pike Rovers 🇮🇪
+DESCRIPTION:Кубок Ірландія\nСтадіон: Everton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130331-everton-cork-pike-rovers@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20130331
+DTEND;VALUE=DATE:20130401
+SUMMARY:Everton 1-3 Pike Rovers
+DESCRIPTION:Кубок Ірландія
+LOCATION:Everton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-everton-cork-liffey-wanderers-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:EVERTON | Кубок Ірландія | Попередній рау
+ нд | 🏟️ | Liffey Wanderers 🇮🇪
+DESCRIPTION:Кубок Ірландія
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-everton-cork-liffey-wanderers@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:Everton 1-1 Liffey Wanderers
+DESCRIPTION:Кубок Ірландія\nEverton won 5–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170812-bangor-celtic-everton-cork-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:EVERTON | Кубок Ірландія | Перший раунд | 
+ ✈️ | Bangor Celtic 🇮🇪
+DESCRIPTION:Кубок Ірландія
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170812-bangor-celtic-everton-cork@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Bangor Celtic 3-2 Everton
+DESCRIPTION:Кубок Ірландія
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-maynooth-university-town-everton-cork-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:EVERTON | Кубок Ірландія | Кваліфікаційн
+ ий раунд | ✈️ | Maynooth University Town 🇮🇪
+DESCRIPTION:Початок: 17:00 (Europe/Madrid) · Кубок Ірлан
+ дія\nСтадіон: Maynooth University\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-maynooth-university-town-everton-cork@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20180421T150000Z
+DTEND:20180421T164500Z
+SUMMARY:Maynooth University Town 2-2 Everton
+DESCRIPTION:Кубок Ірландія\nMaynooth University Town won 4–3
+  on penalties.
+LOCATION:Maynooth University\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-pike-rovers-everton-cork-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:EVERTON | Кубок Ірландія | Попередній рау
+ нд | ✈️ | Pike Rovers 🇮🇪
+DESCRIPTION:Кубок Ірландія
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-pike-rovers-everton-cork@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:Pike Rovers 1-0 Everton
+DESCRIPTION:Кубок Ірландія
+END:VEVENT
+END:VCALENDAR
