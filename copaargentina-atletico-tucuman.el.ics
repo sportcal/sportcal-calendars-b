@@ -9,16 +9,16 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:copaargentina-20130126-atletico-tucuman-gimnasia-y-esgrima-j-dia@sportc
  al
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130126
 DTEND;VALUE=DATE:20130127
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Προκριμα
- τικός γύρος | 🏟️ | Gimnasia y Esgrima (J) 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Προκριματικός
+  γύρος | 🏟️ | Gimnasia y Esgrima (J) 🇦🇷
 DESCRIPTION:Κόπα Αργεντίνα
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20130126-atletico-tucuman-gimnasia-y-esgrima-j@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130126
 DTEND;VALUE=DATE:20130127
 SUMMARY:Atlético Tucumán 2-2 Gimnasia y Esgrima (J)
@@ -27,16 +27,16 @@ DESCRIPTION:Κόπα Αργεντίνα\nAtlético Tucumán won 6–5 on pe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20130306-atletico-tucuman-san-martin-t-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130306
 DTEND;VALUE=DATE:20130307
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Zone 2 | 🏟️
-  | San Martín (T) 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Zone 2 | 🏟️ | San Mar
+ tín (T) 🇦🇷
 DESCRIPTION:Κόπα Αργεντίνα
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20130306-atletico-tucuman-san-martin-t@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130306
 DTEND;VALUE=DATE:20130307
 SUMMARY:Atlético Tucumán 3-1 San Martín (T)
@@ -44,17 +44,17 @@ DESCRIPTION:Κόπα Αργεντίνα
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140409-atletico-tucuman-ferro-carril-oeste-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140409
 DTEND;VALUE=DATE:20140410
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Final Round II |
-  🏟️ | Ferro Carril Oeste 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Final Round II | 🏟️ |
+  Ferro Carril Oeste 🇦🇷
 DESCRIPTION:Κόπα Αργεντίνα\nΣτάδιο: Estadio Padre Ernest
  o Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140409-atletico-tucuman-ferro-carril-oeste@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140409
 DTEND;VALUE=DATE:20140410
 SUMMARY:Atlético Tucumán 0-1 Ferro Carril Oeste
@@ -63,18 +63,18 @@ LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150528-lanus-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150528
 DTEND;VALUE=DATE:20150529
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | ✈️ | Lanús 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | ✈
+ ️ | Lanús 🇦🇷
 DESCRIPTION:Έναρξη: 00:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Sa
  lta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150528-lanus-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150527T220000Z
 DTEND:20150527T234500Z
 SUMMARY:Lanús 2-0 Atlético Tucumán
@@ -84,18 +84,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160710-atletico-tucuman-defensores-de-belgrano-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160710
 DTEND;VALUE=DATE:20160711
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Defensores de Belgrano 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Defensores de Belgrano 🇦🇷
 DESCRIPTION:Έναρξη: 22:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Sa
  lta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160710-atletico-tucuman-defensores-de-belgrano@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160710T201000Z
 DTEND:20160710T215500Z
 SUMMARY:Atlético Tucumán 0-1 Defensores de Belgrano
@@ -104,17 +104,17 @@ LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170609-atletico-tucuman-all-boys-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170609
 DTEND;VALUE=DATE:20170610
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | All Boys 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | All Boys 🇦🇷
 DESCRIPTION:Έναρξη: 01:05 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170609-atletico-tucuman-all-boys@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170608T230500Z
 DTEND:20170609T005000Z
 SUMMARY:Atlético Tucumán 1-1 All Boys
@@ -124,17 +124,17 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170920-independiente-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20170920
 DTEND;VALUE=DATE:20170921
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | ✈️ | Independiente 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | ✈
+ ️ | Independiente 🇦🇷
 DESCRIPTION:Έναρξη: 02:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170920-independiente-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20170920T001000Z
 DTEND:20170920T015500Z
 SUMMARY:Independiente 1-2 Atlético Tucumán
@@ -143,17 +143,17 @@ LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171005-atletico-tucuman-sarmiento-j-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20171005
 DTEND;VALUE=DATE:20171006
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 16 | 🏟️ | Sarmiento (J) 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 16 | 🏟
+ ️ | Sarmiento (J) 🇦🇷
 DESCRIPTION:Έναρξη: 02:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171005-atletico-tucuman-sarmiento-j@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20171005T001000Z
 DTEND:20171005T015500Z
 SUMMARY:Atlético Tucumán 4-0 Sarmiento (J)
@@ -162,17 +162,17 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171025-atletico-tucuman-velez-sarsfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20171025
 DTEND;VALUE=DATE:20171026
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Προημιτε
- λικοί | 🏟️ | Vélez Sarsfield 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Προημιτελικοί
+  | 🏟️ | Vélez Sarsfield 🇦🇷
 DESCRIPTION:Έναρξη: 02:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: 15 de Abril\, Santa Fe\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171025-atletico-tucuman-velez-sarsfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20171025T001000Z
 DTEND:20171025T015500Z
 SUMMARY:Atlético Tucumán 1-0 Vélez Sarsfield
@@ -181,17 +181,17 @@ LOCATION:15 de Abril\, Santa Fe\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171111-atletico-tucuman-rosario-central-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20171111
 DTEND;VALUE=DATE:20171112
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Ημιτελικ
- οί | 🏟️ | Rosario Central 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Ημιτελικοί | 
+ 🏟️ | Rosario Central 🇦🇷
 DESCRIPTION:Έναρξη: 00:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Antonio Romero\, Formosa\, Pcia. de Formosa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171111-atletico-tucuman-rosario-central@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20171110T230000Z
 DTEND:20171111T004500Z
 SUMMARY:Atlético Tucumán 0-0 Rosario Central
@@ -201,17 +201,17 @@ LOCATION:Antonio Romero\, Formosa\, Pcia. de Formosa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171209-river-plate-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20171209
 DTEND;VALUE=DATE:20171210
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Τελικός |
-  ✈️ | River Plate 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Τελικός | ✈️ | 
+ River Plate 🇦🇷
 DESCRIPTION:Έναρξη: 23:15 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Malvinas Argentinas\, Mendoza
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171209-river-plate-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20171209T221500Z
 DTEND:20171210T000000Z
 SUMMARY:River Plate 2-1 Atlético Tucumán
@@ -220,18 +220,18 @@ LOCATION:Malvinas Argentinas\, Mendoza
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180722-atletico-tucuman-tristan-suarez-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180722
 DTEND;VALUE=DATE:20180723
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Tristán Suárez 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Tristán Suárez 🇦🇷
 DESCRIPTION:Έναρξη: 20:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos A
  ires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180722-atletico-tucuman-tristan-suarez@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180722T180000Z
 DTEND:20180722T194500Z
 SUMMARY:Atlético Tucumán 1-0 Tristán Suárez
@@ -240,17 +240,17 @@ LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180804-huracan-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | ✈️ | Huracán 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | ✈
+ ️ | Huracán 🇦🇷
 DESCRIPTION:Έναρξη: 02:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180804-huracan-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180804T000000Z
 DTEND:20180804T014500Z
 SUMMARY:Huracán 0-2 Atlético Tucumán
@@ -259,17 +259,17 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180908-newell-s-old-boys-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20180908
 DTEND;VALUE=DATE:20180909
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 16 | ✈️ | Newell's Old Boys 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 16 | ✈
+ ️ | Newell's Old Boys 🇦🇷
 DESCRIPTION:Έναρξη: 18:15 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180908-newell-s-old-boys-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20180908T161500Z
 DTEND:20180908T180000Z
 SUMMARY:Newell's Old Boys 0-0 Atlético Tucumán
@@ -279,17 +279,17 @@ LOCATION:Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190321-atletico-tucuman-platense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190321
 DTEND;VALUE=DATE:20190322
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Platense 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Platense 🇦🇷
 DESCRIPTION:Έναρξη: 00:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190321-atletico-tucuman-platense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190320T231000Z
 DTEND:20190321T005500Z
 SUMMARY:Atlético Tucumán 1-0 Platense
@@ -298,17 +298,17 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190905-atletico-tucuman-boca-unidos-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190905
 DTEND;VALUE=DATE:20190906
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | 🏟️ | Boca Unidos 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | 🏟
+ ️ | Boca Unidos 🇦🇷
 DESCRIPTION:Έναρξη: 02:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190905-atletico-tucuman-boca-unidos@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190905T001000Z
 DTEND:20190905T015500Z
 SUMMARY:Atlético Tucumán 2-2 Boca Unidos
@@ -318,18 +318,18 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190911-colon-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190911
 DTEND;VALUE=DATE:20190912
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 16 | ✈️ | Colón 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 16 | ✈
+ ️ | Colón 🇦🇷
 DESCRIPTION:Έναρξη: 00:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Presbítero Bartolomé Grella\, Paraná\, Pcia. de Ent
  re Ríos
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190911-colon-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20190910T221000Z
 DTEND:20190910T235500Z
 SUMMARY:Colón 1-1 Atlético Tucumán
@@ -338,17 +338,17 @@ LOCATION:Presbítero Bartolomé Grella\, Paraná\, Pcia. de Entre Ríos
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210310-atletico-tucuman-comunicaciones-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210310
 DTEND;VALUE=DATE:20210311
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Comunicaciones 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Comunicaciones 🇦🇷
 DESCRIPTION:Έναρξη: 23:20 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Presidente Perón\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210310-atletico-tucuman-comunicaciones@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210310T222000Z
 DTEND:20210311T000500Z
 SUMMARY:Atlético Tucumán 3-0 Comunicaciones
@@ -357,17 +357,17 @@ LOCATION:Presidente Perón\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210408-atletico-tucuman-river-plate-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210408
 DTEND;VALUE=DATE:20210409
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | 🏟️ | River Plate 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | 🏟
+ ️ | River Plate 🇦🇷
 DESCRIPTION:Έναρξη: 01:30 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Ciudad de La Plata\, La Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210408-atletico-tucuman-river-plate@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210407T233000Z
 DTEND:20210408T011500Z
 SUMMARY:Atlético Tucumán 1-2 River Plate
@@ -376,17 +376,17 @@ LOCATION:Ciudad de La Plata\, La Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220428-atletico-tucuman-brown-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220428
 DTEND;VALUE=DATE:20220429
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Brown 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Brown 🇦🇷
 DESCRIPTION:Έναρξη: 01:35 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220428-atletico-tucuman-brown@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220427T233500Z
 DTEND:20220428T012000Z
 SUMMARY:Atlético Tucumán 2-0 Brown
@@ -395,17 +395,17 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220624-atletico-tucuman-independiente-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220624
 DTEND;VALUE=DATE:20220625
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | 🏟️ | Independiente 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | 🏟
+ ️ | Independiente 🇦🇷
 DESCRIPTION:Έναρξη: 01:05 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: 23 de Agosto\, San Salvador de Jujuy\, Pcia. de Jujuy
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220624-atletico-tucuman-independiente@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220623T230500Z
 DTEND:20220624T005000Z
 SUMMARY:Atlético Tucumán 0-1 Independiente
@@ -414,18 +414,18 @@ LOCATION:23 de Agosto\, San Salvador de Jujuy\, Pcia. de Jujuy
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20230517-atletico-tucuman-estudiantes-rc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230517
 DTEND;VALUE=DATE:20230518
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Estudiantes (RC) 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Estudiantes (RC) 🇦🇷
 DESCRIPTION:Έναρξη: 01:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Brigadier General Estanislao López\, Santa Fe\, Pcia.
   de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20230517-atletico-tucuman-estudiantes-rc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230516T230000Z
 DTEND:20230517T004500Z
 SUMMARY:Atlético Tucumán 1-3 Estudiantes (RC)
@@ -435,17 +435,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240321-atletico-tucuman-defensores-de-belgrano-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240321
 DTEND;VALUE=DATE:20240322
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Defensores de Belgrano 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Defensores de Belgrano 🇦🇷
 DESCRIPTION:Έναρξη: 01:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: 15 de Abril\, Santa Fe\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240321-atletico-tucuman-defensores-de-belgrano@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240321T001000Z
 DTEND:20240321T015500Z
 SUMMARY:Atlético Tucumán 4-0 Defensores de Belgrano
@@ -455,18 +455,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240523-atletico-tucuman-gimnasia-y-esgrima-lp-dia@sport
  cal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240523
 DTEND;VALUE=DATE:20240524
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | 🏟️ | Gimnasia y Esgrima (LP) 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | 🏟
+ ️ | Gimnasia y Esgrima (LP) 🇦🇷
 DESCRIPTION:Έναρξη: 02:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Brigadier General Estanislao López\, Santa Fe\, Pcia.
   de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240523-atletico-tucuman-gimnasia-y-esgrima-lp@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240523T001000Z
 DTEND:20240523T015500Z
 SUMMARY:Atlético Tucumán 1-2 Gimnasia y Esgrima (LP)
@@ -475,17 +475,17 @@ LOCATION:Brigadier General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250402-atletico-tucuman-all-boys-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250402
 DTEND;VALUE=DATE:20250403
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | All Boys 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | All Boys 🇦🇷
 DESCRIPTION:Έναρξη: 21:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250402-atletico-tucuman-all-boys@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250402T190000Z
 DTEND:20250402T204500Z
 SUMMARY:Atlético Tucumán 2-1 All Boys
@@ -494,18 +494,18 @@ LOCATION:Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250724-boca-juniors-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250724
 DTEND;VALUE=DATE:20250725
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | ✈️ | Boca Juniors 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | ✈
+ ️ | Boca Juniors 🇦🇷
 DESCRIPTION:Έναρξη: 02:10 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Único Madre de Ciudades\, Santiago del Estero\, Pcia.
   de Santiago del Estero
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250724-boca-juniors-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250724T001000Z
 DTEND:20250724T015500Z
 SUMMARY:Boca Juniors 1-2 Atlético Tucumán
@@ -515,17 +515,17 @@ LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250814-atletico-tucuman-newell-s-old-boys-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250814
 DTEND;VALUE=DATE:20250815
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 16 | 🏟️ | Newell's Old Boys 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 16 | 🏟
+ ️ | Newell's Old Boys 🇦🇷
 DESCRIPTION:Έναρξη: 00:30 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250814-atletico-tucuman-newell-s-old-boys@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250813T223000Z
 DTEND:20250814T001500Z
 SUMMARY:Atlético Tucumán 2-3 Newell's Old Boys
@@ -534,17 +534,17 @@ LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260325-atletico-tucuman-sportivo-barracas-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 64 | 🏟️ | Sportivo Barracas 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 64 | 🏟
+ ️ | Sportivo Barracas 🇦🇷
 DESCRIPTION:Έναρξη: 23:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260325-atletico-tucuman-sportivo-barracas@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260325T220000Z
 DTEND:20260325T234500Z
 SUMMARY:Atlético Tucumán 2-1 Sportivo Barracas
@@ -553,17 +553,17 @@ LOCATION:Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260520-talleres-c-atletico-tucuman-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 32 | ✈️ | Talleres (C) 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 32 | ✈
+ ️ | Talleres (C) 🇦🇷
 DESCRIPTION:Έναρξη: 22:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260520-talleres-c-atletico-tucuman@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260520T200000Z
 DTEND:20260520T214500Z
 SUMMARY:Talleres (C) 0-3 Atlético Tucumán
@@ -572,17 +572,17 @@ LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260813-atletico-tucuman-independiente-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260813
 DTEND;VALUE=DATE:20260814
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Φάση των 
- 16 | 🏟️ | Independiente 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Φάση των 16 | 🏟
+ ️ | Independiente 🇦🇷
 DESCRIPTION:Έναρξη: 00:15 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260813-atletico-tucuman-independiente@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260812T221500Z
 DTEND:20260813T000000Z
 SUMMARY:Atlético Tucumán 4-0 Independiente
@@ -592,11 +592,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260917-independiente-rivadavia-atletico-tucuman-dia@spo
  rtcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Προημιτε
- λικοί | ✈️ | Independiente Rivadavia 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Προημιτελικοί
+  | ✈️ | Independiente Rivadavia 🇦🇷
 DESCRIPTION:Έναρξη: 00:00 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Eduardo Gallardón\, Lomas de Zamora\, Pcia. de Buenos
   Aires
@@ -604,7 +604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260917-independiente-rivadavia-atletico-tucuman@sportca
  l
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260916T220000Z
 DTEND:20260916T234500Z
 SUMMARY:Independiente Rivadavia 1-1 Atlético Tucumán
@@ -613,17 +613,17 @@ LOCATION:Eduardo Gallardón\, Lomas de Zamora\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20261029-atletico-tucuman-platense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:ATLÉTICO TUCUMÁN | Κόπα Αργεντίνα | Ημιτελικ
- οί | 🏟️ | Platense 🇦🇷
+SUMMARY:TUCUMÁN | Κόπα Αργεντίνα | Ημιτελικοί | 
+ 🏟️ | Platense 🇦🇷
 DESCRIPTION:Έναρξη: 01:15 (Europe/Madrid) · Κόπα Αργεντί
  να\nΣτάδιο: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20261029-atletico-tucuman-platense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261029T001500Z
 DTEND:20261029T020000Z
 SUMMARY:Atlético Tucumán 1-1 Platense
